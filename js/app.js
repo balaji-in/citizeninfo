@@ -1,14 +1,14 @@
 // Telangana Citizens Information — Modern Information Architecture & UI Controller
-import { CATEGORIES, findCategoryAndSub } from '../data/categories.js?v=38';
-import { DEPARTMENTS, DEPT_CLUSTERS } from '../data/departments.js?v=38';
-import { GUIDES, GUIDE_ALIASES } from '../data/guides.js?v=38';
-import { SITUATIONS_IAM, SITUATIONS_IWANT, RECENTLY_UPDATED_GUIDE_IDS } from '../data/situations.js?v=38';
-import { SCHEMES } from '../data/schemes.js?v=38';
-import { CHECKLISTS } from '../data/checklists.js?v=38';
-import { DISTRICTS, GHMC_CIRCLES, REGION_LABELS, HELPLINES } from '../data/locations.js?v=38';
-import { GUIDE_SOURCES, SCHEME_SOURCES, CHECKLIST_SOURCES, SOURCE_TYPES, OFFICIAL_SOURCE_GROUPS } from '../data/sources.js?v=38';
-import { DEPT_OVERVIEWS, OPPORTUNITY_SECTORS } from '../data/dept-catalog-compiled.js?v=38';
-import { t, pick } from './i18n.js?v=38';
+import { CATEGORIES, findCategoryAndSub } from '../data/categories.js?v=39';
+import { DEPARTMENTS, DEPT_CLUSTERS } from '../data/departments.js?v=39';
+import { GUIDES, GUIDE_ALIASES } from '../data/guides.js?v=39';
+import { SITUATIONS_IAM, SITUATIONS_IWANT, RECENTLY_UPDATED_GUIDE_IDS } from '../data/situations.js?v=39';
+import { SCHEMES } from '../data/schemes.js?v=39';
+import { CHECKLISTS } from '../data/checklists.js?v=39';
+import { DISTRICTS, GHMC_CIRCLES, REGION_LABELS, HELPLINES } from '../data/locations.js?v=39';
+import { GUIDE_SOURCES, SCHEME_SOURCES, CHECKLIST_SOURCES, SOURCE_TYPES, OFFICIAL_SOURCE_GROUPS } from '../data/sources.js?v=39';
+import { DEPT_OVERVIEWS, OPPORTUNITY_SECTORS } from '../data/dept-catalog-compiled.js?v=39';
+import { t, pick } from './i18n.js?v=39';
 import { icon } from './icons.js';
 import {
   getSavedLocation,
@@ -20,7 +20,7 @@ import {
   inferOfficeType,
   searchPickableOffices,
   resolveNearestOffices
-} from './locator.js?v=38';
+} from './locator.js?v=39';
 import { answerCitizenQuestion, SAMPLE_QUESTIONS } from './qa.js';
 import { isFeatureEnabled } from './features.js';
 
@@ -1426,7 +1426,7 @@ function renderDepartments() {
   }
 
   mainEl.innerHTML = `
-    <div class="page-banner page-banner--landmark page-banner--durgam">
+    <div class="page-banner">
       <div class="container">
         <nav class="breadcrumbs" aria-label="Breadcrumb">
           <a href="#/">${escapeHtml(t(state.lang, 'navHome'))}</a> › <span>${escapeHtml(t(state.lang, 'navDepartments'))}</span>
@@ -1509,7 +1509,7 @@ function renderDepartmentDetail(deptId) {
   state.deptDetailQuery = '';
 
   mainEl.innerHTML = `
-    <div class="page-banner page-banner--landmark page-banner--durgam">
+    <div class="page-banner">
       <div class="container">
         <nav class="breadcrumbs" aria-label="Breadcrumb">
           <a href="#/">${escapeHtml(t(state.lang, 'navHome'))}</a> ›
@@ -1607,7 +1607,7 @@ function renderOpportunities() {
   }
 
   mainEl.innerHTML = `
-    <div class="page-banner page-banner--landmark page-banner--nagarjuna">
+    <div class="page-banner">
       <div class="container">
         <nav class="breadcrumbs" aria-label="Breadcrumb">
           <a href="#/">${escapeHtml(t(state.lang, 'navHome'))}</a> › <span>${escapeHtml(t(state.lang, 'navOpportunities'))}</span>
@@ -1730,7 +1730,7 @@ function renderBrowseDirectory(initialTab = null) {
   }
 
   mainEl.innerHTML = `
-    <div class="page-banner page-banner--landmark page-banner--durgam">
+    <div class="page-banner">
       <div class="container">
         <nav class="breadcrumbs" aria-label="Breadcrumb">
           <a href="#/">${escapeHtml(t(state.lang, 'navHome'))}</a> › <span>${escapeHtml(t(state.lang, 'navDepartments'))}</span>
@@ -1861,7 +1861,7 @@ function renderCategory(categoryId) {
   let localQuery = '';
 
   mainEl.innerHTML = `
-    <div class="page-banner page-banner--landmark page-banner--durgam">
+    <div class="page-banner">
       <div class="container">
         <nav class="breadcrumbs" aria-label="Breadcrumb">
           <a href="#/">${escapeHtml(t(state.lang, 'navHome'))}</a> ›
@@ -2004,7 +2004,7 @@ function renderSubcategory(categoryId, subId) {
   const hasSiblings = cat.subcategories.length > 1;
 
   mainEl.innerHTML = `
-    <div class="page-banner page-banner--landmark page-banner--durgam">
+    <div class="page-banner">
       <div class="container">
         <nav class="breadcrumbs" aria-label="Breadcrumb">
           <a href="#/">${escapeHtml(t(state.lang, 'navHome'))}</a> ›
@@ -2535,7 +2535,7 @@ function renderLifeEvents(activeTab = null, situationId = null) {
   }
 
   mainEl.innerHTML = `
-    <div class="page-banner page-banner--landmark page-banner--buddha">
+    <div class="page-banner">
       <div class="container">
         <nav class="breadcrumbs" aria-label="Breadcrumb">
           <a href="#/">${escapeHtml(t(state.lang, 'navHome'))}</a> › <span>${escapeHtml(t(state.lang, 'navSituation'))}</span>
@@ -2798,7 +2798,7 @@ function renderChecklists(activeId) {
   const pct = Math.round((checkedCount / current.docs.length) * 100);
 
   mainEl.innerHTML = `
-    <div class="page-banner page-banner--landmark page-banner--ramappa no-print">
+    <div class="page-banner no-print">
       <div class="container">
         <nav class="breadcrumbs" aria-label="Breadcrumb">
           <a href="#/">${escapeHtml(t(state.lang, 'navHome'))}</a> › <span>${escapeHtml(t(state.lang, 'navChecklistsFull'))}</span>
@@ -2990,7 +2990,7 @@ function renderContacts(activeTab = null) {
   }
 
   mainEl.innerHTML = `
-    <div class="page-banner page-banner--landmark page-banner--ramappa">
+    <div class="page-banner">
       <div class="container">
         <nav class="breadcrumbs" aria-label="Breadcrumb">
           <a href="#/">${escapeHtml(t(state.lang, 'navHome'))}</a> › <span>${escapeHtml(t(state.lang, 'navContacts'))}</span>
@@ -3332,7 +3332,7 @@ function renderAskPage() {
   const samples = SAMPLE_QUESTIONS[state.lang] || SAMPLE_QUESTIONS.en;
 
   mainEl.innerHTML = `
-    <div class="page-banner page-banner--landmark page-banner--buddha">
+    <div class="page-banner">
       <div class="container">
         <nav class="breadcrumbs" aria-label="Breadcrumb">
           <a href="#/">${escapeHtml(t(state.lang, 'navHome'))}</a> › <span>${escapeHtml(t(state.lang, 'navAsk'))}</span>
@@ -3404,7 +3404,7 @@ function renderSourcesRegistry() {
   const uniqueActs = [...actMap.values()];
 
   mainEl.innerHTML = `
-    <div class="page-banner page-banner--landmark page-banner--highcourt">
+    <div class="page-banner">
       <div class="container">
         <nav class="breadcrumbs" aria-label="Breadcrumb">
           <a href="#/">${escapeHtml(t(state.lang, 'navHome'))}</a> › <span>${escapeHtml(t(state.lang, 'sourcesRegistryLink'))}</span>
@@ -3574,7 +3574,7 @@ function renderAbout() {
   updateActiveNav('');
   const isTe = state.lang === 'te';
   mainEl.innerHTML = `
-    <div class="page-banner page-banner--landmark page-banner--ramappa">
+    <div class="page-banner">
       <div class="container">
         <nav class="breadcrumbs" aria-label="Breadcrumb">
           <a href="#/">${escapeHtml(t(state.lang, 'navHome'))}</a> › <span>${escapeHtml(t(state.lang, 'aboutLink'))}</span>
@@ -3597,14 +3597,9 @@ function renderAbout() {
             <li>${isTe ? 'మీ లొకేషన్, అర్హత వివరాలు మరియు చెక్‌లిస్ట్‌లు మీ బ్రౌజర్‌లోనే ఉంటాయి—ఏ సర్వర్‌కూ పంపబడవు.' : 'Your location, eligibility profile, and checklist ticks stay privately inside your browser—nothing is sent to external servers.'}</li>
           </ul>
 
-          <h2 style="margin-top:26px;">${isTe ? 'తెలంగాణ ప్రముఖ ప్రదేశాల ఫోటో క్రెడిట్స్ (Wikimedia Commons)' : 'Telangana Landmark Photography Credits (Wikimedia Commons)'}</h2>
+          <h2 style="margin-top:26px;">${isTe ? 'హోమ్ పేజీ ఫోటో క్రెడిట్ (Wikimedia Commons)' : 'Homepage Photography Credit (Wikimedia Commons)'}</h2>
           <ul class="rules-list">
             <li><strong>Tank Bund &amp; Telangana State Secretariat</strong> — Kavali Chandrakanth KCK (<a href="https://commons.wikimedia.org/wiki/File:Dr_B_R_Ambedkar_Telangana_State_Secretariat_at_Hussain_Sagar_Lake_in_Sunset_(29301).jpg" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0 ↗</a>)</li>
-            <li><strong>Durgam Cheruvu Cable Bridge</strong> — Wikimedia Commons (<a href="https://commons.wikimedia.org/wiki/File:Durgam_Cheruvu_Bridge_at_night.png" target="_blank" rel="noopener noreferrer">CC BY 3.0 ↗</a>)</li>
-            <li><strong>Nagarjuna Sagar Dam</strong> — Rajib Ghosh (<a href="https://commons.wikimedia.org/wiki/File:Nagarjun_Sagar_Crest_Gates_(4998082676).jpg" target="_blank" rel="noopener noreferrer">CC BY 2.0 ↗</a>)</li>
-            <li><strong>Buddha Statue at Hussain Sagar</strong> — Wikimedia Commons Quality Image (<a href="https://commons.wikimedia.org/wiki/File:Buddha_Statue,_Hussain_Sagar,_Hyd.JPG" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0 ↗</a>)</li>
-            <li><strong>High Court of Telangana</strong> — Kavali Chandrakanth KCK (<a href="https://commons.wikimedia.org/wiki/File:High_Court_Of_Telangana_State.jpg" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0 ↗</a>)</li>
-            <li><strong>Ramappa Temple (UNESCO World Heritage), Palampet</strong> — Ms Sarah Welch (<a href="https://commons.wikimedia.org/wiki/File:13th_century_Ramappa_temple,_Rudresvara,_Palampet_Telangana_India_-_02.jpg" target="_blank" rel="noopener noreferrer">CC0 ↗</a>)</li>
           </ul>
 
           <div class="callout" style="margin-top:22px;">
