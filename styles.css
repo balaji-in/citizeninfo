@@ -2046,23 +2046,53 @@ a:hover {
 }
 
 .page-banner--durgam {
-  background-image: url('assets/hero-durgam-cheruvu.jpg?v=34');
-  background-position: center 56%;
+  background-image: url('assets/hero-durgam-cheruvu.jpg?v=35');
+  background-position: center 58%;
+}
+
+.page-banner--durgam::before {
+  background:
+    linear-gradient(
+      102deg,
+      rgba(6, 14, 26, 0.50) 0%,
+      rgba(6, 14, 26, 0.28) 46%,
+      rgba(6, 14, 26, 0.08) 100%
+    );
 }
 
 .page-banner--nagarjuna {
-  background-image: url('assets/hero-nagarjuna-sagar.jpg?v=34');
-  background-position: center 56%;
+  background-image: url('assets/hero-nagarjuna-sagar.jpg?v=35');
+  background-position: center 62%;
 }
 
 .page-banner--buddha {
-  background-image: url('assets/hero-buddha-statue.jpg?v=34');
-  background-position: center 48%;
+  background-image: url('assets/hero-buddha-statue.jpg?v=36');
+  background-position: center 16%;
+}
+
+.page-banner--buddha::before {
+  background:
+    linear-gradient(
+      102deg,
+      rgba(6, 14, 26, 0.56) 0%,
+      rgba(6, 14, 26, 0.30) 44%,
+      rgba(6, 14, 26, 0.10) 100%
+    );
 }
 
 .page-banner--charminar {
-  background-image: url('assets/hero-charminar.jpg?v=34');
-  background-position: center 32%;
+  background-image: url('assets/hero-charminar.jpg?v=35');
+  background-position: center 58%;
+}
+
+.page-banner--charminar::before {
+  background:
+    linear-gradient(
+      102deg,
+      rgba(6, 14, 26, 0.54) 0%,
+      rgba(6, 14, 26, 0.28) 44%,
+      rgba(6, 14, 26, 0.08) 100%
+    );
 }
 
 .page-banner--highcourt {
