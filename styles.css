@@ -612,15 +612,23 @@ a:hover {
    Hero Banner + Golden Hour Tank Bund Backdrop + Overlapping Bridge
    ========================================================================== */
 .hero {
+  --hero-photo-w: 900px;
   position: relative;
   overflow: hidden;
-  background-color: var(--hero-bg);
-  background-image: url('assets/hero-tank-bund.jpg?v=25');
-  background-size: cover;
-  background-position: 72% 54%;
+  display: flex;
+  align-items: center;
+  min-height: 480px;
+  background-color: #081628;
+  background-image: url('assets/hero-tank-bund.jpg?v=33');
+  background-size: auto 100%;
+  background-position: right center;
   background-repeat: no-repeat;
   color: var(--hero-ink);
-  padding: 74px 0 116px;
+  padding: 72px 0 116px;
+}
+
+.hero > .container {
+  width: 100%;
 }
 
 .hero::before {
@@ -631,17 +639,19 @@ a:hover {
   pointer-events: none;
   background:
     linear-gradient(
-      96deg,
-      rgba(8, 22, 40, 0.88) 0%,
-      rgba(10, 28, 50, 0.78) 36%,
-      rgba(16, 28, 44, 0.36) 58%,
-      rgba(22, 20, 18, 0.14) 100%
+      90deg,
+      #081628 0%,
+      #081628 max(0px, calc(100% - var(--hero-photo-w) + 6px)),
+      rgba(8, 22, 40, 0.86) max(0px, calc(100% - var(--hero-photo-w) + 120px)),
+      rgba(8, 22, 40, 0.36) max(0px, calc(100% - var(--hero-photo-w) + 280px)),
+      rgba(10, 22, 36, 0.06) max(0px, calc(100% - var(--hero-photo-w) + 460px)),
+      rgba(10, 22, 36, 0.02) 100%
     ),
     linear-gradient(
       180deg,
-      rgba(8, 22, 40, 0.24) 0%,
-      rgba(8, 22, 40, 0.04) 48%,
-      rgba(10, 22, 36, 0.46) 100%
+      rgba(8, 22, 40, 0.20) 0%,
+      rgba(8, 22, 40, 0.00) 40%,
+      rgba(8, 22, 40, 0.36) 100%
     );
 }
 
@@ -1996,17 +2006,18 @@ a:hover {
 
 /* Telangana Landmark Photo Hero Banners for Main Pages */
 .page-banner--landmark {
+  --hero-photo-w: 640px;
   position: relative;
   overflow: hidden;
   display: flex;
   align-items: center;
-  min-height: 430px;
-  background-color: var(--hero-bg);
-  background-size: cover;
-  background-position: center 45%;
+  min-height: 420px;
+  background-color: #081628;
+  background-size: auto 100%;
+  background-position: right center;
   background-repeat: no-repeat;
   border-bottom: none;
-  padding: 84px 0 80px;
+  padding: 68px 0 64px;
   color: #FFFFFF;
 }
 
@@ -2018,17 +2029,18 @@ a:hover {
   pointer-events: none;
   background:
     linear-gradient(
-      96deg,
-      rgba(8, 22, 40, 0.88) 0%,
-      rgba(10, 28, 50, 0.72) 40%,
-      rgba(14, 28, 46, 0.34) 68%,
-      rgba(16, 26, 40, 0.12) 100%
+      90deg,
+      #081628 0%,
+      #081628 max(0px, calc(100% - var(--hero-photo-w) + 6px)),
+      rgba(8, 22, 40, 0.82) max(0px, calc(100% - var(--hero-photo-w) + 95px)),
+      rgba(8, 22, 40, 0.24) max(0px, calc(100% - var(--hero-photo-w) + 210px)),
+      rgba(8, 22, 40, 0.03) 100%
     ),
     linear-gradient(
       180deg,
-      rgba(8, 22, 40, 0.22) 0%,
-      rgba(8, 22, 40, 0.04) 50%,
-      rgba(8, 22, 40, 0.38) 100%
+      rgba(8, 22, 40, 0.18) 0%,
+      rgba(8, 22, 40, 0.00) 45%,
+      rgba(8, 22, 40, 0.28) 100%
     );
 }
 
@@ -2039,50 +2051,46 @@ a:hover {
 }
 
 .page-banner--durgam {
-  background-image: url('assets/hero-durgam-cheruvu.jpg?v=30');
-  background-position: 62% 48%;
+  --hero-photo-w: 630px;
+  background-color: #060D18;
+  background-image: url('assets/hero-durgam-cheruvu.jpg?v=33');
 }
 
 .page-banner--durgam::before {
   background:
     linear-gradient(
-      96deg,
-      rgba(8, 20, 36, 0.84) 0%,
-      rgba(10, 24, 44, 0.62) 38%,
-      rgba(10, 22, 40, 0.22) 68%,
-      rgba(8, 16, 28, 0.08) 100%
-    ),
-    linear-gradient(
-      180deg,
-      rgba(8, 20, 36, 0.20) 0%,
-      rgba(8, 20, 36, 0.02) 50%,
-      rgba(8, 20, 36, 0.36) 100%
+      90deg,
+      #060D18 0%,
+      #060D18 max(0px, calc(100% - var(--hero-photo-w) + 8px)),
+      rgba(6, 13, 24, 0.72) max(0px, calc(100% - var(--hero-photo-w) + 90px)),
+      rgba(6, 13, 24, 0.14) max(0px, calc(100% - var(--hero-photo-w) + 190px)),
+      rgba(6, 13, 24, 0.00) 100%
     );
 }
 
 .page-banner--nagarjuna {
-  background-image: url('assets/hero-nagarjuna-sagar.jpg?v=30');
-  background-position: 55% 68%;
+  --hero-photo-w: 840px;
+  background-image: url('assets/hero-nagarjuna-sagar.jpg?v=33');
 }
 
 .page-banner--buddha {
-  background-image: url('assets/hero-buddha-statue.jpg?v=30');
-  background-position: 58% 50%;
+  --hero-photo-w: 700px;
+  background-image: url('assets/hero-buddha-statue.jpg?v=33');
 }
 
 .page-banner--charminar {
-  background-image: url('assets/hero-charminar.jpg?v=30');
-  background-position: 64% 40%;
+  --hero-photo-w: 478px;
+  background-image: url('assets/hero-charminar.jpg?v=33');
 }
 
 .page-banner--highcourt {
-  background-image: url('assets/hero-high-court.jpg?v=30');
-  background-position: 66% 38%;
+  --hero-photo-w: 595px;
+  background-image: url('assets/hero-high-court.jpg?v=33');
 }
 
 .page-banner--ramappa {
-  background-image: url('assets/hero-ramappa-temple.jpg?v=30');
-  background-position: 62% 46%;
+  --hero-photo-w: 670px;
+  background-image: url('assets/hero-ramappa-temple.jpg?v=33');
 }
 
 .page-banner--landmark .breadcrumbs {
@@ -2100,11 +2108,13 @@ a:hover {
 
 .page-banner--landmark .page-title {
   color: #FFFFFF;
+  max-width: 600px;
   text-shadow: 0 2px 14px rgba(6, 16, 30, 0.35);
 }
 
 .page-banner--landmark .page-lead {
   color: rgba(234, 242, 250, 0.92);
+  max-width: 580px;
   text-shadow: 0 1px 10px rgba(6, 16, 30, 0.30);
 }
 
@@ -2174,16 +2184,47 @@ a:hover {
   color: var(--hero-accent);
 }
 
+@media (max-width: 1120px) {
+  .hero {
+    min-height: 430px;
+    background-size: cover;
+    background-position: 70% 50%;
+  }
+  .hero::before {
+    background: linear-gradient(
+      96deg,
+      rgba(8, 22, 40, 0.88) 0%,
+      rgba(10, 28, 50, 0.74) 44%,
+      rgba(14, 28, 46, 0.32) 74%,
+      rgba(16, 26, 40, 0.14) 100%
+    );
+  }
+  .page-banner--landmark {
+    min-height: 360px;
+    background-size: cover;
+    background-position: center 45%;
+  }
+  .page-banner--landmark::before {
+    background: linear-gradient(
+      96deg,
+      rgba(8, 22, 40, 0.88) 0%,
+      rgba(10, 28, 50, 0.72) 48%,
+      rgba(14, 28, 46, 0.36) 78%,
+      rgba(16, 26, 40, 0.18) 100%
+    );
+  }
+}
+
 @media (max-width: 640px) {
   .page-banner--landmark {
-    min-height: 310px;
-    padding: 56px 0 52px;
+    min-height: 300px;
+    padding: 50px 0 46px;
   }
   .page-banner--landmark::before {
     background: linear-gradient(
       180deg,
-      rgba(8, 22, 40, 0.76) 0%,
-      rgba(10, 26, 46, 0.70) 55%,
+      rgba(8, 22, 40, 0.74) 0%,
+      rgba(10, 26, 46, 0.68) 55%,
       rgba(8, 22, 40, 0.82) 100%
     );
   }
