@@ -1,14 +1,14 @@
 // Telangana Citizens Information — Modern Information Architecture & UI Controller
-import { CATEGORIES, findCategoryAndSub } from '../data/categories.js?v=33';
-import { DEPARTMENTS, DEPT_CLUSTERS } from '../data/departments.js?v=33';
-import { GUIDES, GUIDE_ALIASES } from '../data/guides.js?v=33';
-import { SITUATIONS_IAM, SITUATIONS_IWANT, RECENTLY_UPDATED_GUIDE_IDS } from '../data/situations.js?v=33';
-import { SCHEMES } from '../data/schemes.js?v=33';
-import { CHECKLISTS } from '../data/checklists.js?v=33';
-import { DISTRICTS, GHMC_CIRCLES, REGION_LABELS, HELPLINES } from '../data/locations.js?v=33';
-import { GUIDE_SOURCES, SCHEME_SOURCES, CHECKLIST_SOURCES, SOURCE_TYPES, OFFICIAL_SOURCE_GROUPS } from '../data/sources.js?v=33';
-import { DEPT_OVERVIEWS, OPPORTUNITY_SECTORS } from '../data/dept-catalog-compiled.js?v=33';
-import { t, pick } from './i18n.js?v=33';
+import { CATEGORIES, findCategoryAndSub } from '../data/categories.js?v=34';
+import { DEPARTMENTS, DEPT_CLUSTERS } from '../data/departments.js?v=34';
+import { GUIDES, GUIDE_ALIASES } from '../data/guides.js?v=34';
+import { SITUATIONS_IAM, SITUATIONS_IWANT, RECENTLY_UPDATED_GUIDE_IDS } from '../data/situations.js?v=34';
+import { SCHEMES } from '../data/schemes.js?v=34';
+import { CHECKLISTS } from '../data/checklists.js?v=34';
+import { DISTRICTS, GHMC_CIRCLES, REGION_LABELS, HELPLINES } from '../data/locations.js?v=34';
+import { GUIDE_SOURCES, SCHEME_SOURCES, CHECKLIST_SOURCES, SOURCE_TYPES, OFFICIAL_SOURCE_GROUPS } from '../data/sources.js?v=34';
+import { DEPT_OVERVIEWS, OPPORTUNITY_SECTORS } from '../data/dept-catalog-compiled.js?v=34';
+import { t, pick } from './i18n.js?v=34';
 import { icon } from './icons.js';
 import {
   getSavedLocation,
@@ -20,7 +20,7 @@ import {
   inferOfficeType,
   searchPickableOffices,
   resolveNearestOffices
-} from './locator.js?v=33';
+} from './locator.js?v=34';
 import { answerCitizenQuestion, SAMPLE_QUESTIONS } from './qa.js';
 import { isFeatureEnabled } from './features.js';
 
@@ -3600,10 +3600,10 @@ function renderAbout() {
           <h2 style="margin-top:26px;">${isTe ? 'తెలంగాణ ప్రముఖ ప్రదేశాల ఫోటో క్రెడిట్స్ (Wikimedia Commons)' : 'Telangana Landmark Photography Credits (Wikimedia Commons)'}</h2>
           <ul class="rules-list">
             <li><strong>Tank Bund &amp; Telangana State Secretariat</strong> — Kavali Chandrakanth KCK (<a href="https://commons.wikimedia.org/wiki/File:Dr_B_R_Ambedkar_Telangana_State_Secretariat_at_Hussain_Sagar_Lake_in_Sunset_(29301).jpg" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0 ↗</a>)</li>
-            <li><strong>Durgam Cheruvu Cable Bridge</strong> — iMahesh (<a href="https://commons.wikimedia.org/wiki/File:Long_Exposure_of_Cable_bridge_on_Durgam_Cheruvu.jpg" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0 ↗</a>)</li>
+            <li><strong>Durgam Cheruvu Cable Bridge</strong> — iMahesh (<a href="https://commons.wikimedia.org/wiki/File:Aerial_view_of_Durgam_cheruvu_cable_bridge.jpg" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0 ↗</a>)</li>
             <li><strong>Nagarjuna Sagar Dam</strong> — Rajib Ghosh (<a href="https://commons.wikimedia.org/wiki/File:Nagarjun_Sagar_Crest_Gates_(4998082676).jpg" target="_blank" rel="noopener noreferrer">CC BY 2.0 ↗</a>)</li>
             <li><strong>Buddha Statue at Hussain Sagar</strong> — Kavali Chandrakanth KCK (<a href="https://commons.wikimedia.org/wiki/File:Budhha_Statue_at_Hussain_Sagar_Lake_Hyderabad.jpg" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0 ↗</a>)</li>
-            <li><strong>Charminar, Hyderabad</strong> — Kavali Chandrakanth KCK (<a href="https://commons.wikimedia.org/wiki/File:Charminar_at_Hyderabad_Telangana_India.jpg" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0 ↗</a>)</li>
+            <li><strong>Charminar, Hyderabad</strong> — IcyB201299 (<a href="https://commons.wikimedia.org/wiki/File:A_Landscape_shot_of_the_Charminar.jpg" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0 ↗</a>)</li>
             <li><strong>High Court of Telangana</strong> — Kavali Chandrakanth KCK (<a href="https://commons.wikimedia.org/wiki/File:High_Court_Of_Telangana_State.jpg" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0 ↗</a>)</li>
             <li><strong>Ramappa Temple (UNESCO World Heritage), Palampet</strong> — Ms Sarah Welch (<a href="https://commons.wikimedia.org/wiki/File:13th_century_Ramappa_temple_and_monuments,_Palampet_Telangana_-_02.jpg" target="_blank" rel="noopener noreferrer">CC0 ↗</a>)</li>
           </ul>
