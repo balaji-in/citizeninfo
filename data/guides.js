@@ -1,23 +1,23 @@
 // Combined Master Guide Catalog — 162 Atomic Single-Requirement Bilingual (EN + TE) Guides
 // Modeled 3 levels deep on Citizens Information Ireland (Category -> Subcategory -> Atomic Leaf Page)
 
-import { EXTENDED_GUIDES } from './guides-extended.js?v=36';
-import { TRANSPORT_GUIDES } from './guides-transport.js?v=36';
-import { SAFETY_CERT_GUIDES } from './guides-safety-certs.js?v=36';
-import { UTILITY_AGRI_GUIDES } from './guides-utilities-agri.js?v=36';
-import { HOUSING_BIZ_GUIDES } from './guides-housing-biz.js?v=36';
-import { EDU_WELFARE_LABOUR_GUIDES } from './guides-edu-welfare-labour.js?v=36';
-import { CIVIC_MISSING_GUIDES } from './guides-civic-missing.js?v=36';
-import { AGRI_JUSTICE_MISSING_GUIDES } from './guides-agri-justice-missing.js?v=36';
+import { EXTENDED_GUIDES } from './guides-extended.js?v=37';
+import { TRANSPORT_GUIDES } from './guides-transport.js?v=37';
+import { SAFETY_CERT_GUIDES } from './guides-safety-certs.js?v=37';
+import { UTILITY_AGRI_GUIDES } from './guides-utilities-agri.js?v=37';
+import { HOUSING_BIZ_GUIDES } from './guides-housing-biz.js?v=37';
+import { EDU_WELFARE_LABOUR_GUIDES } from './guides-edu-welfare-labour.js?v=37';
+import { CIVIC_MISSING_GUIDES } from './guides-civic-missing.js?v=37';
+import { AGRI_JUSTICE_MISSING_GUIDES } from './guides-agri-justice-missing.js?v=37';
 
-import { ATOMIC_TRANSPORT_GUIDES } from './atomic-transport.js?v=36';
-import { ATOMIC_CERTS_GUIDES } from './atomic-certs.js?v=36';
-import { ATOMIC_LAND_AGRI_GUIDES } from './atomic-land-agri.js?v=36';
-import { ATOMIC_HOUSING_BIZ_GUIDES } from './atomic-housing-biz.js?v=36';
-import { ATOMIC_EHW_GUIDES } from './atomic-edu-health-welfare.js?v=36';
-import { ATOMIC_UEFC_GUIDES } from './atomic-util-emp-fam-cons.js?v=36';
-import { ATOMIC_JEG_GUIDES } from './atomic-justice-env-gov.js?v=36';
-import { DEPT_NEW_GUIDES, EXISTING_GUIDE_UPGRADES } from './dept-catalog-compiled.js?v=36';
+import { ATOMIC_TRANSPORT_GUIDES } from './atomic-transport.js?v=37';
+import { ATOMIC_CERTS_GUIDES } from './atomic-certs.js?v=37';
+import { ATOMIC_LAND_AGRI_GUIDES } from './atomic-land-agri.js?v=37';
+import { ATOMIC_HOUSING_BIZ_GUIDES } from './atomic-housing-biz.js?v=37';
+import { ATOMIC_EHW_GUIDES } from './atomic-edu-health-welfare.js?v=37';
+import { ATOMIC_UEFC_GUIDES } from './atomic-util-emp-fam-cons.js?v=37';
+import { ATOMIC_JEG_GUIDES } from './atomic-justice-env-gov.js?v=37';
+import { DEPT_NEW_GUIDES, EXISTING_GUIDE_UPGRADES } from './dept-catalog-compiled.js?v=37';
 
 const CORE_GUIDES = [
   {
