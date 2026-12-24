@@ -1,14 +1,14 @@
 // Primary Official Government & MeeSeva Source Grounding Registry (Verified Deep Links)
 // Every entry links directly to the deepest verified official government, MeeSeva, or India Code page.
 
-import { ATOMIC_TRANSPORT_SOURCES } from './atomic-transport.js?v=14';
-import { ATOMIC_CERTS_SOURCES } from './atomic-certs.js?v=14';
-import { ATOMIC_LAND_AGRI_SOURCES } from './atomic-land-agri.js?v=14';
-import { ATOMIC_HOUSING_BIZ_SOURCES } from './atomic-housing-biz.js?v=14';
-import { ATOMIC_EHW_SOURCES } from './atomic-edu-health-welfare.js?v=14';
-import { ATOMIC_UEFC_SOURCES } from './atomic-util-emp-fam-cons.js?v=14';
-import { ATOMIC_JEG_SOURCES } from './atomic-justice-env-gov.js?v=14';
-import { DEPT_NEW_SOURCES } from './dept-catalog-compiled.js?v=21';
+import { ATOMIC_TRANSPORT_SOURCES } from './atomic-transport.js?v=31';
+import { ATOMIC_CERTS_SOURCES } from './atomic-certs.js?v=31';
+import { ATOMIC_LAND_AGRI_SOURCES } from './atomic-land-agri.js?v=31';
+import { ATOMIC_HOUSING_BIZ_SOURCES } from './atomic-housing-biz.js?v=31';
+import { ATOMIC_EHW_SOURCES } from './atomic-edu-health-welfare.js?v=31';
+import { ATOMIC_UEFC_SOURCES } from './atomic-util-emp-fam-cons.js?v=31';
+import { ATOMIC_JEG_SOURCES } from './atomic-justice-env-gov.js?v=31';
+import { DEPT_NEW_SOURCES } from './dept-catalog-compiled.js?v=31';
 
 export const SOURCE_TYPES = {
   portal: { en: 'Official Dept Portal', te: 'అధికారిక శాఖ పోర్టల్' },

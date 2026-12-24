@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" fill="none" class="kakatiya-arch-svg">
+  <style>
+    .kakatiya-arch-svg {
+      --logo-bg-1: #F8FAFC;
+      --logo-bg-2: #EEF2F7;
+      --logo-bg-3: #E2E8F0;
+      --logo-glow-a: #CBD5E1;
+      --logo-glow-b: #94A3B8;
+      --logo-stone: #1E293B;
+      --logo-stone-mid: #334155;
+      --logo-accent: #0D9488;
+      --logo-detail: #F1F5F9;
+      --logo-border: rgba(15, 23, 42, 0.14);
+    }
+  </style>
+  <defs>
+    <linearGradient id="ka-bg" x1="8" y1="4" x2="120" y2="124" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="var(--logo-bg-1)"/>
+      <stop offset="55%" stop-color="var(--logo-bg-2)"/>
+      <stop offset="100%" stop-color="var(--logo-bg-3)"/>
+    </linearGradient>
+    <radialGradient id="ka-ga" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(112 16) rotate(135) scale(92 80)">
+      <stop offset="0%" stop-color="var(--logo-glow-a)" stop-opacity="0.52"/>
+      <stop offset="100%" stop-color="var(--logo-glow-a)" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ka-gb" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(18 112) rotate(-35) scale(80 64)">
+      <stop offset="0%" stop-color="var(--logo-glow-b)" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="var(--logo-glow-b)" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ka-stone-grad" x1="64" y1="20" x2="64" y2="108" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="var(--logo-stone)"/>
+      <stop offset="100%" stop-color="var(--logo-stone-mid)"/>
+    </linearGradient>
+    <linearGradient id="ka-edge" x1="12" y1="4" x2="116" y2="124" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.28"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="var(--logo-accent)" stop-opacity="0.30"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="128" height="128" rx="30" fill="url(#ka-bg)"/>
+  <rect width="128" height="128" rx="30" fill="url(#ka-ga)"/>
+  <rect width="128" height="128" rx="30" fill="url(#ka-gb)"/>
+  <rect x="1.5" y="1.5" width="125" height="125" rx="28.5" stroke="var(--logo-border)" stroke-width="2.5"/>
+
+  <g id="kakatiya-monument">
+    <path d="M12.2 35.6 C10.4 33.8 10.2 30.8 11.4 28.4 C12.4 26.6 14.5 26.3 15.6 27.5 C16.3 28.3 15.9 29.7 15.1 30.1 C14.5 29.3 13.7 29.4 13.5 30.4 C13.3 31.6 14.6 32.3 15.9 32.1 C17.3 31.9 18.0 30.6 18.1 29.3 C18.2 27.6 19.2 26.5 20.6 26.8 C21.3 27.0 21.8 27.5 22.8 27.8 L21.4 28.7 C21.3 30.2 21.3 32.3 20.3 33.9 C19.4 35.1 18.1 35.6 16.5 35.6 H12.2 Z" fill="var(--logo-accent)"/>
+    <path d="M115.8 35.6 C117.6 33.8 117.8 30.8 116.6 28.4 C115.6 26.6 113.5 26.3 112.4 27.5 C111.7 28.3 112.1 29.7 112.9 30.1 C113.5 29.3 114.3 29.4 114.5 30.4 C114.7 31.6 113.4 32.3 112.1 32.1 C110.7 31.9 110.0 30.6 109.9 29.3 C109.8 27.6 108.8 26.5 107.4 26.8 C106.7 27.0 106.2 27.5 105.2 27.8 L106.6 28.7 C106.7 30.2 106.7 32.3 107.7 33.9 C108.6 35.1 109.9 35.6 111.5 35.6 H115.8 Z" fill="var(--logo-accent)"/>
+
+    <path d="M25.4 22.0 H30.6 L32.4 24.4 H37.8 L39.2 22.0 H44.4 L46.2 24.2 H81.8 L83.6 22.0 H88.8 L90.2 24.4 H95.6 L97.4 22.0 H102.6 L105.4 35.8 H22.6 L25.4 22.0 Z" fill="url(#ka-stone-grad)"/>
+    <path d="M24.8 25.4 H31.4 M24.0 28.6 H32.2 M23.3 31.8 H32.8" stroke="var(--logo-detail)" stroke-width="1.35" stroke-linecap="round"/>
+    <path d="M38.2 25.4 H45.0 M37.4 28.6 H45.6 M36.8 31.8 H46.0" stroke="var(--logo-detail)" stroke-width="1.35" stroke-linecap="round"/>
+    <path d="M83.0 25.4 H89.8 M82.4 28.6 H90.6 M82.0 31.8 H91.2" stroke="var(--logo-detail)" stroke-width="1.35" stroke-linecap="round"/>
+    <path d="M96.6 25.4 H103.2 M95.8 28.6 H104.0 M95.2 31.8 H104.7" stroke="var(--logo-detail)" stroke-width="1.35" stroke-linecap="round"/>
+    <line x1="64" y1="24.0" x2="64" y2="35.6" stroke="var(--logo-detail)" stroke-width="1.7"/>
+    <path d="M47.8 32.8 V28.8 C47.8 27.1 49.0 26.0 50.2 26.0 C51.4 26.0 52.6 27.1 52.6 28.8 V32.8 Z" fill="var(--logo-detail)"/>
+    <path d="M53.3 32.8 V28.8 C53.3 27.1 54.5 26.0 55.7 26.0 C56.9 26.0 58.1 27.1 58.1 28.8 V32.8 Z" fill="var(--logo-detail)"/>
+    <path d="M58.8 32.8 V28.8 C58.8 27.1 59.9 26.0 61.0 26.0 C62.1 26.0 63.1 27.1 63.1 28.8 V32.8 Z" fill="var(--logo-detail)"/>
+    <path d="M64.9 32.8 V28.8 C64.9 27.1 65.9 26.0 67.0 26.0 C68.1 26.0 69.2 27.1 69.2 28.8 V32.8 Z" fill="var(--logo-detail)"/>
+    <path d="M69.9 32.8 V28.8 C69.9 27.1 71.1 26.0 72.3 26.0 C73.5 26.0 74.7 27.1 74.7 28.8 V32.8 Z" fill="var(--logo-detail)"/>
+    <path d="M75.4 32.8 V28.8 C75.4 27.1 76.6 26.0 77.8 26.0 C79.0 26.0 80.2 27.1 80.2 28.8 V32.8 Z" fill="var(--logo-detail)"/>
+    <g fill="var(--logo-accent)">
+      <circle cx="50.2" cy="31.2" r="1.2"/>
+      <circle cx="55.7" cy="31.2" r="1.2"/>
+      <circle cx="61.0" cy="31.2" r="1.2"/>
+      <circle cx="67.0" cy="31.2" r="1.2"/>
+      <circle cx="72.3" cy="31.2" r="1.2"/>
+      <circle cx="77.8" cy="31.2" r="1.2"/>
+    </g>
+
+    <rect x="9.6" y="35.4" width="108.8" height="4.8" rx="1.4" fill="url(#ka-stone-grad)"/>
+    <rect x="11.8" y="40.2" width="104.4" height="4.8" rx="1.2" fill="url(#ka-stone-grad)"/>
+    <line x1="10.6" y1="39.8" x2="117.4" y2="39.8" stroke="var(--logo-detail)" stroke-width="1.3"/>
+    <line x1="21.0" y1="44.8" x2="107.0" y2="44.8" stroke="var(--logo-detail)" stroke-width="1.3"/>
+
+    <g fill="var(--logo-accent)">
+      <path d="M46.5 45.2 H51.1 C51.3 48.0 50.1 49.9 48.8 51.0 C47.5 49.9 46.3 48.0 46.5 45.2 Z"/>
+      <path d="M51.6 45.2 H56.2 C56.4 48.0 55.2 49.9 53.9 51.0 C52.6 49.9 51.4 48.0 51.6 45.2 Z"/>
+      <path d="M56.7 45.2 H61.3 C61.5 48.0 60.3 49.9 59.0 51.0 C57.7 49.9 56.5 48.0 56.7 45.2 Z"/>
+      <path d="M61.7 45.2 H66.3 C66.5 48.2 65.3 50.2 64.0 51.4 C62.7 50.2 61.5 48.2 61.7 45.2 Z"/>
+      <path d="M66.7 45.2 H71.3 C71.5 48.0 70.3 49.9 69.0 51.0 C67.7 49.9 66.5 48.0 66.7 45.2 Z"/>
+      <path d="M71.8 45.2 H76.4 C76.6 48.0 75.4 49.9 74.1 51.0 C72.8 49.9 71.6 48.0 71.8 45.2 Z"/>
+      <path d="M76.9 45.2 H81.5 C81.7 48.0 80.5 49.9 79.2 51.0 C77.9 49.9 76.7 48.0 76.9 45.2 Z"/>
+    </g>
+
+    <path d="M11.6 45.0 H22.4 V48.2 H13.4 L11.6 45.0 Z" fill="url(#ka-stone-grad)"/>
+    <path d="M13.2 48.2 H21.6 V51.2 H15.0 L13.2 48.2 Z" fill="url(#ka-stone-grad)"/>
+    <path d="M14.8 51.2 H19.2 C19.2 53.8 20.6 55.6 22.4 57.2 V67.4 H19.0 L17.6 64.2 H18.8 L16.2 61.2 C14.0 58.6 13.4 55.6 14.2 52.6 L14.8 51.2 Z" fill="url(#ka-stone-grad)"/>
+    <line x1="13.0" y1="48.2" x2="21.8" y2="48.2" stroke="var(--logo-detail)" stroke-width="1.2"/>
+    <line x1="14.6" y1="51.2" x2="20.4" y2="51.2" stroke="var(--logo-detail)" stroke-width="1.2"/>
+
+    <path d="M116.4 45.0 H105.6 V48.2 H114.6 L116.4 45.0 Z" fill="url(#ka-stone-grad)"/>
+    <path d="M114.8 48.2 H106.4 V51.2 H113.0 L114.8 48.2 Z" fill="url(#ka-stone-grad)"/>
+    <path d="M113.2 51.2 H108.8 C108.8 53.8 107.4 55.6 105.6 57.2 V67.4 H109.0 L110.4 64.2 H109.2 L111.8 61.2 C114.0 58.6 114.6 55.6 113.8 52.6 L113.2 51.2 Z" fill="url(#ka-stone-grad)"/>
+    <line x1="106.2" y1="48.2" x2="115.0" y2="48.2" stroke="var(--logo-detail)" stroke-width="1.2"/>
+    <line x1="107.6" y1="51.2" x2="113.4" y2="51.2" stroke="var(--logo-detail)" stroke-width="1.2"/>
+
+    <g>
+      <rect x="21.4" y="45.0" width="11.2" height="3.2" rx="0.8" fill="url(#ka-stone-grad)"/>
+      <path d="M22.6 48.2 H31.4 L32.2 105.2 H21.8 L22.6 48.2 Z" fill="url(#ka-stone-grad)"/>
+      <path d="M21.9 69.8 H32.1 M21.8 73.2 H32.2 M21.7 76.6 H32.3 M21.6 80.0 H32.4" stroke="var(--logo-detail)" stroke-width="1.35" stroke-linecap="round"/>
+      <rect x="24.6" y="53.6" width="4.8" height="11.2" rx="0.9" stroke="var(--logo-detail)" stroke-width="1.15" stroke-opacity="0.6"/>
+      <rect x="20.4" y="104.8" width="13.2" height="3.2" rx="1.2" fill="url(#ka-stone-grad)"/>
+    </g>
+    <g>
+      <rect x="35.4" y="45.0" width="11.2" height="3.2" rx="0.8" fill="url(#ka-stone-grad)"/>
+      <path d="M36.6 48.2 H45.4 L46.2 105.2 H35.8 L36.6 48.2 Z" fill="url(#ka-stone-grad)"/>
+      <path d="M35.9 69.8 H46.1 M35.8 73.2 H46.2 M35.7 76.6 H46.3 M35.6 80.0 H46.4" stroke="var(--logo-detail)" stroke-width="1.35" stroke-linecap="round"/>
+      <rect x="38.6" y="53.6" width="4.8" height="11.2" rx="0.9" stroke="var(--logo-detail)" stroke-width="1.15" stroke-opacity="0.6"/>
+      <rect x="34.4" y="104.8" width="13.2" height="3.2" rx="1.2" fill="url(#ka-stone-grad)"/>
+    </g>
+    <g>
+      <rect x="81.4" y="45.0" width="11.2" height="3.2" rx="0.8" fill="url(#ka-stone-grad)"/>
+      <path d="M82.6 48.2 H91.4 L92.2 105.2 H81.8 L82.6 48.2 Z" fill="url(#ka-stone-grad)"/>
+      <path d="M81.9 69.8 H92.1 M81.8 73.2 H92.2 M81.7 76.6 H92.3 M81.6 80.0 H92.4" stroke="var(--logo-detail)" stroke-width="1.35" stroke-linecap="round"/>
+      <rect x="84.6" y="53.6" width="4.8" height="11.2" rx="0.9" stroke="var(--logo-detail)" stroke-width="1.15" stroke-opacity="0.6"/>
+      <rect x="80.4" y="104.8" width="13.2" height="3.2" rx="1.2" fill="url(#ka-stone-grad)"/>
+    </g>
+    <g>
+      <rect x="95.4" y="45.0" width="11.2" height="3.2" rx="0.8" fill="url(#ka-stone-grad)"/>
+      <path d="M96.6 48.2 H105.4 L106.2 105.2 H95.8 L96.6 48.2 Z" fill="url(#ka-stone-grad)"/>
+      <path d="M95.9 69.8 H106.1 M95.8 73.2 H106.2 M95.7 76.6 H106.3 M95.6 80.0 H106.4" stroke="var(--logo-detail)" stroke-width="1.35" stroke-linecap="round"/>
+      <rect x="98.6" y="53.6" width="4.8" height="11.2" rx="0.9" stroke="var(--logo-detail)" stroke-width="1.15" stroke-opacity="0.6"/>
+      <rect x="94.4" y="104.8" width="13.2" height="3.2" rx="1.2" fill="url(#ka-stone-grad)"/>
+    </g>
+
+    <rect x="47.2" y="105.6" width="33.6" height="2.4" rx="1.2" fill="var(--logo-accent)" fill-opacity="0.85"/>
+  </g>
+</svg>

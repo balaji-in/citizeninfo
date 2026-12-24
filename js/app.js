@@ -1,14 +1,14 @@
 // Telangana Citizens Information — Modern Information Architecture & UI Controller
-import { CATEGORIES, findCategoryAndSub } from '../data/categories.js?v=14';
-import { DEPARTMENTS, DEPT_CLUSTERS } from '../data/departments.js?v=14';
-import { GUIDES, GUIDE_ALIASES } from '../data/guides.js?v=21';
-import { SITUATIONS_IAM, SITUATIONS_IWANT, RECENTLY_UPDATED_GUIDE_IDS } from '../data/situations.js?v=14';
-import { SCHEMES } from '../data/schemes.js?v=14';
-import { CHECKLISTS } from '../data/checklists.js?v=14';
-import { DISTRICTS, GHMC_CIRCLES, REGION_LABELS, HELPLINES } from '../data/locations.js?v=14';
-import { GUIDE_SOURCES, SCHEME_SOURCES, CHECKLIST_SOURCES, SOURCE_TYPES, OFFICIAL_SOURCE_GROUPS } from '../data/sources.js?v=21';
-import { DEPT_OVERVIEWS, OPPORTUNITY_SECTORS } from '../data/dept-catalog-compiled.js?v=21';
-import { t, pick } from './i18n.js?v=20';
+import { CATEGORIES, findCategoryAndSub } from '../data/categories.js?v=31';
+import { DEPARTMENTS, DEPT_CLUSTERS } from '../data/departments.js?v=31';
+import { GUIDES, GUIDE_ALIASES } from '../data/guides.js?v=31';
+import { SITUATIONS_IAM, SITUATIONS_IWANT, RECENTLY_UPDATED_GUIDE_IDS } from '../data/situations.js?v=31';
+import { SCHEMES } from '../data/schemes.js?v=31';
+import { CHECKLISTS } from '../data/checklists.js?v=31';
+import { DISTRICTS, GHMC_CIRCLES, REGION_LABELS, HELPLINES } from '../data/locations.js?v=31';
+import { GUIDE_SOURCES, SCHEME_SOURCES, CHECKLIST_SOURCES, SOURCE_TYPES, OFFICIAL_SOURCE_GROUPS } from '../data/sources.js?v=31';
+import { DEPT_OVERVIEWS, OPPORTUNITY_SECTORS } from '../data/dept-catalog-compiled.js?v=31';
+import { t, pick } from './i18n.js?v=31';
 import { icon } from './icons.js';
 import {
   getSavedLocation,
@@ -20,7 +20,7 @@ import {
   inferOfficeType,
   searchPickableOffices,
   resolveNearestOffices
-} from './locator.js?v=14';
+} from './locator.js?v=31';
 import { answerCitizenQuestion, SAMPLE_QUESTIONS } from './qa.js';
 import { isFeatureEnabled } from './features.js';
 
@@ -104,6 +104,210 @@ const state = {
 const mainEl = document.getElementById('main-content');
 let toastTimer = null;
 let scrollSpyCleanup = null;
+let activeCustomSelectClose = null;
+let customSelectGlobalBound = false;
+
+function ensureCustomSelectGlobalListeners() {
+  if (customSelectGlobalBound) return;
+  customSelectGlobalBound = true;
+  document.addEventListener('click', e => {
+    if (activeCustomSelectClose && !e.target.closest('.tci-select')) {
+      activeCustomSelectClose(false);
+    }
+  });
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape' && activeCustomSelectClose) {
+      activeCustomSelectClose(true);
+    }
+  });
+}
+
+function enhanceSelectDropdowns(root) {
+  if (!root) return;
+  ensureCustomSelectGlobalListeners();
+
+  const chevronSvg = `<svg class="tci-select__chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>`;
+  const checkSvg = `<svg class="tci-select__check" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>`;
+
+  root.querySelectorAll('select.form-select, select.location-select').forEach(select => {
+    if (select.dataset.tciEnhanced === '1') return;
+    select.dataset.tciEnhanced = '1';
+
+    const wrapper = document.createElement('div');
+    wrapper.className = 'tci-select';
+    if (select.classList.contains('location-select')) wrapper.classList.add('tci-select--compact');
+    if (select.classList.contains('opp-dept-select')) wrapper.classList.add('tci-select--opp');
+
+    select.parentNode.insertBefore(wrapper, select);
+    wrapper.appendChild(select);
+    select.classList.add('tci-select__native');
+    select.tabIndex = -1;
+    select.setAttribute('aria-hidden', 'true');
+
+    const listboxId = `${select.id || 'sel'}-listbox-${Math.random().toString(36).slice(2, 7)}`;
+    const trigger = document.createElement('button');
+    trigger.type = 'button';
+    trigger.className = 'tci-select__trigger';
+    trigger.setAttribute('role', 'combobox');
+    trigger.setAttribute('aria-haspopup', 'listbox');
+    trigger.setAttribute('aria-expanded', 'false');
+    trigger.setAttribute('aria-controls', listboxId);
+
+    const associatedLabel = select.id ? root.querySelector(`label[for="${select.id}"]`) : null;
+    if (associatedLabel) {
+      if (!associatedLabel.id) associatedLabel.id = `${select.id}-label`;
+      trigger.setAttribute('aria-labelledby', associatedLabel.id);
+      associatedLabel.addEventListener('click', e => {
+        e.preventDefault();
+        trigger.focus();
+        toggleMenu();
+      });
+    } else if (select.getAttribute('aria-label')) {
+      trigger.setAttribute('aria-label', select.getAttribute('aria-label'));
+    }
+
+    const valueSpan = document.createElement('span');
+    valueSpan.className = 'tci-select__value';
+    trigger.appendChild(valueSpan);
+    trigger.insertAdjacentHTML('beforeend', chevronSvg);
+
+    const menu = document.createElement('div');
+    menu.id = listboxId;
+    menu.className = 'tci-select__menu';
+    menu.setAttribute('role', 'listbox');
+    menu.hidden = true;
+
+    const optionButtons = [];
+    const appendOption = (opt, container) => {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'tci-select__option';
+      btn.setAttribute('role', 'option');
+      btn.dataset.value = opt.value;
+      btn.innerHTML = `<span class="tci-select__option-label">${escapeHtml(opt.textContent.trim())}</span>${checkSvg}`;
+      btn.addEventListener('click', () => {
+        selectValue(opt.value, true);
+      });
+      container.appendChild(btn);
+      optionButtons.push(btn);
+    };
+
+    Array.from(select.children).forEach(child => {
+      if (child.tagName === 'OPTGROUP') {
+        const grp = document.createElement('div');
+        grp.className = 'tci-select__group';
+        const grpLabel = document.createElement('div');
+        grpLabel.className = 'tci-select__group-label';
+        grpLabel.textContent = child.label;
+        grp.appendChild(grpLabel);
+        Array.from(child.children).forEach(opt => {
+          if (opt.tagName === 'OPTION') appendOption(opt, grp);
+        });
+        menu.appendChild(grp);
+      } else if (child.tagName === 'OPTION') {
+        appendOption(child, menu);
+      }
+    });
+
+    wrapper.appendChild(trigger);
+    wrapper.appendChild(menu);
+
+    let focusedIdx = -1;
+
+    const syncSelectedUI = () => {
+      const selectedOpt = select.options[select.selectedIndex] || select.options[0];
+      valueSpan.textContent = selectedOpt ? selectedOpt.textContent.trim() : '';
+      optionButtons.forEach((btn, idx) => {
+        const isSel = btn.dataset.value === select.value;
+        btn.classList.toggle('is-selected', isSel);
+        btn.setAttribute('aria-selected', String(isSel));
+        if (isSel) focusedIdx = idx;
+      });
+    };
+
+    const setFocusedOption = idx => {
+      if (!optionButtons.length) return;
+      const clamped = (idx + optionButtons.length) % optionButtons.length;
+      focusedIdx = clamped;
+      optionButtons.forEach((b, i) => b.classList.toggle('is-focused', i === clamped));
+      optionButtons[clamped].scrollIntoView({ block: 'nearest' });
+    };
+
+    const closeMenu = (returnFocus = false) => {
+      if (menu.hidden) return;
+      menu.hidden = true;
+      wrapper.classList.remove('is-open', 'tci-select--dropup');
+      trigger.setAttribute('aria-expanded', 'false');
+      optionButtons.forEach(b => b.classList.remove('is-focused'));
+      if (activeCustomSelectClose === closeMenu) activeCustomSelectClose = null;
+      if (returnFocus) trigger.focus();
+    };
+
+    const openMenu = () => {
+      if (activeCustomSelectClose && activeCustomSelectClose !== closeMenu) {
+        activeCustomSelectClose(false);
+      }
+      const rect = trigger.getBoundingClientRect();
+      const spaceBelow = window.innerHeight - rect.bottom;
+      const spaceAbove = rect.top;
+      wrapper.classList.toggle('tci-select--dropup', spaceBelow < 240 && spaceAbove > spaceBelow);
+      wrapper.classList.add('is-open');
+      menu.hidden = false;
+      trigger.setAttribute('aria-expanded', 'true');
+      activeCustomSelectClose = closeMenu;
+      syncSelectedUI();
+      if (focusedIdx >= 0) setFocusedOption(focusedIdx);
+    };
+
+    const toggleMenu = () => {
+      if (menu.hidden) openMenu();
+      else closeMenu(false);
+    };
+
+    const selectValue = (val, dispatch = true) => {
+      const changed = select.value !== val;
+      select.value = val;
+      syncSelectedUI();
+      closeMenu(true);
+      if (dispatch && changed) {
+        select.dispatchEvent(new Event('change', { bubbles: true }));
+      }
+    };
+
+    trigger.addEventListener('click', e => {
+      e.preventDefault();
+      toggleMenu();
+    });
+
+    trigger.addEventListener('keydown', e => {
+      if (e.key === 'ArrowDown') {
+        e.preventDefault();
+        if (menu.hidden) openMenu();
+        else setFocusedOption(focusedIdx + 1);
+      } else if (e.key === 'ArrowUp') {
+        e.preventDefault();
+        if (menu.hidden) openMenu();
+        else setFocusedOption(focusedIdx - 1);
+      } else if (e.key === 'Home' && !menu.hidden) {
+        e.preventDefault();
+        setFocusedOption(0);
+      } else if (e.key === 'End' && !menu.hidden) {
+        e.preventDefault();
+        setFocusedOption(optionButtons.length - 1);
+      } else if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        if (menu.hidden) openMenu();
+        else if (focusedIdx >= 0 && optionButtons[focusedIdx]) {
+          selectValue(optionButtons[focusedIdx].dataset.value, true);
+        }
+      } else if (e.key === 'Tab') {
+        closeMenu(false);
+      }
+    });
+
+    syncSelectedUI();
+  });
+}
 
 function escapeHtml(str) {
   return String(str ?? '')
@@ -831,10 +1035,6 @@ function renderDepartmentDirectoryCard(dept, headingTag = 'h2') {
         ${shownServices.map(s => `<a href="#/department/${dept.id}" class="directory-subpill">${escapeHtml(s)}</a>`).join('')}
         ${remaining > 0 ? `<a href="#/department/${dept.id}" class="directory-subpill directory-subpill--more">+${remaining} ${escapeHtml(t(state.lang, 'moreTopicsSuffix'))} →</a>` : ''}
       </div>
-      <div class="directory-card__foot">
-        <a href="#/department/${dept.id}" class="directory-card__cta">${escapeHtml(t(state.lang, 'exploreDeptCatalog'))}</a>
-        <a href="${dept.portal}" target="_blank" rel="noopener noreferrer" class="directory-card__portal">${escapeHtml(extractDomain(dept.portal) || 'Portal')} ↗</a>
-      </div>
     </article>
   `;
 }
@@ -894,7 +1094,6 @@ function renderHome() {
     <section class="hero">
       <div class="container">
         <div class="hero__inner">
-          <div class="hero__eyebrow">${escapeHtml(t(state.lang, 'heroEyebrow'))}</div>
           <h1 class="hero__title">${escapeHtml(t(state.lang, 'heroTitle'))}</h1>
           <p class="hero__lead">${escapeHtml(t(state.lang, 'heroLead'))}</p>
 
@@ -918,25 +1117,6 @@ function renderHome() {
             <span class="popular-label">${escapeHtml(t(state.lang, 'popularLabel'))}</span>
             <div class="popular-chips__rail">
               ${popularChips.map(c => `<a href="${c.href}" class="chip">${escapeHtml(pick(c.label, state.lang))}</a>`).join('')}
-            </div>
-          </div>
-
-          <div class="hero-metrics" aria-label="Portal coverage">
-            <div class="hero-metric">
-              <span class="hero-metric__num">${activeGuideCount}</span>
-              <span class="hero-metric__label">${escapeHtml(t(state.lang, 'statGuides'))}</span>
-            </div>
-            <div class="hero-metric">
-              <span class="hero-metric__num">100%</span>
-              <span class="hero-metric__label">${escapeHtml(t(state.lang, 'statGrounded'))}</span>
-            </div>
-            <div class="hero-metric">
-              <span class="hero-metric__num">${DEPARTMENTS.length}</span>
-              <span class="hero-metric__label">${escapeHtml(t(state.lang, 'statDepts'))}</span>
-            </div>
-            <div class="hero-metric">
-              <span class="hero-metric__num">${DISTRICTS.length}+${GHMC_CIRCLES.length}</span>
-              <span class="hero-metric__label">${escapeHtml(t(state.lang, 'statDistricts'))}</span>
             </div>
           </div>
         </div>
@@ -1246,7 +1426,7 @@ function renderDepartments() {
   }
 
   mainEl.innerHTML = `
-    <div class="page-banner">
+    <div class="page-banner page-banner--landmark page-banner--durgam">
       <div class="container">
         <nav class="breadcrumbs" aria-label="Breadcrumb">
           <a href="#/">${escapeHtml(t(state.lang, 'navHome'))}</a> › <span>${escapeHtml(t(state.lang, 'navDepartments'))}</span>
@@ -1329,7 +1509,7 @@ function renderDepartmentDetail(deptId) {
   state.deptDetailQuery = '';
 
   mainEl.innerHTML = `
-    <div class="page-banner">
+    <div class="page-banner page-banner--landmark page-banner--durgam">
       <div class="container">
         <nav class="breadcrumbs" aria-label="Breadcrumb">
           <a href="#/">${escapeHtml(t(state.lang, 'navHome'))}</a> ›
@@ -1427,7 +1607,7 @@ function renderOpportunities() {
   }
 
   mainEl.innerHTML = `
-    <div class="page-banner">
+    <div class="page-banner page-banner--landmark page-banner--nagarjuna">
       <div class="container">
         <nav class="breadcrumbs" aria-label="Breadcrumb">
           <a href="#/">${escapeHtml(t(state.lang, 'navHome'))}</a> › <span>${escapeHtml(t(state.lang, 'navOpportunities'))}</span>
@@ -1532,6 +1712,7 @@ function renderOpportunities() {
   });
 
   paintOpps();
+  enhanceSelectDropdowns(mainEl);
 }
 
 // =========================================================================
@@ -1549,7 +1730,7 @@ function renderBrowseDirectory(initialTab = null) {
   }
 
   mainEl.innerHTML = `
-    <div class="page-banner">
+    <div class="page-banner page-banner--landmark page-banner--durgam">
       <div class="container">
         <nav class="breadcrumbs" aria-label="Breadcrumb">
           <a href="#/">${escapeHtml(t(state.lang, 'navHome'))}</a> › <span>${escapeHtml(t(state.lang, 'navDepartments'))}</span>
@@ -1680,7 +1861,7 @@ function renderCategory(categoryId) {
   let localQuery = '';
 
   mainEl.innerHTML = `
-    <div class="page-banner">
+    <div class="page-banner page-banner--landmark page-banner--durgam">
       <div class="container">
         <nav class="breadcrumbs" aria-label="Breadcrumb">
           <a href="#/">${escapeHtml(t(state.lang, 'navHome'))}</a> ›
@@ -1823,7 +2004,7 @@ function renderSubcategory(categoryId, subId) {
   const hasSiblings = cat.subcategories.length > 1;
 
   mainEl.innerHTML = `
-    <div class="page-banner">
+    <div class="page-banner page-banner--landmark page-banner--durgam">
       <div class="container">
         <nav class="breadcrumbs" aria-label="Breadcrumb">
           <a href="#/">${escapeHtml(t(state.lang, 'navHome'))}</a> ›
@@ -2354,7 +2535,7 @@ function renderLifeEvents(activeTab = null, situationId = null) {
   }
 
   mainEl.innerHTML = `
-    <div class="page-banner">
+    <div class="page-banner page-banner--landmark page-banner--buddha">
       <div class="container">
         <nav class="breadcrumbs" aria-label="Breadcrumb">
           <a href="#/">${escapeHtml(t(state.lang, 'navHome'))}</a> › <span>${escapeHtml(t(state.lang, 'navSituation'))}</span>
@@ -2586,6 +2767,7 @@ function renderLifeEvents(activeTab = null, situationId = null) {
       document.getElementById('checker-mobile-jump')?.addEventListener('click', () => {
         document.getElementById('eligibility-results')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
       });
+      enhanceSelectDropdowns(mount);
       updateResults();
     }
   };
@@ -2616,7 +2798,7 @@ function renderChecklists(activeId) {
   const pct = Math.round((checkedCount / current.docs.length) * 100);
 
   mainEl.innerHTML = `
-    <div class="page-banner no-print">
+    <div class="page-banner page-banner--landmark page-banner--ramappa no-print">
       <div class="container">
         <nav class="breadcrumbs" aria-label="Breadcrumb">
           <a href="#/">${escapeHtml(t(state.lang, 'navHome'))}</a> › <span>${escapeHtml(t(state.lang, 'navChecklistsFull'))}</span>
@@ -2752,6 +2934,8 @@ function renderChecklists(activeId) {
     localStorage.setItem('tci_checklists', JSON.stringify(state.checklistProgress));
     renderChecklists(current.id);
   });
+
+  enhanceSelectDropdowns(mainEl);
 }
 
 // =========================================================================
@@ -2806,7 +2990,7 @@ function renderContacts(activeTab = null) {
   }
 
   mainEl.innerHTML = `
-    <div class="page-banner">
+    <div class="page-banner page-banner--landmark page-banner--charminar">
       <div class="container">
         <nav class="breadcrumbs" aria-label="Breadcrumb">
           <a href="#/">${escapeHtml(t(state.lang, 'navHome'))}</a> › <span>${escapeHtml(t(state.lang, 'navContacts'))}</span>
@@ -2875,7 +3059,7 @@ function renderContacts(activeTab = null) {
           : [];
 
         const matchedDepts = showDepts
-          ? DEPARTMENTS.filter(d => !q || `${d.num} ${d.name.en} ${d.name.te} ${d.helpline} ${d.services.en.join(' ')}`.toLowerCase().includes(q))
+          ? DEPARTMENTS.filter(d => !q || `${d.num} ${d.name.en} ${d.name.te} ${d.helpline} ${d.portal || ''} ${d.services.en.join(' ')}`.toLowerCase().includes(q))
           : [];
 
         const blocks = [];
@@ -2925,6 +3109,14 @@ function renderContacts(activeTab = null) {
                           : `<span class="dept-phone-pill dept-phone-pill--text">${icon('phone')} <span>${escapeHtml(ch.text)}</span></span>`
                         ).join('')}
                       </div>
+                      ${d.portal ? `
+                        <div class="dept-helpline-card__foot">
+                          <a href="${d.portal}" target="_blank" rel="noopener noreferrer" class="dept-helpline-card__portal">
+                            <span>${escapeHtml(extractDomain(d.portal) || 'Official Portal')}</span>
+                            <span aria-hidden="true">↗</span>
+                          </a>
+                        </div>
+                      ` : ''}
                     </article>
                   `;
                 }).join('')}
@@ -2991,9 +3183,11 @@ function renderContacts(activeTab = null) {
         if (mount) {
           mount.innerHTML = renderNearestHubMarkup();
           bindLocationControls(remountHub);
+          enhanceSelectDropdowns(mount);
         }
       };
       bindLocationControls(remountHub);
+      enhanceSelectDropdowns(root);
 
       const paintLists = () => {
         const q = state.districtQuery.trim().toLowerCase();
@@ -3138,7 +3332,7 @@ function renderAskPage() {
   const samples = SAMPLE_QUESTIONS[state.lang] || SAMPLE_QUESTIONS.en;
 
   mainEl.innerHTML = `
-    <div class="page-banner">
+    <div class="page-banner page-banner--landmark page-banner--buddha">
       <div class="container">
         <nav class="breadcrumbs" aria-label="Breadcrumb">
           <a href="#/">${escapeHtml(t(state.lang, 'navHome'))}</a> › <span>${escapeHtml(t(state.lang, 'navAsk'))}</span>
@@ -3210,7 +3404,7 @@ function renderSourcesRegistry() {
   const uniqueActs = [...actMap.values()];
 
   mainEl.innerHTML = `
-    <div class="page-banner">
+    <div class="page-banner page-banner--landmark page-banner--highcourt">
       <div class="container">
         <nav class="breadcrumbs" aria-label="Breadcrumb">
           <a href="#/">${escapeHtml(t(state.lang, 'navHome'))}</a> › <span>${escapeHtml(t(state.lang, 'sourcesRegistryLink'))}</span>
@@ -3380,7 +3574,7 @@ function renderAbout() {
   updateActiveNav('');
   const isTe = state.lang === 'te';
   mainEl.innerHTML = `
-    <div class="page-banner">
+    <div class="page-banner page-banner--landmark page-banner--ramappa">
       <div class="container">
         <nav class="breadcrumbs" aria-label="Breadcrumb">
           <a href="#/">${escapeHtml(t(state.lang, 'navHome'))}</a> › <span>${escapeHtml(t(state.lang, 'aboutLink'))}</span>
@@ -3401,6 +3595,17 @@ function renderAbout() {
           <ul class="rules-list">
             <li>${isTe ? 'WCAG 2.1 AA ప్రమాణాలు, స్పష్టమైన ఫాంట్లు మరియు పూర్తి కీబోర్డ్ నావిగేషన్.' : 'High-contrast editorial typography, WCAG 2.1 AA compliance, responsive mobile ergonomics, and full keyboard navigation.'}</li>
             <li>${isTe ? 'మీ లొకేషన్, అర్హత వివరాలు మరియు చెక్‌లిస్ట్‌లు మీ బ్రౌజర్‌లోనే ఉంటాయి—ఏ సర్వర్‌కూ పంపబడవు.' : 'Your location, eligibility profile, and checklist ticks stay privately inside your browser—nothing is sent to external servers.'}</li>
+          </ul>
+
+          <h2 style="margin-top:26px;">${isTe ? 'తెలంగాణ ప్రముఖ ప్రదేశాల ఫోటో క్రెడిట్స్ (Wikimedia Commons)' : 'Telangana Landmark Photography Credits (Wikimedia Commons)'}</h2>
+          <ul class="rules-list">
+            <li><strong>Tank Bund &amp; Telangana State Secretariat</strong> — Kavali Chandrakanth KCK (<a href="https://commons.wikimedia.org/wiki/File:Dr_B_R_Ambedkar_Telangana_State_Secretariat_at_Hussain_Sagar_Lake_in_Sunset_(29301).jpg" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0 ↗</a>)</li>
+            <li><strong>Durgam Cheruvu Cable Bridge</strong> — iMahesh (<a href="https://commons.wikimedia.org/wiki/File:Long_Exposure_of_Cable_bridge_on_Durgam_Cheruvu.jpg" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0 ↗</a>)</li>
+            <li><strong>Nagarjuna Sagar Dam</strong> — Rajib Ghosh (<a href="https://commons.wikimedia.org/wiki/File:Nagarjun_Sagar_Crest_Gates_(4998082676).jpg" target="_blank" rel="noopener noreferrer">CC BY 2.0 ↗</a>)</li>
+            <li><strong>Buddha Statue at Hussain Sagar</strong> — Kavali Chandrakanth KCK (<a href="https://commons.wikimedia.org/wiki/File:Budhha_Statue_at_Hussain_Sagar_Lake_Hyderabad.jpg" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0 ↗</a>)</li>
+            <li><strong>Charminar, Hyderabad</strong> — Kavali Chandrakanth KCK (<a href="https://commons.wikimedia.org/wiki/File:Charminar_at_Hyderabad_Telangana_India.jpg" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0 ↗</a>)</li>
+            <li><strong>High Court of Telangana</strong> — Kavali Chandrakanth KCK (<a href="https://commons.wikimedia.org/wiki/File:High_Court_Of_Telangana_State.jpg" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0 ↗</a>)</li>
+            <li><strong>Ramappa Temple (UNESCO World Heritage), Palampet</strong> — Ms Sarah Welch (<a href="https://commons.wikimedia.org/wiki/File:13th_century_Ramappa_temple_and_monuments,_Palampet_Telangana_-_02.jpg" target="_blank" rel="noopener noreferrer">CC0 ↗</a>)</li>
           </ul>
 
           <div class="callout" style="margin-top:22px;">
