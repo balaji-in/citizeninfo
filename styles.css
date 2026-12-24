@@ -2000,13 +2000,13 @@ a:hover {
   overflow: hidden;
   display: flex;
   align-items: center;
-  min-height: 316px;
+  min-height: 430px;
   background-color: var(--hero-bg);
   background-size: cover;
   background-position: center 45%;
   background-repeat: no-repeat;
   border-bottom: none;
-  padding: 64px 0 60px;
+  padding: 84px 0 80px;
   color: #FFFFFF;
 }
 
@@ -2176,8 +2176,8 @@ a:hover {
 
 @media (max-width: 640px) {
   .page-banner--landmark {
-    min-height: 238px;
-    padding: 44px 0 40px;
+    min-height: 310px;
+    padding: 56px 0 52px;
   }
   .page-banner--landmark::before {
     background: linear-gradient(

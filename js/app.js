@@ -1,14 +1,14 @@
 // Telangana Citizens Information — Modern Information Architecture & UI Controller
-import { CATEGORIES, findCategoryAndSub } from '../data/categories.js?v=31';
-import { DEPARTMENTS, DEPT_CLUSTERS } from '../data/departments.js?v=31';
-import { GUIDES, GUIDE_ALIASES } from '../data/guides.js?v=31';
-import { SITUATIONS_IAM, SITUATIONS_IWANT, RECENTLY_UPDATED_GUIDE_IDS } from '../data/situations.js?v=31';
-import { SCHEMES } from '../data/schemes.js?v=31';
-import { CHECKLISTS } from '../data/checklists.js?v=31';
-import { DISTRICTS, GHMC_CIRCLES, REGION_LABELS, HELPLINES } from '../data/locations.js?v=31';
-import { GUIDE_SOURCES, SCHEME_SOURCES, CHECKLIST_SOURCES, SOURCE_TYPES, OFFICIAL_SOURCE_GROUPS } from '../data/sources.js?v=31';
-import { DEPT_OVERVIEWS, OPPORTUNITY_SECTORS } from '../data/dept-catalog-compiled.js?v=31';
-import { t, pick } from './i18n.js?v=31';
+import { CATEGORIES, findCategoryAndSub } from '../data/categories.js?v=32';
+import { DEPARTMENTS, DEPT_CLUSTERS } from '../data/departments.js?v=32';
+import { GUIDES, GUIDE_ALIASES } from '../data/guides.js?v=32';
+import { SITUATIONS_IAM, SITUATIONS_IWANT, RECENTLY_UPDATED_GUIDE_IDS } from '../data/situations.js?v=32';
+import { SCHEMES } from '../data/schemes.js?v=32';
+import { CHECKLISTS } from '../data/checklists.js?v=32';
+import { DISTRICTS, GHMC_CIRCLES, REGION_LABELS, HELPLINES } from '../data/locations.js?v=32';
+import { GUIDE_SOURCES, SCHEME_SOURCES, CHECKLIST_SOURCES, SOURCE_TYPES, OFFICIAL_SOURCE_GROUPS } from '../data/sources.js?v=32';
+import { DEPT_OVERVIEWS, OPPORTUNITY_SECTORS } from '../data/dept-catalog-compiled.js?v=32';
+import { t, pick } from './i18n.js?v=32';
 import { icon } from './icons.js';
 import {
   getSavedLocation,
@@ -20,7 +20,7 @@ import {
   inferOfficeType,
   searchPickableOffices,
   resolveNearestOffices
-} from './locator.js?v=31';
+} from './locator.js?v=32';
 import { answerCitizenQuestion, SAMPLE_QUESTIONS } from './qa.js';
 import { isFeatureEnabled } from './features.js';
 
