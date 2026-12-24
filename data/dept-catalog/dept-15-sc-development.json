@@ -1,0 +1,958 @@
+{
+  "deptId": "sc-development",
+  "deptNum": "15",
+  "deptName": {
+    "en": "Scheduled Castes (SC) Development Department",
+    "te": "షెడ్యూల్డ్ కులాల (SC) అభివృద్ధి శాఖ"
+  },
+  "portal": "https://scdd.telangana.gov.in",
+  "helpline": "14566 (Atrocities 24×7) · 040-23120311 (ePASS)",
+  "officialOverview": {
+    "en": "The Telangana Scheduled Castes (SC) Development Department delivers educational empowerment through ePASS pre-matric and post-matric scholarships, free SCDD residential hostels (eHMS), TGSWREIS Gurukul schools, SC Study Circle competitive exam coaching with stipends, and the ₹20 lakh Dr. B.R. Ambedkar Overseas Vidya Nidhi grant. It also promotes social integration via the ₹2.50 lakh Inter-Caste Marriage incentive, enforces SC/ST (Prevention of Atrocities) Act relief and rehabilitation, and funds self-employment, agricultural land purchase, minor irrigation, and bank-linked subsidy units through the SC Cooperative Development Corporation and Rajiv Yuva Vikasam.",
+    "te": "తెలంగాణ షెడ్యూల్డ్ కులాల (SC) అభివృద్ధి శాఖ ePASS ప్రీ-మెట్రిక్ & పోస్ట్-మెట్రిక్ స్కాలర్‌షిప్‌లు, ఉచిత SCDD వసతి గృహాలు (eHMS), TGSWREIS గురుకుల పాఠశాలలు, స్టైపెండ్‌తో SC స్టడీ సర్కిల్ ఉచిత కోచింగ్ మరియు ₹20 లక్షల డా. బి.ఆర్. అంబేద్కర్ ఓవర్సీస్ విద్యా నిధి ద్వారా విద్యా సాధికారతను అందిస్తుంది. అలాగే ₹2.50 లక్షల కులాంతర వివాహ ప్రోత్సాహకం, SC/ST అట్రాసిటీ చట్టం పరిహారం & పునరావాసం, మరియు SC కార్పొరేషన్ & రాజీవ్ యువ వికాసం ద్వారా స్వయం ఉపాధి సబ్సిడీ యూనిట్లు, భూ కొనుగోలు & బోరుబావి/చిన్న నీటిపారుదల సహాయాన్ని అందిస్తుంది."
+  },
+  "existingUpgrades": {
+    "rajiv-yuva-vikasam": {
+      "kind": "opportunity",
+      "fees": {
+        "en": "₹0 application fee. Under G.O.Ms.No. 7 (25.03.2025), subsidy rates are: 100% subsidy up to ₹50,000 unit cost (and eligible minor irrigation units); 90% subsidy (10% bank loan) for ₹50,001–₹1,00,000; 80% subsidy (20% bank loan) for ₹1,00,001–₹2,00,000; and 70% subsidy (30% bank loan) for ₹2,00,001–₹4,00,000.",
+        "te": "దరఖాస్తు ఫీజు ₹0. G.O.Ms.No. 7 (25.03.2025) ప్రకారం: ₹50,000 వరకు యూనిట్లకు (మరియు అర్హత గల చిన్న నీటిపారుదల యూనిట్లకు) 100% రాయితీ; ₹50,001–₹1,00,000 కు 90% రాయితీ (10% బ్యాంక్ రుణం); ₹1,00,001–₹2,00,000 కు 80% రాయితీ (20% బ్యాంక్ రుణం); ₹2,00,001–₹4,00,000 కు 70% రాయితీ (30% బ్యాంక్ రుణం)."
+      },
+      "howToPay": {
+        "en": "No payment required — government subsidy is credited directly via Direct Benefit Transfer (DBT) / bank margin release; for units above ₹50,000, only the non-subsidized bank loan component (10%–30%) is repaid in EMIs to the sanctioning bank.",
+        "te": "ఎలాంటి ఫీజు చెల్లించాల్సిన అవసరం లేదు — ప్రభుత్వ రాయితీ DBT / బ్యాంక్ మార్జిన్ ద్వారా విడుదల అవుతుంది; ₹50,000 పైబడిన యూనిట్లలో రాయితీ పోను మిగిలిన బ్యాంక్ రుణ భాగాన్ని (10%–30%) మాత్రమే సంబంధిత బ్యాంకుకు వాయిదాల్లో తిరిగి చెల్లించాలి."
+      },
+      "whereToAvail": {
+        "en": "Online at https://tgobmmsnew.cgg.gov.in; assisted submission at MeeSeva Centres / Praja Palana Seva Kendras; physical verification and grounding at MPDO / Municipal Commissioner offices and Executive Director, District SC Service Cooperative Society (District Collectorate / IDOC).",
+        "te": "ఆన్‌లైన్‌లో https://tgobmmsnew.cgg.gov.in లో; మీసేవ / ప్రజా పాలన సేవా కేంద్రాల్లో సహాయక నమోదు; భౌతిక పరిశీలన కోసం MPDO / మున్సిపల్ కమిషనర్ కార్యాలయాలు మరియు జిల్లా కలెక్టరేట్ (IDOC) లోని జిల్లా SC సేవా సహకార సంఘం ఎగ్జిక్యూటివ్ డైరెక్టర్ కార్యాలయం."
+      },
+      "goRef": "G.O.Ms.No. 7, Scheduled Castes Development (SCP) Department, dated 25.03.2025"
+    },
+    "gurukul-schools-tg-cet": {
+      "kind": "welfare",
+      "fees": {
+        "en": "₹100 online application/exam fee for TG-CET (Class V admission & Classes VI–IX backlog seats). Once admitted into TGSWREIS Gurukul residential schools/colleges, education, hostel boarding, meals, textbooks, notebooks, and uniforms are ₹0 (100% Free).",
+        "te": "TG-CET ప్రవేశ పరీక్షకు (5వ తరగతి & 6–9 తరగతుల బ్యాక్‌లాగ్ సీట్లు) ఆన్‌లైన్ దరఖాస్తు ఫీజు ₹100. TGSWREIS గురుకుల పాఠశాలలు/కళాశాలల్లో ప్రవేశం పొందిన తర్వాత విద్య, వసతి, భోజనం, పాఠ్యపుస్తకాలు, నోట్‌బుక్స్ & యూనిఫారాలు పూర్తిగా ఉచితం (₹0)."
+      },
+      "howToPay": {
+        "en": "Pay the ₹100 TG-CET registration fee online on https://tgcet.cgg.gov.in or https://tgswreis.telangana.gov.in via UPI, Netbanking, Debit Card, or Credit Card; ₹0 payable after admission.",
+        "te": "₹100 TG-CET దరఖాస్తు ఫీజును https://tgcet.cgg.gov.in లేదా https://tgswreis.telangana.gov.in లో UPI, నెట్‌బ్యాంకింగ్, డెబిట్/క్రెడిట్ కార్డ్ ద్వారా ఆన్‌లైన్‌లో చెల్లించాలి; ప్రవేశం తర్వాత ఎలాంటి ఫీజు చెల్లించాల్సిన అవసరం లేదు."
+      },
+      "whereToAvail": {
+        "en": "Online at https://tgcet.cgg.gov.in and https://tgswreis.telangana.gov.in; physically at TGSWREIS Gurukul Residential Schools/Junior Colleges, District Coordinator (DCO) offices, or TGSWREIS Head Office, DSS Bhavan, Masab Tank, Hyderabad.",
+        "te": "ఆన్‌లైన్‌లో https://tgcet.cgg.gov.in మరియు https://tgswreis.telangana.gov.in లో; భౌతికంగా TGSWREIS గురుకుల పాఠశాలలు/జూనియర్ కళాశాలలు, జిల్లా కోఆర్డినేటర్ (DCO) కార్యాలయాలు లేదా TGSWREIS ప్రధాన కార్యాలయం, DSS భవన్, మాసబ్ ట్యాంక్, హైదరాబాద్."
+      },
+      "goRef": "TGSWREIS Residential School & TG-CET Admission Guidelines (Telangana Social Welfare Residential Educational Institutions Society)"
+    }
+  },
+  "items": [
+    {
+      "id": "ambedkar-overseas-vidya-nidhi",
+      "deptId": "sc-development",
+      "kind": "opportunity",
+      "opportunitySector": "youth-skills",
+      "category": "education-schools",
+      "subcategoryId": "overseas-scholarships",
+      "officeType": "school-deo",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "Dr. B.R. Ambedkar Overseas Vidya Nidhi (Up to ₹20 Lakh Foreign Study Grant)",
+        "te": "డా. బి.ఆర్. అంబేద్కర్ ఓవర్సీస్ విద్యా నిధి (₹20 లక్షల వరకు విదేశీ విద్యా గ్రాంట్)"
+      },
+      "summary": {
+        "en": "Non-repayable state scholarship of up to ₹20,00,000 plus one-way economy airfare and visa charges for eligible SC students pursuing Master's or Ph.D. programs in 10 approved foreign countries.",
+        "te": "అర్హత గల SC విద్యార్థులు 10 ఆమోదిత విదేశీ దేశాల్లో మాస్టర్స్ లేదా Ph.D. కోర్సులు చదవడానికి ₹20,00,000 వరకు తిరిగి చెల్లించాల్సిన అవసరం లేని గ్రాంట్, వన్-వే ఎకానమీ విమాన టికెట్ & వీసా ఛార్జీల సహాయం."
+      },
+      "facts": {
+        "en": [
+          { "label": "Fee / Grant", "value": "₹0 Fee · Up to ₹20 Lakh Grant + Airfare & Visa" },
+          { "label": "Eligible Countries", "value": "USA, UK, Canada, Australia, Germany, France, Singapore, Japan, S. Korea, NZ" },
+          { "label": "Apply Mode", "value": "Online (Telangana ePASS)" },
+          { "label": "Helpline / Income Cap", "value": "040-23120311 · Family Income ≤ ₹5 Lakh/yr" }
+        ],
+        "te": [
+          { "label": "ఫీజు / గ్రాంట్", "value": "ఫీజు ₹0 · ₹20 లక్షల వరకు గ్రాంట్ + విమాన టికెట్ & వీసా" },
+          { "label": "అర్హత దేశాలు", "value": "USA, UK, కెనడా, ఆస్ట్రేలియా, జర్మనీ, ఫ్రాన్స్, సింగపూర్, జపాన్, ద.కొరియా, NZ" },
+          { "label": "దరఖాస్తు విధానం", "value": "ఆన్‌లైన్ (తెలంగాణ ePASS)" },
+          { "label": "హెల్ప్‌లైన్ / ఆదాయ పరిమితి", "value": "040-23120311 · కుటుంబ ఆదాయం ≤ ₹5 లక్షలు/సం" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Must belong to a Scheduled Caste (SC) community and be a permanent resident/domicile of Telangana; restricted to one child per family.",
+          "Annual family income from all sources must not exceed ₹5,00,000; maximum age 35 years as on July 1 of the advertisement year.",
+          "Minimum 60% marks (or equivalent grade) in the qualifying UG/PG degree, valid GRE/GMAT and English proficiency scores (IELTS/TOEFL/PTE), and confirmed unconditional admission in an accredited university in the 10 approved countries.",
+          "Required documents: MeeSeva Caste & Income Certificates, Aadhaar, Passport, valid Visa, University Admission Letter / I-20, UG/PG marks memos, GRE/GMAT & IELTS/TOEFL/PTE scorecards, and bank passbook."
+        ],
+        "te": [
+          "తెలంగాణ శాశ్వత నివాసియైన షెడ్యూల్డ్ కుల (SC) విద్యార్థి అయి ఉండాలి; ఒక కుటుంబంలో ఒక్కరికి మాత్రమే అవకాశం.",
+          "అన్ని వనరుల నుండి వార్షిక కుటుంబ ఆదాయం ₹5,00,000 మించకూడదు; ప్రకటన సంవత్సరం జూలై 1 నాటికి గరిష్ఠ వయస్సు 35 సంవత్సరాలు.",
+          "అర్హత డిగ్రీ/PG లో కనీసం 60% మార్కులు, చెల్లుబాటు అయ్యే GRE/GMAT & IELTS/TOEFL/PTE స్కోర్లు మరియు ఆమోదిత 10 దేశాల్లోని గుర్తింపు పొందిన విశ్వవిద్యాలయంలో ప్రవేశ లేఖ కలిగి ఉండాలి.",
+          "అవసరమైన పత్రాలు: మీసేవ కుల & ఆదాయ ధృవీకరణ పత్రాలు, ఆధార్, పాస్‌పోర్ట్, వీసా, అడ్మిషన్ లెటర్/I-20, మార్కుల మెమోలు, పరీక్ష స్కోర్‌కార్డులు మరియు బ్యాంక్ పాస్‌బుక్."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Step 1: Obtain MeeSeva SC Caste and Income Certificates and secure confirmed university admission plus a valid student visa.",
+          "Step 2: Visit https://telanganaepass.cgg.gov.in under 'Overseas Scholarship Services' and select 'Ambedkar Overseas Vidya Nidhi - SC Development'.",
+          "Step 3: Fill in SSC, personal, academic, test score, and foreign university details, upload scanned documents, and submit the form before the notification deadline.",
+          "Step 4: Attend document verification and selection committee interview as scheduled by SCDD; upon sanction, the ₹20 lakh grant (in two installments), visa fee, and one-way airfare are released via DBT."
+        ],
+        "te": [
+          "దశ 1: మీసేవ ద్వారా SC కుల మరియు ఆదాయ ధృవీకరణ పత్రాలు పొంది, విదేశీ విశ్వవిద్యాలయ అడ్మిషన్ మరియు వీసా సిద్ధం చేసుకోండి.",
+          "దశ 2: https://telanganaepass.cgg.gov.in లోని 'Overseas Scholarship Services' లోకి వెళ్లి 'Ambedkar Overseas Vidya Nidhi - SC Development' ఎంచుకోండి.",
+          "దశ 3: SSC, వ్యక్తిగత, విద్యా, పరీక్ష స్కోర్లు మరియు విదేశీ యూనివర్సిటీ వివరాలు నమోదు చేసి, పత్రాలు అప్‌లోడ్ చేసి గడువులోగా దరఖాస్తు సమర్పించండి.",
+          "దశ 4: SCDD నిర్వహించే పత్రాల పరిశీలన & ఎంపిక కమిటీ ఇంటర్వ్యూకు హాజరుకండి; మంజూరు తర్వాత ₹20 లక్షల గ్రాంట్ (రెండు విడతల్లో), వీసా ఫీజు & వన్-వే విమాన ఛార్జీ DBT ద్వారా జమ అవుతాయి."
+        ]
+      },
+      "fees": {
+        "en": "₹0 (Free — no application or processing fee; up to ₹20,00,000 non-repayable tuition/living grant plus one-way economy airfare and visa fee reimbursed).",
+        "te": "₹0 (ఉచితం — ఎలాంటి దరఖాస్తు ఫీజు లేదు; ₹20,00,000 వరకు తిరిగి చెల్లించని గ్రాంట్, వన్-వే ఎకానమీ విమాన ఛార్జీ & వీసా ఫీజు ప్రభుత్వమే అందిస్తుంది)."
+      },
+      "howToPay": {
+        "en": "No fee payable by the applicant — sanctioned scholarship installments, visa charges, and airfare are credited directly to the student/university bank account via Direct Benefit Transfer (DBT).",
+        "te": "అభ్యర్థి ఎలాంటి ఫీజు చెల్లించనవసరం లేదు — మంజూరైన స్కాలర్‌షిప్ విడతలు, వీసా ఛార్జీలు & విమాన ఛార్జీ DBT ద్వారా నేరుగా విద్యార్థి/యూనివర్సిటీ ఖాతాకు జమ అవుతాయి."
+      },
+      "whereToAvail": {
+        "en": "Online at https://telanganaepass.cgg.gov.in (Overseas Scholarship Services); verification & inquiries at the Commissionerate of Scheduled Castes Development, DSS Bhavan, Masab Tank, Hyderabad and District SC Development Offices (Collectorate/IDOC).",
+        "te": "ఆన్‌లైన్‌లో https://telanganaepass.cgg.gov.in (ఓవర్సీస్ స్కాలర్‌షిప్ సేవలు); పరిశీలన & విచారణలకు కమిషనరేట్ ఆఫ్ SC డెవలప్‌మెంట్, DSS భవన్, మాసబ్ ట్యాంక్, హైదరాబాద్ మరియు జిల్లా SC అభివృద్ధి కార్యాలయాలు (కలెక్టరేట్/IDOC)."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Assistance Component", "Maximum Amount / Limit", "Disbursement Rule"],
+          "te": ["సహాయక విభాగం", "గరిష్ఠ మొత్తం / పరిమితి", "విడుదల నియమం"]
+        },
+        "rows": {
+          "en": [
+            ["Tuition & Living Grant", "Up to ₹20,00,000 (or actuals, whichever is less)", "2 installments: 50% on I-94/immigration arrival, 50% on 1st semester/year pass"],
+            ["Airfare", "One-way economy class ticket", "Reimbursed on production of boarding pass & ticket receipt"],
+            ["Visa Charges", "Actual visa fee", "Reimbursed along with first installment upon submission of receipt"]
+          ],
+          "te": [
+            ["ట్యూషన్ & జీవన గ్రాంట్", "₹20,00,000 వరకు (లేదా అసలు ఖర్చు, ఏది తక్కువైతే అది)", "2 విడతలు: ఇమ్మిగ్రేషన్ (I-94) చేరిన తర్వాత 50%, మొదటి సెమిస్టర్/సంవత్సరం ఉత్తీర్ణతపై 50%"],
+            ["విమాన ఛార్జీ", "వన్-వే ఎకానమీ క్లాస్ టికెట్", "బోర్డింగ్ పాస్ & టికెట్ రసీదు సమర్పణపై రీయింబర్స్‌మెంట్"],
+            ["వీసా ఛార్జీలు", "అసలు వీసా ఫీజు", "రసీదు సమర్పణపై మొదటి విడతతో కలిపి చెల్లింపు"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Apply only after securing an unconditional admit and valid GRE/GMAT/IELTS/TOEFL score; ensure your MeeSeva income certificate is current for the financial year and matches the ₹5 lakh family ceiling, as mismatched income proofs are the top rejection reason.",
+        "te": "షరతులు లేని విశ్వవిద్యాలయ అడ్మిషన్ మరియు చెల్లుబాటు అయ్యే GRE/GMAT/IELTS/TOEFL స్కోర్లు ఉన్న తర్వాతే దరఖాస్తు చేయండి; ప్రస్తుత ఆర్థిక సంవత్సరం మీసేవ ఆదాయ ధృవీకరణ పత్రం ₹5 లక్షల పరిమితికి లోబడి ఉండేలా చూసుకోండి."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": { "en": "Telangana ePASS — Ambedkar Overseas Vidya Nidhi Portal", "te": "తెలంగాణ ePASS — అంబేద్కర్ ఓవర్సీస్ విద్యా నిధి పోర్టల్" },
+          "url": "https://telanganaepass.cgg.gov.in",
+          "goRef": "G.O.Ms.No. 54; G.O.Ms.No. 22, SCDD (Edn), dated 10.06.2016; G.O.Rt.No. 299, dated 13.06.2017",
+          "verify": { "en": "Check notifications, eligibility guidelines, apply online, and track installment disbursement status.", "te": "ప్రకటనలు, అర్హత నియమాలు, ఆన్‌లైన్ దరఖాస్తు మరియు విడతల విడుదల స్థితిని పరిశీలించండి." }
+        },
+        {
+          "type": "portal",
+          "title": { "en": "Scheduled Castes Development Department (SCDD), Telangana", "te": "షెడ్యూల్డ్ కులాల అభివృద్ధి శాఖ (SCDD), తెలంగాణ" },
+          "url": "https://scdd.telangana.gov.in",
+          "goRef": "SCDD Overseas Scholarship Guidelines & Circulars",
+          "verify": { "en": "Official departmental circulars, G.O.s, and contact details for state and district verification offices.", "te": "శాఖాపరమైన సర్క్యులర్లు, G.O.లు మరియు రాష్ట్ర/జిల్లా కార్యాలయాల వివరాలు." }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "sc-corporation-economic-support-subsidies",
+      "deptId": "sc-development",
+      "kind": "opportunity",
+      "opportunitySector": "msme-industry",
+      "category": "opportunities-schemes",
+      "subcategoryId": "sc-self-employment-subsidy",
+      "officeType": "labour-business",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "SC Corporation Economic Support & Self-Employment Subsidies (60%–80% Subsidy Units & Dalit Bandhu)",
+        "te": "SC కార్పొరేషన్ ఆర్థిక సహాయం & స్వయం ఉపాధి రాయితీలు (60%–80% సబ్సిడీ యూనిట్లు & దళిత బంధు)"
+      },
+      "summary": {
+        "en": "Capital subsidy support (60%–80% on bank-linked retail, transport vehicles, small industry, and service units under SC Action Plan, plus ₹10 lakh 100% grant framework under Dalit Bandhu) implemented by Telangana State SC Cooperative Development Corporation Ltd.",
+        "te": "తెలంగాణ రాష్ట్ర SC సహకార అభివృద్ధి సంస్థ (TGSCCDC) ద్వారా రిటైల్ షాపులు, రవాణా వాహనాలు, చిన్న పరిశ్రమలు మరియు సేవా యూనిట్లపై 60%–80% బ్యాంక్-లింక్డ్ రాయితీ (SC యాక్షన్ ప్లాన్) మరియు ₹10 లక్షల 100% గ్రాంట్ (దళిత బంధు) ఆర్థిక సహాయం."
+      },
+      "facts": {
+        "en": [
+          { "label": "Fee / Subsidy", "value": "₹0 Fee · 60%–80% SCAP Subsidy (Up to 100% for special units)" },
+          { "label": "Sectors Covered", "value": "Retail, Transport Vehicles, ISB/Services, Small Industry, Agro-Allied" },
+          { "label": "Apply Mode", "value": "Online (OBMMS) & District SC Corporation" },
+          { "label": "Beneficiary Limit", "value": "1 Member per SC Household · Age 21–55 yrs" }
+        ],
+        "te": [
+          { "label": "ఫీజు / రాయితీ", "value": "ఫీజు ₹0 · 60%–80% SCAP రాయితీ (ప్రత్యేక యూనిట్లకు 100% వరకు)" },
+          { "label": "రంగాలు", "value": "రిటైల్, రవాణా వాహనాలు, ISB/సేవలు, చిన్న పరిశ్రమలు, వ్యవసాయ అనుబంధం" },
+          { "label": "దరఖాస్తు విధానం", "value": "ఆన్‌లైన్ (OBMMS) & జిల్లా SC కార్పొరేషన్" },
+          { "label": "అర్హత పరిమితి", "value": "కుటుంబంలో ఒకరికి · వయస్సు 21–55 సం." }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Applicant must belong to a Scheduled Caste (SC) community, be a permanent resident of Telangana, and be unemployed at the time of application.",
+          "Age: 21 to 55 years for non-agricultural ISB/retail/transport units (up to 60 years for agricultural/allied units); annual family income within ₹1.50 lakh (rural) / ₹2.00 lakh (urban) for SCAP subsidies.",
+          "For transport vehicle units, a valid permanent driving licence and badge (where applicable) are mandatory; not an existing defaulter with any public sector bank.",
+          "Required documents: MeeSeva SC Caste & Income Certificates, Aadhaar, Ration/Food Security Card, Bank Passbook, Project Proposal/Quotation, and Driving Licence (for vehicle units)."
+        ],
+        "te": [
+          "దరఖాస్తుదారు తెలంగాణ శాశ్వత నివాసియైన షెడ్యూల్డ్ కుల (SC) నిరుద్యోగ వ్యక్తి అయి ఉండాలి.",
+          "వయస్సు: వ్యవసాయేతర ISB/రిటైల్/వాహన యూనిట్లకు 21–55 సంవత్సరాలు (వ్యవసాయ అనుబంధ యూనిట్లకు 60 ఏళ్ల వరకు); SCAP రాయితీకి వార్షిక ఆదాయం గ్రామీణంలో ₹1.50 లక్షలు, పట్టణంలో ₹2.00 లక్షలలోపు ఉండాలి.",
+          "రవాణా వాహన యూనిట్లకు చెల్లుబాటు అయ్యే శాశ్వత డ్రైవింగ్ లైసెన్స్ తప్పనిసరి; ఏ ప్రభుత్వ బ్యాంకులోనూ రుణ బకాయిదారు అయి ఉండకూడదు.",
+          "అవసరమైన పత్రాలు: మీసేవ SC కుల & ఆదాయ పత్రాలు, ఆధార్, రేషన్ కార్డ్, బ్యాంక్ పాస్‌బుక్, యూనిట్ కొటేషన్ మరియు డ్రైవింగ్ లైసెన్స్ (వాహన యూనిట్లకు)."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Step 1: Register on the Telangana OBMMS portal (https://tsobmms.cgg.gov.in or https://tgobmmsnew.cgg.gov.in during active notification windows) under SC Corporation Economic Support Schemes.",
+          "Step 2: Select your preferred sector (Retail, Transport Vehicle, Service, Small Industry, or Agro-unit) and upload Caste, Income, Aadhaar, and quotation/licence documents.",
+          "Step 3: Attend Mandal/Municipal-level MPDO/MC scrutiny and District Collectorate SC Corporation selection committee interview, followed by bank consent appraisal for loan-linked units.",
+          "Step 4: Upon grounding sanction, the SC Corporation releases the 60%–80% subsidy margin directly to the supplier/bank account and conducts asset geo-tagging verification."
+        ],
+        "te": [
+          "దశ 1: దరఖాస్తు ప్రకటన సమయంలో https://tsobmms.cgg.gov.in లేదా https://tgobmmsnew.cgg.gov.in పోర్టల్‌లో SC కార్పొరేషన్ ఆర్థిక సహాయ పథకం కింద నమోదు చేసుకోండి.",
+          "దశ 2: మీకు అనుకూలమైన రంగం (రిటైల్, వాహనం, సేవలు, చిన్న పరిశ్రమ లేదా వ్యవసాయ అనుబంధం) ఎంచుకుని కుల, ఆదాయ, ఆధార్ మరియు కొటేషన్/లైసెన్స్ పత్రాలు అప్‌లోడ్ చేయండి.",
+          "దశ 3: మండల/మున్సిపల్ స్థాయి MPDO/MC పరిశీలన, జిల్లా SC కార్పొరేషన్ ఎంపిక కమిటీ ఇంటర్వ్యూ మరియు బ్యాంక్ సమ్మతి ప్రక్రియలో పాల్గొనండి.",
+          "దశ 4: మంజూరు తర్వాత SC కార్పొరేషన్ 60%–80% రాయితీని నేరుగా బ్యాంక్/సరఫరాదారుకు విడుదల చేసి, యూనిట్ జియో-ట్యాగింగ్ పరిశీలన నిర్వహిస్తుంది."
+        ]
+      },
+      "fees": {
+        "en": "₹0 (Free — zero government application fee; SC Action Plan offers 60%–80% subsidy across unit slabs up to ₹5 lakh/₹10 lakh, while Dalit Bandhu provides 100% grant up to ₹10 lakh without bank loan for selected beneficiaries).",
+        "te": "₹0 (ఉచితం — ప్రభుత్వ దరఖాస్తు ఫీజు లేదు; SC యాక్షన్ ప్లాన్ కింద 60%–80% రాయితీ, అలాగే దళిత బంధు ఎంపికైన లబ్ధిదారులకు బ్యాంక్ రుణం లేకుండా ₹10 లక్షల వరకు 100% గ్రాంట్ లభిస్తుంది)."
+      },
+      "howToPay": {
+        "en": "No payment required to apply — government subsidy is credited directly via DBT / bank margin release; for bank-linked SCAP units, only the remaining 20%–40% loan component is repaid in EMIs to the participating bank.",
+        "te": "దరఖాస్తుకు ఎలాంటి చెల్లింపు అవసరం లేదు — ప్రభుత్వ రాయితీ నేరుగా DBT / బ్యాంక్ మార్జిన్ ద్వారా విడుదలవుతుంది; బ్యాంక్-లింక్డ్ SCAP యూనిట్లలో మిగిలిన 20%–40% బ్యాంక్ రుణాన్ని మాత్రమే బ్యాంకుకు వాయిదాల్లో చెల్లించాలి."
+      },
+      "whereToAvail": {
+        "en": "Online at https://tsobmms.cgg.gov.in and https://scdd.telangana.gov.in; physically at the Office of the Executive Director, District SC Service Cooperative Society (District Collectorate / IDOC), Mandal Parishad (MPDO) / Municipal Offices, and TGSCCDC Head Office, DSS Bhavan, Masab Tank, Hyderabad.",
+        "te": "ఆన్‌లైన్‌లో https://tsobmms.cgg.gov.in మరియు https://scdd.telangana.gov.in లో; భౌతికంగా జిల్లా కలెక్టరేట్ (IDOC) లోని జిల్లా SC సేవా సహకార సంఘం ఎగ్జిక్యూటివ్ డైరెక్టర్ కార్యాలయం, MPDO / మున్సిపల్ కార్యాలయాలు మరియు TGSCCDC ప్రధాన కార్యాలయం, DSS భవన్, మాసబ్ ట్యాంక్, హైదరాబాద్."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Scheme / Slab", "Subsidy Pattern", "Bank Loan / Beneficiary Share"],
+          "te": ["పథకం / స్లాబ్", "రాయితీ విధానం", "బ్యాంక్ రుణం / లబ్ధిదారు వాటా"]
+        },
+        "rows": {
+          "en": [
+            ["SCAP Small / Micro Units (Up to ₹1 Lakh)", "80% Subsidy (up to ₹80,000)", "20% Bank Loan (zero margin for BPL SC)"],
+            ["SCAP Medium Units (₹1 Lakh – ₹2 Lakh)", "70%–80% Subsidy (per Annual Action Plan)", "20%–30% Bank Loan"],
+            ["SCAP Higher Units (₹2 Lakh – ₹5+ Lakh)", "60% Subsidy (capped per SCAP guidelines)", "40% Bank Loan"],
+            ["Telangana Dalit Bandhu (Selected Families)", "100% Grant up to ₹10,00,000", "₹0 Bank Loan (No collateral/repayment)"]
+          ],
+          "te": [
+            ["SCAP చిన్న యూనిట్లు (₹1 లక్ష వరకు)", "80% రాయితీ (₹80,000 వరకు)", "20% బ్యాంక్ రుణం"],
+            ["SCAP మధ్యస్థ యూనిట్లు (₹1 – ₹2 లక్షలు)", "70%–80% రాయితీ (వార్షిక ప్రణాళిక ప్రకారం)", "20%–30% బ్యాంక్ రుణం"],
+            ["SCAP పెద్ద యూనిట్లు (₹2 – ₹5+ లక్షలు)", "60% రాయితీ (మార్గదర్శకాల ప్రకారం గరిష్ఠ పరిమితి)", "40% బ్యాంక్ రుణం"],
+            ["తెలంగాణ దళిత బంధు (ఎంపికైన కుటుంబాలు)", "₹10,00,000 వరకు 100% గ్రాంట్", "₹0 బ్యాంక్ రుణం (తిరిగి చెల్లింపు లేదు)"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Check your local bank branch's service-area mapping before applying for a bank-linked unit so bank consent does not stall your file; ensure no other family member on the same Ration Card has previously availed an SC Corporation subsidy unit.",
+        "te": "బ్యాంక్-లింక్డ్ యూనిట్ కోసం దరఖాస్తు చేసే ముందు మీ స్థానిక సర్వీస్-ఏరియా బ్యాంకుతో సంప్రదించండి; ఒకే రేషన్ కార్డుపై కుటుంబంలో మరొకరు గతంలో SC కార్పొరేషన్ రాయితీ పొందలేదని నిర్ధారించుకోండి."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": { "en": "Telangana OBMMS — SC Corporation Beneficiary Portal", "te": "తెలంగాణ OBMMS — SC కార్పొరేషన్ లబ్ధిదారుల పోర్టల్" },
+          "url": "https://tsobmms.cgg.gov.in",
+          "goRef": "Telangana State SC Cooperative Development Corporation Ltd. (SC Action Plan & Dalit Bandhu Guidelines)",
+          "verify": { "en": "Apply during open corporation windows, check district target status, and track grounding & subsidy release.", "te": "దరఖాస్తు విండోలలో నమోదు, జిల్లా లక్ష్యాల స్థితి మరియు రాయితీ విడుదల వివరాలను తనిఖీ చేయండి." }
+        },
+        {
+          "type": "portal",
+          "title": { "en": "Scheduled Castes Development Department (SCDD), Telangana", "te": "షెడ్యూల్డ్ కులాల అభివృద్ధి శాఖ (SCDD), తెలంగాణ" },
+          "url": "https://scdd.telangana.gov.in",
+          "goRef": "SCDD & TGSCCDC Economic Support Circulars",
+          "verify": { "en": "Verify official SC Corporation economic support schemes, unit guidelines, and district office contacts.", "te": "SC కార్పొరేషన్ ఆర్థిక సహాయ పథకాలు, యూనిట్ మార్గదర్శకాలు & జిల్లా కార్యాలయాల వివరాలను సరిచూడండి." }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "sc-land-purchase-borewell-support",
+      "deptId": "sc-development",
+      "kind": "opportunity",
+      "opportunitySector": "farming-agri",
+      "category": "land-agriculture",
+      "subcategoryId": "sc-land-irrigation-support",
+      "officeType": "agriculture",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "SC Land Purchase Scheme (LPS) & Borewell / Minor Irrigation Support",
+        "te": "SC భూ కొనుగోలు పథకం (LPS) & బోరుబావి / చిన్న నీటిపారుదల సహాయం"
+      },
+      "summary": {
+        "en": "100% state-funded agricultural land purchase grant for landless poor SC women/families (G.O.Ms.No. 1, 26.07.2014) paired with land development, borewells, pump sets, and minor irrigation support for small/marginal SC farmers.",
+        "te": "భూమిలేని నిరుపేద SC మహిళలు/కుటుంబాలకు 100% ప్రభుత్వ ఖర్చుతో వ్యవసాయ భూమి కొనుగోలు (G.O.Ms.No. 1, 26.07.2014) మరియు చిన్న/సన్నకారు SC రైతులకు భూమి అభివృద్ధి, బోరుబావులు, పంపుసెట్లు & చిన్న నీటిపారుదల సహాయం."
+      },
+      "facts": {
+        "en": [
+          { "label": "Fee / Subsidy", "value": "₹0 Fee · 100% Grant (LPS & Minor Irrigation)" },
+          { "label": "Key Support", "value": "Agricultural Land + Land Development + Borewell/Irrigation" },
+          { "label": "Apply Mode", "value": "Mandal Office (MRO/MPDO) & District SC Corporation" },
+          { "label": "Priority Group", "value": "Landless Poor SC Women & Small/Marginal SC Farmers" }
+        ],
+        "te": [
+          { "label": "ఫీజు / రాయితీ", "value": "ఫీజు ₹0 · 100% ప్రభుత్వ గ్రాంట్" },
+          { "label": "ప్రధాన సహాయం", "value": "వ్యవసాయ భూమి + భూమి అభివృద్ధి + బోరుబావి/నీటిపారుదల" },
+          { "label": "దరఖాస్తు విధానం", "value": "మండల కార్యాలయం (MRO/MPDO) & జిల్లా SC కార్పొరేషన్" },
+          { "label": "ప్రాధాన్యత", "value": "భూమిలేని పేద SC మహిళలు & చిన్న/సన్నకారు SC రైతులు" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "For Land Purchase Scheme (LPS): Must be a landless poor Scheduled Caste (SC) agricultural labourer family residing in rural Telangana (title typically registered in the name of the SC woman head of the household).",
+          "For Borewell / Minor Irrigation Support: Small or marginal SC farmer holding valid agricultural land (Pattadar Passbook) without existing assured irrigation.",
+          "Age: 21 to 60 years for agricultural and allied schemes; annual family income within state BPL / rural welfare ceiling (≤ ₹1.50 lakh).",
+          "Required documents: MeeSeva SC Caste & Income Certificates, Aadhaar, Ration Card, Landlessness Certificate from Tahsildar (for LPS) or Pattadar Passbook & 1B/Pahani (for borewell/irrigation), plus Groundwater Feasibility Report for borewells."
+        ],
+        "te": [
+          "భూ కొనుగోలు పథకం (LPS) కు: గ్రామీణ తెలంగాణలో నివసించే భూమిలేని పేద SC వ్యవసాయ కూలీ కుటుంబం అయి ఉండాలి (సాధారణంగా కుటుంబంలోని SC మహిళ పేరిట పట్టా రిజిస్ట్రేషన్).",
+          "బోరుబావి / చిన్న నీటిపారుదల సహాయానికి: చెల్లుబాటు అయ్యే పట్టాదార్ పాస్‌బుక్ కలిగి ఉండి, నీటిపారుదల వసతి లేని చిన్న/సన్నకారు SC రైతు అయి ఉండాలి.",
+          "వయస్సు: 21 నుండి 60 సంవత్సరాలు; వార్షిక కుటుంబ ఆదాయం గ్రామీణ సంక్షేమ పరిమితి (≤ ₹1.50 లక్షలు) లోపు ఉండాలి.",
+          "అవసరమైన పత్రాలు: మీసేవ SC కుల & ఆదాయ పత్రాలు, ఆధార్, రేషన్ కార్డ్, తహసీల్దార్ ద్వారా భూమిలేని ధృవీకరణ (LPS కు) లేదా పట్టాదార్ పాస్‌బుక్ & పహాణి (బోరుబావికి), మరియు భూగర్భ జల సర్వే నివేదిక."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Step 1: Submit an application during Gram Sabha / District SC Corporation notification at the Mandal Tahsildar (MRO) / MPDO office or via https://tsobmms.cgg.gov.in.",
+          "Step 2: For LPS, the Mandal/District Land Purchase Committee inspects willing-seller agricultural land, conducts soil & groundwater testing, and negotiates price within district ceiling limits.",
+          "Step 3: For Borewell/Minor Irrigation, Groundwater Department conducts hydrological survey and technical clearance; borewell drilling, casing, and submersible pump/energisation are executed via approved agencies.",
+          "Step 4: Under LPS, 100% land cost, registration/stamp duty, initial land development, and irrigation package are funded by TGSCCDC and registered directly in the beneficiary's name."
+        ],
+        "te": [
+          "దశ 1: గ్రామసభ లేదా జిల్లా SC కార్పొరేషన్ ప్రకటన సమయంలో మండల తహసీల్దార్ (MRO) / MPDO కార్యాలయంలో లేదా https://tsobmms.cgg.gov.in లో దరఖాస్తు సమర్పించండి.",
+          "దశ 2: LPS కోసం మండల/జిల్లా భూ కొనుగోలు కమిటీ అమ్మకానికి ఉన్న భూమిని, మట్టి & భూగర్భ జల నాణ్యతను పరిశీలించి ధర నిర్ధారిస్తుంది.",
+          "దశ 3: బోరుబావి/చిన్న నీటిపారుదల కోసం భూగర్భ జల శాఖ సర్వే & సాంకేతిక అనుమతి తర్వాత గుర్తింపు పొందిన ఏజెన్సీల ద్వారా బోర్ డ్రిల్లింగ్, పంపుసెట్ & విద్యుదీకరణ పనులు జరుగుతాయి.",
+          "దశ 4: LPS కింద భూమి ధర, రిజిస్ట్రేషన్ ఖర్చులు, ప్రాథమిక భూ అభివృద్ధి మరియు నీటిపారుదల ఖర్చును 100% TGSCCDC భరించి లబ్ధిదారుని పేరిట రిజిస్ట్రేషన్ చేస్తుంది."
+        ]
+      },
+      "fees": {
+        "en": "₹0 (Free — 100% government grant covering land purchase cost, stamp duty/registration for LPS, and 100% subsidy for eligible SC minor irrigation/borewell units).",
+        "te": "₹0 (ఉచితం — LPS కింద భూమి ధర, స్టాంప్ డ్యూటీ/రిజిస్ట్రేషన్ మరియు అర్హత గల SC చిన్న నీటిపారుదల/బోరుబావి యూనిట్లకు 100% ప్రభుత్వ రాయితీ)."
+      },
+      "howToPay": {
+        "en": "No payment required from the beneficiary — payments for LPS land sellers, registration, land development, and borewell contractors are released directly by the District SC Service Cooperative Society.",
+        "te": "లబ్ధిదారుడు ఎలాంటి డబ్బు చెల్లించనవసరం లేదు — భూమి విక్రేతలకు, రిజిస్ట్రేషన్, భూ అభివృద్ధి & బోరుబావి పనులకు జిల్లా SC సేవా సహకార సంఘం నేరుగా చెల్లింపులు చేస్తుంది."
+      },
+      "whereToAvail": {
+        "en": "Online tracking at https://tsobmms.cgg.gov.in and https://scdd.telangana.gov.in; physically at Mandal Tahsildar (MRO) / MPDO Offices, Rythu Vedika / Mandal Agriculture Office, and Executive Director, District SC Service Cooperative Society (District Collectorate / IDOC).",
+        "te": "ఆన్‌లైన్‌లో https://tsobmms.cgg.gov.in మరియు https://scdd.telangana.gov.in లో; భౌతికంగా మండల తహసీల్దార్ (MRO) / MPDO కార్యాలయాలు, రైతు వేదిక / మండల వ్యవసాయ కార్యాలయం మరియు జిల్లా కలెక్టరేట్ (IDOC) లోని జిల్లా SC సేవా సహకార సంఘం ED కార్యాలయం."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Component", "Funding / Subsidy", "Key Condition"],
+          "te": ["విభాగం", "నిధులు / రాయితీ", "ప్రధాన నియమం"]
+        },
+        "rows": {
+          "en": [
+            ["Land Purchase Scheme (LPS)", "100% Grant (land cost + registration)", "Landless poor SC family; registered in SC woman's name; non-alienable"],
+            ["Land Development & Inputs", "Included in LPS / SCAP package", "Clearing, ploughing, bunding, and first-crop seed/fertilizer support"],
+            ["Minor Irrigation / Borewell", "100% Subsidy (for eligible SC farmers)", "Subject to Groundwater Dept WALTA clearance & minimum spacing norms"]
+          ],
+          "te": [
+            ["భూ కొనుగోలు పథకం (LPS)", "100% గ్రాంట్ (భూమి ధర + రిజిస్ట్రేషన్)", "భూమిలేని పేద SC కుటుంబం; SC మహిళ పేరిట రిజిస్ట్రేషన్; విక్రయ నిషేధం"],
+            ["భూ అభివృద్ధి & ఉత్పాదకాలు", "LPS / SCAP ప్యాకేజీలో భాగం", "భూమి చదును చేయడం, గట్లు వేయడం & మొదటి పంట విత్తన/ఎరువుల సహాయం"],
+            ["చిన్న నీటిపారుదల / బోరుబావి", "100% రాయితీ (అర్హత గల SC రైతులకు)", "భూగర్భ జల శాఖ WALTA అనుమతి & కనీస దూర నియమాలకు లోబడి"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Land allotted under LPS carries non-alienation conditions (cannot be sold to non-beneficiaries). For borewells, always verify Telangana WALTA spacing rules and groundwater availability before site inspection to avoid dry-bore rejections.",
+        "te": "LPS కింద పొందిన భూమిని ఇతరులకు విక్రయించకూడదు. బోరుబావి సహాయం కోసం దరఖాస్తు చేసే ముందు తెలంగాణ WALTA దూర నియమాలు మరియు భూగర్భ జల లభ్యతను పరిశీలించుకోండి."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": { "en": "Telangana GOIR — G.O.Ms.No. 1 (SC Land Purchase Scheme)", "te": "తెలంగాణ GOIR — G.O.Ms.No. 1 (SC భూ కొనుగోలు పథకం)" },
+          "url": "https://goir.telangana.gov.in",
+          "goRef": "G.O.Ms.No. 1, Scheduled Castes Development Department, dated 26.07.2014",
+          "verify": { "en": "Download and verify G.O.Ms.No. 1 operational guidelines for SC Land Purchase Scheme.", "te": "SC భూ కొనుగోలు పథకం G.O.Ms.No. 1 మార్గదర్శకాలను పరిశీలించండి." }
+        },
+        {
+          "type": "portal",
+          "title": { "en": "Telangana OBMMS & SCDD Minor Irrigation Portal", "te": "తెలంగాణ OBMMS & SCDD చిన్న నీటిపారుదల పోర్టల్" },
+          "url": "https://tsobmms.cgg.gov.in",
+          "goRef": "TGSCCDC Land Purchase & Minor Irrigation Action Plan; G.O.Ms.No. 7 (25.03.2025)",
+          "verify": { "en": "Check scheme circulars, beneficiary status, and district SC Corporation unit allocations.", "te": "పథక సర్క్యులర్లు, లబ్ధిదారుల స్థితి మరియు జిల్లా SC కార్పొరేషన్ కేటాయింపులను చూడండి." }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "sc-study-circle-free-coaching",
+      "deptId": "sc-development",
+      "kind": "opportunity",
+      "opportunitySector": "youth-skills",
+      "category": "education-schools",
+      "subcategoryId": "competitive-exam-coaching",
+      "officeType": "school-deo",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "Telangana SC Study Circle: Free UPSC, TGPSC & Banking Coaching with Stipends",
+        "te": "తెలంగాణ SC స్టడీ సర్కిల్: స్టైపెండ్‌తో ఉచిత UPSC, TGPSC & బ్యాంకింగ్ కోచింగ్"
+      },
+      "summary": {
+        "en": "Free residential and non-residential coaching at Banjara Hills (Hyderabad) and 12 district branches for UPSC Civil Services, TGPSC Groups, Banking, SSC, RRB, and Police exams, including a ₹5,000/month stipend and ₹5,000 book grant for long-term UPSC/Group batches.",
+        "te": "బంజారా హిల్స్ (హైదరాబాద్) మరియు 12 జిల్లా కేంద్రాల్లో UPSC సివిల్స్, TGPSC గ్రూప్స్, బ్యాంకింగ్, SSC, RRB & పోలీస్ పరీక్షలకు ఉచిత రెసిడెన్షియల్/నాన్-రెసిడెన్షియల్ కోచింగ్, అలాగే దీర్ఘకాలిక బ్యాచ్‌లకు నెలకు ₹5,000 స్టైపెండ్ & ₹5,000 పుస్తక గ్రాంట్."
+      },
+      "facts": {
+        "en": [
+          { "label": "Fee / Stipend", "value": "₹0 Coaching · ₹5,000/mo Stipend + ₹5,000 Books (UPSC)" },
+          { "label": "Branches", "value": "Banjara Hills HQ (Hyd) + 12 District Branches" },
+          { "label": "Selection", "value": "Online Screening Test (Direct entry for UPSC Prelims qualifiers)" },
+          { "label": "Helpline", "value": "040-23546552 (Study Circle HQ)" }
+        ],
+        "te": [
+          { "label": "ఫీజు / స్టైపెండ్", "value": "కోచింగ్ ₹0 · నెలకు ₹5,000 స్టైపెండ్ + ₹5,000 పుస్తకాలు (UPSC)" },
+          { "label": "కేంద్రాలు", "value": "బంజారా హిల్స్ ప్రధాన కేంద్రం + 12 జిల్లా శాఖలు" },
+          { "label": "ఎంపిక విధానం", "value": "ఆన్‌లైన్ స్క్రీనింగ్ టెస్ట్ (UPSC ప్రిలిమ్స్ ఉత్తీర్ణులకు నేరుగా ప్రవేశం)" },
+          { "label": "హెల్ప్‌లైన్", "value": "040-23546552 (స్టడీ సర్కిల్ ప్రధాన కార్యాలయం)" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Permanent resident of Telangana; primarily reserved for SC candidates with notified seat shares for ST, BC, Minorities, and PwD aspirants per Study Circle norms.",
+          "Must hold a Bachelor's Degree (Graduation) from a recognized university in any discipline (final-year candidates only where explicitly notified).",
+          "Annual family income within notified ceiling (typically ≤ ₹3,00,000 per annum); must not be employed in any government or regular salaried job during coaching.",
+          "Required documents: MeeSeva Caste & Income Certificates, Graduation Certificate/Marks Memos, Aadhaar, Passport Photos, and Bank Passbook (for stipend DBT)."
+        ],
+        "te": [
+          "తెలంగాణ శాశ్వత నివాసి అయి ఉండాలి; ప్రధానంగా SC అభ్యర్థులతో పాటు నోటిఫికేషన్ ప్రకారం ST, BC, మైనారిటీ మరియు దివ్యాంగ అభ్యర్థులకు సీట్ల కేటాయింపు ఉంటుంది.",
+          "గుర్తింపు పొందిన విశ్వవిద్యాలయం నుండి ఏదైనా విభాగంలో డిగ్రీ (గ్రాడ్యుయేషన్) పూర్తి చేసి ఉండాలి.",
+          "కుటుంబ వార్షిక ఆదాయం నోటిఫై చేసిన పరిమితి లోపు (సాధారణంగా ≤ ₹3,00,000) ఉండాలి; కోచింగ్ సమయంలో ప్రభుత్వ/శాశ్వత ఉద్యోగంలో ఉండకూడదు.",
+          "అవసరమైన పత్రాలు: మీసేవ కుల & ఆదాయ పత్రాలు, డిగ్రీ సర్టిఫికెట్/మార్కుల మెమోలు, ఆధార్, ఫోటోలు మరియు బ్యాంక్ పాస్‌బుక్ (స్టైపెండ్ DBT కోసం)."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Step 1: Watch for batch notifications on https://scdd.telangana.gov.in or the TGSC Study Circle portal (tsstudycircle.co.in) for UPSC CSE, TGPSC Groups, or Foundation (Banking/SSC/RRB/SI) courses.",
+          "Step 2: Register online with Aadhaar, Caste, Income, and Degree details, select your preferred Hyderabad HQ or District Study Circle centre, and download the screening test hall ticket.",
+          "Step 3: Appear for the offline/online objective Screening Test (exempted for UPSC CSE Prelims qualifiers seeking Mains coaching).",
+          "Step 4: Upon merit selection and certificate verification, join classes; maintain the mandatory monthly biometric/classroom attendance (typically ≥ 75%–80%) to receive the monthly stipend and book grant via DBT."
+        ],
+        "te": [
+          "దశ 1: UPSC CSE, TGPSC గ్రూప్స్ లేదా ఫౌండేషన్ (బ్యాంకింగ్/SSC/RRB/SI) బ్యాచ్ ప్రకటనల కోసం https://scdd.telangana.gov.in లేదా TGSC స్టడీ సర్కిల్ పోర్టల్ (tsstudycircle.co.in) ను గమనించండి.",
+          "దశ 2: ఆధార్, కుల, ఆదాయ & డిగ్రీ వివరాలతో ఆన్‌లైన్‌లో నమోదు చేసుకుని, హైదరాబాద్ HQ లేదా జిల్లా స్టడీ సర్కిల్ కేంద్రాన్ని ఎంచుకుని హాల్ టికెట్ డౌన్‌లోడ్ చేసుకోండి.",
+          "దశ 3: స్క్రీనింగ్ పరీక్ష రాయండి (UPSC ప్రిలిమ్స్ ఉత్తీర్ణులైన వారికి మెయిన్స్ కోచింగ్‌కు నేరుగా ప్రవేశ అవకాశం ఉంటుంది).",
+          "దశ 4: మెరిట్ ఎంపిక & పత్రాల పరిశీలన తర్వాత తరగతులకు హాజరుకండి; నెలవారీ స్టైపెండ్ & పుస్తక గ్రాంట్ DBT ద్వారా పొందడానికి తప్పనిసరి హాజరు (75%–80%) కొనసాగించాలి."
+        ]
+      },
+      "fees": {
+        "en": "₹0 (Free — zero coaching fee, zero screening test fee, free library & study material; flagship UPSC residential/long-term trainees receive ₹5,000/month stipend and ₹5,000 one-time book allowance).",
+        "te": "₹0 (ఉచితం — కోచింగ్ ఫీజు & స్క్రీనింగ్ పరీక్ష ఫీజు ₹0; ఉచిత లైబ్రరీ & స్టడీ మెటీరియల్ లభిస్తుంది; UPSC/దీర్ఘకాలిక బ్యాచ్ అభ్యర్థులకు నెలకు ₹5,000 స్టైపెండ్ మరియు ₹5,000 పుస్తక భత్యం ఇస్తారు)."
+      },
+      "howToPay": {
+        "en": "No payment required — coaching is 100% free and monthly stipends/book grants are credited directly to the trainee's bank account via DBT.",
+        "te": "ఎలాంటి చెల్లింపు అవసరం లేదు — కోచింగ్ పూర్తిగా ఉచితం; నెలవారీ స్టైపెండ్ & పుస్తక గ్రాంట్ DBT ద్వారా నేరుగా అభ్యర్థి బ్యాంక్ ఖాతాలో జమ అవుతుంది."
+      },
+      "whereToAvail": {
+        "en": "TGSC Study Circle HQ: Road No. 14, Opp. KBR Park, Banjara Hills, Hyderabad – 500034 (040-23546552); 12 District Branches: Adilabad, Jagtial, Karimnagar, Khammam, Mahabubnagar, Nalgonda, Nizamabad, Rajanna Sircilla, Rangareddy, Siddipet, Suryapet, and Warangal; notifications linked via https://scdd.telangana.gov.in and tsstudycircle.co.in.",
+        "te": "TGSC స్టడీ సర్కిల్ ప్రధాన కేంద్రం: రోడ్ నం. 14, KBR పార్క్ ఎదురుగా, బంజారా హిల్స్, హైదరాబాద్ – 500034 (040-23546552); 12 జిల్లా శాఖలు: ఆదిలాబాద్, జగిత్యాల, కరీంనగర్, ఖమ్మం, మహబూబ్‌నగర్, నల్గొండ, నిజామాబాద్, రాజన్న సిరిసిల్ల, రంగారెడ్డి, సిద్దిపేట, సూర్యాపేట మరియు వరంగల్; పోర్టల్: https://scdd.telangana.gov.in & tsstudycircle.co.in."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Coaching Track", "Fee & Support", "Centres"],
+          "te": ["కోచింగ్ విభాగం", "ఫీజు & సహాయం", "కేంద్రాలు"]
+        },
+        "rows": {
+          "en": [
+            ["UPSC Civil Services (Prelims + Mains)", "₹0 Fee · ₹5,000/mo Stipend + ₹5,000 Book Grant", "Banjara Hills HQ, Hyderabad (Residential/Non-Residential)"],
+            ["TGPSC Group-I / II / III / IV", "₹0 Fee · Free Material + Stipend (as notified)", "Hyderabad HQ & 12 District Study Circles"],
+            ["Foundation (Banking, SSC, RRB, Police)", "₹0 Fee · Free Faculty Coaching & Mock Tests", "All 12 District SC Study Circle Branches"]
+          ],
+          "te": [
+            ["UPSC సివిల్ సర్వీసెస్ (ప్రిలిమ్స్ + మెయిన్స్)", "ఫీజు ₹0 · నెలకు ₹5,000 స్టైపెండ్ + ₹5,000 పుస్తక గ్రాంట్", "బంజారా హిల్స్ ప్రధాన కేంద్రం, హైదరాబాద్"],
+            ["TGPSC గ్రూప్-I / II / III / IV", "ఫీజు ₹0 · ఉచిత మెటీరియల్ + స్టైపెండ్ (ప్రకటన ప్రకారం)", "హైదరాబాద్ HQ & 12 జిల్లా స్టడీ సర్కిళ్లు"],
+            ["ఫౌండేషన్ (బ్యాంకింగ్, SSC, RRB, పోలీస్)", "ఫీజు ₹0 · ఉచిత కోచింగ్ & మాక్ టెస్టులు", "అన్ని 12 జిల్లా SC స్టడీ సర్కిల్ శాఖలు"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Monthly stipends are strictly linked to biometric attendance—missing required attendance days cancels that month's stipend. Candidates who cleared UPSC CSE Prelims can apply for direct Mains coaching & special financial assistance without waiting for the general screening test.",
+        "te": "నెలవారీ స్టైపెండ్ బయోమెట్రిక్ హాజరుకు అనుసంధానించబడి ఉంటుంది కాబట్టి క్రమం తప్పకుండా తరగతులకు హాజరుకండి. UPSC ప్రిలిమ్స్ ఉత్తీర్ణులైన అభ్యర్థులు నేరుగా మెయిన్స్ కోచింగ్ సహాయం కోసం దరఖాస్తు చేయవచ్చు."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": { "en": "Scheduled Castes Development Department — TGSC Study Circle", "te": "SC అభివృద్ధి శాఖ — తెలంగాణ SC స్టడీ సర్కిల్" },
+          "url": "https://scdd.telangana.gov.in",
+          "goRef": "Telangana State Scheduled Castes Study Circle Society Rules & SCDD Orders",
+          "verify": { "en": "Verify official coaching notifications, stipend norms, and district Study Circle addresses.", "te": "కోచింగ్ ప్రకటనలు, స్టైపెండ్ నియమాలు & జిల్లా స్టడీ సర్కిల్ చిరునామాలను పరిశీలించండి." }
+        },
+        {
+          "type": "portal",
+          "title": { "en": "Government of Telangana Official Portal — Welfare Education", "te": "తెలంగాణ ప్రభుత్వ అధికారిక పోర్టల్ — సంక్షేమ విద్య" },
+          "url": "https://www.telangana.gov.in",
+          "goRef": "SCDD Free Competitive Coaching & Stipend Guidelines",
+          "verify": { "en": "Confirm Telangana State SC Study Circle official announcements and state welfare updates.", "te": "తెలంగాణ SC స్టడీ సర్కిల్ అధికారిక ప్రకటనలు & సంక్షేమ వివరాలను తనిఖీ చేయండి." }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "inter-caste-marriage-incentive",
+      "deptId": "sc-development",
+      "kind": "welfare",
+      "opportunitySector": null,
+      "category": "social-welfare",
+      "subcategoryId": "marriage-incentives",
+      "officeType": "praja-palana",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "Inter-Caste Marriage Incentive Award (₹2.50 Lakh Grant)",
+        "te": "కులాంతర వివాహ ప్రోత్సాహక అవార్డు (₹2.50 లక్షల గ్రాంట్)"
+      },
+      "summary": {
+        "en": "₹2,50,000 financial incentive (enhanced from ₹50,000 via G.O.Ms.No. 12, dated 31.10.2019) deposited in a joint bank account with a 3-year fixed-deposit lock-in for couples where one spouse belongs to SC and the other to a non-SC community.",
+        "te": "భార్యాభర్తలలో ఒకరు SC మరియు మరొకరు నాన్-SC వర్గానికి చెందిన కులాంతర వివాహిత జంటలకు ₹2,50,000 ఆర్థిక ప్రోత్సాహకం (G.O.Ms.No. 12, తేదీ 31.10.2019 ద్వారా ₹50,000 నుండి పెంపు; 3 సంవత్సరాల లాక్-ఇన్ ఉమ్మడి ఫిక్స్‌డ్ డిపాజిట్)."
+      },
+      "facts": {
+        "en": [
+          { "label": "Fee / Incentive", "value": "₹0 Fee · ₹2,50,000 Incentive Award" },
+          { "label": "Lock-in Rule", "value": "Joint Account Fixed Deposit (3-Year Lock-in)" },
+          { "label": "Apply Mode", "value": "Online (ePASS / OBMMS) & District SCDD Office" },
+          { "label": "Governing Order", "value": "G.O.Ms.No. 12, SCDD (POA.A1), 31.10.2019" }
+        ],
+        "te": [
+          { "label": "ఫీజు / ప్రోత్సాహకం", "value": "ఫీజు ₹0 · ₹2,50,000 ప్రోత్సాహక బహుమతి" },
+          { "label": "లాక్-ఇన్ నియమం", "value": "ఉమ్మడి ఖాతా ఫిక్స్‌డ్ డిపాజిట్ (3 ఏళ్ల లాక్-ఇన్)" },
+          { "label": "దరఖాస్తు విధానం", "value": "ఆన్‌లైన్ (ePASS / OBMMS) & జిల్లా SCDD కార్యాలయం" },
+          { "label": "ప్రభుత్వ ఉత్తర్వు", "value": "G.O.Ms.No. 12, SCDD (POA.A1), 31.10.2019" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "One spouse must belong to a Scheduled Caste (SC) community and the other spouse must belong to a non-SC community; first marriage for both spouses.",
+          "Marriage must be legally registered under the Hindu Marriage Act, 1955 or Special Marriage Act, 1954; incentive applies to marriages solemnized on or after 30.10.2019 at the enhanced ₹2.50 lakh rate.",
+          "Couple must be domiciled/residing in Telangana and complete Aadhaar authentication (G.O.Ms.No. 20); must apply within the notified timeline (typically within 1 year of marriage).",
+          "Required documents: Official Marriage Registration Certificate, MeeSeva Caste Certificates of both spouses, Aadhaar Cards, Age/SSC Proofs, Wedding Photo, and Joint Bank Account Passbook."
+        ],
+        "te": [
+          "భార్యాభర్తలలో ఒకరు షెడ్యూల్డ్ కులం (SC) మరియు మరొకరు నాన్-SC వర్గానికి చెంది ఉండాలి; ఇద్దరికీ ఇది మొదటి వివాహమై ఉండాలి.",
+          "వివాహం హిందూ వివాహ చట్టం 1955 లేదా ప్రత్యేక వివాహ చట్టం 1954 కింద చట్టబద్ధంగా రిజిస్టర్ అయి ఉండాలి; 30.10.2019 తర్వాత జరిగిన వివాహాలకు ₹2.50 లక్షల పెరిగిన ప్రోత్సాహకం వర్తిస్తుంది.",
+          "జంట తెలంగాణ నివాసులై ఉండి ఆధార్ ధృవీకరణ (G.O.Ms.No. 20) పూర్తి చేయాలి; వివాహం జరిగిన గడువులోగా (సాధారణంగా 1 సంవత్సరం లోపు) దరఖాస్తు చేయాలి.",
+          "అవసరమైన పత్రాలు: వివాహ రిజిస్ట్రేషన్ సర్టిఫికెట్, ఇద్దరి మీసేవ కుల ధృవీకరణ పత్రాలు, ఆధార్ కార్డులు, వయస్సు/SSC పత్రాలు, వివాహ ఫోటో మరియు ఉమ్మడి బ్యాంక్ ఖాతా పాస్‌బుక్."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Step 1: Register your marriage at the Sub-Registrar Office / Marriage Registrar and obtain MeeSeva Caste Certificates for both the SC and non-SC spouse plus open a Joint Bank Account.",
+          "Step 2: Apply online via the Telangana ePASS / SCDD portal (https://telanganaepass.cgg.gov.in or https://tsobmms.cgg.gov.in) under the Inter-Caste Marriage Incentive Scheme.",
+          "Step 3: Upload marriage certificate, caste certificates, Aadhaar, wedding photograph, and joint bank passbook, then submit signed hard copies to the District SC Development Officer (DSCDO) at the Collectorate.",
+          "Step 4: Following field verification by Mandal/District welfare staff and District Collector approval, ₹2,50,000 is credited to the couple's joint bank account as a 3-year lock-in Fixed Deposit."
+        ],
+        "te": [
+          "దశ 1: సబ్-రిజిస్ట్రార్ / వివాహ రిజిస్ట్రార్ కార్యాలయంలో వివాహాన్ని నమోదు చేయించి, ఇద్దరి మీసేవ కుల పత్రాలు పొంది, ఉమ్మడి బ్యాంక్ ఖాతా తెరవండి.",
+          "దశ 2: తెలంగాణ ePASS / SCDD పోర్టల్ (https://telanganaepass.cgg.gov.in లేదా https://tsobmms.cgg.gov.in) లో కులాంతర వివాహ ప్రోత్సాహక పథకం కింద ఆన్‌లైన్ దరఖాస్తు చేయండి.",
+          "దశ 3: వివాహ సర్టిఫికెట్, కుల పత్రాలు, ఆధార్, వివాహ ఫోటో & ఉమ్మడి బ్యాంక్ పాస్‌బుక్ అప్‌లోడ్ చేసి, సంతకం చేసిన కాపీలను కలెక్టరేట్‌లోని జిల్లా SC అభివృద్ధి అధికారి (DSCDO) కు సమర్పించండి.",
+          "దశ 4: క్షేత్రస్థాయి పరిశీలన మరియు జిల్లా కలెక్టర్ ఆమోదం తర్వాత జంట ఉమ్మడి ఖాతాలో 3 ఏళ్ల లాక్-ఇన్ ఫిక్స్‌డ్ డిపాజిట్‌గా ₹2,50,000 జమ అవుతుంది."
+        ]
+      },
+      "fees": {
+        "en": "₹0 (Free — no SCDD application fee; note that statutory Sub-Registrar marriage registration fees apply separately when registering the marriage).",
+        "te": "₹0 (ఉచితం — SCDD దరఖాస్తుకు ఎలాంటి ఫీజు లేదు; వివాహ రిజిస్ట్రేషన్ సమయంలో సబ్-రిజిస్ట్రార్ కార్యాలయ చట్టబద్ధ ఫీజులు విడిగా వర్తిస్తాయి)."
+      },
+      "howToPay": {
+        "en": "No payment required for the incentive — the ₹2,50,000 award is credited directly to the couple's joint account via DBT / Fixed Deposit.",
+        "te": "ప్రోత్సాహకానికి ఎలాంటి చెల్లింపు అవసరం లేదు — ₹2,50,000 మొత్తం DBT / ఫిక్స్‌డ్ డిపాజిట్ ద్వారా నేరుగా జంట ఉమ్మడి ఖాతాలో జమ అవుతుంది."
+      },
+      "whereToAvail": {
+        "en": "Online at https://telanganaepass.cgg.gov.in and https://tsobmms.cgg.gov.in; physically at the Office of the District Scheduled Castes Development Officer (DSCDO / Deputy Director, Social Welfare) at your District Collectorate (IDOC) and SCDD Head Office, DSS Bhavan, Hyderabad.",
+        "te": "ఆన్‌లైన్‌లో https://telanganaepass.cgg.gov.in మరియు https://tsobmms.cgg.gov.in లో; భౌతికంగా మీ జిల్లా కలెక్టరేట్ (IDOC) లోని జిల్లా SC అభివృద్ధి అధికారి (DSCDO) కార్యాలయం మరియు SCDD ప్రధాన కార్యాలయం, DSS భవన్, హైదరాబాద్."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Scheme Component", "Incentive Amount", "Disbursement & Lock-in"],
+          "te": ["పథక విభాగం", "ప్రోత్సాహక మొత్తం", "జమ & లాక్-ఇన్ నియమం"]
+        },
+        "rows": {
+          "en": [
+            ["Telangana State Inter-Caste Marriage Award (G.O.Ms.No. 12)", "₹2,50,000 per eligible couple", "Joint bank account Fixed Deposit with 3-year lock-in period"],
+            ["Pre-30.10.2019 Legacy Marriages", "₹50,000 (prior slab)", "Governed by earlier SCDD circulars"],
+            ["Central Dr. Ambedkar Inter-Caste Scheme (Optional Central Top-up)", "Up to ₹2,50,000 (via Dr. Ambedkar Foundation)", "Subject to Central DAF norms & joint income/first-marriage verification"]
+          ],
+          "te": [
+            ["తెలంగాణ రాష్ట్ర కులాంతర వివాహ ప్రోత్సాహకం (G.O.Ms.No. 12)", "అర్హత గల జంటకు ₹2,50,000", "3 ఏళ్ల లాక్-ఇన్ కాలంతో ఉమ్మడి ఖాతాలో ఫిక్స్‌డ్ డిపాజిట్"],
+            ["30.10.2019 కు ముందు జరిగిన వివాహాలు", "₹50,000 (పాత స్లాబ్)", "మునుపటి SCDD సర్క్యులర్ల ప్రకారం"],
+            ["కేంద్ర డా. అంబేద్కర్ అంతర్జాతి వివాహ పథకం", "₹2,50,000 వరకు (డా. అంబేద్కర్ ఫౌండేషన్)", "కేంద్ర DAF నియమాల ప్రకారం వర్తిస్తుంది"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Do not delay registering your marriage—always obtain an official Sub-Registrar/Municipal Marriage Registration Certificate (not just temple/affidavit receipts) and open a joint account in both spouses' names as per Aadhaar before filing.",
+        "te": "వివాహం జరిగిన వెంటనే సబ్-రిజిస్ట్రార్/మున్సిపల్ వివాహ రిజిస్ట్రేషన్ సర్టిఫికెట్ తీసుకోండి (కేవలం గుడి/అఫిడవిట్ రసీదు సరిపోదు) మరియు దరఖాస్తుకు ముందే ఇద్దరి ఆధార్ పేర్లతో ఉమ్మడి బ్యాంక్ ఖాతా తెరవండి."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": { "en": "Telangana GOIR — G.O.Ms.No. 12 (Inter-Caste Marriage ₹2.50 Lakh)", "te": "తెలంగాణ GOIR — G.O.Ms.No. 12 (కులాంతర వివాహ ₹2.50 లక్షలు)" },
+          "url": "https://goir.telangana.gov.in",
+          "goRef": "G.O.Ms.No. 12, Scheduled Castes Development (POA.A1) Department, dated 31.10.2019; G.O.Ms.No. 20",
+          "verify": { "en": "Verify G.O.Ms.No. 12 enhancing the incentive to ₹2.50 lakh and 3-year FD lock-in rules.", "te": "ప్రోత్సాహకాన్ని ₹2.50 లక్షలకు పెంచిన G.O.Ms.No. 12 మరియు 3 ఏళ్ల FD నియమాలను పరిశీలించండి." }
+        },
+        {
+          "type": "portal",
+          "title": { "en": "Scheduled Castes Development Department (SCDD) & ePASS", "te": "షెడ్యూల్డ్ కులాల అభివృద్ధి శాఖ (SCDD) & ePASS" },
+          "url": "https://scdd.telangana.gov.in",
+          "goRef": "SCDD Inter-Caste Marriage Incentive Guidelines",
+          "verify": { "en": "Check online portal links, district office contacts, and verification status.", "te": "ఆన్‌లైన్ పోర్టల్ లింకులు, జిల్లా కార్యాలయ వివరాలు మరియు పరిశీలన స్థితిని చూడండి." }
+        },
+        {
+          "type": "national",
+          "title": { "en": "Ministry of Social Justice & Empowerment — Inter-Caste Marriage Guidelines", "te": "కేంద్ర సామాజిక న్యాయ & సాధికారత మంత్రిత్వ శాఖ" },
+          "url": "https://socialjustice.gov.in",
+          "goRef": "Dr. Ambedkar Scheme for Social Integration through Inter-Caste Marriages (PoA Contingency Plan)",
+          "verify": { "en": "Verify central guidelines on Dr. Ambedkar Foundation inter-caste marriage incentive norms.", "te": "డా. అంబేద్కర్ ఫౌండేషన్ కులాంతర వివాహ ప్రోత్సాహక కేంద్ర మార్గదర్శకాలను చూడండి." }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "sc-post-matric-scholarship-hostels",
+      "deptId": "sc-development",
+      "kind": "welfare",
+      "opportunitySector": null,
+      "category": "education-schools",
+      "subcategoryId": "post-matric-scholarships-hostels",
+      "officeType": "school-deo",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "SC Post-Matric Scholarships (RTF & MTF) and SCDD Hostels (eHMS)",
+        "te": "SC పోస్ట్-మెట్రిక్ స్కాలర్‌షిప్‌లు (RTF & MTF) మరియు SCDD వసతి గృహాలు (eHMS)"
+      },
+      "summary": {
+        "en": "Full Reimbursement of Tuition Fee (RTF) and monthly Maintenance/Mess charges (MTF) via Telangana ePASS for SC students from Intermediate to Ph.D., alongside free Pre-Matric & Post-Matric Hostels monitored through SCDD's eHMS system.",
+        "te": "ఇంటర్మీడియట్ నుండి Ph.D. వరకు చదువుతున్న SC విద్యార్థులకు తెలంగాణ ePASS ద్వారా ట్యూషన్ ఫీజు రీయింబర్స్‌మెంట్ (RTF) & నెలవారీ మెస్ ఛార్జీలు (MTF), అలాగే SCDD eHMS ద్వారా నిర్వహించే ఉచిత ప్రీ-మెట్రిక్ & పోస్ట్-మెట్రిక్ వసతి గృహాలు."
+      },
+      "facts": {
+        "en": [
+          { "label": "Fee / Benefit", "value": "₹0 Fee · Full RTF Tuition + Monthly MTF / Free Hostel" },
+          { "label": "Income Ceiling", "value": "Family Annual Income ≤ ₹2,00,000" },
+          { "label": "Apply Mode", "value": "Online (telanganaepass.cgg.gov.in)" },
+          { "label": "Helpline", "value": "040-23120311 / 040-23120312 (ePASS)" }
+        ],
+        "te": [
+          { "label": "ఫీజు / ప్రయోజనం", "value": "ఫీజు ₹0 · పూర్తి RTF ట్యూషన్ + నెలవారీ MTF / ఉచిత హాస్టల్" },
+          { "label": "ఆదాయ పరిమితి", "value": "కుటుంబ వార్షిక ఆదాయం ≤ ₹2,00,000" },
+          { "label": "దరఖాస్తు విధానం", "value": "ఆన్‌లైన్ (telanganaepass.cgg.gov.in)" },
+          { "label": "హెల్ప్‌లైన్", "value": "040-23120311 / 040-23120312 (ePASS)" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Must belong to a Scheduled Caste (SC) community, be a resident of Telangana, and be enrolled in a recognized post-matric course (Intermediate, ITI, Polytechnic, Degree, PG, Professional, or Ph.D.).",
+          "Annual parental/family income from all sources must not exceed ₹2,00,000.",
+          "Minimum 75% classroom attendance in each quarter/semester is mandatory for MTF/RTF continuation; admissions through DOST/EAPCET/ICET/PGECET/convener quota qualify for full RTF per G.O. norms.",
+          "Required documents: MeeSeva SC Caste & Income Certificates, SSC Hall Ticket/Memo, Aadhaar, College Bonafide & CET Allotment Order, and Aadhaar-seeded Bank Passbook."
+        ],
+        "te": [
+          "తెలంగాణ నివాసియైన షెడ్యూల్డ్ కుల (SC) విద్యార్థి అయి ఉండి, గుర్తింపు పొందిన పోస్ట్-మెట్రిక్ కోర్సులో (ఇంటర్, ITI, పాలిటెక్నిక్, డిగ్రీ, PG, ప్రొఫెషనల్ లేదా Ph.D.) చదువుతుండాలి.",
+          "తల్లిదండ్రుల/కుటుంబ వార్షిక ఆదాయం ₹2,00,000 మించకూడదు.",
+          "ప్రతి త్రైమాసికం/సెమిస్టర్‌లో కనీసం 75% హాజరు తప్పనిసరి; DOST/EAPCET/ICET/కన్వీనర్ కోటా ప్రవేశాలకు పూర్తి RTF వర్తిస్తుంది.",
+          "అవసరమైన పత్రాలు: మీసేవ SC కుల & ఆదాయ పత్రాలు, SSC మెమో, ఆధార్, కళాశాల బోనఫైడ్ & CET అలాట్‌మెంట్ ఆర్డర్ మరియు ఆధార్-సీడెడ్ బ్యాంక్ పాస్‌బుక్."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Step 1: Obtain fresh/valid MeeSeva SC Caste and Income Certificates and link your Aadhaar with your bank account (NPCI mapper).",
+          "Step 2: Visit https://telanganaepass.cgg.gov.in, open 'Post Matric Scholarship Services', and submit a Fresh Registration or Renewal application with SSC and CET/DOST details.",
+          "Step 3: Print the submitted ePASS acknowledgement and submit hard-copy documents to your college scholarship nodal officer for biometric/principal verification; for SCDD Hostel admission, apply through the Hostel Warden / eHMS portal.",
+          "Step 4: After District SC Development Officer (DSCDO) verification and biometric attendance checks, RTF is paid directly to the college and MTF is credited to the student's bank account via DBT."
+        ],
+        "te": [
+          "దశ 1: చెల్లుబాటు అయ్యే మీసేవ SC కుల & ఆదాయ పత్రాలు పొంది, మీ బ్యాంక్ ఖాతాకు ఆధార్ (NPCI) లింక్ చేయించుకోండి.",
+          "దశ 2: https://telanganaepass.cgg.gov.in లో 'Post Matric Scholarship Services' లోకి వెళ్లి SSC & CET/DOST వివరాలతో ఫ్రెష్ లేదా రెన్యూవల్ దరఖాస్తు సమర్పించండి.",
+          "దశ 3: అక్నాలెడ్జ్‌మెంట్ ప్రింట్ తీసుకుని మీ కళాశాల ప్రిన్సిపాల్/నోడల్ అధికారికి పత్రాలు సమర్పించండి; SCDD వసతి గృహ ప్రవేశానికి హాస్టల్ వార్డెన్ / eHMS ద్వారా నమోదు చేసుకోండి.",
+          "దశ 4: జిల్లా SC అభివృద్ధి అధికారి (DSCDO) పరిశీలన & బయోమెట్రిక్ హాజరు నిర్ధారణ తర్వాత RTF కళాశాలకు, MTF విద్యార్థి బ్యాంకు ఖాతాకు DBT ద్వారా జమ అవుతాయి."
+        ]
+      },
+      "fees": {
+        "en": "₹0 (Free — zero application fee on ePASS and ₹0 boarding/lodging/diet charges in SCDD Pre-Matric & Post-Matric Hostels).",
+        "te": "₹0 (ఉచితం — ePASS దరఖాస్తు ఫీజు ₹0 మరియు SCDD ప్రీ-మెట్రిక్/పోస్ట్-మెట్రిక్ వసతి గృహాల్లో వసతి & భోజనానికి ఎలాంటి రుసుము లేదు)."
+      },
+      "howToPay": {
+        "en": "No payment required — Tuition Fee Reimbursement (RTF) is paid to institutions and Maintenance Allowance (MTF) is credited directly to students via DBT through IFMIS.",
+        "te": "ఎలాంటి చెల్లింపు అవసరం లేదు — ట్యూషన్ ఫీజు (RTF) కళాశాలకు మరియు మెయింటెనెన్స్ భత్యం (MTF) విద్యార్థి ఖాతాకు IFMIS DBT ద్వారా నేరుగా జమ అవుతాయి."
+      },
+      "whereToAvail": {
+        "en": "Online at https://telanganaepass.cgg.gov.in and https://scdd.telangana.gov.in (eHMS Hostel Monitoring); physically at your College Scholarship Cell, SCDD Pre/Post-Matric Hostels & College Attached Hostels (CAH), and District SC Development Officer (DSCDO) at the Collectorate.",
+        "te": "ఆన్‌లైన్‌లో https://telanganaepass.cgg.gov.in మరియు https://scdd.telangana.gov.in (eHMS హాస్టల్ పర్యవేక్షణ); భౌతికంగా మీ కళాశాల స్కాలర్‌షిప్ సెల్, SCDD ప్రీ/పోస్ట్-మెట్రిక్ వసతి గృహాలు (CAH) మరియు కలెక్టరేట్‌లోని జిల్లా SC అభివృద్ధి అధికారి కార్యాలయం."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Component", "Beneficiary Coverage", "Disbursement Channel"],
+          "te": ["విభాగం", "వర్తింపు", "చెల్లింపు విధానం"]
+        },
+        "rows": {
+          "en": [
+            ["RTF (Tuition Fee Reimbursement)", "Govt / Aided / Private Convener Quota Colleges", "Paid directly to Institution bank account via ePASS"],
+            ["MTF (Maintenance / Mess Charges)", "Day Scholars, SCDD Hostellers & College Attached Hostels", "Monthly DBT credit to student's Aadhaar-seeded bank account"],
+            ["SCDD Pre/Post-Matric Hostels (eHMS)", "Free accommodation, 3 meals/day, bedding & cosmetic charges", "Biometric attendance-linked diet & amenity release via SCDD"]
+          ],
+          "te": [
+            ["RTF (ట్యూషన్ ఫీజు రీయింబర్స్‌మెంట్)", "ప్రభుత్వ / ఎయిడెడ్ / ప్రైవేట్ కన్వీనర్ కోటా కళాశాలలు", "ePASS ద్వారా నేరుగా కళాశాల ఖాతాకు చెల్లింపు"],
+            ["MTF (మెయింటెనెన్స్ / మెస్ ఛార్జీలు)", "డే స్కాలర్లు, SCDD హాస్టల్ & CAH విద్యార్థులు", "విద్యార్థి ఆధార్-సీడెడ్ ఖాతాకు నెలవారీ DBT జమ"],
+            ["SCDD ప్రీ/పోస్ట్-మెట్రిక్ హాస్టళ్లు (eHMS)", "ఉచిత వసతి, రోజుకు 3 పూటల భోజనం, బెడ్డింగ్ & కాస్మెటిక్ ఛార్జీలు", "SCDD ద్వారా బయోమెట్రిక్ హాజరు ఆధారిత విడుదల"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Renew your ePASS application every academic year before the state deadline even if you pass with backlogs; keep biometric attendance above 75% and verify your NPCI Aadhaar-bank seeding at your bank branch so MTF installments never bounce.",
+        "te": "ప్రతి విద్యా సంవత్సరం గడువు లోపు ePASS రెన్యూవల్ తప్పనిసరిగా చేయండి; కనీసం 75% బయోమెట్రిక్ హాజరు మరియు బ్యాంకులో NPCI ఆధార్ సీడింగ్ ఉండేలా చూసుకోండి."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": { "en": "Telangana ePASS — Post-Matric Scholarship Portal", "te": "తెలంగాణ ePASS — పోస్ట్-మెట్రిక్ స్కాలర్‌షిప్ పోర్టల్" },
+          "url": "https://telanganaepass.cgg.gov.in",
+          "goRef": "G.O.Ms.No. 90, Social Welfare (EDN.2) Department & SCDD Post-Matric Guidelines",
+          "verify": { "en": "Submit Fresh/Renewal applications, check college verification, and track RTF/MTF token disbursement.", "te": "ఫ్రెష్/రెన్యూవల్ దరఖాస్తులు, కళాశాల పరిశీలన & RTF/MTF టోకెన్ స్థితిని పరిశీలించండి." }
+        },
+        {
+          "type": "portal",
+          "title": { "en": "Scheduled Castes Development Department (eHMS Hostels)", "te": "షెడ్యూల్డ్ కులాల అభివృద్ధి శాఖ (eHMS వసతి గృహాలు)" },
+          "url": "https://scdd.telangana.gov.in",
+          "goRef": "SCDD Hostel Monitoring System (eHMS) & Mess Charge Orders",
+          "verify": { "en": "View SCDD hostel lists, eHMS monitoring dashboards, and official department circulars.", "te": "SCDD వసతి గృహాల జాబితా, eHMS వివరాలు మరియు శాఖాపరమైన సర్క్యులర్లను చూడండి." }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "sc-pre-matric-scholarship-e-pass",
+      "deptId": "sc-development",
+      "kind": "welfare",
+      "opportunitySector": null,
+      "category": "education-schools",
+      "subcategoryId": "pre-matric-scholarships",
+      "officeType": "school-deo",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "Pre-Matric Scholarship for SC Students (Classes V–X & Unclean Occupations)",
+        "te": "SC విద్యార్థులకు ప్రీ-మెట్రిక్ స్కాలర్‌షిప్ (5–10 తరగతులు & అపరిశుభ్ర వృత్తుల పిల్లలు)"
+      },
+      "summary": {
+        "en": "Annual academic and maintenance scholarship via Telangana ePASS for SC school students (Classes V–X) and children of parents engaged in unclean/hazardous occupations (Classes I–X), supporting day scholars (₹3,500/yr) and hostellers (₹7,000/yr in Classes IX–X).",
+        "te": "SC పాఠశాల విద్యార్థులకు (5–10 తరగతులు) మరియు అపరిశుభ్ర/ప్రమాదకర వృత్తుల్లో పనిచేసే తల్లిదండ్రుల పిల్లలకు (1–10 తరగతులు) తెలంగాణ ePASS ద్వారా వార్షిక స్కాలర్‌షిప్ (9–10 తరగతుల డే స్కాలర్లకు ₹3,500/సం., హాస్టలర్లకు ₹7,000/సం.)."
+      },
+      "facts": {
+        "en": [
+          { "label": "Fee / Grant", "value": "₹0 Fee · ₹3,500/yr (Day) to ₹7,000/yr (Hosteller)" },
+          { "label": "Eligible Classes", "value": "Classes V–X (SC) · Classes I–X (Unclean Occupations)" },
+          { "label": "Apply Mode", "value": "Online (ePASS) via School Headmaster" },
+          { "label": "Income Ceiling", "value": "≤ ₹2,00,000/yr (₹0 cap for Unclean Occupations)" }
+        ],
+        "te": [
+          { "label": "ఫీజు / సహాయం", "value": "ఫీజు ₹0 · ₹3,500/సం. (డే) నుండి ₹7,000/సం. (హాస్టలర్)" },
+          { "label": "అర్హత తరగతులు", "value": "5–10 తరగతులు (SC) · 1–10 తరగతులు (అపరిశుభ్ర వృత్తులు)" },
+          { "label": "దరఖాస్తు విధానం", "value": "పాఠశాల ప్రధానోపాధ్యాయుల ద్వారా ఆన్‌లైన్ (ePASS)" },
+          { "label": "ఆదాయ పరిమితి", "value": "≤ ₹2,00,000/సం. (అపరిశుభ్ర వృత్తులకు ఆదాయ పరిమితి లేదు)" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Must be a regular student in a Government, Local Body, or Government-recognized school in Telangana in Classes V–X (SC category) or Classes I–X (for children of parents engaged in unclean/hazardous occupations irrespective of caste).",
+          "Family annual income must not exceed ₹2,00,000 for general SC Pre-Matric applicants (no income ceiling applies to children of parents engaged in unclean/hazardous occupations).",
+          "Minimum 75% school attendance is required; student must have an Aadhaar-seeded bank account (individual or joint with parent/guardian).",
+          "Required documents: MeeSeva SC Caste & Income Certificates (or Occupation Certificate from Tahsildar/Municipal authority for unclean occupations), Aadhaar, School Bonafide, and Bank Passbook."
+        ],
+        "te": [
+          "తెలంగాణలోని ప్రభుత్వ, స్థానిక సంస్థ లేదా ప్రభుత్వ గుర్తింపు పొందిన పాఠశాలలో 5–10 తరగతులు చదువుతున్న SC విద్యార్థి లేదా 1–10 తరగతులు చదువుతున్న అపరిశుభ్ర వృత్తుల తల్లిదండ్రుల పిల్లలై ఉండాలి.",
+          "సాధారణ SC ప్రీ-మెట్రిక్ విద్యార్థులకు కుటుంబ వార్షిక ఆదాయం ₹2,00,000 లోపు ఉండాలి (అపరిశుభ్ర వృత్తుల తల్లిదండ్రుల పిల్లలకు ఆదాయ పరిమితి వర్తించదు).",
+          "కనీసం 75% పాఠశాల హాజరు ఉండాలి; విద్యార్థి పేరిట (లేదా తల్లిదండ్రులతో ఉమ్మడిగా) ఆధార్-సీడెడ్ బ్యాంక్ ఖాతా తప్పనిసరి.",
+          "అవసరమైన పత్రాలు: మీసేవ కుల & ఆదాయ పత్రాలు (లేదా తహసీల్దార్/మున్సిపల్ అధికారి వృత్తి ధృవీకరణ), ఆధార్, స్కూల్ బోనఫైడ్ మరియు బ్యాంక్ పాస్‌బుక్."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Step 1: Obtain MeeSeva SC Caste & Income Certificates and open an Aadhaar-seeded bank account in the student's name (joint with parent if minor).",
+          "Step 2: Submit copies to your School Headmaster or apply online under 'Pre-Matric Scholarship Services' on https://telanganaepass.cgg.gov.in during the academic year window.",
+          "Step 3: School Headmaster verifies enrollment and attendance online and forwards the application to the Mandal Welfare / District SC Development Officer (DSCDO).",
+          "Step 4: After district sanction, the annual scholarship and book/ad-hoc grant are transferred directly to the student's bank account via DBT."
+        ],
+        "te": [
+          "దశ 1: మీసేవ ద్వారా SC కుల & ఆదాయ పత్రాలు పొంది, విద్యార్థి పేరిట (మైనర్ అయితే తల్లిదండ్రులతో జాయింట్) ఆధార్-సీడెడ్ బ్యాంక్ ఖాతా తెరవండి.",
+          "దశ 2: పాఠశాల ప్రధానోపాధ్యాయునికి పత్రాలు సమర్పించండి లేదా విద్యా సంవత్సర గడువులో https://telanganaepass.cgg.gov.in లో 'Pre-Matric Scholarship Services' కింద ఆన్‌లైన్ దరఖాస్తు చేయండి.",
+          "దశ 3: ప్రధానోపాధ్యాయుడు ప్రవేశం & హాజరును ఆన్‌లైన్‌లో ధృవీకరించి మండల సంక్షేమ / జిల్లా SC అభివృద్ధి అధికారికి పంపుతారు.",
+          "దశ 4: జిల్లా ఆమోదం తర్వాత వార్షిక స్కాలర్‌షిప్ & పుస్తక గ్రాంట్ DBT ద్వారా విద్యార్థి బ్యాంకు ఖాతాలో జమ అవుతాయి."
+        ]
+      },
+      "fees": {
+        "en": "₹0 (Free — zero application fee; consolidated annual assistance of ₹3,500 for Class IX–X Day Scholars and ₹7,000 for Hostellers, plus Class V–VIII state stipends).",
+        "te": "₹0 (ఉచితం — దరఖాస్తు ఫీజు లేదు; 9–10 తరగతుల డే స్కాలర్లకు ₹3,500, హాస్టలర్లకు ₹7,000 వార్షిక సహాయం మరియు 5–8 తరగతులకు రాష్ట్ర ఉపకార వేతనం లభిస్తుంది)."
+      },
+      "howToPay": {
+        "en": "No payment required — scholarship amounts are disbursed directly to the student's/joint bank account via DBT.",
+        "te": "ఎలాంటి చెల్లింపు అవసరం లేదు — స్కాలర్‌షిప్ మొత్తం DBT ద్వారా నేరుగా విద్యార్థి/జాయింట్ బ్యాంక్ ఖాతాలో జమ అవుతుంది."
+      },
+      "whereToAvail": {
+        "en": "Online at https://telanganaepass.cgg.gov.in; assisted through your School Headmaster's office, SCDD Hostels, and District SC Development Officer (DSCDO) at the District Collectorate.",
+        "te": "ఆన్‌లైన్‌లో https://telanganaepass.cgg.gov.in లో; భౌతికంగా పాఠశాల ప్రధానోపాధ్యాయుని కార్యాలయం, SCDD వసతి గృహాలు మరియు జిల్లా కలెక్టరేట్‌లోని జిల్లా SC అభివృద్ధి అధికారి (DSCDO) కార్యాలయంలో."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Category & Class", "Annual Consolidated Assistance", "Income Limit"],
+          "te": ["వర్గం & తరగతి", "వార్షిక సహాయం", "ఆదాయ పరిమితి"]
+        },
+        "rows": {
+          "en": [
+            ["Classes IX–X SC (Day Scholar)", "₹3,500/year (10-month allowance + ad-hoc grant)", "Family annual income ≤ ₹2,00,000"],
+            ["Classes IX–X SC (Hosteller)", "₹7,000/year (10-month allowance + ad-hoc grant)", "Family annual income ≤ ₹2,00,000"],
+            ["Classes V–VIII SC Students", "Monthly state pre-matric stipend (10 months)", "Family annual income ≤ ₹2,00,000"],
+            ["Classes I–X (Unclean Occupations)", "₹3,500/yr (Day) / ₹7,000–₹8,000/yr (Hosteller)", "No income ceiling"]
+          ],
+          "te": [
+            ["9–10 తరగతులు SC (డే స్కాలర్)", "₹3,500/సం. (10 నెలల భత్యం + అదనపు గ్రాంట్)", "కుటుంబ ఆదాయం ≤ ₹2,00,000"],
+            ["9–10 తరగతులు SC (హాస్టలర్)", "₹7,000/సం. (10 నెలల భత్యం + అదనపు గ్రాంట్)", "కుటుంబ ఆదాయం ≤ ₹2,00,000"],
+            ["5–8 తరగతులు SC విద్యార్థులు", "నెలవారీ రాష్ట్ర ప్రీ-మెట్రిక్ స్టైపెండ్ (10 నెలలు)", "కుటుంబ ఆదాయం ≤ ₹2,00,000"],
+            ["1–10 తరగతులు (అపరిశుభ్ర వృత్తులు)", "₹3,500/సం. (డే) / ₹7,000–₹8,000/సం. (హాస్టలర్)", "ఆదాయ పరిమితి లేదు"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Ensure the student's name and date of birth match identically across School Register, Aadhaar, and MeeSeva Caste Certificate; minor students should open a zero-balance Aadhaar-seeded account jointly with a parent.",
+        "te": "పాఠశాల రిజిస్టర్, ఆధార్ మరియు మీసేవ కుల ధృవీకరణ పత్రంలో విద్యార్థి పేరు, పుట్టిన తేదీ ఒకేలా ఉండేలా చూసుకోండి; మైనర్లు తల్లిదండ్రులతో జాయింట్ ఆధార్-సీడెడ్ ఖాతా తెరవాలి."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": { "en": "Telangana ePASS — Pre-Matric Scholarship Services", "te": "తెలంగాణ ePASS — ప్రీ-మెట్రిక్ స్కాలర్‌షిప్ సేవలు" },
+          "url": "https://telanganaepass.cgg.gov.in",
+          "goRef": "Centrally Sponsored Pre-Matric Scholarship Scheme for SC & Others & SCDD Orders",
+          "verify": { "en": "Check Pre-Matric dates, school registration status, and DBT disbursement status.", "te": "ప్రీ-మెట్రిక్ తేదీలు, పాఠశాల రిజిస్ట్రేషన్ స్థితి మరియు DBT జమ వివరాలను చూడండి." }
+        },
+        {
+          "type": "national",
+          "title": { "en": "Ministry of Social Justice & Empowerment — Pre-Matric SC Guidelines", "te": "కేంద్ర సామాజిక న్యాయ మంత్రిత్వ శాఖ — ప్రీ-మెట్రిక్ SC మార్గదర్శకాలు" },
+          "url": "https://socialjustice.gov.in",
+          "goRef": "Pre-Matric Scholarship Scheme for SC Students & Unclean Occupations Guidelines",
+          "verify": { "en": "Verify central scholarship rates for Day Scholars and Hostellers.", "te": "డే స్కాలర్లు & హాస్టలర్లకు కేంద్ర స్కాలర్‌షిప్ రేట్లను సరిచూడండి." }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "sc-st-poa-atrocities-relief-compensation",
+      "deptId": "sc-development",
+      "kind": "service",
+      "opportunitySector": null,
+      "category": "justice-police",
+      "subcategoryId": "sc-st-atrocities-relief",
+      "officeType": "police-bharosa",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "SC/ST (PoA) Act Atrocities Relief & Rehabilitation Compensation (₹85,000 to ₹8.25 Lakh)",
+        "te": "SC/ST అట్రాసిటీ చట్టం పరిహారం & పునరావాస సహాయం (₹85,000 నుండి ₹8.25 లక్షలు)"
+      },
+      "summary": {
+        "en": "Statutory financial relief (₹85,000 to ₹8,25,000 by offence severity), legal aid, travel/maintenance allowance, and social rehabilitation for SC/ST victims of caste-based atrocities under the PoA Act, 1989 & Amendment Rules, 2016, backed by 24×7 Helpline 14566.",
+        "te": "SC/ST (అత్యాచారాల నిరోధక) చట్టం 1989 & సవరణ నియమాలు 2016 కింద బాధితులకు నేర తీవ్రత బట్టి ₹85,000 నుండి ₹8,25,000 వరకు ఆర్థిక పరిహారం, ఉచిత న్యాయ సహాయం, రవాణా భత్యం & పునరావాసం — 24×7 హెల్ప్‌లైన్ 14566."
+      },
+      "facts": {
+        "en": [
+          { "label": "Fee / Relief", "value": "₹0 Fee · ₹85,000 to ₹8,25,000 Statutory Relief" },
+          { "label": "Funding Split", "value": "50:50 Central–State Statutory Entitlement" },
+          { "label": "Apply / Report", "value": "Police Station FIR + District Collector / DSCDO · Call 14566" },
+          { "label": "Helpline (24×7)", "value": "14566 (NHAA) / 100 / 112 (Emergency Police)" }
+        ],
+        "te": [
+          { "label": "ఫీజు / పరిహారం", "value": "ఫీజు ₹0 · ₹85,000 నుండి ₹8,25,000 చట్టబద్ధ పరిహారం" },
+          { "label": "నిధుల వాటా", "value": "50:50 కేంద్ర–రాష్ట్ర చట్టబద్ధ హక్కు" },
+          { "label": "ఫిర్యాదు విధానం", "value": "పోలీస్ స్టేషన్ FIR + జిల్లా కలెక్టర్ / DSCDO · కాల్ 14566" },
+          { "label": "హెల్ప్‌లైన్ (24×7)", "value": "14566 (NHAA) / 100 / 112 (పోలీస్ అత్యవసర)" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Victim (or legal dependent in case of death) must belong to a Scheduled Caste (SC) or Scheduled Tribe (ST) community, and the accused must be a non-SC/non-ST person.",
+          "An FIR must be registered under the Scheduled Castes and the Scheduled Tribes (Prevention of Atrocities) Act, 1989 (Act No. 33 of 1989) and Amendment Act, 2015.",
+          "No income limit applies — statutory relief is a legal right regardless of the victim's income or employment status.",
+          "Required documents: Copy of registered FIR, MeeSeva SC/ST Caste Certificate, Victim Aadhaar, Medical/Post-mortem Report (if injury/death), and Victim/Dependent Bank Passbook."
+        ],
+        "te": [
+          "బాధితులు (మరణించిన పక్షంలో చట్టబద్ధ వారసులు) షెడ్యూల్డ్ కులం (SC) లేదా షెడ్యూల్డ్ తెగ (ST) వర్గానికి చెంది ఉండాలి మరియు నిందితులు నాన్-SC/ST అయి ఉండాలి.",
+          "SC/ST (అత్యాచారాల నిరోధక) చట్టం 1989 (సవరణ చట్టం 2015) కింద పోలీస్ స్టేషన్‌లో FIR నమోదు అయి ఉండాలి.",
+          "ఎలాంటి ఆదాయ పరిమితి లేదు — బాధితుల ఆదాయంతో సంబంధం లేకుండా చట్టబద్ధ పరిహారం పొందే హక్కు ఉంది.",
+          "అవసరమైన పత్రాలు: నమోదైన FIR కాపీ, మీసేవ SC/ST కుల ధృవీకరణ పత్రం, ఆధార్, వైద్య/పోస్ట్‌మార్టం నివేదిక (గాయం/మరణం ఉంటే) మరియు బ్యాంక్ పాస్‌బుక్."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Step 1: Report the incident immediately at the nearest Police Station (or call 100/112 or the 24×7 National Helpline Against Atrocities 14566) and obtain an FIR copy under the SC/ST (PoA) Act.",
+          "Step 2: Police / PCR Cell forwards the FIR and preliminary report to the District Collector and District SC Development Officer (DSCDO) for immediate Stage-1 relief processing (statutory target within 7 days).",
+          "Step 3: Stage-1 relief is sanctioned upon FIR registration/medical verification (and Green Channel fast-track in grave sexual assault/murder cases); Stage-2 is released upon Charge-sheet filing by DSP/SDPO.",
+          "Step 4: Stage-3 (final balance) is disbursed upon conviction by the Special Court, alongside daily TA/DA for court appearances and pension/employment/land rehabilitation where applicable."
+        ],
+        "te": [
+          "దశ 1: సమీప పోలీస్ స్టేషన్‌లో వెంటనే ఫిర్యాదు చేయండి (లేదా 100/112 లేదా 24×7 హెల్ప్‌లైన్ 14566 కు కాల్ చేయండి) మరియు SC/ST (PoA) చట్టం కింద FIR కాపీ పొందండి.",
+          "దశ 2: పోలీస్ / PCR సెల్ FIR మరియు ప్రాథమిక నివేదికను జిల్లా కలెక్టర్ & జిల్లా SC అభివృద్ధి అధికారి (DSCDO) కు పంపుతుంది (7 రోజుల్లో మొదటి విడత పరిహారం లక్ష్యం).",
+          "దశ 3: FIR/వైద్య నివేదిక ఆధారంగా మొదటి విడత (తీవ్రమైన లైంగిక దాడి/హత్య కేసుల్లో గ్రీన్ ఛానల్ వేగవంత చెల్లింపు) మరియు ఛార్జ్‌షీట్ దాఖలు తర్వాత రెండో విడత విడుదల అవుతుంది.",
+          "దశ 4: ప్రత్యేక కోర్టులో శిక్ష ఖరారైన తర్వాత మూడో విడత పరిహారం, కోర్టు హాజరు రవాణా/భత్యం మరియు అవసరమైన సందర్భాల్లో పెన్షన్/ఉపాధి/పునరావాసం అందుతాయి."
+        ]
+      },
+      "fees": {
+        "en": "₹0 (Free — zero fee for FIR, Special Court legal aid, or relief processing; statutory compensation spans ₹85,000 to ₹8,25,000 across 47 scheduled offence categories).",
+        "te": "₹0 (ఉచితం — FIR నమోదు, ప్రత్యేక కోర్టు న్యాయ సహాయం మరియు పరిహార ప్రక్రియకు ఎలాంటి ఫీజు లేదు; 47 నేర వర్గాల ప్రకారం ₹85,000 నుండి ₹8,25,000 వరకు చట్టబద్ధ పరిహారం అందుతుంది)."
+      },
+      "howToPay": {
+        "en": "No payment required — compensation, witness TA/DA, and rehabilitation pension are transferred directly to the victim's/dependent's bank account via DBT by the District Collector / DSCDO.",
+        "te": "ఎలాంటి చెల్లింపు అవసరం లేదు — పరిహారం, సాక్షుల ప్రయాణ భత్యం మరియు పునరావాస పెన్షన్ జిల్లా కలెక్టర్ / DSCDO ద్వారా నేరుగా బాధితుల బ్యాంక్ ఖాతాకు DBT ద్వారా జమ అవుతాయి."
+      },
+      "whereToAvail": {
+        "en": "24×7 National Helpline Against Atrocities: 14566 (https://socialjustice.gov.in); local Police Station / District PCR Cell; physically at the Office of the District Collector & District SC Development Officer (DSCDO), Collectorate (IDOC); department portal https://scdd.telangana.gov.in.",
+        "te": "24×7 జాతీయ హెల్ప్‌లైన్: 14566 (https://socialjustice.gov.in); స్థానిక పోలీస్ స్టేషన్ / జిల్లా PCR సెల్; జిల్లా కలెక్టరేట్ (IDOC) లోని జిల్లా కలెక్టర్ & జిల్లా SC అభివృద్ధి అధికారి (DSCDO) కార్యాలయం; వెబ్‌సైట్ https://scdd.telangana.gov.in."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Offence Category (PoA Rules 2016)", "Total Statutory Relief", "Disbursement Stages"],
+          "te": ["నేర వర్గం (PoA నియమాలు 2016)", "మొత్తం చట్టబద్ధ పరిహారం", "విడుదల విడతలు"]
+        },
+        "rows": {
+          "en": [
+            ["Murder / Death / Gang Rape", "₹8,25,000", "50% post-mortem/FIR, 50% on Charge-sheet (plus family pension/job/house provisions)"],
+            ["Rape / Grievous Hurt / Acid Attack", "₹5,00,000 – ₹8,25,000", "50% on Medical/FIR, 25% on Charge-sheet, 25% on Conviction"],
+            ["Outraging Modesty / Land Dispossession / Social Boycott", "₹1,00,000 – ₹2,00,000", "25%–50% on FIR, 25%–50% on Charge-sheet, balance on Conviction"],
+            ["Intentional Insult / Intimidation / Minor PoA Offences", "₹85,000 – ₹1,00,000", "25% on FIR, 50% on Charge-sheet, 25% on Conviction"]
+          ],
+          "te": [
+            ["హత్య / మరణం / సామూహిక అత్యాచారం", "₹8,25,000", "పోస్ట్‌మార్టం/FIR పై 50%, ఛార్జ్‌షీట్ పై 50% (అదనంగా కుటుంబ పెన్షన్/ఉపాధి/నివాస సహాయం)"],
+            ["అత్యాచారం / తీవ్ర గాయాలు / యాసిడ్ దాడి", "₹5,00,000 – ₹8,25,000", "వైద్య నివేదిక/FIR పై 50%, ఛార్జ్‌షీట్ పై 25%, శిక్షపై 25%"],
+            ["గౌరవ భంగం / భూ ఆక్రమణ / సామాజిక బహిష్కరణ", "₹1,00,000 – ₹2,00,000", "FIR పై 25%–50%, ఛార్జ్‌షీట్ పై 25%–50%, శిక్షపై మిగిలినది"],
+            ["కులం పేరిట దూషణ / బెదిరింపు / ఇతర PoA నేరాలు", "₹85,000 – ₹1,00,000", "FIR పై 25%, ఛార్జ్‌షీట్ పై 50%, శిక్షపై 25%"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Always insist that the FIR cites the specific Section 3 clauses of the SC/ST (PoA) Act and verify your MeeSeva Caste Certificate is attached promptly so the District Collector can trigger Stage-1 relief within 7 days without file returns.",
+        "te": "FIR లో SC/ST (PoA) చట్టంలోని సంబంధిత సెక్షన్ 3 నిబంధనలు చేర్చబడ్డాయో లేదో సరిచూడండి మరియు మీసేవ కుల ధృవీకరణ పత్రాన్ని వెంటనే జతచేస్తే 7 రోజుల్లో మొదటి విడత పరిహారం మంజూరవుతుంది."
+      },
+      "sources": [
+        {
+          "type": "act",
+          "title": { "en": "SC & ST (Prevention of Atrocities) Act, 1989 & Amendment Rules, 2016", "te": "SC/ST (అత్యాచారాల నిరోధక) చట్టం 1989 & సవరణ నియమాలు 2016" },
+          "url": "https://www.indiacode.nic.in",
+          "goRef": "Act No. 33 of 1989; PoA Amendment Rules, 2016 (Schedule Annexure-I: ₹85,000 to ₹8,25,000)",
+          "verify": { "en": "Read statutory offence definitions, relief schedule, and victim rights under the PoA Act.", "te": "PoA చట్టం కింద నేర నిర్వచనాలు, పరిహార పట్టిక & బాధితుల హక్కులను చూడండి." }
+        },
+        {
+          "type": "national",
+          "title": { "en": "National Helpline Against Atrocities (NHAA — 14566)", "te": "జాతీయ అట్రాసిటీ వ్యతిరేక హెల్ప్‌లైన్ (NHAA — 14566)" },
+          "url": "https://socialjustice.gov.in",
+          "goRef": "Ministry of Social Justice & Empowerment — 50:50 Centrally Sponsored PoA/PCR Relief Scheme",
+          "verify": { "en": "Check 24×7 toll-free helpline 14566 grievance registration and relief tracking rules.", "te": "24×7 ఉచిత హెల్ప్‌లైన్ 14566 ఫిర్యాదు నమోదు & పరిహార నియమాలను పరిశీలించండి." }
+        },
+        {
+          "type": "portal",
+          "title": { "en": "Scheduled Castes Development Department (SCDD), Telangana", "te": "షెడ్యూల్డ్ కులాల అభివృద్ధి శాఖ (SCDD), తెలంగాణ" },
+          "url": "https://scdd.telangana.gov.in",
+          "goRef": "Telangana SCDD PCR/PoA Vigilance & District Relief Disbursement Framework",
+          "verify": { "en": "Check state-level vigilance monitoring, Green Channel orders, and District SCDD contacts.", "te": "రాష్ట్ర స్థాయి విజిలెన్స్ పర్యవేక్షణ, గ్రీన్ ఛానల్ ఆదేశాలు & జిల్లా SCDD కార్యాలయాల వివరాలు చూడండి." }
+        }
+      ],
+      "related": []
+    }
+  ]
+}

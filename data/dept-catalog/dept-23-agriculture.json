@@ -1,0 +1,1022 @@
+{
+  "deptId": "agriculture",
+  "deptNum": "23",
+  "deptName": {
+    "en": "Agriculture & Co-operation Department",
+    "te": "వ్యవసాయ & సహకార శాఖ"
+  },
+  "portal": "https://agri.telangana.gov.in",
+  "helpline": "1800-180-1551 (Kisan Call) · 040-23383520",
+  "officialOverview": {
+    "en": "The Telangana Agriculture & Co-operation Department—along with the Directorates of Horticulture, Sericulture, Marketing, and Cooperation—delivers farmer welfare programs like Rythu Bharosa (₹12,000/acre), Indiramma Atma Bharosa (₹12,000/year for landless farm workers), and Rythu Bima (₹5 Lakh life cover), alongside e-NAM marketyards, Rythu Bazars, soil testing, and MACS cooperative registrations. It also unlocks high-value livelihood and agri-enterprise subsidies up to 40%–95% for drip/micro-irrigation (TGMIP), polyhouses & orchards (MIDH), Oil Palm (NMEO-OP), beekeeping (NBHM), sericulture, mushroom units, farm mechanization & Kisan Drones (SMAM), and Agri-Clinics (ACABC).",
+    "te": "తెలంగాణ వ్యవసాయ & సహకార శాఖ—ఉద్యానవన, పట్టుపరిశ్రమ, మార్కెటింగ్ & సహకార డైరెక్టరేట్లతో కలిసి—రైతు భరోసా (ఎకరాకు ₹12,000), ఇందిరమ్మ ఆత్మీయ భరోసా (భూమిలేని వ్యవసాయ కూలీలకు ఏటా ₹12,000), మరియు రైతు బీమా (₹5 లక్షల ఉచిత జీవిత బీమా) వంటి సంక్షేమ పథకాలతో పాటు e-NAM మార్కెట్ యార్డులు, రైతు బజార్లు, భూసార పరీక్షలు & MACS సహకార సంఘాల నమోదు సేవలను అందిస్తుంది. అదనంగా TGMIP బిందు సేద్యం, పాలీహౌస్‌లు & పండ్ల తోటలు (MIDH), ఆయిల్ పామ్ (NMEO-OP), తేనెటీగల పెంపకం (NBHM), పట్టుపరిశ్రమ, పుట్టగొడుగుల సాగు, వ్యవసాయ యాంత్రీకరణ & కిసాన్ డ్రోన్లు (SMAM), మరియు అగ్రి-క్లినిక్స్ (ACABC) కోసం 40%–95% వరకు రాయితీలను అందిస్తుంది."
+  },
+  "existingUpgrades": {
+    "rythu-bima-insurance": {
+      "kind": "welfare",
+      "fees": {
+        "en": "₹0 (100% Free — the Telangana Government pays the entire annual LIC Group Term Life Insurance premium on behalf of enrolled pattadar farmers aged 18–59 for ₹5,00,000 cover).",
+        "te": "₹0 (100% ఉచితం — 18–59 ఏళ్ల వయసు గల నమోదైన పట్టాదారు రైతుల తరపున ₹5,00,000 బీమా కోసం వార్షిక LIC గ్రూప్ టర్మ్ ఇన్సూరెన్స్ ప్రీమియం మొత్తాన్ని తెలంగాణ ప్రభుత్వమే చెల్లిస్తుంది)."
+      },
+      "howToPay": {
+        "en": "No payment required from farmers — enrollment is premium-free, and on claim approval LIC transfers ₹5,00,000 directly via NEFT / Direct Benefit Transfer (DBT) into the designated nominee's Aadhaar-linked bank account.",
+        "te": "రైతులు ఎలాంటి రుసుము చెల్లించనవసరం లేదు — క్లెయిమ్ ఆమోదం తర్వాత LIC ₹5,00,000 బీమా పరిహారాన్ని నేరుగా నామినీ ఆధార్ లింక్డ్ బ్యాంకు ఖాతాలోకి NEFT / DBT ద్వారా జమ చేస్తుంది."
+      },
+      "whereToAvail": {
+        "en": "Enrollment & claim submission physically through the cluster Agricultural Extension Officer (AEO) at your Rythu Vedika or the Mandal Agriculture Officer (MAO) Office; portal verification and status via rythubima.telangana.gov.in and agri.telangana.gov.in.",
+        "te": "నమోదు & క్లెయిమ్ దరఖాస్తులను మీ రైతు వేదికలోని క్లస్టర్ వ్యవసాయ విస్తరణ అధికారి (AEO) లేదా మండల వ్యవసాయ అధికారి (MAO) కార్యాలయం ద్వారా సమర్పించాలి; వివరాల పరిశీలనకు rythubima.telangana.gov.in & agri.telangana.gov.in."
+      },
+      "goRef": "G.O.Ms.No. 63, Agriculture & Cooperation (Agri-II) Dept, dated 19.06.2018 (Telangana Farmers Group Life Insurance — Rythu Bima MoU with LIC)"
+    },
+    "rythu-bharosa": {
+      "kind": "welfare",
+      "fees": {
+        "en": "₹0 (100% Free — ₹12,000 per acre per year investment support for eligible cultivable agricultural and RoFR lands, disbursed across Kharif/Vanakalam and Yasangi seasons).",
+        "te": "₹0 (100% ఉచితం — అర్హత గల సాగు భూములు & RoFR పట్టా భూములకు వానాకాలం మరియు యాసంగి సీజన్లలో కలిపి ఎకరాకు ఏటా ₹12,000 పెట్టుబడి సాయం)."
+      },
+      "howToPay": {
+        "en": "No payment required — investment support is credited directly to the pattadar farmer's Aadhaar-seeded / NPCI-mapped bank account via Direct Benefit Transfer (DBT).",
+        "te": "ఎలాంటి చెల్లింపు అవసరం లేదు — పెట్టుబడి సాయం నేరుగా పట్టాదారు రైతు ఆధార్/NPCI లింక్డ్ బ్యాంకు ఖాతాలోకి DBT ద్వారా జమ అవుతుంది."
+      },
+      "whereToAvail": {
+        "en": "Cluster AEO at Rythu Vedika, Mandal Agriculture Office (MAO), and Mandal Tahsildar (MRO) Office / Praja Palana counters for land/bank updation; department updates and grievance status at agri.telangana.gov.in.",
+        "te": "భూమి & బ్యాంకు వివరాల నవీకరణ కోసం రైతు వేదికలోని AEO, మండల వ్యవసాయ కార్యాలయం (MAO), MRO కార్యాలయం / ప్రజా పాలన కౌంటర్లు; అధికారిక సమాచారం కోసం agri.telangana.gov.in."
+      },
+      "goRef": "G.O.Rt.No. 18, Agriculture & Cooperation Department, dated 10.01.2025 (Telangana Rythu Bharosa Operational Guidelines)"
+    },
+    "indiramma-atma-bharosa": {
+      "kind": "welfare",
+      "fees": {
+        "en": "₹0 (100% Free — ₹12,000 per year financial assistance in two ₹6,000 installments for eligible landless agricultural labourer households holding MGNREGS job cards).",
+        "te": "₹0 (100% ఉచితం — ఉపాధి హామీ (MGNREGS) జాబ్ కార్డు కలిగి ఉన్న భూమిలేని వ్యవసాయ కూలీ కుటుంబాలకు రెండు విడతల్లో ఏటా ₹12,000 ఆర్థిక సాయం)."
+      },
+      "howToPay": {
+        "en": "No fee payable — financial assistance is transferred directly via Direct Benefit Transfer (DBT) into the beneficiary's Aadhaar-seeded bank account.",
+        "te": "ఎలాంటి ఫీజు లేదు — ఆర్థిక సహాయం నేరుగా లబ్ధిదారుని ఆధార్ అనుసంధాన బ్యాంకు ఖాతాలోకి DBT ద్వారా బదిలీ అవుతుంది."
+      },
+      "whereToAvail": {
+        "en": "Gram Sabhas, Mandal Parishad Development Officer (MPDO) Office, Rythu Vedika / Mandal Agriculture Office (MAO), and Praja Palana Seva Kendras; official circulars via agri.telangana.gov.in and prrd.telangana.gov.in.",
+        "te": "గ్రామ సభలు, మండల ప్రజా పరిషత్ అభివృద్ధి అధికారి (MPDO) కార్యాలయం, రైతు వేదిక / MAO కార్యాలయం & ప్రజా పాలన సేవా కేంద్రాలు; అధికారిక ఉత్తర్వులు agri.telangana.gov.in లో చూడవచ్చు."
+      },
+      "goRef": "Indiramma Atmiya Bharosa Scheme Guidelines (Telangana Agriculture & Co-operation / PR&RD Joint Verification Orders, Jan 2025)"
+    },
+    "drip-micro-irrigation-tgmip": {
+      "kind": "service",
+      "fees": {
+        "en": "₹0 application fee (farmers only pay their non-subsidized beneficiary contribution share after sanction: SC/ST 90%–100% subsidy; BC & Small/Marginal farmers 80% subsidy; Other farmers 70% subsidy under TGMIP / PMKSY-PDMC norms, up to 5 hectares).",
+        "te": "దరఖాస్తు ఫీజు ₹0 (మంజూరు తర్వాత రైతులు సబ్సిడీ పోను తమ వాటా మాత్రమే చెల్లించాలి: TGMIP / PMKSY-PDMC కింద 5 హెక్టార్ల వరకు SC/ST రైతులకు 90%–100%, BC & చిన్న/సన్నకారు రైతులకు 80%, ఇతర రైతులకు 70% రాయితీ)."
+      },
+      "howToPay": {
+        "en": "Farmer beneficiary contribution (typically 10%–30% + applicable GST difference, if any) is paid via Demand Draft (DD) / online RTGS or NEFT to the TGMIP / empanelled micro-irrigation company escrow account upon administrative sanction.",
+        "te": "పరిపాలనా మంజూరు వచ్చిన తర్వాత రైతు వాటా మొత్తాన్ని (10%–30%) TGMIP / ఎంపానెల్డ్ మైక్రో-ఇరిగేషన్ కంపెనీ ఖాతాకు DD లేదా ఆన్‌లైన్ RTGS/NEFT ద్వారా చెల్లించాలి."
+      },
+      "whereToAvail": {
+        "en": "Online registration & tracking at horticulturedept.telangana.gov.in and horticulture.tg.nic.in, or through MeeSeva Centres; physically at the Mandal Horticulture Officer (HO) or District Horticulture & Sericulture Officer (DHSO) Office.",
+        "te": "ఆన్‌లైన్‌లో horticulturedept.telangana.gov.in & horticulture.tg.nic.in లో లేదా మీసేవ కేంద్రాల ద్వారా నమోదు చేయవచ్చు; భౌతికంగా మండల ఉద్యాన అధికారి (HO) లేదా జిల్లా ఉద్యాన & పట్టుపరిశ్రమ అధికారి (DHSO) కార్యాలయం."
+      },
+      "goRef": "Telangana Micro Irrigation Project (TGMIP) / PMKSY–Per Drop More Crop Operational Guidelines (Dept of Horticulture, Govt of Telangana)"
+    },
+    "rythu-bazar-enam-soil-card": {
+      "kind": "service",
+      "fees": {
+        "en": "Soil Health Card & basic macro/micro-nutrient soil testing: ₹0 (Free for farmers); e-NAM farmer registration & trading: ₹0 registration fee; Rythu Bazar farmer stall ID card & daily stall allocation: ₹0–nominal market sanitation user fee as fixed by Estate Officer.",
+        "te": "సాయిల్ హెల్త్ కార్డు & భూసార పరీక్ష: ₹0 (రైతులకు ఉచితం); e-NAM నమోదు: ₹0; రైతు బజార్ రైతు ID కార్డు & స్టాల్ కేటాయింపు: ₹0 నుండి ఎస్టేట్ అధికారి నిర్ణయించే నామమాత్రపు పారిశుద్ధ్య రుసుము మాత్రమే."
+      },
+      "howToPay": {
+        "en": "No payment required for Soil Health Cards or e-NAM farmer onboarding (sale proceeds are settled directly via RTGS/NEFT/UPI from buyer to farmer bank account under e-NAM); any nominal Rythu Bazar user charge is paid at the Estate Officer counter with an official receipt.",
+        "te": "భూసార కార్డు & e-NAM నమోదుకు ఎలాంటి చెల్లింపు లేదు (e-NAM విక్రయ డబ్బులు నేరుగా రైతు ఖాతాకు RTGS/NEFT ద్వారా వస్తాయి); రైతు బజార్ నామమాత్రపు యూజర్ ఛార్జీ ఉంటే ఎస్టేట్ అధికారి కౌంటర్లో రసీదుతో చెల్లించాలి."
+      },
+      "whereToAvail": {
+        "en": "Online at enam.gov.in, soilhealth.dac.gov.in, and agrimarketing.telangana.gov.in; physically at your nearest Agricultural Market Committee (AMC) e-NAM Yard, Rythu Bazar Estate Officer Office, Mandal Soil Testing Lab / Mini-Lab at Rythu Vedika, or KVK.",
+        "te": "ఆన్‌లైన్‌లో enam.gov.in, soilhealth.dac.gov.in & agrimarketing.telangana.gov.in; భౌతికంగా సమీప వ్యవసాయ మార్కెట్ కమిటీ (AMC) e-NAM యార్డు, రైతు బజార్ ఎస్టేట్ అధికారి కార్యాలయం, లేదా రైతు వేదిక / మండల భూసార పరీక్షా కేంద్రం."
+      },
+      "goRef": "Telangana Agricultural (Produce & Livestock) Markets Act, 1966; e-NAM Operational Guidelines; National Soil Health Card Scheme"
+    },
+    "cooperative-macs-society-registration": {
+      "kind": "service",
+      "fees": {
+        "en": "Under the Telangana MACS Act, 1995: Statutory registration fee is 1% of the proposed authorized share capital, subject to a minimum of ₹100 and a maximum of ₹10,000 (plus MeeSeva service charge ~₹35–₹45 if filed via MeeSeva).",
+        "te": "తెలంగాణ MACS చట్టం, 1995 ప్రకారం: చట్టబద్ధ రిజిస్ట్రేషన్ ఫీజు ప్రతిపాదిత ఆథరైజ్డ్ షేర్ క్యాపిటల్‌లో 1% (కనీసం ₹100, గరిష్టంగా ₹10,000); మీసేవ ద్వారా దాఖలు చేస్తే మీసేవ సేవా ఛార్జీ అదనం."
+      },
+      "howToPay": {
+        "en": "Paid via IFMIS Cyber Treasury e-Challan (treasury.telangana.gov.in) under the Cooperation Department Head of Account, or via Cash/UPI/Debit Card at authorized MeeSeva Centres.",
+        "te": "సహకార శాఖ ఖాతా కింద IFMIS సైబర్ ట్రెజరీ ఇ-చలాన్ (treasury.telangana.gov.in) ద్వారా లేదా మీసేవ కేంద్రంలో నగదు/UPI/కార్డు ద్వారా చెల్లించవచ్చు."
+      },
+      "whereToAvail": {
+        "en": "Online assistance/submission via ts.meeseva.telangana.gov.in and guidelines at cooperation.telangana.gov.in; physically at the District Cooperative Officer (DCO) / Divisional Cooperative Officer (Deputy Registrar) Office or Commissioner for Cooperation & Registrar of Cooperative Societies, Gruhakalpa, Nampally, Hyderabad.",
+        "te": "ఆన్‌లైన్ సమర్పణ/వివరాలు ts.meeseva.telangana.gov.in & cooperation.telangana.gov.in లో; భౌతికంగా జిల్లా సహకార అధికారి (DCO) / డివిజనల్ సహకార అధికారి కార్యాలయం లేదా కమిషనర్ & రిజిస్ట్రార్ ఆఫ్ కోఆపరేటివ్ సొసైటీస్, గృహకల్ప, నాంపల్లి, హైదరాబాద్."
+      },
+      "goRef": "Telangana Mutually Aided Co-operative Societies (TMACS) Act, 1995 (Section 4) & Telangana Co-operative Societies Act, 1964"
+    }
+  },
+  "items": [
+    {
+      "id": "beekeeping-apiculture-nbhm-madhukranti",
+      "deptId": "agriculture",
+      "kind": "opportunity",
+      "opportunitySector": "farming-agri",
+      "category": "opportunities-schemes",
+      "subcategoryId": "beekeeping-apiculture",
+      "officeType": "agriculture",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "Beekeeping & Apiculture Subsidy (NBHM, Horticulture Dept & Madhukranti Registration)",
+        "te": "తేనెటీగల పెంపకం (ఎపికల్చర్) రాయితీ: NBHM, ఉద్యాన శాఖ & మధుక్రాంతి నమోదు"
+      },
+      "summary": {
+        "en": "Start commercial honey farming and pollination support with 40%–50% individual subsidies (and 75%–90% for SHGs, FPOs & Cooperatives) on ISI bee boxes, live bee colonies, honey extractors, and processing units under the National Beekeeping & Honey Mission (NBHM) and MIDH via Telangana Horticulture.",
+        "te": "జాతీయ తేనెటీగల పెంపకం & తేనె మిషన్ (NBHM) మరియు MIDH కింద తెలంగాణ ఉద్యానవన శాఖ ద్వారా ISI తేనెటీగల పెట్టెలు, కాలనీలు, హనీ ఎక్స్‌ట్రాక్టర్లు & ప్రాసెసింగ్ యూనిట్లపై వ్యక్తులకు 40%–50% మరియు SHG/FPO/సహకార సంఘాలకు 75%–90% రాయితీతో తేనె వ్యాపారం ప్రారంభించవచ్చు."
+      },
+      "facts": {
+        "en": [
+          { "label": "Subsidy Rate", "value": "40%–50% (Individual) · 75%–90% (SHGs / FPOs / Co-ops)" },
+          { "label": "Covered Units", "value": "Bee colonies, ISI hives, extractors, training & honey hubs" },
+          { "label": "Apply Mode", "value": "Madhukranti Portal + District Horticulture Office (DHSO)" },
+          { "label": "Helpline / Portal", "value": "040-23383520 · horticulture.tg.nic.in / nbb.gov.in" }
+        ],
+        "te": [
+          { "label": "రాయితీ శాతం", "value": "40%–50% (వ్యక్తులు) · 75%–90% (SHG / FPO / సహకార సంఘాలు)" },
+          { "label": "వర్తించేవి", "value": "తేనెటీగల కాలనీలు, ISI పెట్టెలు, ఎక్స్‌ట్రాక్టర్లు & శిక్షణ" },
+          { "label": "దరఖాస్తు విధానం", "value": "మధుక్రాంతి పోర్టల్ + జిల్లా ఉద్యాన శాఖ కార్యాలయం (DHSO)" },
+          { "label": "హెల్ప్‌లైన్ / పోర్టల్", "value": "040-23383520 · horticulture.tg.nic.in / nbb.gov.in" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Eligible Applicants: Individual farmers, orchard growers, rural youth, Women Self-Help Groups (SHGs), Farmer Producer Organizations (FPOs), and registered Beekeeping Cooperatives residing in Telangana.",
+          "Training Requirement: Applicants must complete basic scientific beekeeping training (typically 5–7 days) from a KVK, State Agricultural University (PJTSAU/SKLTSHU), or National Bee Board (NBB) empanelled training institute.",
+          "Traceability Rule: Registration on the National Bee Board's Madhukranti portal is mandatory to avail NBHM project subsidies and issue traceable honey batch IDs.",
+          "Required Documents: Aadhaar card, bank passbook, passport photo, beekeeping training certificate, land/orchard consent or lease (if migratory/apiary site), and FPO/SHG/Cooperative registration certificate (for group grants)."
+        ],
+        "te": [
+          "అర్హులు: తెలంగాణకు చెందిన రైతులు, పండ్ల తోటల పెంపకందారులు, గ్రామీణ యువత, మహిళా స్వయం సహాయక సంఘాలు (SHGs), రైతు ఉత్పత్తిదారుల సంఘాలు (FPOs) మరియు తేనెటీగల పెంపకం సహకార సంఘాలు.",
+          "శిక్షణ నిబంధన: KVK, వ్యవసాయ/ఉద్యాన విశ్వవిద్యాలయం (PJTSAU/SKLTSHU) లేదా నేషనల్ బీ బోర్డ్ (NBB) ఆమోదించిన సంస్థ నుండి శాస్త్రీయ తేనెటీగల పెంపకం శిక్షణ సర్టిఫికెట్ కలిగి ఉండాలి.",
+          "మధుక్రాంతి తప్పనిసరి: NBHM రాయితీలు పొందడానికి మరియు తేనె ట్రేసబిలిటీ కోసం NBB మధుక్రాంతి పోర్టల్‌లో నమోదు తప్పనిసరి.",
+          "అవసరమైన పత్రాలు: ఆధార్ కార్డు, బ్యాంకు పాస్‌బుక్, ఫోటో, శిక్షణ సర్టిఫికెట్, పొలం/తోట అనుమతి పత్రం మరియు సంఘాలైతే FPO/SHG/సహకార రిజిస్ట్రేషన్ పత్రాలు."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Step 1 — Complete Training & Register on Madhukranti: Attend a 5–7 day apiculture training via your District KVK or Horticulture Department, then register as a Beekeeper / FPO on the Madhukranti portal (linked via nbb.gov.in) to obtain your NBB registration ID.",
+          "Step 2 — Submit Proposal to District Horticulture Officer (DHSO): Approach your District Horticulture & Sericulture Officer (DHSO) with your NBB ID, training certificate, and unit proposal (e.g., 10 to 50 bee boxes + extractor kit, or FPO honey processing unit).",
+          "Step 3 — Technical Appraisal & Sanction: The Horticulture Officer verifies apiary site suitability and forwards individual MIDH/NBHM requests for district approval or group infrastructure projects to the State Level / NBB Screening Committee.",
+          "Step 4 — Purchase, Field Inspection & DBT Release: Procure ISI-standard bee hives and colonies from approved suppliers/apiaries, complete physical geo-tagged verification by the Horticulture Officer, and receive the 40%–90% subsidy via DBT."
+        ],
+        "te": [
+          "దశ 1 — శిక్షణ & మధుక్రాంతి నమోదు: జిల్లా KVK లేదా ఉద్యాన శాఖ ద్వారా తేనెటీగల పెంపకం శిక్షణ పూర్తి చేసి, nbb.gov.in అనుబంధ మధుక్రాంతి పోర్టల్‌లో నమోదు చేసుకుని NBB ID పొందండి.",
+          "దశ 2 — జిల్లా ఉద్యాన కార్యాలయంలో దరఖాస్తు: మీ NBB ID, శిక్షణ సర్టిఫికెట్ మరియు యూనిట్ ప్రతిపాదన (ఉదా: 10–50 తేనె పెట్టెలు, ఎక్స్‌ట్రాక్టర్ లేదా FPO ప్రాసెసింగ్ యూనిట్) తో జిల్లా ఉద్యాన అధికారి (DHSO) కు దరఖాస్తు చేయండి.",
+          "దశ 3 — సాంకేతిక పరిశీలన & మంజూరు: ఉద్యాన అధికారి క్షేత్ర స్థాయి పరిశీలన జరిపి, జిల్లా లేదా రాష్ట్ర/NBB కమిటీ ద్వారా సబ్సిడీ మంజూరు చేస్తారు.",
+          "దశ 4 — కొనుగోలు, జియో-ట్యాగింగ్ & DBT: ఆమోదించబడిన సరఫరాదారుల నుండి ISI పెట్టెలు & కాలనీలు కొనుగోలు చేసి, అధికారి భౌతిక తనిఖీ పూర్తి చేసిన తర్వాత 40%–90% సబ్సిడీ బ్యాంకు ఖాతాలో జమ అవుతుంది."
+        ]
+      },
+      "fees": {
+        "en": "₹0 government application fee at Horticulture offices; Madhukranti / NBB registration fees (if applicable for commercial firms/societies) follow NBB norms while individual beekeeper enrollment is free/nominal. Subsidy covers 40%–50% for individuals and 75%–90% for FPOs/SHGs/Cooperatives.",
+        "te": "ఉద్యాన శాఖ కార్యాలయంలో దరఖాస్తు ఫీజు ₹0; వ్యక్తిగత తేనెటీగల పెంపకందారులకు మధుక్రాంతి/NBB నమోదు ఉచితం లేదా నామమాత్రపు రుసుము (వాణిజ్య సంస్థలకు NBB నిబంధనల ప్రకారం). వ్యక్తులకు 40%–50% మరియు FPO/SHGలకు 75%–90% రాయితీ లభిస్తుంది."
+      },
+      "howToPay": {
+        "en": "No payment is required to apply at the Horticulture Department; any beneficiary share for kits/processing equipment is paid directly to the supplier or bank loan account, and sanctioned subsidies are released via DBT. For commercial NBB firm fees (if any), online UPI/Netbanking on the NBB portal applies.",
+        "te": "ఉద్యాన శాఖలో దరఖాస్తుకు ఎలాంటి చెల్లింపు అవసరం లేదు; కిట్లు/యంత్రాల కొనుగోలులో లబ్ధిదారుని వాటా మాత్రమే సరఫరాదారుకు చెల్లించాలి, మంజూరైన సబ్సిడీ DBT ద్వారా జమ అవుతుంది."
+      },
+      "whereToAvail": {
+        "en": "Online guidelines and beekeeping section at horticulture.tg.nic.in and nbb.gov.in; physically at your District Horticulture & Sericulture Officer (DHSO) Office, Mandal Horticulture Officer (HO), or local Krishi Vigyan Kendra (KVK).",
+        "te": "ఆన్‌లైన్ సమాచారం horticulture.tg.nic.in మరియు nbb.gov.in లో; భౌతికంగా జిల్లా ఉద్యాన & పట్టుపరిశ్రమ అధికారి (DHSO) కార్యాలయం, మండల ఉద్యాన అధికారి (HO) లేదా సమీప కృషి విజ్ఞాన కేంద్రం (KVK)."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Component (NBHM / MIDH)", "Subsidy Percentage", "Eligible Beneficiary & Cap"],
+          "te": ["విభాగం (NBHM / MIDH)", "రాయితీ శాతం", "అర్హులు & పరిమితి"]
+        },
+        "rows": {
+          "en": [
+            ["Bee Colonies with 8-frame Hive & Equipment Kit", "40%–50% of cost norm", "Individual farmers / trained youth (up to 50 colonies per beneficiary)"],
+            ["Nucleus Stock / Queen Bee Breeders", "40%–50% (General) / up to 75% (Institutions)", "Registered breeders & FPOs producing disease-free colonies"],
+            ["Honey Processing, Bottling & Testing Lab (Mini/Medium)", "75%–90% project assistance", "Women SHGs, FPOs, and Beekeeping Cooperatives registered on Madhukranti"],
+            ["Scientific Apiculture Training (5–7 days)", "100% Free (Sponsored)", "Hosted by KVKs, State Universities & NBB Nodal Institutes"]
+          ],
+          "te": [
+            ["తేనెటీగల కాలనీలు, 8-ఫ్రేమ్ పెట్టెలు & కిట్", "40%–50% రాయితీ", "వ్యక్తిగత రైతులు / శిక్షణ పొందిన యువత (ఒక్కొక్కరికి 50 కాలనీల వరకు)"],
+            ["న్యూక్లియస్ స్టాక్ / రాణి ఈగ పెంపకం", "40%–50% (వ్యక్తులు) / 75% వరకు (సంస్థలు)", "నమోదైన బ్రీడర్లు & FPOలు"],
+            ["తేనె ప్రాసెసింగ్, బాట్లింగ్ & పరీక్షా కేంద్రం", "75%–90% ప్రాజెక్ట్ సాయం", "మధుక్రాంతిలో నమోదైన మహిళా SHGలు, FPOలు & సహకార సంఘాలు"],
+            ["శాస్త్రీయ ఎపికల్చర్ శిక్షణ (5–7 రోజులు)", "100% ఉచితం", "KVKలు, రాష్ట్ర విశ్వవిద్యాలయాలు & NBB శిక్షణా కేంద్రాలు"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Place bee boxes near cross-pollinated horticulture crops (mango, citrus, sunflower, vegetables, or oil palm) — farmers gain both honey income and a 15%–30% boost in crop yield. Always insist on healthy Apis mellifera or Apis cerana indica colonies with a valid KVK training certificate before ordering.",
+        "te": "తేనెటీగల పెట్టెలను మామిడి, నిమ్మ, పొద్దుతిరుగుడు, కూరగాయలు లేదా ఆయిల్ పామ్ తోటల వద్ద ఉంచితే తేనె ఆదాయంతో పాటు పంట దిగుబడి కూడా 15%–30% పెరుగుతుంది. శిక్షణ పూర్తి చేసిన తర్వాతే కాలనీలు కొనుగోలు చేయండి."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": { "en": "Department of Horticulture, Telangana — Apiculture / Beekeeping Wing", "te": "తెలంగాణ ఉద్యానవన శాఖ — తేనెటీగల పెంపకం విభాగం" },
+          "url": "https://horticulture.tg.nic.in",
+          "goRef": "MIDH & Telangana Horticulture Beekeeping Promotion Guidelines",
+          "verify": { "en": "Access district Horticulture officer contacts, beekeeping circulars, and scheme allocations.", "te": "జిల్లా ఉద్యాన అధికారుల వివరాలు మరియు తేనెటీగల పెంపకం మార్గదర్శకాలను చూడండి." }
+        },
+        {
+          "type": "national",
+          "title": { "en": "National Bee Board (NBB) — National Beekeeping & Honey Mission (NBHM)", "te": "నేషనల్ బీ బోర్డ్ (NBB) — జాతీయ తేనెటీగల పెంపకం & తేనె మిషన్" },
+          "url": "https://nbb.gov.in",
+          "goRef": "National Beekeeping & Honey Mission (NBHM) Operational Guidelines (Dept of Agriculture & Farmers Welfare, GoI)",
+          "verify": { "en": "Verify NBHM Mini-Missions I–III subsidy patterns, training institutes, and Madhukranti traceability portal links.", "te": "NBHM రాయితీ నమూనాలు, శిక్షణా సంస్థలు మరియు మధుక్రాంతి పోర్టల్ లింకులను ధృవీకరించండి." }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "horticulture-polyhouse-midh-orchards",
+      "deptId": "agriculture",
+      "kind": "opportunity",
+      "opportunitySector": "farming-agri",
+      "category": "opportunities-schemes",
+      "subcategoryId": "protected-cultivation-orchards",
+      "officeType": "agriculture",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "High-Value Horticulture: Polyhouse (75%–95%), Shade Net, Mulching & Orchards (MIDH)",
+        "te": "హై-వాల్యూ ఉద్యాన పంటలు: పాలీహౌస్ (75%–95%), షేడ్ నెట్, మల్చింగ్ & పండ్ల తోటలు (MIDH)"
+      },
+      "summary": {
+        "en": "Transform farm profitability with Telangana Horticulture's flagship Polyhouse & Shade Net subsidies (75% for General up to 3 acres; 95% for SC/ST up to 1 acre) plus 40%–50% MIDH subsidies for plastic mulching, high-value fruit orchards, floriculture, and pack-houses.",
+        "te": "తెలంగాణ ఉద్యానవన శాఖ ద్వారా పాలీహౌస్ & షేడ్ నెట్ నిర్మాణంపై సాధారణ రైతులకు 75% (3 ఎకరాల వరకు), SC/ST రైతులకు 95% (1 ఎకరం వరకు) రాయితీతో పాటు MIDH కింద ప్లాస్టిక్ మల్చింగ్, పండ్ల తోటలు, పూల సాగు & ప్యాక్‌హౌస్‌లకు 40%–50% సబ్సిడీ లభిస్తుంది."
+      },
+      "facts": {
+        "en": [
+          { "label": "Polyhouse Subsidy", "value": "75% (General up to 3 acres) · 95% (SC/ST up to 1 acre)" },
+          { "label": "MIDH Components", "value": "40%–50% for Orchards, Mulching, Flowers & Pack-Houses" },
+          { "label": "Apply Mode", "value": "Online at horticulturedept.telangana.gov.in / DHSO" },
+          { "label": "Helpline / Portal", "value": "040-23383520 · horticulturedept.telangana.gov.in" }
+        ],
+        "te": [
+          { "label": "పాలీహౌస్ రాయితీ", "value": "75% (సాధారణ 3 ఎకరాల వరకు) · 95% (SC/ST 1 ఎకరం వరకు)" },
+          { "label": "MIDH పథకాలు", "value": "పండ్ల తోటలు, మల్చింగ్, పూలు & ప్యాక్‌హౌస్‌లపై 40%–50%" },
+          { "label": "దరఖాస్తు విధానం", "value": "ఆన్‌లైన్ horticulturedept.telangana.gov.in / DHSO" },
+          { "label": "హెల్ప్‌లైన్ / పోర్టల్", "value": "040-23383520 · horticulturedept.telangana.gov.in" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Eligible Farmers: Land-owning farmers in Telangana with valid Pattadar Passbook, assured water source (borewell/open well/canal), and minimum 200 sq.m land (up to 12,000 sq.m / 3 acres for General; up to 4,000 sq.m / 1 acre for SC/ST under Polyhouse subsidy).",
+          "Category & Land Proofs: Valid Caste Certificate issued through MeeSeva is mandatory for claiming the 95% SC/ST polyhouse subsidy or special category MIDH rates.",
+          "Drip Integration: Protected cultivation units (polyhouse/shade net) must integrate drip/fogger irrigation and quality planting material.",
+          "Required Documents: Aadhaar card, Pattadar Passbook / Bhu Bharati RoR, water source & soil test report, bank passbook, Caste Certificate (if SC/ST), and bank loan sanction letter (for credit-linked units)."
+        ],
+        "te": [
+          "అర్హులు: చెల్లుబాటు అయ్యే పట్టాదారు పాస్‌బుక్, నిరంతర నీటి వసతి (బోర్/బావి/కాలువ) ఉన్న తెలంగాణ రైతులు. పాలీహౌస్ కోసం కనీసం 200 చ.మీ. నుండి సాధారణ రైతులకు 3 ఎకరాలు (12,000 చ.మీ.), SC/ST రైతులకు 1 ఎకరం (4,000 చ.మీ.) వరకు అర్హత ఉంది.",
+          "వర్గ ధృవీకరణ: 95% SC/ST రాయితీ పొందడానికి మీసేవ ద్వారా జారీ చేసిన కుల ధృవీకరణ పత్రం తప్పనిసరి.",
+          "బిందు సేద్యం అనుసంధానం: పాలీహౌస్/షేడ్ నెట్‌లలో డ్రిప్ & ఫాగర్ విధానం తప్పనిసరిగా అమర్చుకోవాలి.",
+          "అవసరమైన పత్రాలు: ఆధార్, పట్టాదారు పాస్‌బుక్ / భూభారతి ROR, నీటి & భూసార పరీక్ష నివేదిక, బ్యాంకు పాస్‌బుక్, కుల ధృవీకరణ పత్రం మరియు బ్యాంకు లోన్ మంజూరు పత్రం."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Step 1 — Online Registration & Site Assessment: Register online at horticulturedept.telangana.gov.in (or via MeeSeva / Mandal Horticulture Officer) choosing Polyhouse, Shade Net, Mulching, or MIDH Orchard/Floriculture.",
+          "Step 2 — Technical Inspection & Empanelled Vendor Selection: The Horticulture Officer inspects soil, water quality, and site layout; for polyhouses/shade nets, select an approved empanelled structural company and submit a bank appraisal if taking a term loan.",
+          "Step 3 — Administrative Sanction & Beneficiary Share Deposit: Upon District Collector / Horticulture Committee sanction, deposit your 5%–25% beneficiary share (or 50%–60% for MIDH components) via bank/DD.",
+          "Step 4 — Erection, Planting & Geo-Tagged DBT Release: Complete installation and planting within the stipulated timeline; after joint verification and geo-tagging by DHSO, the 75%–95% (or MIDH 40%–50%) subsidy is released."
+        ],
+        "te": [
+          "దశ 1 — ఆన్‌లైన్ నమోదు: horticulturedept.telangana.gov.in లో (లేదా మీసేవ / మండల ఉద్యాన అధికారి ద్వారా) పాలీహౌస్, షేడ్ నెట్, మల్చింగ్ లేదా పండ్ల తోటల పథకానికి నమోదు చేసుకోండి.",
+          "దశ 2 — క్షేత్ర పరిశీలన & కంపెనీ ఎంపిక: ఉద్యాన అధికారి భూమి & నీటి నాణ్యతను పరిశీలిస్తారు; పాలీహౌస్/షేడ్ నెట్ కోసం ఎంపానెల్డ్ కంపెనీని ఎంచుకుని బ్యాంకు లోన్/అంచనా పత్రం సమర్పించాలి.",
+          "దశ 3 — మంజూరు & రైతు వాటా చెల్లింపు: జిల్లా కమిటీ మంజూరు తర్వాత రైతు తన వాటా (5%–25% పాలీహౌస్ లేదా 50%–60% MIDH) ను బ్యాంకు/DD ద్వారా జమ చేయాలి.",
+          "దశ 4 — నిర్మాణం, నాట్లు & సబ్సిడీ విడుదల: నిర్మాణం & పంట సాగు పూర్తయి DHSO జియో-ట్యాగింగ్ తనిఖీ చేసిన తర్వాత రాయితీ విడుదలవుతుంది."
+        ]
+      },
+      "fees": {
+        "en": "₹0 government application fee. Beneficiary contribution is 25% (General) or 5% (SC/ST) for Telangana Polyhouses, and 50%–60% for standard MIDH horticulture components (orchards, plastic mulching, floriculture, pack-houses) within unit cost norms.",
+        "te": "ప్రభుత్వ దరఖాస్తు ఫీజు ₹0. రైతు వాటా పాలీహౌస్‌కు 25% (సాధారణ) లేదా 5% (SC/ST); సాధారణ MIDH పండ్ల తోటలు, మల్చింగ్, పూల సాగు & ప్యాక్‌హౌస్‌లకు యూనిట్ వ్యయంలో 50%–60% చెల్లించాలి."
+      },
+      "howToPay": {
+        "en": "No fee payable to the Horticulture Department; the non-subsidized farmer share (or bank term-loan margin) is paid via Demand Draft (DD) / RTGS / NEFT to the bank-linked project account or approved vendor escrow upon formal sanction.",
+        "te": "ఉద్యాన శాఖకు ఎలాంటి ఫీజు చెల్లించనవసరం లేదు; మంజూరు తర్వాత రైతు తన వాటాను బ్యాంకు టర్మ్-లోన్ ఖాతాకు లేదా ఆమోదిత సంస్థ ఎస్క్రో ఖాతాకు DD / RTGS / NEFT ద్వారా చెల్లించాలి."
+      },
+      "whereToAvail": {
+        "en": "Online at horticulturedept.telangana.gov.in and horticulture.tg.nic.in (or MeeSeva Centres); physically at the Mandal Horticulture Officer (HO) Office, District Horticulture & Sericulture Officer (DHSO) Office, and Centre of Excellence for Vegetables & Flowers (Jeedimetla / Mulugu).",
+        "te": "ఆన్‌లైన్‌లో horticulturedept.telangana.gov.in & horticulture.tg.nic.in (లేదా మీసేవ కేంద్రాలు); భౌతికంగా మండల ఉద్యాన అధికారి (HO), జిల్లా DHSO కార్యాలయం మరియు జీడిమెట్ల/ములుగు సెంటర్ ఆఫ్ ఎక్సలెన్స్."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Horticulture Component", "Subsidy Percentage", "Eligible Limit / Cost Norm"],
+          "te": ["ఉద్యాన విభాగం", "రాయితీ శాతం", "అర్హత పరిమితి / నిబంధన"]
+        },
+        "rows": {
+          "en": [
+            ["Naturally Ventilated Polyhouse (Telangana Flagship)", "75% (General) · 95% (SC/ST)", "200 sq.m to 12,000 sq.m (3 acres Gen / 1 acre SC-ST)"],
+            ["Shade Net House (Tubular / Flat Roof)", "50% (MIDH) · up to 75%–95% (State Polyhouse/Protected norm)", "Off-season vegetables, nurseries & capsicum/tomatoes"],
+            ["Plastic Mulching & High-Density Fruit Orchards", "50% of unit cost norm (MIDH)", "Up to 2 hectares per beneficiary (mango, guava, papaya, dragon fruit)"],
+            ["Floriculture (Marigold, Rose, Gerbera, Chrysanthemum)", "40%–50% of planting material norm", "Open-field & protected flower cultivation under MIDH"],
+            ["On-Farm Pack House / Cold Storage", "50% (Pack House) · 35%–50% (Cold Storage)", "Credit-linked back-ended subsidy under MIDH"]
+          ],
+          "te": [
+            ["నేచురల్లీ వెంటిలేటెడ్ పాలీహౌస్", "75% (సాధారణ) · 95% (SC/ST)", "200 చ.మీ. నుండి 12,000 చ.మీ. (సాధారణ 3 ఎకరాలు / SC-ST 1 ఎకరం)"],
+            ["షేడ్ నెట్ హౌస్", "50% (MIDH) · రాష్ట్ర పథకం కింద 75%–95%", "ఆఫ్-సీజన్ కూరగాయలు, నర్సరీలు & క్యాప్సికం సాగు"],
+            ["ప్లాస్టిక్ మల్చింగ్ & పండ్ల తోటలు", "50% యూనిట్ వ్యయంపై (MIDH)", "ఒక్కొక్కరికి 2 హెక్టార్ల వరకు (మామిడి, జామ, బొప్పాయి, డ్రాగన్ ఫ్రూట్)"],
+            ["పూల సాగు (బంతి, గులాబీ, జెర్బెరా)", "40%–50% నాటు ఖర్చుపై", "MIDH కింద బహిరంగ & పాలీహౌస్ పూల సాగు"],
+            ["ప్యాక్ హౌస్ / కోల్డ్ స్టోరేజీ", "50% (ప్యాక్ హౌస్) · 35%–50% (కోల్డ్ స్టోరేజీ)", "MIDH కింద బ్యాంకు రుణ అనుసంధాన బ్యాక్-ఎండెడ్ సబ్సిడీ"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Before investing in a polyhouse, complete the free hands-on training at the Telangana Horticulture Centre of Excellence (Jeedimetla or Mulugu) and sign a buyback/market linkage plan — protected cultivation delivers 4–6× yield only with proper fertigation and pest control.",
+        "te": "పాలీహౌస్ నిర్మించే ముందు జీడిమెట్ల లేదా ములుగులోని ఉద్యాన సెంటర్ ఆఫ్ ఎక్సలెన్స్‌లో ఉచిత శిక్షణ తీసుకోండి మరియు మార్కెట్ లింకేజీని ప్లాన్ చేసుకోండి — సరైన పోషక యాజమాన్యంతో 4–6 రెట్లు అధిక దిగుబడి వస్తుంది."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": { "en": "Telangana Horticulture Department — Protected Cultivation & MIDH Portal", "te": "తెలంగాణ ఉద్యానవన శాఖ — పాలీహౌస్ & MIDH పోర్టల్" },
+          "url": "https://horticulturedept.telangana.gov.in",
+          "goRef": "Telangana Polyhouse Subsidy Scheme & MIDH State Annual Action Plan",
+          "verify": { "en": "Check polyhouse registration forms, empanelled companies, unit cost norms, and district status.", "te": "పాలీహౌస్ దరఖాస్తులు, ఎంపానెల్డ్ కంపెనీలు & యూనిట్ ధరలను పరిశీలించండి." }
+        },
+        {
+          "type": "national",
+          "title": { "en": "Mission for Integrated Development of Horticulture (MIDH) — National Portal", "te": "సమగ్ర ఉద్యాన అభివృద్ధి మిషన్ (MIDH) — జాతీయ పోర్టల్" },
+          "url": "https://midh.gov.in",
+          "goRef": "MIDH Operational Guidelines (Ministry of Agriculture & Farmers Welfare, GoI)",
+          "verify": { "en": "Verify central cost norms and subsidy percentages for orchards, mulching, floriculture, and post-harvest infrastructure.", "te": "పండ్ల తోటలు, మల్చింగ్, పూల సాగు & ప్యాక్‌హౌస్ కేంద్ర సబ్సిడీ నిబంధనలను నిర్ధారించుకోండి." }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "oil-palm-mission-nmeo-op-telangana",
+      "deptId": "agriculture",
+      "kind": "opportunity",
+      "opportunitySector": "farming-agri",
+      "category": "opportunities-schemes",
+      "subcategoryId": "oil-palm-mission",
+      "officeType": "agriculture",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "National Mission on Edible Oils — Oil Palm (NMEO-OP) Telangana Subsidies",
+        "te": "జాతీయ వంట నూనెల మిషన్ — ఆయిల్ పామ్ (NMEO-OP) తెలంగాణ రాయితీలు"
+      },
+      "summary": {
+        "en": "Switch to high-income perennial Oil Palm cultivation across notified Telangana districts with subsidized planting material (₹7,500–₹11,600/acre), ₹16,800/acre 4-year gestation maintenance & intercropping support, TGMIP drip irrigation, and assured FFB buyback through Oilfed and allotted companies.",
+        "te": "తెలంగాణలో ఆయిల్ పామ్ సాగుకు NMEO-OP కింద మొక్కల సబ్సిడీ (ఎకరాకు ₹7,500–₹11,600), 4 ఏళ్ల నిర్వహణ & అంతర పంటల ప్రోత్సాహకం (ఎకరాకు ₹16,800), TGMIP బిందు సేద్యం సబ్సిడీ మరియు ఆయిల్‌ఫెడ్ / కేటాయించిన కంపెనీల ద్వారా ఖచ్చితమైన కొనుగోలు హామీ లభిస్తాయి."
+      },
+      "facts": {
+        "en": [
+          { "label": "Planting Material", "value": "₹7,500/acre (Indigenous) to ₹11,600/acre (Imported)" },
+          { "label": "4-Year Maintenance", "value": "₹16,800/acre for management & intercropping inputs" },
+          { "label": "Apply Mode", "value": "Online (horticulturedept.telangana.gov.in) / HO / Allotted Mill" },
+          { "label": "Helpline / Portal", "value": "040-23383520 · horticulture.tg.nic.in" }
+        ],
+        "te": [
+          { "label": "మొక్కల రాయితీ", "value": "ఎకరాకు ₹7,500 (దేశీయ) నుండి ₹11,600 (దిగుమతి)" },
+          { "label": "4 ఏళ్ల నిర్వహణ సాయం", "value": "ఎకరాకు ₹16,800 (ఎరువులు & అంతర పంటలకు)" },
+          { "label": "దరఖాస్తు విధానం", "value": "ఆన్‌లైన్ (horticulturedept.telangana.gov.in) / HO / కంపెనీ" },
+          { "label": "హెల్ప్‌లైన్ / పోర్టల్", "value": "040-23383520 · horticulture.tg.nic.in" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Eligible Farmers: Land-owning farmers in Telangana's notified Oil Palm mandals/districts (all major zones allotted to TGOILFED and authorized private oil palm processing companies) with assured irrigation.",
+          "Land & Irrigation Requirement: Suitable fertile red/black/alluvial soil (free from waterlogging) with borewell, open well, or canal water; drip irrigation is mandatory and supported via TGMIP.",
+          "Minimum Area: Farmers with 0.5 acre to 62.5 acres (25 hectares) can enroll; intercropping (cocoa, banana, vegetables, pulses) is encouraged during the 4-year gestation period.",
+          "Required Documents: Aadhaar card, Pattadar Passbook / Bhu Bharati RoR, bank passbook, Caste Certificate (for TGMIP drip 90%–100% subsidy), and farmer consent for the mandal-allotted processing company."
+        ],
+        "te": [
+          "అర్హులు: తెలంగాణలోని నోటిఫైడ్ ఆయిల్ పామ్ మండలాల్లో (TGOILFED మరియు ఆమోదిత ప్రాసెసింగ్ కంపెనీలకు కేటాయించిన జిల్లాల్లో) నీటి వసతి గల సాగు భూమి ఉన్న పట్టాదారు రైతులు.",
+          "భూమి & నీటి నిబంధన: నీరు నిలవని సారవంతమైన నేల మరియు బోర్/బావి/కాలువ నీటి సదుపాయం ఉండాలి; TGMIP ద్వారా డ్రిప్ ఇరిగేషన్ ఏర్పాటు తప్పనిసరి.",
+          "విస్తీర్ణ పరిమితి: కనీసం 0.5 ఎకరం నుండి గరిష్టంగా 25 హెక్టార్ల (62.5 ఎకరాలు) వరకు దరఖాస్తు చేసుకోవచ్చు; మొదటి 4 ఏళ్లు అంతర పంటలు (కొకోవా, అరటి, పప్పుధాన్యాలు, కూరగాయలు) వేసుకోవచ్చు.",
+          "అవసరమైన పత్రాలు: ఆధార్, పట్టాదారు పాస్‌బుక్, బ్యాంకు పాస్‌బుక్, కుల ధృవీకరణ పత్రం (డ్రిప్ రాయితీ కోసం) మరియు మండల కేటాయింపు కంపెనీ అంగీకార పత్రం."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Step 1 — Register Online or with Mandal Horticulture Officer: Apply via horticulturedept.telangana.gov.in (Oil Palm / TGMIP registration) or submit Aadhaar and Pattadar Passbook to your Mandal Horticulture Officer (HO) or allotted company field officer (e.g., TGOILFED).",
+          "Step 2 — Field Inspection & Drip Sanction: The Horticulture Officer verifies soil suitability and water availability, and processes your TGMIP Drip Irrigation sanction concurrently.",
+          "Step 3 — Collect Seedlings & Plant: Receive subsidized/free-subsidy-adjusted Oil Palm seedlings (about 57 plants/acre at 9m × 9m triangular spacing) from the authorized nursery.",
+          "Step 4 — Geo-Tagging & 4-Year DBT Releases: After plantation geo-tagging, receive annual maintenance and intercropping input subsidies directly via DBT for years 1 to 4, followed by assured Fresh Fruit Bunch (FFB) procurement at formula price."
+        ],
+        "te": [
+          "దశ 1 — ఆన్‌లైన్ లేదా HO వద్ద నమోదు: horticulturedept.telangana.gov.in లో ఆయిల్ పామ్/TGMIP పోర్టల్ ద్వారా లేదా మండల ఉద్యాన అధికారి (HO) / కేటాయించిన కంపెనీ (ఉదా: TGOILFED) ఫీల్డ్ ఆఫీసర్ వద్ద ఆధార్ & పాస్‌బుక్‌తో నమోదు చేసుకోండి.",
+          "దశ 2 — క్షేత్ర పరిశీలన & డ్రిప్ మంజూరు: ఉద్యాన అధికారి నేల & నీటి వసతిని తనిఖీ చేసి, సమాంతరంగా TGMIP డ్రిప్ ఇరిగేషన్ మంజూరు చేస్తారు.",
+          "దశ 3 — మొక్కల పంపిణీ & నాట్లు: ఆమోదిత నర్సరీల నుండి ఎకరాకు ~57 ఆయిల్ పామ్ మొక్కలు (9×9 మీ. త్రికోణ దూరంలో) పొంది నాటాలి.",
+          "దశ 4 — జియో-ట్యాగింగ్ & 4 ఏళ్ల DBT: నాట్లు వేసి జియో-ట్యాగింగ్ పూర్తయిన తర్వాత 1 నుండి 4వ సంవత్సరం వరకు నిర్వహణ & అంతర పంట సబ్సిడీ DBT ద్వారా జమ అవుతుంది; 4వ ఏట నుండి కంపెనీలు ప్రభుత్వ ధర ప్రకారం పంటను కొనుగోలు చేస్తాయి."
+        ]
+      },
+      "fees": {
+        "en": "₹0 application fee. Farmers receive ₹7,500/acre (indigenous) to ₹11,600/acre (imported) planting material subsidy plus ₹16,800/acre over 4 years for maintenance & intercropping (total ~₹24,300–₹28,400/acre), plus 70%–100% TGMIP drip subsidy and borewell/CHCs support where notified.",
+        "te": "దరఖాస్తు ఫీజు ₹0. మొక్కల కోసం ఎకరాకు ₹7,500 (దేశీయ) నుండి ₹11,600 (దిగుమతి) మరియు 4 ఏళ్ల నిర్వహణ & అంతర పంటలకు ₹16,800 (మొత్తం ~₹24,300–₹28,400/ఎకరాకు) రాయితీతో పాటు TGMIP డ్రిప్‌పై 70%–100% సబ్సిడీ లభిస్తుంది."
+      },
+      "howToPay": {
+        "en": "No fee payable to apply — planting material subsidies are adjusted against seedling cost (or credited via DBT), and annual 4-year gestation maintenance grants are transferred directly to the farmer's Aadhaar-seeded bank account via DBT.",
+        "te": "దరఖాస్తుకు ఎలాంటి ఫీజు లేదు — మొక్కల రాయితీ నర్సరీ ధరలో సర్దుబాటు అవుతుంది లేదా DBT ద్వారా వస్తుంది; 4 ఏళ్ల నిర్వహణ & అంతర పంటల ప్రోత్సాహకం నేరుగా రైతు బ్యాంకు ఖాతాలో DBT ద్వారా జమ అవుతుంది."
+      },
+      "whereToAvail": {
+        "en": "Online at horticulturedept.telangana.gov.in, horticulture.tg.nic.in, and nmeo.dac.gov.in; physically at the Mandal Horticulture Officer (HO), District Horticulture & Sericulture Officer (DHSO), or local TGOILFED / allotted Oil Palm company procurement centre.",
+        "te": "ఆన్‌లైన్‌లో horticulturedept.telangana.gov.in, horticulture.tg.nic.in మరియు nmeo.dac.gov.in; భౌతికంగా మండల ఉద్యాన అధికారి (HO), జిల్లా DHSO కార్యాలయం మరియు TGOILFED / కేటాయించిన ఆయిల్ పామ్ కంపెనీ కేంద్రం."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["NMEO-OP / Telangana Component", "Subsidy / Assistance Rate", "Schedule / Limit"],
+          "te": ["NMEO-OP / తెలంగాణ విభాగం", "రాయితీ / ప్రోత్సాహక మొత్తం", "గడువు / పరిమితి"]
+        },
+        "rows": {
+          "en": [
+            ["Planting Material (Indigenous / Imported)", "₹7,500/acre (Indigenous) · ₹11,600/acre (Imported)", "Up to 25 hectares per farmer (57 seedlings/acre)"],
+            ["Gestation Maintenance & Intercropping (Years 1–4)", "₹16,800/acre total across 4 years (₹4,200/acre/yr avg)", "DBT upon annual survival & intercrop verification"],
+            ["Drip Irrigation Integration (TGMIP)", "90%–100% (SC/ST) · 80% (BC/Small) · 70% (Others)", "Up to 5 hectares (12.5 acres) per farmer"],
+            ["Borewell / Water Harvesting / Replanting", "Up to ₹50,000/unit (Borewell/Pump where eligible) + FFB Viability Price", "Subject to district groundwater & NMEO-OP targets"]
+          ],
+          "te": [
+            ["మొక్కల సరఫరా (దేశీయ / దిగుమతి)", "ఎకరాకు ₹7,500 (దేశీయ) · ₹11,600 (దిగుమతి)", "రైతుకు గరిష్టంగా 25 హెక్టార్ల వరకు (ఎకరాకు 57 మొక్కలు)"],
+            ["4 ఏళ్ల నిర్వహణ & అంతర పంటలు (1–4 ఏళ్లు)", "4 ఏళ్లలో మొత్తం ఎకరాకు ₹16,800", "వార్షిక మొక్కల సంరక్షణ తనిఖీ తర్వాత DBT ద్వారా"],
+            ["బిందు సేద్యం (TGMIP డ్రిప్)", "90%–100% (SC/ST) · 80% (BC/చిన్న) · 70% (ఇతరులు)", "5 హెక్టార్ల (12.5 ఎకరాలు) వరకు"],
+            ["బోర్‌వెల్ / నీటి నిల్వ / హామీ ధర", "అర్హత గల చోట బోర్/పంపు సాయం + ఫార్ములా FFB ధర", "జిల్లా భూగర్భ జల నిబంధనలు & NMEO-OP లక్ష్యాల ప్రకారం"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Plant profitable intercrops like cocoa, banana, turmeric, or pulses during years 1–4 so your land earns steady annual cashflow before Oil Palm bunches start yielding in year 4. Also confirm your mandal's allotted processing company before buying saplings independently.",
+        "te": "ఆయిల్ పామ్ పంట దిగుబడి మొదలయ్యే మొదటి 4 ఏళ్లలో కొకోవా, అరటి, పసుపు లేదా పప్పుధాన్యాలను అంతర పంటలుగా వేస్తే నిరంతర ఆదాయం లభిస్తుంది. బయటి నుండి మొక్కలు కొనే ముందు మీ మండలానికి కేటాయించిన కంపెనీని సంప్రదించండి."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": { "en": "Telangana Horticulture Department — Telangana Oil Palm Mission", "te": "తెలంగాణ ఉద్యానవన శాఖ — తెలంగాణ ఆయిల్ పామ్ మిషన్" },
+          "url": "https://horticulture.tg.nic.in",
+          "goRef": "Telangana Oil Palm Mission & NMEO-OP State Implementation Guidelines",
+          "verify": { "en": "Check mandal-wise allotted Oil Palm companies, nursery rates, and subsidy releases.", "te": "మండలాల వారీగా కేటాయించిన కంపెనీలు, నర్సరీ ధరలు & రాయితీ వివరాలను తనిఖీ చేయండి." }
+        },
+        {
+          "type": "national",
+          "title": { "en": "National Mission on Edible Oils — Oil Palm (NMEO-OP) Official Portal", "te": "జాతీయ వంట నూనెల మిషన్ — ఆయిల్ పామ్ (NMEO-OP) పోర్టల్" },
+          "url": "https://nmeo.dac.gov.in",
+          "goRef": "NMEO-OP Operational Guidelines (Ministry of Agriculture & Farmers Welfare, GoI)",
+          "verify": { "en": "Verify central assistance norms, FFB viability price formula, and gestation period norms.", "te": "కేంద్ర సబ్సిడీ నిబంధనలు, FFB ధర ఫార్ములా & 4 ఏళ్ల నిర్వహణ మార్గదర్శకాలను చూడండి." }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "sericulture-mulberry-silk-subsidy",
+      "deptId": "agriculture",
+      "kind": "opportunity",
+      "opportunitySector": "farming-agri",
+      "category": "opportunities-schemes",
+      "subcategoryId": "sericulture-silk-farming",
+      "officeType": "agriculture",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "Sericulture & Mulberry Silk Farming Subsidies (Silk Samagra-2 & Telangana Sericulture)",
+        "te": "పట్టుపరిశ్రమ (సెరికల్చర్) & మల్బరీ సాగు రాయితీలు: సిల్క్ సమగ్ర-2 & తెలంగాణ పట్టు శాఖ"
+      },
+      "summary": {
+        "en": "Build a year-round high-return silk farming enterprise with 50%–65% subsidies on high-yielding mulberry plantations, silkworm rearing sheds, rearing trays/equipment, chawki centres, and reeling units jointly funded by the Telangana Sericulture Wing and Central Silk Board (Silk Samagra-2).",
+        "te": "తెలంగాణ పట్టుపరిశ్రమ విభాగం మరియు సెంట్రల్ సిల్క్ బోర్డ్ (సిల్క్ సమగ్ర-2) సంయుక్తంగా మల్బరీ తోటల పెంపకం, పట్టుపురుగుల పెంపకం షెడ్ల నిర్మాణం, పరికరాలు, చాకీ కేంద్రాలు మరియు రీలింగ్ యూనిట్లపై 50%–65% రాయితీలను అందిస్తాయి."
+      },
+      "facts": {
+        "en": [
+          { "label": "Subsidy Rate", "value": "50% (General) · 65%–75% (SC/ST & Women under Silk Samagra-2)" },
+          { "label": "Covered Assets", "value": "Mulberry saplings, rearing sheds, trays, tools & reeling units" },
+          { "label": "Apply Mode", "value": "District Assistant Director of Sericulture (ADS) / DHSO" },
+          { "label": "Helpline / Portal", "value": "040-23383520 · horticulture.tg.nic.in / csb.gov.in" }
+        ],
+        "te": [
+          { "label": "రాయితీ శాతం", "value": "50% (సాధారణ) · 65%–75% (SC/ST & మహిళలకు సిల్క్ సమగ్ర-2 కింద)" },
+          { "label": "వర్తించేవి", "value": "మల్బరీ మొక్కలు, పెంపకం షెడ్లు, ట్రేలు, యంత్రాలు & రీలింగ్" },
+          { "label": "దరఖాస్తు విధానం", "value": "జిల్లా అసిస్టెంట్ డైరెక్టర్ ఆఫ్ సెరికల్చర్ (ADS) / DHSO" },
+          { "label": "హెల్ప్‌లైన్ / పోర్టల్", "value": "040-23383520 · horticulture.tg.nic.in / csb.gov.in" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Eligible Farmers & Entrepreneurs: Small/marginal farmers and rural entrepreneurs in Telangana with at least 0.5–1.0 acre of irrigated agricultural land for mulberry cultivation, plus women SHGs/FPOs for Chawki Rearing Centres (CRCs) and silk reeling units.",
+          "Category Benefits: General farmers receive 50% assistance on approved unit costs, while SC/ST and women beneficiaries qualify for enhanced 65%–75% (Central + State share) under Silk Samagra-2 / Special Component Plans.",
+          "Training & Biosecurity: Beneficiaries must undergo basic silkworm rearing/disinfection orientation from the State Sericulture Training Centre or Central Silk Board.",
+          "Required Documents: Aadhaar card, Pattadar Passbook / land ownership proof, bank passbook, Caste Certificate (for SC/ST rates), passport photo, and building/shed estimate."
+        ],
+        "te": [
+          "అర్హులు: మల్బరీ సాగు కోసం కనీసం 0.5–1.0 ఎకరం నీటి వసతి గల భూమి ఉన్న తెలంగాణ రైతులు; చాకీ పెంపకం కేంద్రాలు (CRCs) & రీలింగ్ యూనిట్ల కోసం గ్రామీణ యువత, మహిళా SHGలు మరియు FPOలు.",
+          "వర్గ రాయితీలు: సాధారణ రైతులకు 50% రాయితీ; SC/ST మరియు మహిళా లబ్ధిదారులకు సిల్క్ సమగ్ర-2 కింద 65%–75% (కేంద్ర + రాష్ట్ర వాటా) రాయితీ లభిస్తుంది.",
+          "శిక్షణ: రాష్ట్ర పట్టుపరిశ్రమ శిక్షణా కేంద్రం లేదా సెంట్రల్ సిల్క్ బోర్డ్ ద్వారా పట్టుపురుగుల పెంపకం & క్రిమిసంహారక పద్ధతులపై ప్రాథమిక శిక్షణ తీసుకోవాలి.",
+          "అవసరమైన పత్రాలు: ఆధార్, పట్టాదారు పాస్‌బుక్, బ్యాంకు పాస్‌బుక్, కుల ధృవీకరణ పత్రం (SC/ST), ఫోటో మరియు షెడ్ నిర్మాణ అంచనా పత్రం."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Step 1 — Contact District Sericulture Office: Visit the Assistant Director of Sericulture (ADS) / DHSO Office in your district with Aadhaar and Pattadar Passbook to check annual Silk Samagra-2 and State Plan targets.",
+          "Step 2 — Mulberry Plantation & TGMIP Drip Link: Enroll for high-yielding V-1 / G-4 mulberry saplings/cuttings and link drip irrigation under TGMIP for year-round leaf production.",
+          "Step 3 — Construct Rearing Shed & Procure Equipment: After administrative sanction, construct the cross-ventilated silkworm rearing shed (as per CSB dimensions) and purchase shoot-rearing racks, mountages, and disinfectants.",
+          "Step 4 — Verification, DBT & Cocoon Marketing: Following ADS inspection and geo-tagging, receive subsidy via DBT, procure chawki worms from approved CRCs, and sell cocoons at Telangana Government Cocoon Markets (e.g., Jangaon, Suryapet, Shadnagar, Hindupur/regional centres) with production incentives where notified."
+        ],
+        "te": [
+          "దశ 1 — జిల్లా సెరికల్చర్ కార్యాలయాన్ని సంప్రదించండి: మీ జిల్లా అసిస్టెంట్ డైరెక్టర్ ఆఫ్ సెరికల్చర్ (ADS) / DHSO కార్యాలయంలో ఆధార్ & పాస్‌బుక్‌తో వార్షిక సిల్క్ సమగ్ర-2 లక్ష్యాలను తెలుసుకోండి.",
+          "దశ 2 — మల్బరీ నాట్లు & డ్రిప్ అనుసంధానం: అధిక దిగుబడినిచ్చే V-1 / G-4 మల్బరీ మొక్కల కోసం నమోదు చేసుకుని, TGMIP డ్రిప్ ఇరిగేషన్ అమర్చుకోండి.",
+          "దశ 3 — పెంపకం షెడ్ & పరికరాలు: మంజూరు పొందిన తర్వాత CSB ప్రమాణాల ప్రకారం గాలి వెలుతురు గల పట్టుపురుగుల షెడ్ నిర్మించి, ర్యాక్‌లు & చంద్రికలు కొనుగోలు చేయండి.",
+          "దశ 4 — తనిఖీ, DBT & పట్టుగూళ్ల విక్రయం: ADS జియో-ట్యాగింగ్ తనిఖీ తర్వాత సబ్సిడీ DBT ద్వారా జమ అవుతుంది; ఆపై ప్రభుత్వ పట్టుగూళ్ల మార్కెట్లలో (జనగామ, సూర్యాపేట, షాద్‌నగర్ మొదలైనవి) పట్టుగూళ్లను విక్రయించవచ్చు."
+        ]
+      },
+      "fees": {
+        "en": "₹0 government application fee. Subsidies cover 50% (General) to 65%–75% (SC/ST/Women) of approved unit cost norms for mulberry plantation, rearing houses, rearing appliances, and reeling units; farmers fund only the remaining 25%–50% beneficiary share.",
+        "te": "దరఖాస్తు ఫీజు ₹0. మల్బరీ తోటలు, పెంపకం షెడ్లు, పరికరాలు & రీలింగ్ యూనిట్లపై సాధారణ వర్గాలకు 50% మరియు SC/ST/మహిళలకు 65%–75% రాయితీ లభిస్తుంది; మిగిలిన 25%–50% మాత్రమే లబ్ధిదారుడు భరించాలి."
+      },
+      "howToPay": {
+        "en": "No payment is charged by the Sericulture Department for applying; the beneficiary share for shed construction or equipment is paid directly to contractors/suppliers (or funded via bank/KCC loan), and sanctioned subsidies are released directly via DBT.",
+        "te": "సెరికల్చర్ శాఖకు దరఖాస్తు రుసుము లేదు; షెడ్ నిర్మాణం/పరికరాల కోసం రైతు వాటాను నేరుగా సంబంధిత సరఫరాదారులకు/బ్యాంకు లోన్ ద్వారా చెల్లించాలి. మంజూరైన సబ్సిడీ DBT ద్వారా బ్యాంకు ఖాతాలో జమ అవుతుంది."
+      },
+      "whereToAvail": {
+        "en": "Physically at your District Assistant Director of Sericulture (ADS) / District Horticulture & Sericulture Officer (DHSO) Office and Government Cocoon Markets; scheme details and department contacts at horticulture.tg.nic.in and csb.gov.in.",
+        "te": "భౌతికంగా జిల్లా అసిస్టెంట్ డైరెక్టర్ ఆఫ్ సెరికల్చర్ (ADS) / DHSO కార్యాలయం మరియు ప్రభుత్వ పట్టుగూళ్ల మార్కెట్లు; అధికారిక సమాచారం కోసం horticulture.tg.nic.in మరియు csb.gov.in."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Sericulture Component (Silk Samagra-2 / State)", "General Beneficiary Subsidy", "SC / ST / Women Subsidy"],
+          "te": ["పట్టుపరిశ్రమ విభాగం (సిల్క్ సమగ్ర-2)", "సాధారణ రైతు రాయితీ", "SC / ST / మహిళా రాయితీ"]
+        },
+        "rows": {
+          "en": [
+            ["High-Yielding Mulberry Plantation & Kissan Nursery", "50% of approved unit cost", "65%–75% of approved unit cost"],
+            ["Silkworm Rearing House (Shed Construction)", "50% of CSB/State cost norm", "65%–75% of CSB/State cost norm"],
+            ["Rearing Appliances, Brush/Shoot Cutters & Disinfectants", "50%–75% as per Silk Samagra-2 / State norms", "65%–75% as per Silk Samagra-2 / State norms"],
+            ["Chawki Rearing Centre (CRC) & Automatic/Multi-end Reeling", "50%–75% credit/project linked", "65%–75% credit/project linked"]
+          ],
+          "te": [
+            ["మల్బరీ తోటల పెంపకం & కిసాన్ నర్సరీ", "యూనిట్ వ్యయంలో 50%", "యూనిట్ వ్యయంలో 65%–75%"],
+            ["పట్టుపురుగుల పెంపకం షెడ్ నిర్మాణం", "CSB/రాష్ట్ర ప్రమాణ వ్యయంలో 50%", "CSB/రాష్ట్ర ప్రమాణ వ్యయంలో 65%–75%"],
+            ["పెంపకం పరికరాలు, కట్టర్లు & క్రిమిసంహారకాలు", "సిల్క్ సమగ్ర-2 ప్రకారం 50%–75%", "సిల్క్ సమగ్ర-2 ప్రకారం 65%–75%"],
+            ["చాకీ పెంపకం కేంద్రం (CRC) & రీలింగ్ యూనిట్", "50%–75% ప్రాజెక్ట్ లింక్డ్ రాయితీ", "65%–75% ప్రాజెక్ట్ లింక్డ్ రాయితీ"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Always buy 2nd-moult Chawki worms from an authorized Chawki Rearing Centre (CRC) rather than hatching eggs yourself — this cuts early-stage crop failure risk dramatically and enables 6–8 cocoon harvests per year.",
+        "te": "గుడ్లను స్వయంగా పొదిగించే బదులు గుర్తింపు పొందిన చాకీ పెంపకం కేంద్రం (CRC) నుండి 2వ దశ చాకీ పురుగులను కొనుగోలు చేయండి — దీనివల్ల పంట నష్టం తగ్గి ఏడాదికి 6–8 పట్టుగూళ్ల పంటలు తీయవచ్చు."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": { "en": "Telangana Department of Horticulture & Sericulture", "te": "తెలంగాణ ఉద్యాన & పట్టుపరిశ్రమ శాఖ" },
+          "url": "https://horticulture.tg.nic.in",
+          "goRef": "Telangana Sericulture Wing & Silk Samagra-2 Convergence Guidelines",
+          "verify": { "en": "Locate District Sericulture (ADS/DHSO) officers, cocoon markets, and state support circulars.", "te": "జిల్లా సెరికల్చర్ అధికారులు, పట్టుగూళ్ల మార్కెట్లు & రాష్ట్ర పథకాల వివరాలు తెలుసుకోండి." }
+        },
+        {
+          "type": "national",
+          "title": { "en": "Central Silk Board (CSB) — Silk Samagra-2 Scheme", "te": "సెంట్రల్ సిల్క్ బోర్డ్ (CSB) — సిల్క్ సమగ్ర-2 పథకం" },
+          "url": "https://csb.gov.in",
+          "goRef": "Silk Samagra-2 Central Sector Scheme Guidelines (Ministry of Textiles, GoI)",
+          "verify": { "en": "Check national component norms, unit costs, and Central-State sharing ratios for mulberry & reeling.", "te": "మల్బరీ & రీలింగ్ యూనిట్ల జాతీయ వ్యయ ప్రమాణాలు మరియు కేంద్ర-రాష్ట్ర వాటాలను పరిశీలించండి." }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "mushroom-cultivation-midh-subsidy",
+      "deptId": "agriculture",
+      "kind": "opportunity",
+      "opportunitySector": "farming-agri",
+      "category": "opportunities-schemes",
+      "subcategoryId": "mushroom-micro-enterprise",
+      "officeType": "agriculture",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "Mushroom Cultivation Micro-Enterprise & Production Unit Subsidies (MIDH / Horticulture)",
+        "te": "పుట్టగొడుగుల సాగు (మష్రూమ్) శిక్షణ & సూక్ష్మ-పరిశ్రమ రాయితీలు (MIDH / ఉద్యాన శాఖ)"
+      },
+      "summary": {
+        "en": "Launch a low-land-footprint, fast-cycle Oyster, Milky, or Button Mushroom enterprise with up to 40%–50% MIDH subsidies for small mushroom huts, commercial production units (up to ₹12 Lakh subsidy on ₹30 Lakh norm), spawn labs, and compost units, backed by free KVK/Horticulture training.",
+        "te": "తక్కువ స్థలంలో వేగవంతమైన ఆదాయం ఇచ్చే ఆయిస్టర్, మిల్కీ లేదా బటన్ పుట్టగొడుగుల సాగు కోసం MIDH/ఉద్యాన శాఖ ద్వారా చిన్న షెడ్లకు 50%, వాణిజ్య యూనిట్లకు 40%–50% (₹30 లక్షల యూనిట్‌పై ₹12 లక్షల వరకు), స్పాన్ ల్యాబ్‌లకు రాయితీలు మరియు KVKలలో ఉచిత శిక్షణ లభిస్తాయి."
+      },
+      "facts": {
+        "en": [
+          { "label": "Subsidy Rate", "value": "40% General (up to ₹12L on ₹30L) · 50% Tribal/Special & Small Huts" },
+          { "label": "Unit Types", "value": "200 sq.ft low-cost huts, spawn labs, compost & AC button units" },
+          { "label": "Apply Mode", "value": "District Horticulture Officer (DHSO) + Bank Appraisal" },
+          { "label": "Helpline / Portal", "value": "040-23383520 · horticulture.tg.nic.in / midh.gov.in" }
+        ],
+        "te": [
+          { "label": "రాయితీ శాతం", "value": "40% సాధారణ (₹30L పై ₹12L వరకు) · 50% ప్రత్యేక/గిరిజన ప్రాంతాలు & చిన్న షెడ్లు" },
+          { "label": "యూనిట్ రకాలు", "value": "200 చ.అ. చిన్న షెడ్లు, స్పాన్ ల్యాబ్స్, కంపోస్ట్ & AC బటన్ యూనిట్లు" },
+          { "label": "దరఖాస్తు విధానం", "value": "జిల్లా ఉద్యాన అధికారి (DHSO) + బ్యాంకు ప్రాజెక్ట్ రిపోర్ట్" },
+          { "label": "హెల్ప్‌లైన్ / పోర్టల్", "value": "040-23383520 · horticulture.tg.nic.in / midh.gov.in" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Eligible Applicants: Individual farmers, unemployed rural/urban youth, women Self-Help Groups (SHGs), and Farmer Producer Organizations (FPOs) in Telangana.",
+          "Training & Space: Applicants do not need large agricultural land (a 200–1,000 sq.ft room/shed or leased premises suffices) and should complete a 3–5 day mushroom cultivation training at a KVK, PJTSAU, or SKLTSHU.",
+          "Credit-Linked Requirement (Commercial Units): Integrated commercial mushroom production, spawn-making, and compost pasteurization units above small-hut scale require a Detailed Project Report (DPR) appraised by a scheduled bank.",
+          "Required Documents: Aadhaar card, bank passbook, training certificate, site ownership or registered lease deed, DPR with machinery/civil quotations (for commercial units), and bank sanction letter."
+        ],
+        "te": [
+          "అర్హులు: తెలంగాణకు చెందిన రైతులు, నిరుద్యోగ గ్రామీణ/పట్టణ యువత, మహిళా స్వయం సహాయక సంఘాలు (SHGs) మరియు FPOలు.",
+          "స్థలం & శిక్షణ: దీనికి ఎక్కువ వ్యవసాయ భూమి అవసరం లేదు (200–1,000 చ.అ. గది/షెడ్ లేదా లీజు స్థలం సరిపోతుంది); KVK, PJTSAU లేదా SKLTSHU వద్ద 3–5 రోజుల పుట్టగొడుగుల పెంపకం శిక్షణ పొంది ఉండాలి.",
+          "బ్యాంకు అనుసంధానం: పెద్ద వాణిజ్య ఉత్పత్తి, స్పాన్ ల్యాబ్ లేదా కంపోస్ట్ యూనిట్లకు బ్యాంకు ద్వారా ఆమోదించబడిన సమగ్ర ప్రాజెక్ట్ రిపోర్ట్ (DPR) తప్పనిసరి.",
+          "అవసరమైన పత్రాలు: ఆధార్, బ్యాంకు పాస్‌బుక్, శిక్షణ సర్టిఫికెట్, స్థల/లీజు పత్రం, DPR & కొటేషన్లు మరియు బ్యాంకు లోన్ మంజూరు పత్రం."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Step 1 — Attend Free Hands-On Training: Complete mushroom cultivation & spawn-handling training at your District KVK (e.g., Rajendranagar, Wyra, Malyal, Palem) or Horticulture Training Institute.",
+          "Step 2 — Prepare Unit Proposal / Bank DPR: For a small backyard/SHG Oyster or Milky Mushroom hut, prepare a simple unit estimate; for a commercial Button/Spawn unit, obtain a bank term-loan sanction (or PMFME convergence for processing/packaging).",
+          "Step 3 — Apply via District Horticulture Office (DHSO): Submit your application, training proof, and bank appraisal to the DHSO for MIDH State Annual Action Plan sanction.",
+          "Step 4 — Setup, Inspection & Back-Ended Subsidy: Complete shed, rack, humidifier/chiller, or autoclave installation; after joint verification by Horticulture & Bank officials, the 40%–50% credit-linked subsidy is credited to your subsidy reserve account."
+        ],
+        "te": [
+          "దశ 1 — శిక్షణ పొందండి: మీ జిల్లా KVK (రాజేంద్రనగర్, వైరా, మల్యాల్, పాలెం మొదలైనవి) లేదా ఉద్యాన శిక్షణా కేంద్రంలో పుట్టగొడుగుల పెంపకం శిక్షణ పూర్తి చేయండి.",
+          "దశ 2 — ప్రాజెక్ట్ రిపోర్ట్ & బ్యాంకు అనుమతి: చిన్న షెడ్‌లకు సాధారణ అంచనా పత్రం, వాణిజ్య/స్పాన్ యూనిట్లకు బ్యాంకు టర్మ్-లోన్ మంజూరు (లేదా ప్రాసెసింగ్ కోసం PMFME) సిద్ధం చేసుకోండి.",
+          "దశ 3 — జిల్లా ఉద్యాన కార్యాలయంలో దరఖాస్తు: శిక్షణ పత్రం, DPR మరియు బ్యాంకు అప్రైజల్‌తో DHSO కార్యాలయంలో MIDH రాయితీకి దరఖాస్తు చేయండి.",
+          "దశ 4 — యూనిట్ స్థాపన & సబ్సిడీ: షెడ్, ర్యాక్‌లు, ఆటోక్లేవ్/చల్లదనపు యంత్రాలు ఏర్పాటు చేసిన తర్వాత ఉద్యాన & బ్యాంకు అధికారుల సంయుక్త తనిఖీ అనంతరం 40%–50% రాయితీ బ్యాంకు ఖాతాలో సర్దుబాటు అవుతుంది."
+        ]
+      },
+      "fees": {
+        "en": "₹0 government application fee at Horticulture offices (KVK trainings are free or charge only a minimal ₹200–₹500 kit/material fee). MIDH provides 40% credit-linked back-ended subsidy (50% in tribal/scheduled areas) up to ₹12 Lakh on a ₹30 Lakh commercial unit norm, and up to 50% on small mushroom huts.",
+        "te": "ఉద్యాన శాఖలో దరఖాస్తు ఫీజు ₹0 (KVK శిక్షణ ఉచితం లేదా మెటీరియల్ కోసం నామమాత్రపు ₹200–₹500). MIDH కింద వాణిజ్య యూనిట్లకు 40% (₹30 లక్షలపై ₹12 లక్షల వరకు; గిరిజన/ప్రత్యేక ప్రాంతాల్లో 50%) మరియు చిన్న షెడ్లకు 50% వరకు రాయితీ లభిస్తుంది."
+      },
+      "howToPay": {
+        "en": "No application fee payable to the government — project investment is funded via promoter margin + scheduled bank term loan (with credit-linked subsidy adjusted directly into the borrower's Subsidy Reserve Fund Account after inspection).",
+        "te": "ప్రభుత్వానికి ఎలాంటి దరఖాస్తు ఫీజు చెల్లించనవసరం లేదు — యూనిట్ ఖర్చును స్వంత వాటా + బ్యాంకు లోన్ ద్వారా భరించాలి; తనిఖీ తర్వాత సబ్సిడీ నేరుగా రుణ ఖాతాలోని సబ్సిడీ రిజర్వ్ ఫండ్‌కు జమ అవుతుంది."
+      },
+      "whereToAvail": {
+        "en": "Scheme guidelines at horticulture.tg.nic.in and midh.gov.in; physically at your District Horticulture & Sericulture Officer (DHSO) Office, Mandal Horticulture Officer (HO), District Industries Centre (DIC for PMFME value-addition), and PJTSAU / SKLTSHU Krishi Vigyan Kendras.",
+        "te": "మార్గదర్శకాలు horticulture.tg.nic.in & midh.gov.in లో; భౌతికంగా జిల్లా DHSO కార్యాలయం, మండల ఉద్యాన అధికారి (HO), DIC (PMFME ప్యాకేజింగ్ కోసం) మరియు PJTSAU / SKLTSHU KVKలు."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Mushroom Unit Type (MIDH Norms)", "Subsidy Percentage", "Cost Norm / Subsidy Cap"],
+          "te": ["పుట్టగొడుగుల యూనిట్ రకం (MIDH)", "రాయితీ శాతం", "గరిష్ట వ్యయ పరిమితి / రాయితీ"]
+        },
+        "rows": {
+          "en": [
+            ["Integrated Mushroom Production Unit (Public/Private)", "40% General · 50% Tribal/Special areas", "₹20L–₹30L cost norm (Subsidy up to ₹12 Lakh)"],
+            ["Mushroom Spawn Making Unit", "40% General · 50% Tribal/Special areas", "₹15L–₹20L cost norm (Subsidy up to ₹6L–₹10L)"],
+            ["Mushroom Compost Making Unit", "40% General · 50% Tribal/Special areas", "₹20L–₹30L cost norm (Credit-linked back-ended)"],
+            ["Small Low-Cost Mushroom Hut (200 sq.ft Oyster/Milky)", "Up to 50% assistance", "Ideal for Women SHGs & small farmers (~₹25,000–₹50,000 norm)"]
+          ],
+          "te": [
+            ["సమగ్ర పుట్టగొడుగుల ఉత్పత్తి యూనిట్", "40% సాధారణ · 50% గిరిజన/ప్రత్యేక ప్రాంతాలు", "₹20L–₹30L యూనిట్ వ్యయంపై ₹12 లక్షల వరకు రాయితీ"],
+            ["మష్రూమ్ స్పాన్ (విత్తన) తయారీ యూనిట్", "40% సాధారణ · 50% గిరిజన/ప్రత్యేక ప్రాంతాలు", "₹15L–₹20L వ్యయంపై ₹6L–₹10L వరకు రాయితీ"],
+            ["మష్రూమ్ కంపోస్ట్ తయారీ యూనిట్", "40% సాధారణ · 50% గిరిజన/ప్రత్యేక ప్రాంతాలు", "₹20L–₹30L వ్యయంపై బ్యాంకు రుణ అనుసంధాన సబ్సిడీ"],
+            ["చిన్న మష్రూమ్ షెడ్ (200 చ.అ. ఆయిస్టర్/మిల్కీ)", "50% వరకు రాయితీ", "మహిళా SHGలు & చిన్న రైతులకు అనుకూలం"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Start with Oyster or Milky mushrooms in Telangana's warm climate (low cooling cost, 25–30 day harvest cycle) and buy certified spawn only from PJTSAU / KVK or reputed labs before scaling into climate-controlled Button mushrooms.",
+        "te": "తెలంగాణ వాతావరణానికి తక్కువ ఖర్చుతో 25–30 రోజుల్లో దిగుబడి ఇచ్చే ఆయిస్టర్ లేదా మిల్కీ మష్రూమ్‌లతో ప్రారంభించి, KVK/PJTSAU నుండి నాణ్యమైన స్పాన్ కొనుగోలు చేయండి."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": { "en": "Telangana Horticulture Department — MIDH Horticulture Enterprise Wing", "te": "తెలంగాణ ఉద్యానవన శాఖ — MIDH ఉద్యాన పరిశ్రమల విభాగం" },
+          "url": "https://horticulture.tg.nic.in",
+          "goRef": "MIDH Mushroom Cultivation & Post-Harvest Infrastructure State Action Plan",
+          "verify": { "en": "Verify district MIDH physical targets and DHSO application windows.", "te": "జిల్లా వారీ MIDH లక్ష్యాలు మరియు DHSO దరఖాస్తు గడువులను తెలుసుకోండి." }
+        },
+        {
+          "type": "national",
+          "title": { "en": "MIDH Operational Guidelines — Mushroom Production, Spawn & Compost Units", "te": "MIDH మార్గదర్శకాలు — పుట్టగొడుగుల సాగు, స్పాన్ & కంపోస్ట్ యూనిట్లు" },
+          "url": "https://midh.gov.in",
+          "goRef": "MIDH Cost Norms Annexure (Ministry of Agriculture & Farmers Welfare, GoI)",
+          "verify": { "en": "Confirm official unit cost ceilings and 40%–50% credit-linked back-ended subsidy rules.", "te": "అధికారిక యూనిట్ వ్యయ పరిమితులు మరియు 40%–50% బ్యాంకు అనుసంధాన రాయితీ నిబంధనలను చూడండి." }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "farm-mechanization-smam-kisan-drones",
+      "deptId": "agriculture",
+      "kind": "opportunity",
+      "opportunitySector": "farming-agri",
+      "category": "opportunities-schemes",
+      "subcategoryId": "farm-mechanization-drones",
+      "officeType": "agriculture",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "Farm Mechanization (SMAM): Subsidized Tractors, Harvesters, CHCs & Kisan Drones (40%–80%)",
+        "te": "వ్యవసాయ యాంత్రీకరణ (SMAM): ట్రాక్టర్లు, హార్వెస్టర్లు, CHCలు & కిసాన్ డ్రోన్లపై 40%–80% రాయితీ"
+      },
+      "summary": {
+        "en": "Reduce farm labour shortages and launch machinery rental businesses under the Sub-Mission on Agricultural Mechanization (SMAM) via agrimachinery.nic.in — offering 40%–50% subsidies on tractors, implements & Custom Hiring Centres (CHCs), 40%–75% on Kisan Drones, and 80% for Women SHGs under Namo Drone Didi.",
+        "te": "వ్యవసాయ యాంత్రీకరణ ఉప-మిషన్ (SMAM) కింద agrimachinery.nic.in ద్వారా ట్రాక్టర్లు, యంత్ర పరికరాలు & కస్టమ్ హైరింగ్ సెంటర్లపై (CHCs) 40%–50%, కిసాన్ డ్రోన్లపై 40%–75% మరియు నమో డ్రోన్ దీదీ కింద మహిళా SHGలకు 80% వరకు రాయితీ లభిస్తుంది."
+      },
+      "facts": {
+        "en": [
+          { "label": "Subsidy Rate", "value": "40%–50% (Tractors/Tools/CHCs) · 40%–80% (Kisan Drones)" },
+          { "label": "Priority Groups", "value": "50% SC/ST/Women/Small Farmers · 75% FPOs · 80% SHG Drones" },
+          { "label": "Apply Mode", "value": "100% Online at agrimachinery.nic.in + MAO Verification" },
+          { "label": "Helpline / Portal", "value": "1800-180-1551 · agrimachinery.nic.in" }
+        ],
+        "te": [
+          { "label": "రాయితీ శాతం", "value": "40%–50% (ట్రాక్టర్లు/పరికరాలు/CHCs) · 40%–80% (కిసాన్ డ్రోన్లు)" },
+          { "label": "ప్రాధాన్యత వర్గాలు", "value": "SC/ST/మహిళలు/చిన్న రైతులు 50% · FPOలు 75% · SHG డ్రోన్లు 80%" },
+          { "label": "దరఖాస్తు విధానం", "value": "ఆన్‌లైన్ agrimachinery.nic.in + MAO తనిఖీ" },
+          { "label": "హెల్ప్‌లైన్ / పోర్టల్", "value": "1800-180-1551 · agrimachinery.nic.in" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Individual Farmers: Telangana farmers holding valid Pattadar Passbooks; SC/ST, Women, and Small/Marginal farmers (<2 hectares) receive 50% subsidy, while Other farmers receive 40% on approved implements and tractors.",
+          "Custom Hiring Centres (CHCs) & FPOs: Rural youth entrepreneurs, PACS, Cooperative Societies, and FPOs setting up machinery banks/CHCs (₹10 Lakh to ₹2.5 Crore project tiers) qualify for 40%–80% subsidy depending on group type.",
+          "Kisan Drones & Namo Drone Didi: Only DGCA Type-Certified agricultural spraying drones qualify; pilots must hold a DGCA Remote Pilot Certificate (RPC) and register drones on the Digital Sky platform.",
+          "Required Documents: Aadhaar card, Pattadar Passbook / land records, bank passbook, Caste Certificate (if SC/ST), dealer quotation for approved/tested machinery, and FPO/SHG registration docs (for CHC/Drone groups)."
+        ],
+        "te": [
+          "వ్యక్తిగత రైతులు: పట్టాదారు పాస్‌బుక్ ఉన్న తెలంగాణ రైతులు; SC/ST, మహిళలు & చిన్న/సన్నకారు రైతులకు (<2 హెక్టార్లు) 50%, ఇతర రైతులకు 40% రాయితీ వర్తిస్తుంది.",
+          "కస్టమ్ హైరింగ్ సెంటర్లు (CHCs) & FPOలు: గ్రామీణ యువత, PACS, సహకార సంఘాలు & FPOలు యంత్ర అద్దె కేంద్రాలు (₹10 లక్షల నుండి ₹2.5 కోట్ల వరకు) స్థాపించడానికి 40%–80% రాయితీకి అర్హులు.",
+          "కిసాన్ డ్రోన్లు & నమో డ్రోన్ దీదీ: DGCA టైప్-సర్టిఫైడ్ వ్యవసాయ డ్రోన్లు మాత్రమే అర్హం; ఆపరేటర్లకు DGCA రిమోట్ పైలట్ సర్టిఫికెట్ (RPC) & డిజిటల్ స్కై నమోదు తప్పనిసరి.",
+          "అవసరమైన పత్రాలు: ఆధార్, పట్టాదారు పాస్‌బుక్, బ్యాంకు పాస్‌బుక్, కుల ధృవీకరణ పత్రం, ఆమోదిత డీలర్ కొటేషన్ మరియు FPO/SHG నమోదు పత్రాలు."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Step 1 — Register on DBT Mechanization Portal: Visit agrimachinery.nic.in, click 'Registration' → 'Farmer' (or 'Entrepreneur/FPO' for CHCs), authenticate with Aadhaar, and select Telangana state and your district/mandal.",
+          "Step 2 — Select Equipment & Upload Documents: Choose Tractor, Rotavator/Harvester, Power Tiller, CHC Package, or Kisan Drone from the approved manufacturer list, upload land/caste/bank proofs, and submit.",
+          "Step 3 — MAO / District Officer Approval & Purchase: Once your Mandal Agriculture Officer (MAO) and District Agriculture Officer (DAO) issue the online sanction order, purchase the machine from the authorized dealer via bank payment/loan.",
+          "Step 4 — Physical Verification & DBT Release: Submit the GST invoice and RC/Digital Sky UIN (for tractors/drones) for MAO geo-tagged physical verification; the 40%–80% subsidy is credited directly to your bank account via DBT."
+        ],
+        "te": [
+          "దశ 1 — పోర్టల్‌లో నమోదు: agrimachinery.nic.in లో 'Registration' → 'Farmer' (లేదా CHC కోసం 'Entrepreneur/FPO') ఎంచుకుని ఆధార్ ద్వారా తెలంగాణ & మీ మండల వివరాలతో నమోదు చేసుకోండి.",
+          "దశ 2 — యంత్రం ఎంపిక & అప్‌లోడ్: ఆమోదిత కంపెనీల జాబితా నుండి ట్రాక్టర్, రోటావేటర్, హార్వెస్టర్, CHC లేదా కిసాన్ డ్రోన్ ఎంచుకుని పత్రాలు అప్‌లోడ్ చేయండి.",
+          "దశ 3 — మంజూరు & కొనుగోలు: MAO మరియు జిల్లా వ్యవసాయ అధికారి (DAO) ఆన్‌లైన్ మంజూరు ఉత్తర్వు ఇచ్చిన తర్వాత బ్యాంకు చెల్లింపు/లోన్ ద్వారా డీలర్ వద్ద యంత్రం కొనుగోలు చేయండి.",
+          "దశ 4 — తనిఖీ & DBT జమ: GST బిల్లు మరియు RC/డిజిటల్ స్కై UIN సమర్పించి MAO భౌతిక తనిఖీ పూర్తయిన తర్వాత 40%–80% సబ్సిడీ నేరుగా బ్యాంకు ఖాతాలో జమ అవుతుంది."
+        ]
+      },
+      "fees": {
+        "en": "₹0 portal registration fee on agrimachinery.nic.in. Subsidies range from 40%–50% for tractors/implements/individual drones (up to ₹4L–₹5L cap on drones), 75% for FPO Kisan Drones, and 80% (up to ₹8 Lakh) for Women SHGs under Namo Drone Didi.",
+        "te": "agrimachinery.nic.in పోర్టల్‌లో నమోదు ఫీజు ₹0. ట్రాక్టర్లు/పరికరాలకు 40%–50%, వ్యక్తిగత డ్రోన్లకు 40%–50% (₹4L–₹5L వరకు), FPO డ్రోన్లకు 75% మరియు నమో డ్రోన్ దీదీ మహిళా SHGలకు 80% (₹8 లక్షల వరకు) రాయితీ లభిస్తుంది."
+      },
+      "howToPay": {
+        "en": "No fee payable to apply — farmers/CHCs pay the machinery dealer via RTGS/NEFT/bank loan (never cash) against a valid GST invoice, and the sanctioned subsidy is reimbursed directly via DBT to the beneficiary's Aadhaar-linked bank account.",
+        "te": "దరఖాస్తుకు ఎలాంటి చెల్లింపు లేదు — యంత్రం కొనుగోలు మొత్తాన్ని డీలర్‌కు బ్యాంకు ఖాతా/లోన్ ద్వారా (RTGS/NEFT) GST బిల్లుతో చెల్లించాలి; మంజూరైన సబ్సిడీ నేరుగా లబ్ధిదారుని బ్యాంకు ఖాతాలోకి DBT ద్వారా జమ అవుతుంది."
+      },
+      "whereToAvail": {
+        "en": "100% online at agrimachinery.nic.in (and state updates at agri.telangana.gov.in); verification and guidance physically at your Rythu Vedika (AEO), Mandal Agriculture Officer (MAO) Office, or District Agriculture Officer (DAO) Office.",
+        "te": "పూర్తిగా ఆన్‌లైన్‌లో agrimachinery.nic.in (రాష్ట్ర వివరాలు agri.telangana.gov.in); భౌతిక తనిఖీ & మార్గదర్శకత్వం కోసం రైతు వేదిక (AEO), మండల వ్యవసాయ కార్యాలయం (MAO) లేదా జిల్లా వ్యవసాయ కార్యాలయం (DAO)."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Machinery / Drone Category (SMAM)", "Subsidy Rate", "Maximum Cap / Beneficiary"],
+          "te": ["యంత్రం / డ్రోన్ విభాగం (SMAM)", "రాయితీ శాతం", "గరిష్ట పరిమితి / అర్హులు"]
+        },
+        "rows": {
+          "en": [
+            ["Tractors (up to 40 PTO HP) & Power Tillers", "50% (SC/ST/Women/Small) · 40% (Others)", "Capped per SMAM component table (~₹1.25L–₹3L for tractors)"],
+            ["Implements (Rotavator, Seed Drill, Straw Reaper, Baler)", "50% (SC/ST/Women/Small) · 40% (Others)", "As per per-implement SMAM ceiling"],
+            ["Custom Hiring Centres (CHCs) & Hi-Tech Hubs", "40% (Private/Entrepreneurs) · up to 80% (Rural Co-ops/PACS up to ₹10L)", "Project sizes ₹10L to ₹2.5 Crore"],
+            ["Kisan Drones (Individual / Agri-Graduates / CHCs)", "40%–50% of drone cost", "Up to ₹4 Lakh (Farmers/CHCs) · ₹5 Lakh (Agri-graduates)"],
+            ["Kisan Drones for FPOs & Namo Drone Didi (Women SHGs)", "75% (FPOs) · 80% (Women SHGs)", "Up to ₹8 Lakh (including drone, batteries & pilot training)"]
+          ],
+          "te": [
+            ["ట్రాక్టర్లు (40 PTO HP వరకు) & పవర్ టిల్లర్లు", "50% (SC/ST/మహిళలు/చిన్న) · 40% (ఇతరులు)", "SMAM నిబంధనల ప్రకారం గరిష్ట పరిమితి వర్తిస్తుంది"],
+            ["పరికరాలు (రోటావేటర్, సీడ్ డ్రిల్, స్ట్రా రీపర్)", "50% (SC/ST/మహిళలు/చిన్న) · 40% (ఇతరులు)", "ప్రతి పరికరానికి SMAM సీలింగ్ ప్రకారం"],
+            ["కస్టమ్ హైరింగ్ సెంటర్లు (CHCs)", "40% (వ్యక్తులు) · 80% వరకు (సహకార సంఘాలు/PACS ₹10L వరకు)", "₹10 లక్షల నుండి ₹2.5 కోట్ల వరకు ప్రాజెక్టులు"],
+            ["కిసాన్ డ్రోన్లు (రైతులు / అగ్రి-గ్రాడ్యుయేట్లు / CHCs)", "డ్రోన్ ధరలో 40%–50%", "₹4 లక్షల వరకు (రైతులు) · ₹5 లక్షల వరకు (అగ్రి-గ్రాడ్యుయేట్లు)"],
+            ["FPO డ్రోన్లు & నమో డ్రోన్ దీదీ (మహిళా SHGలు)", "75% (FPOలు) · 80% (మహిళా SHGలు)", "₹8 లక్షల వరకు (డ్రోన్, బ్యాటరీలు & పైలట్ శిక్షణతో)"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Never buy a tractor, implement, or drone BEFORE receiving your formal online sanction letter on agrimachinery.nic.in — pre-sanction purchases are automatically disqualified from subsidy. Always verify the machine's Test Report validity on the portal.",
+        "te": "agrimachinery.nic.in నుండి అధికారిక మంజూరు పత్రం రాకముందే ట్రాక్టర్ లేదా డ్రోన్ కొనుగోలు చేయకండి — మంజూరుకు ముందు కొనుగోళ్లకు సబ్సిడీ రాదు. పోర్టల్‌లో యంత్రం టెస్ట్ రిపోర్ట్ చెల్లుబాటును ముందే నిర్ధారించుకోండి."
+      },
+      "sources": [
+        {
+          "type": "national",
+          "title": { "en": "Sub-Mission on Agricultural Mechanization (SMAM) — DBT Portal", "te": "వ్యవసాయ యాంత్రీకరణ ఉప-మిషన్ (SMAM) — DBT పోర్టల్" },
+          "url": "https://agrimachinery.nic.in",
+          "goRef": "SMAM & Kisan Drone / Namo Drone Didi Operational Guidelines (Ministry of Agriculture & Farmers Welfare, GoI)",
+          "verify": { "en": "Register online, view Telangana approved machinery/dealer lists, subsidy caps, and application status.", "te": "ఆన్‌లైన్ నమోదు, ఆమోదిత యంత్రాలు/డీలర్ల జాబితా & దరఖాస్తు స్థితిని తనిఖీ చేయండి." }
+        },
+        {
+          "type": "portal",
+          "title": { "en": "Department of Agriculture, Government of Telangana", "te": "వ్యవసాయ శాఖ, తెలంగాణ ప్రభుత్వం" },
+          "url": "https://agri.telangana.gov.in",
+          "goRef": "Telangana State Farm Mechanization Annual Action Plan",
+          "verify": { "en": "Check seasonal state farm mechanization notifications and district MAO/DAO contacts.", "te": "రాష్ట్ర యాంత్రీకరణ ప్రకటనలు మరియు జిల్లా MAO/DAO వివరాలను చూడండి." }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "agri-clinics-agri-business-centres-acabc",
+      "deptId": "agriculture",
+      "kind": "opportunity",
+      "opportunitySector": "youth-skills",
+      "category": "opportunities-schemes",
+      "subcategoryId": "agri-entrepreneurship-acabc",
+      "officeType": "agriculture",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "Agri-Clinics & Agri-Business Centres (ACABC): 36%–44% NABARD Subsidy & Free Training",
+        "te": "అగ్రి-క్లినిక్స్ & అగ్రి-బిజినెస్ సెంటర్లు (ACABC): 36%–44% నాబార్డ్ రాయితీ & ఉచిత శిక్షణ"
+      },
+      "summary": {
+        "en": "Turn agricultural education into a profitable rural business with ACABC (coordinated by MANAGE Hyderabad & NABARD): get free 45-day residential training, term loans up to ₹20 Lakh (individual) or ₹1 Crore (group), and a 36%–44% composite back-ended NABARD subsidy to launch soil labs, input hubs, seed units, or farm clinics.",
+        "te": "వ్యవసాయ విద్యను లాభదాయక గ్రామీణ వ్యాపారంగా మార్చుకోండి: MANAGE హైదరాబాద్ & నాబార్డ్ ద్వారా 45 రోజుల ఉచిత శిక్షణ, వ్యక్తులకు ₹20 లక్షలు (బృందాలకు ₹1 కోటి) వరకు బ్యాంకు రుణం మరియు భూసార ల్యాబ్‌లు, సీడ్ యూనిట్లు లేదా అగ్రి-క్లినిక్‌ల స్థాపనకు 36%–44% నాబార్డ్ సబ్సిడీ లభిస్తుంది."
+      },
+      "facts": {
+        "en": [
+          { "label": "NABARD Subsidy", "value": "44% (Women / SC / ST / PwD) · 36% (General Category)" },
+          { "label": "Project Ceiling", "value": "Up to ₹20 Lakh (Individual) · ₹1 Crore (Group of 5+)" },
+          { "label": "Apply Mode", "value": "Online at acabcmis.gov.in / manage.gov.in + Bank Loan" },
+          { "label": "Helpline / Portal", "value": "040-24594509 (MANAGE) · acabcmis.gov.in" }
+        ],
+        "te": [
+          { "label": "నాబార్డ్ రాయితీ", "value": "44% (మహిళలు / SC / ST / దివ్యాంగులు) · 36% (ఇతరులు)" },
+          { "label": "ప్రాజెక్ట్ పరిమితి", "value": "₹20 లక్షలు (వ్యక్తిగతం) · ₹1 కోటి (5+ బృందం)" },
+          { "label": "దరఖాస్తు విధానం", "value": "ఆన్‌లైన్ acabcmis.gov.in / manage.gov.in + బ్యాంకు రుణం" },
+          { "label": "హెల్ప్‌లైన్ / పోర్టల్", "value": "040-24594509 (MANAGE) · acabcmis.gov.in" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Educational Qualification: Graduates in Agriculture and allied sectors (Horticulture, Veterinary, Dairy, Forestry, Fisheries, Sericulture, Agri-Engineering, Biotechnology) from SAUs/ICAR/UGC universities; also covers Diploma holders in Agriculture/allied fields and Biology/Botany/Zoology/Chemistry graduates or Intermediate Agriculture passouts (2+ years work/subject rules apply).",
+          "Age Limit: Applicants must be between 18 and 60 years of age.",
+          "Mandatory 45-Day Training: Completion of the free 45-day residential entrepreneurship training at a MANAGE-approved Nodal Training Institute (NTI) in Telangana (e.g., MANAGE Rajendranagar Hyderabad or designated NTIs) is compulsory before bank loan subsidy eligibility.",
+          "Required Documents: Aadhaar card, educational degree/diploma certificates, Caste/Disability certificate (for 44% subsidy), ACABC NTI training completion certificate, and Detailed Project Report (DPR) for one of the 32+ approved agri-venture categories."
+        ],
+        "te": [
+          "విద్యార్హత: వ్యవసాయ, ఉద్యాన, పశువైద్య, డెయిరీ, మత్స్య, పట్టుపరిశ్రమ, అగ్రి-ఇంజనీరింగ్ లేదా బయోటెక్నాలజీ డిగ్రీ/డిప్లొమా పూర్తి చేసినవారు; అలాగే ఇంటర్ అగ్రికల్చర్ లేదా బయోలాజికల్ సైన్స్ గ్రాడ్యుయేట్లు కూడా అర్హులు.",
+          "వయోపరిమితి: దరఖాస్తుదారుని వయసు 18 నుండి 60 సంవత్సరాల మధ్య ఉండాలి.",
+          "తప్పనిసరి శిక్షణ: రుణం & రాయితీ పొందడానికి ముందు హైదరాబాద్‌లోని MANAGE (రాజేంద్రనగర్) లేదా ఆమోదిత నోడల్ శిక్షణా సంస్థ (NTI) లో 45 రోజుల ఉచిత రెసిడెన్షియల్ శిక్షణ పూర్తి చేయాలి.",
+          "అవసరమైన పత్రాలు: ఆధార్, విద్యార్హత సర్టిఫికెట్లు, కుల/దివ్యాంగ ధృవీకరణ పత్రం (44% సబ్సిడీ కోసం), ACABC శిక్షణ సర్టిఫికెట్ మరియు సమగ్ర ప్రాజెక్ట్ రిపోర్ట్ (DPR)."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Step 1 — Apply for 45-Day Free Training: Register online on acabcmis.gov.in (linked from manage.gov.in), choose a Telangana Nodal Training Institute (NTI), attend interview selection, and complete the 45-day free residential training (food & accommodation covered).",
+          "Step 2 — Prepare DPR with NTI Handholding: During the training, NTIs help you draft a bankable DPR (e.g., Soil & Water Testing Lab, Seed Processing, Vermicompost, Dairy/Poultry Clinic, Custom Hiring Centre, Input Hub, or Apiculture/Mushroom unit).",
+          "Step 3 — Apply for Bank Term Loan: Submit the DPR and ACABC Training Certificate to any scheduled commercial bank, RRB, or Cooperative Bank (or via jansamarth.in where mapped); loans up to ₹5 Lakh require no collateral.",
+          "Step 4 — NABARD Back-Ended Subsidy Release: Upon loan sanction and unit establishment, the financing bank claims the 36% or 44% upfront composite subsidy from NABARD (adjusted against loan principal after a 3-year lock-in period)."
+        ],
+        "te": [
+          "దశ 1 — 45 రోజుల ఉచిత శిక్షణకు దరఖాస్తు: acabcmis.gov.in లో నమోదు చేసుకుని, తెలంగాణలోని NTI కేంద్రాన్ని ఎంచుకుని ఇంటర్వ్యూ ద్వారా 45 రోజుల ఉచిత శిక్షణ (భోజనం & వసతి ఉచితం) పూర్తి చేయండి.",
+          "దశ 2 — DPR తయారీ: శిక్షణ సమయంలో NTI నిపుణుల సహాయంతో భూసార పరీక్షా ల్యాబ్, సీడ్ ప్రాసెసింగ్, అగ్రి-ఇన్‌పుట్ సెంటర్, CHC, డెయిరీ లేదా మష్రూమ్ యూనిట్ కోసం DPR రూపొందించండి.",
+          "దశ 3 — బ్యాంకు రుణ దరఖాస్తు: శిక్షణ సర్టిఫికెట్ & DPR ను సమీప వాణిజ్య బ్యాంకు, RRB లేదా సహకార బ్యాంకులో సమర్పించండి (₹5 లక్షల వరకు కొలేటరల్ సెక్యూరిటీ అవసరం లేదు).",
+          "దశ 4 — నాబార్డ్ సబ్సిడీ విడుదల: లోన్ మంజూరు & యూనిట్ స్థాపన తర్వాత బ్యాంకు నాబార్డ్ నుండి 36% లేదా 44% కాంపోజిట్ సబ్సిడీని క్లెయిమ్ చేసి (3 ఏళ్ల లాక్-ఇన్ తర్వాత) రుణ అసలులో సర్దుబాటు చేస్తుంది."
+        ]
+      },
+      "fees": {
+        "en": "₹0 training & application fee — the 45-day residential training (including boarding, lodging & handholding) is 100% free, funded by the Ministry of Agriculture via MANAGE. Credit-linked subsidy is 44% for Women, SC/ST, and PwD candidates, and 36% for General candidates.",
+        "te": "శిక్షణ & దరఖాస్తు ఫీజు ₹0 — భోజనం & వసతితో సహా 45 రోజుల శిక్షణ పూర్తిగా ఉచితం. మహిళలు, SC/ST & దివ్యాంగులకు 44% మరియు సాధారణ వర్గాలకు 36% బ్యాంకు రుణ అనుసంధాన సబ్సిడీ లభిస్తుంది."
+      },
+      "howToPay": {
+        "en": "No fee payable to MANAGE or NABARD — the promoter contributes only the bank's margin money (0%–20% depending on loan slab; collateral-free up to ₹5 Lakh), and NABARD releases the 36%–44% composite subsidy directly to the lending bank's Subsidy Reserve Fund Account.",
+        "te": "MANAGE లేదా నాబార్డ్‌కు ఎలాంటి ఫీజు చెల్లించనవసరం లేదు — బ్యాంకు నిబంధనల ప్రకారం స్వంత మార్జిన్ వాటా మాత్రమే సమకూర్చాలి (₹5 లక్షల వరకు పూచీకత్తు లేదు); నాబార్డ్ సబ్సిడీని నేరుగా బ్యాంకుకు విడుదల చేస్తుంది."
+      },
+      "whereToAvail": {
+        "en": "Online at acabcmis.gov.in, manage.gov.in, and jansamarth.in; physically at MANAGE (National Institute of Agricultural Extension Management), Rajendranagar, Hyderabad (500030), empanelled NTIs across Telangana districts, and any Scheduled Commercial / Rural Bank branch.",
+        "te": "ఆన్‌లైన్‌లో acabcmis.gov.in, manage.gov.in & jansamarth.in; భౌతికంగా MANAGE (నేషనల్ ఇన్‌స్టిట్యూట్ ఆఫ్ అగ్రికల్చరల్ ఎక్స్‌టెన్షన్ మేనేజ్‌మెంట్), రాజేంద్రనగర్, హైదరాబాద్, రాష్ట్రంలోని NTI కేంద్రాలు & బ్యాంకు శాఖలు."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["ACABC Parameter", "General Category", "Women / SC / ST / PwD"],
+          "te": ["ACABC అంశం", "సాధారణ వర్గం", "మహిళలు / SC / ST / దివ్యాంగులు"]
+        },
+        "rows": {
+          "en": [
+            ["Composite Back-Ended NABARD Subsidy", "36% of Total Financial Outlay (TFO)", "44% of Total Financial Outlay (TFO)"],
+            ["Eligible Loan Ceiling (Individual / Group)", "Up to ₹20 Lakh (Individual) · ₹1 Crore (5+ group)", "Up to ₹20 Lakh (Individual) · ₹1 Crore (5+ group)"],
+            ["45-Day Residential Training & 1-Yr Handholding", "100% Free at MANAGE / NTIs", "100% Free at MANAGE / NTIs"],
+            ["Collateral Security Requirement", "Nil up to ₹5 Lakh loan (RBI priority sector norm)", "Nil up to ₹5 Lakh loan (CGTMSE coverage available above ₹5L)"]
+          ],
+          "te": [
+            ["నాబార్డ్ కాంపోజిట్ బ్యాక్-ఎండెడ్ సబ్సిడీ", "మొత్తం ప్రాజెక్ట్ వ్యయంలో 36%", "మొత్తం ప్రాజెక్ట్ వ్యయంలో 44%"],
+            ["గరిష్ట రుణ పరిమితి (వ్యక్తిగత / బృందం)", "₹20 లక్షలు (వ్యక్తి) · ₹1 కోటి (5+ బృందం)", "₹20 లక్షలు (వ్యక్తి) · ₹1 కోటి (5+ బృందం)"],
+            ["45 రోజుల ఉచిత శిక్షణ & 1 ఏడాది సహాయం", "MANAGE / NTIలలో 100% ఉచితం", "MANAGE / NTIలలో 100% ఉచితం"],
+            ["బ్యాంకు పూచీకత్తు నిబంధన", "₹5 లక్షల వరకు పూచీకత్తు లేదు", "₹5 లక్షల వరకు పూచీకత్తు లేదు (పైన CGTMSE సదుపాయం)"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Even if you plan to self-finance your Agri-Clinic or Soil Lab, still complete the free 45-day MANAGE training — the NTI certificate unlocks state pesticide/seed/fertilizer dealership eligibility preferences and NABARD project credibility. Note that at least 4 of 5 members in a ₹1 Crore group project must be trained agri-graduates.",
+        "te": "మీరు సొంత పెట్టుబడితో అగ్రి-క్లినిక్/ఎరువుల దుకాణం పెట్టాలనుకున్నా MANAGE లో 45 రోజుల ఉచిత శిక్షణ పూర్తి చేయండి — ఈ సర్టిఫికెట్ లైసెన్సులు & నాబార్డ్ గుర్తింపుకు ఎంతో ఉపయోగపడుతుంది. ₹1 కోటి గ్రూప్ ప్రాజెక్టులో 5 మందిలో కనీసం 4 గురు శిక్షణ పొందిన అగ్రి-గ్రాడ్యుయేట్లు ఉండాలి."
+      },
+      "sources": [
+        {
+          "type": "national",
+          "title": { "en": "MANAGE Hyderabad — Agri-Clinics & Agri-Business Centres (ACABC)", "te": "MANAGE హైదరాబాద్ — అగ్రి-క్లినిక్స్ & అగ్రి-బిజినెస్ సెంటర్లు (ACABC)" },
+          "url": "https://www.manage.gov.in",
+          "goRef": "ACABC Central Sector Scheme Guidelines (Ministry of Agriculture & Farmers Welfare, MANAGE & NABARD)",
+          "verify": { "en": "Check Telangana NTI training calendars, 32+ eligible agri-business models, and MANAGE Rajendranagar contacts.", "te": "తెలంగాణ NTI శిక్షణా తేదీలు, అర్హత గల 32+ వ్యాపార నమూనాలు & MANAGE వివరాలను చూడండి." }
+        },
+        {
+          "type": "national",
+          "title": { "en": "ACABC Management Information System (Online Training & Subsidy Portal)", "te": "ACABC ఆన్‌లైన్ పోర్టల్ — శిక్షణ & సబ్సిడీ దరఖాస్తు" },
+          "url": "https://acabcmis.gov.in",
+          "goRef": "ACABC Scheme Subsidy & NTI Monitoring Guidelines (GoI)",
+          "verify": { "en": "Apply online for the 45-day free training and track bank loan / NABARD subsidy status.", "te": "45 రోజుల ఉచిత శిక్షణకు ఆన్‌లైన్ దరఖాస్తు & నాబార్డ్ సబ్సిడీ స్థితిని ట్రాక్ చేయండి." }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "pm-kisan-kcc-pkvy-organic-farming",
+      "deptId": "agriculture",
+      "kind": "welfare",
+      "opportunitySector": null,
+      "category": "land-agriculture",
+      "subcategoryId": "farmer-income-credit-organic",
+      "officeType": "agriculture",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "PM-KISAN (₹6,000/Year), Kisan Credit Card (4% Interest) & PKVY Organic Farming",
+        "te": "పీఎం-కిసాన్ (ఏటా ₹6,000), కిసాన్ క్రెడిట్ కార్డు (4% వడ్డీ) & PKVY సేంద్రీయ వ్యవసాయం"
+      },
+      "summary": {
+        "en": "Maximize central-state farmer entitlements: receive ₹6,000/year in three ₹2,000 DBT installments under PM-KISAN, access short-term crop & allied loans via Kisan Credit Card (KCC) at an effective 4% p.a. interest rate, and join 50-acre Paramparagat Krishi Vikas Yojana (PKVY) organic farming clusters with PGS-India certification.",
+        "te": "పీఎం-కిసాన్ ద్వారా ఏటా మూడు విడతల్లో ₹6,000 (₹2,000×3) ఆదాయ సాయం, కిసాన్ క్రెడిట్ కార్డు (KCC) ద్వారా సకాలంలో చెల్లింపుపై కేవలం 4% వడ్డీకే పంట/అనుబంధ రుణాలు మరియు PKVY 50-ఎకరాల సేంద్రీయ సాగు క్లస్టర్లలో PGS-ఇండియా ధృవీకరణ & రాయితీలు పొందండి."
+      },
+      "facts": {
+        "en": [
+          { "label": "PM-KISAN Support", "value": "₹6,000/year (3 × ₹2,000 DBT installments)" },
+          { "label": "KCC Interest Rate", "value": "7% p.a. (4% effective with 3% prompt repayment rebate)" },
+          { "label": "Apply Mode", "value": "pmkisan.gov.in / MeeSeva / Bank / Rythu Vedika (AEO)" },
+          { "label": "Helpline / Portal", "value": "155261 (PM-KISAN) · pmkisan.gov.in / pgsindia-ncof.gov.in" }
+        ],
+        "te": [
+          { "label": "పీఎం-కిసాన్ సాయం", "value": "ఏటా ₹6,000 (₹2,000 చొప్పున 3 విడతల్లో DBT)" },
+          { "label": "KCC వడ్డీ రేటు", "value": "7% (సకాలంలో చెల్లిస్తే 3% రాయితీతో కేవలం 4% మాత్రమే)" },
+          { "label": "దరఖాస్తు విధానం", "value": "pmkisan.gov.in / మీసేవ / బ్యాంకు / రైతు వేదిక (AEO)" },
+          { "label": "హెల్ప్‌లైన్ / పోర్టల్", "value": "155261 (పీఎం-కిసాన్) · pmkisan.gov.in / pgsindia-ncof.gov.in" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "PM-KISAN Eligibility: Cultivable landholding farmer families in Telangana (husband, wife, and minor children) meeting exclusion criteria (excludes institutional landholders, constitutional post holders, income tax payers, and higher-pension/government employees beyond Class-IV).",
+          "Mandatory PM-KISAN Checks: Aadhaar e-KYC, land seeding verification by Mandal Agriculture/Revenue staff, and NPCI-Aadhaar bank account seeding are compulsory to receive every ₹2,000 installment.",
+          "Kisan Credit Card (KCC): All PM-KISAN beneficiaries, individual farmers, tenant/oral lessees, and animal husbandry/fisheries/horticulture farmers qualify for KCC loans (collateral-free up to ₹1.60 Lakh–₹2 Lakh per RBI norms).",
+          "PKVY Organic Farming: Groups of 20+ farmers forming a ~50-acre (20-hectare) contiguous organic cluster under PGS-India certification (`pgsindia-ncof.gov.in`), routed through District Agriculture Offices / KVKs."
+        ],
+        "te": [
+          "పీఎం-కిసాన్ అర్హత: తెలంగాణలో సాగు భూమి కలిగిన రైతు కుటుంబాలు (ఆదాయపు పన్ను చెల్లింపుదారులు, ఉన్నత ప్రభుత్వ ఉద్యోగులు, రాజ్యాంగ పదవుల్లో ఉన్నవారు అనర్హులు).",
+          "తప్పనిసరి నిబంధనలు: ప్రతి ₹2,000 విడత పొందడానికి ఆధార్ e-KYC, భూమి సీడింగ్ మరియు బ్యాంకు ఖాతా NPCI లింక్ తప్పనిసరి.",
+          "కిసాన్ క్రెడిట్ కార్డు (KCC): పీఎం-కిసాన్ లబ్ధిదారులు, రైతులు, కౌలుదారులు & పశుపోషణ/మత్స్య/ఉద్యాన రైతులు ₹3 లక్షల వరకు తక్కువ వడ్డీ KCC రుణాలకు అర్హులు (₹1.60L–₹2L వరకు పూచీకత్తు లేదు).",
+          "PKVY సేంద్రీయ సాగు: 20+ మంది రైతులు కలిసి 50 ఎకరాల (20 హెక్టార్ల) సేంద్రీయ క్లస్టర్‌గా ఏర్పడి PGS-ఇండియా పోర్టల్ (pgsindia-ncof.gov.in) ద్వారా నమోదు చేసుకోవాలి."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Step 1 — PM-KISAN Registration & e-KYC: Register via 'New Farmer Registration' on pmkisan.gov.in (or at MeeSeva / CSC), complete OTP or biometric e-KYC, and submit land record (Pattadar Passbook) copies to your cluster AEO / MAO for state land-seeding approval.",
+          "Step 2 — Link Kisan Credit Card (KCC): Download the 1-page PM-KISAN KCC form from pmkisan.gov.in (or apply via jansamarth.in / your bank branch) with Aadhaar and land records to get a subsidized KCC limit up to ₹3 Lakh.",
+          "Step 3 — Form a PKVY Organic Cluster: Coordinate with your Mandal Agriculture Officer (MAO) or District KVK to group 20+ local farmers covering 50 acres into a PGS-India Regional Council group.",
+          "Step 4 — Receive DBT & PGS Organic Certification: PM-KISAN (₹2,000 × 3/yr) and PKVY organic input/DBT grants credit directly to Aadhaar-seeded bank accounts, while PGS-India issues free peer-verified organic certificates for premium marketing."
+        ],
+        "te": [
+          "దశ 1 — పీఎం-కిసాన్ నమోదు & e-KYC: pmkisan.gov.in (లేదా మీసేవ/CSC) లో 'New Farmer Registration' ద్వారా నమోదు చేసుకుని, e-KYC పూర్తి చేసి, పట్టాదారు పాస్‌బుక్ నకలును రైతు వేదిక AEO / MAO కు ఇచ్చి భూమి సీడింగ్ చేయించుకోండి.",
+          "దశ 2 — కిసాన్ క్రెడిట్ కార్డు (KCC): pmkisan.gov.in నుండి KCC ఫారమ్ డౌన్‌లోడ్ చేసుకుని (లేదా jansamarth.in / బ్యాంకులో) ఆధార్ & భూమి పత్రాలతో ₹3 లక్షల వరకు 4% వడ్డీ రుణం పొందండి.",
+          "దశ 3 — PKVY సేంద్రీయ క్లస్టర్ ఏర్పాటు: మీ మండల వ్యవసాయ అధికారి (MAO) లేదా KVK సహాయంతో 50 ఎకరాల విస్తీర్ణంలో 20+ మంది రైతులతో PGS-ఇండియా సేంద్రీయ బృందాన్ని ఏర్పాటు చేయండి.",
+          "దశ 4 — DBT జమ & ఆర్గానిక్ సర్టిఫికెట్: పీఎం-కిసాన్ డబ్బులు & PKVY సేంద్రీయ ప్రోత్సాహకాలు DBT ద్వారా బ్యాంకు ఖాతాలో జమ అవుతాయి; PGS-ఇండియా ఉచిత ఆర్గానిక్ సర్టిఫికెట్ ద్వారా పంటకు అధిక ధర లభిస్తుంది."
+        ]
+      },
+      "fees": {
+        "en": "₹0 government fee for PM-KISAN, KCC saturation applications, and PKVY / PGS-India organic certification (MeeSeva/CSC assisted e-KYC or registration carries a nominal ₹15–₹45 service fee). KCC loans carry 7% interest with a 3% Prompt Repayment Incentive (4% effective up to ₹3 Lakh).",
+        "te": "పీఎం-కిసాన్, KCC దరఖాస్తు మరియు PKVY / PGS-ఇండియా ఆర్గానిక్ ధృవీకరణకు ప్రభుత్వ ఫీజు ₹0 (మీసేవ/CSC లో e-KYC లేదా నమోదుకు ₹15–₹45 సేవా రుసుము వర్తిస్తుంది). KCC రుణాలపై 7% వడ్డీ కాగా, సకాలంలో చెల్లిస్తే 3% రాయితీతో కేవలం 4% మాత్రమే పడుతుంది."
+      },
+      "howToPay": {
+        "en": "No fee payable to apply — PM-KISAN installments and PKVY input support are credited via Aadhaar-based DBT; KCC crop loans are repaid directly to your bank branch (or via UPI/NEFT) within 1 year to preserve the 3% prompt-repayment interest rebate.",
+        "te": "దరఖాస్తుకు ఎలాంటి రుసుము లేదు — పీఎం-కిసాన్ & PKVY సాయం DBT ద్వారా ఖాతాలో జమ అవుతాయి; 3% వడ్డీ రాయితీని పొందేందుకు KCC పంట రుణాన్ని ఏడాదిలోపు బ్యాంకులో (లేదా UPI/NEFT ద్వారా) తిరిగి చెల్లించాలి."
+      },
+      "whereToAvail": {
+        "en": "Online at pmkisan.gov.in, pgsindia-ncof.gov.in, and jansamarth.in; physically at MeeSeva Centres, Rythu Vedika (AEO), Mandal Agriculture Office (MAO), Krishi Vigyan Kendras (KVKs), and all Scheduled Commercial / Telangana Grameena / DCCB Bank branches.",
+        "te": "ఆన్‌లైన్‌లో pmkisan.gov.in, pgsindia-ncof.gov.in & jansamarth.in; భౌతికంగా మీసేవ కేంద్రాలు, రైతు వేదిక (AEO), మండల వ్యవసాయ కార్యాలయం (MAO), KVKలు మరియు గ్రామీణ/సహకార/వాణిజ్య బ్యాంకు శాఖలు."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Scheme", "Benefit / Rate", "Key Condition / Limit"],
+          "te": ["పథకం", "ప్రయోజనం / వడ్డీ రేటు", "ప్రధాన నిబంధన / పరిమితి"]
+        },
+        "rows": {
+          "en": [
+            ["PM-KISAN Samman Nidhi", "₹6,000 per year (₹2,000 every 4 months)", "Aadhaar e-KYC + Land Seeding + NPCI bank link required"],
+            ["Kisan Credit Card (KCC) Crop Loan", "4% effective p.a. (7% minus 3% timely repayment rebate)", "Up to ₹3 Lakh per farmer (allied dairy/fisheries up to ₹2L)"],
+            ["PKVY Organic Cluster Farming", "Cluster input, training & value-addition support", "50-acre (20 ha) contiguous cluster · max 2 ha per farmer"],
+            ["PGS-India Organic Certification", "₹0 (Free peer-verified certification)", "Registered on pgsindia-ncof.gov.in via Regional Council"]
+          ],
+          "te": [
+            ["పీఎం-కిసాన్ సమ్మాన్ నిధి", "ఏటా ₹6,000 (ప్రతి 4 నెలలకు ₹2,000)", "ఆధార్ e-KYC + భూమి సీడింగ్ + NPCI బ్యాంకు లింక్ తప్పనిసరి"],
+            ["కిసాన్ క్రెడిట్ కార్డు (KCC)", "సకాలంలో చెల్లింపుపై 4% వడ్డీ (7% - 3% రాయితీ)", "రైతుకు ₹3 లక్షల వరకు (అనుబంధ రంగాలకు ₹2 లక్షల వరకు)"],
+            ["PKVY సేంద్రీయ సాగు క్లస్టర్", "సేంద్రీయ ఎరువులు, శిక్షణ & మార్కెటింగ్ సాయం", "50 ఎకరాల క్లస్టర్ · రైతుకు గరిష్టంగా 2 హెక్టార్ల వరకు"],
+            ["PGS-ఇండియా ఆర్గానిక్ సర్టిఫికెట్", "₹0 (ఉచిత సేంద్రీయ ధృవీకరణ)", "రీజనల్ కౌన్సిల్ ద్వారా pgsindia-ncof.gov.in లో నమోదు"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "If a PM-KISAN installment stops, check 'Know Your Status' on pmkisan.gov.in — 90% of holds are caused by either an incomplete e-KYC or an un-seeded NPCI Aadhaar bank account, both fixable in 10 minutes at your bank or Post Office IPPB.",
+        "te": "పీఎం-కిసాన్ విడత ఆగిపోతే pmkisan.gov.in లో 'Know Your Status' చూడండి — 90% సమస్యలు e-KYC లేకపోవడం లేదా బ్యాంకు ఖాతాకు NPCI ఆధార్ సీడింగ్ లేకపోవడం వల్లే వస్తాయి (బ్యాంకు లేదా పోస్టాఫీసు IPPB లో వెంటనే సరిచేయించుకోవచ్చు)."
+      },
+      "sources": [
+        {
+          "type": "national",
+          "title": { "en": "PM-KISAN Official Portal — Registration, e-KYC & Beneficiary Status", "te": "పీఎం-కిసాన్ అధికారిక పోర్టల్ — నమోదు, e-KYC & స్థితి" },
+          "url": "https://pmkisan.gov.in",
+          "goRef": "Pradhan Mantri Kisan Samman Nidhi (PM-KISAN) & KCC Saturation Guidelines (GoI)",
+          "verify": { "en": "Complete e-KYC, verify installment status, and download the PM-KISAN KCC form.", "te": "e-KYC పూర్తి చేసి, విడతల స్థితి చూడండి & KCC దరఖాస్తు ఫారమ్ డౌన్‌లోడ్ చేసుకోండి." }
+        },
+        {
+          "type": "national",
+          "title": { "en": "PGS-India Organic Certification Portal (PKVY)", "te": "PGS-ఇండియా సేంద్రీయ ధృవీకరణ పోర్టల్ (PKVY)" },
+          "url": "https://pgsindia-ncof.gov.in",
+          "goRef": "Paramparagat Krishi Vikas Yojana (PKVY) & Participatory Guarantee System Guidelines (GoI)",
+          "verify": { "en": "Verify registered Telangana organic farmer groups, Regional Councils, and PGS organic certificates.", "te": "తెలంగాణ సేంద్రీయ రైతు బృందాలు, రీజనల్ కౌన్సిళ్లు & PGS సర్టిఫికెట్లను నిర్ధారించుకోండి." }
+        }
+      ],
+      "related": []
+    }
+  ]
+}

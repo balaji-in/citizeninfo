@@ -1,0 +1,1030 @@
+{
+  "deptId": "minorities-welfare",
+  "deptNum": "18",
+  "deptName": {
+    "en": "Minorities Welfare Department",
+    "te": "మైనారిటీ సంక్షేమ శాఖ"
+  },
+  "portal": "https://tmreis.telangana.gov.in",
+  "helpline": "040-24752227 · 040-23244500 (TGMFC)",
+  "officialOverview": {
+    "en": "The Telangana Minorities Welfare Department delivers educational, economic, social, and religious welfare programs for notified minority communities (Muslims, Christians, Sikhs, Buddhists, Jains, and Parsis) through TGMFC, TGCMFC, TMREIS, Minorities Study Circle, Telangana State Waqf Board, and the State Haj Committee. Citizens can avail free residential schooling, ₹20 Lakh overseas scholarships, ₹1,00,116 Shaadi Mubarak marriage grants, bank-linked business subsidies (up to 80%–100%), free skill/competitive exam coaching, e-Qazzath marriage certificates, and Haj or Jerusalem pilgrimage support.",
+    "te": "తెలంగాణ మైనారిటీ సంక్షేమ శాఖ TGMFC, TGCMFC, TMREIS, మైనారిటీ స్టడీ సర్కిల్, తెలంగాణ రాష్ట్ర వక్ఫ్ బోర్డు మరియు రాష్ట్ర హజ్ కమిటీ ద్వారా మైనారిటీ వర్గాలకు (ముస్లిం, క్రిస్టియన్, సిక్కు, బౌద్ధ, జైన, పార్సీ) విద్య, ఆర్థిక, సామాజిక మరియు తీర్థయాత్ర సంక్షేమ కార్యక్రమాలను అందిస్తుంది. ఉచిత గురుకుల విద్య, ₹20 లక్షల ఓవర్సీస్ స్కాలర్‌షిప్, ₹1,00,116 షాదీ ముబారక్ వివాహ సహాయం, 80%–100% వరకు బ్యాంకు అనుసంధాన వ్యాపార రాయితీలు, ఉచిత పోటీ పరీక్షల కోచింగ్, e-Qazzath వివాహ ధృవీకరణ పత్రాలు మరియు హజ్/జెరూసలేం యాత్రా సహాయాన్ని పొందవచ్చు."
+  },
+  "existingUpgrades": {
+    "indiramma-minority-mahila-yojana": {
+      "kind": "opportunity",
+      "fees": {
+        "en": "₹0 (100% Free government scheme — ₹50,000 one-time financial grant and/or free sewing machine with zero application or processing fee).",
+        "te": "₹0 (పూర్తిగా ఉచిత ప్రభుత్వ పథకం — ఎలాంటి దరఖాస్తు లేదా ప్రాసెసింగ్ ఫీజు లేకుండా ₹50,000 ఒకేసారి ఆర్థిక గ్రాంట్ మరియు/లేదా ఉచిత కుట్టు మిషన్)."
+      },
+      "howToPay": {
+        "en": "No payment required — ₹50,000 financial assistance is credited directly to the beneficiary's Aadhaar-seeded bank account via Direct Benefit Transfer (DBT), and sewing machines are distributed free of cost.",
+        "te": "ఎలాంటి చెల్లింపు అవసరం లేదు — ₹50,000 ఆర్థిక సహాయం లబ్ధిదారుని ఆధార్ అనుసంధానిత బ్యాంకు ఖాతాలోకి నేరుగా DBT ద్వారా జమ చేయబడుతుంది మరియు కుట్టు మిషన్లు ఉచితంగా పంపిణీ చేయబడతాయి."
+      },
+      "whereToAvail": {
+        "en": "Online via Telangana OBMMS portal (tgobmms.cgg.gov.in) during open notification windows; offline verification and support at District Minorities Welfare Officer (DMWO) / TGMFC District Office in Collectorate IDOC, Mandal Praja Parishad / Municipal offices, and Praja Palana counters.",
+        "te": "దరఖాస్తు గడువు సమయంలో తెలంగాణ OBMMS పోర్టల్ (tgobmms.cgg.gov.in) ద్వారా ఆన్‌లైన్‌లో; భౌతిక ధృవీకరణ మరియు సహాయం కోసం జిల్లా కలెక్టరేట్ (IDOC) లోని జిల్లా మైనారిటీ సంక్షేమ అధికారి (DMWO) / TGMFC కార్యాలయం, మండల ప్రజా పరిషత్ / మున్సిపల్ కార్యాలయాలు మరియు ప్రజా పాలన కౌంటర్లలో సంప్రదించవచ్చు."
+      },
+      "goRef": "G.O.Ms.No.10 (Minorities Welfare [OP & BUD] Dept., 15.12.2014) & TGMFC Indiramma Minority Mahila Yojana Guidelines"
+    }
+  },
+  "items": [
+    {
+      "id": "cm-overseas-scholarship-minorities",
+      "deptId": "minorities-welfare",
+      "kind": "opportunity",
+      "opportunitySector": "youth-skills",
+      "category": "education-schools",
+      "officeType": "school-deo",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "Chief Minister's Overseas Scholarship Scheme for Minorities (Up to ₹20 Lakh)",
+        "te": "ముఖ్యమంత్రి మైనారిటీ ఓవర్సీస్ స్కాలర్‌షిప్ పథకం (₹20 లక్షల వరకు)"
+      },
+      "summary": {
+        "en": "Financial grant up to ₹20,00,000 (tuition & living support) plus one-way economy airfare and visa fee reimbursement for meritorious minority students pursuing PG or Ph.D. courses at accredited universities in 10 eligible foreign countries.",
+        "te": "ప్రతిభావంతులైన మైనారిటీ విద్యార్థులు 10 అర్హత గల విదేశాల్లో గుర్తింపు పొందిన విశ్వవిద్యాలయాల్లో PG లేదా Ph.D. చదువుల కోసం ₹20,00,000 వరకు స్కాలర్‌షిప్ (ట్యూషన్ & జీవన ఖర్చులు) మరియు వన్-వే ఎకానమీ విమాన ఛార్జీ, వీసా ఫీజు సహాయం పొందవచ్చు."
+      },
+      "facts": {
+        "en": [
+          { "label": "Grant & Airfare", "value": "Up to ₹20,00,000 + One-way Airfare & Visa Fee" },
+          { "label": "Income Ceiling", "value": "Annual Family Income ≤ ₹5,00,000" },
+          { "label": "Apply Mode", "value": "Online via Telangana ePASS Portal" },
+          { "label": "Eligible Countries", "value": "USA, UK, Australia, Germany, Canada, Singapore, NZ, Japan, France, South Korea" }
+        ],
+        "te": [
+          { "label": "గ్రాంట్ & విమాన ఛార్జీ", "value": "₹20,00,000 వరకు + వన్-వే ఎకానమీ విమాన ఛార్జీ & వీసా ఫీజు" },
+          { "label": "ఆదాయ పరిమితి", "value": "కుటుంబ వార్షిక ఆదాయం ≤ ₹5,00,000" },
+          { "label": "దరఖాస్తు విధానం", "value": "తెలంగాణ ePASS పోర్టల్ ద్వారా ఆన్‌లైన్" },
+          { "label": "అర్హత గల దేశాలు", "value": "USA, UK, ఆస్ట్రేలియా, జర్మనీ, కెనడా, సింగపూర్, న్యూజిలాండ్, జపాన్, ఫ్రాన్స్, దక్షిణ కొరియా" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Native and permanent resident of Telangana belonging to a notified minority community (Muslim, Christian, Sikh, Buddhist, Jain, or Parsi).",
+          "Total annual family income from all sources must not exceed ₹5,00,000 (verified by MeeSeva Income Certificate).",
+          "Maximum age limit of 35 years as on July 1 of the notification year; only one child per family is normally eligible (maximum two under exceptional rules).",
+          "Minimum 60% marks in the qualifying UG degree (for PG) or PG degree (for Ph.D.), plus valid GRE/GMAT and IELTS/TOEFL/PTE scorecards and unconditional admission letter from an accredited foreign university.",
+          "Required documents: Aadhaar Card, MeeSeva Income & Caste/Minority Certificates, SSC to Degree marks memos, Transfer/Bonafide Certificates, Passport, Visa, I-20/CAS/Offer Letter, and Bank Passbook."
+        ],
+        "te": [
+          "తెలంగాణ శాశ్వత నివాసి అయి ఉండి నోటిఫైడ్ మైనారిటీ వర్గానికి (ముస్లిం, క్రిస్టియన్, సిక్కు, బౌద్ధ, జైన లేదా పార్సీ) చెందిన వారై ఉండాలి.",
+          "అన్ని మార్గాల ద్వారా కుటుంబ వార్షిక ఆదాయం ₹5,00,000 మించకూడదు (మీసేవ ఆదాయ ధృవీకరణ పత్రం తప్పనిసరి).",
+          "నోటిఫికేషన్ సంవత్సరం జూలై 1 నాటికి గరిష్ట వయోపరిమితి 35 సంవత్సరాలు; సాధారణంగా ఒక కుటుంబంలో ఒకరికి మాత్రమే (ప్రత్యేక నిబంధనల కింద గరిష్టంగా ఇద్దరికి) అవకాశం ఉంటుంది.",
+          "అర్హత డిగ్రీలో (PG కోసం UG, Ph.D. కోసం PG) కనీసం 60% మార్కులు, చెల్లుబాటు అయ్యే GRE/GMAT మరియు IELTS/TOEFL/PTE స్కోరుకార్డులు, గుర్తింపు పొందిన విదేశీ విశ్వవిద్యాలయ అడ్మిషన్ లెటర్ ఉండాలి.",
+          "అవసరమైన పత్రాలు: ఆధార్ కార్డు, మీసేవ ఆదాయ & కుల/మైనారిటీ సర్టిఫికెట్లు, SSC నుండి డిగ్రీ వరకు మార్కుల మెమోలు, TC/బోనఫైడ్, పాస్‌పోర్ట్, వీసా, ఆఫర్ లెటర్/I-20 మరియు బ్యాంకు పాస్‌బుక్."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Step 1: Obtain unconditional university admission, passport, visa, and MeeSeva Income/Minority certificates before applying during the Spring or Fall notification window.",
+          "Step 2: Register online at telanganaepass.cgg.gov.in under the Overseas Scholarship (Minorities) section and upload all academic, test score, and financial documents.",
+          "Step 3: Submit the printed online application and self-attested copies at the District Minorities Welfare Office (DMWO) for verification and State Level Selection Committee interview.",
+          "Step 4: Upon selection and landing at the foreign university, upload arrival/enrollment proof on ePASS to receive the 1st installment (₹10 Lakh + airfare) and submit Semester-1 marks for the 2nd installment (₹10 Lakh)."
+        ],
+        "te": [
+          "దశ 1: విదేశీ విశ్వవిద్యాలయ అడ్మిషన్, పాస్‌పోర్ట్, వీసా మరియు మీసేవ ఆదాయ/మైనారిటీ సర్టిఫికెట్లను సిద్ధం చేసుకుని స్ప్రింగ్ లేదా ఫాల్ నోటిఫికేషన్ సమయంలో దరఖాస్తు చేయండి.",
+          "దశ 2: telanganaepass.cgg.gov.in పోర్టల్‌లో ఓవర్సీస్ స్కాలర్‌షిప్ (మైనారిటీస్) విభాగంలో ఆన్‌లైన్ దరఖాస్తు నింపి విద్యా, పరీక్ష స్కోర్లు మరియు ఆదాయ పత్రాలను అప్‌లోడ్ చేయండి.",
+          "దశ 3: ఆన్‌లైన్ దరఖాస్తు ప్రింటౌట్ మరియు జిరాక్స్ పత్రాలను జిల్లా మైనారిటీ సంక్షేమ అధికారి (DMWO) కార్యాలయంలో సమర్పించి రాష్ట్ర స్థాయి ఎంపిక కమిటీ ఇంటర్వ్యూకు హాజరుకావాలి.",
+          "దశ 4: ఎంపికైన తర్వాత విదేశీ విశ్వవిద్యాలయంలో చేరినట్లు ఆధారాలు అప్‌లోడ్ చేసి మొదటి విడత (₹10 లక్షలు + విమాన ఛార్జీ) మరియు మొదటి సెమిస్టర్ మార్కులు సమర్పించి రెండవ విడత (₹10 లక్షలు) పొందండి."
+        ]
+      },
+      "fees": {
+        "en": "₹0 — Free application and selection process on Telangana ePASS. Scholarship grant covers up to ₹20,00,000 (or actual fee, whichever is lower) plus one-way economy airfare and visa fees.",
+        "te": "₹0 — తెలంగాణ ePASS పోర్టల్‌లో దరఖాస్తు మరియు ఎంపిక ప్రక్రియ పూర్తిగా ఉచితం. అర్హతను బట్టి ₹20,00,000 వరకు (లేదా వాస్తవ ఫీజు, ఏది తక్కువైతే అది) మరియు వన్-వే విమాన ఛార్జీ, వీసా ఫీజు లభిస్తాయి."
+      },
+      "howToPay": {
+        "en": "No payment required — scholarship installments and airfare/visa reimbursements are credited directly to the student's or parent's bank account via ePASS DBT.",
+        "te": "ఎలాంటి చెల్లింపు అవసరం లేదు — స్కాలర్‌షిప్ విడతలు మరియు విమాన ఛార్జీ/వీసా ఖర్చులు ePASS ద్వారా నేరుగా విద్యార్థి లేదా తల్లిదండ్రుల బ్యాంకు ఖాతాలోకి DBT ద్వారా జమ అవుతాయి."
+      },
+      "whereToAvail": {
+        "en": "Online portal: telanganaepass.cgg.gov.in (Overseas Scholarship wing). Verification & support at District Minorities Welfare Officer (DMWO) offices in every District Collectorate (IDOC) and Commissionerate of Minorities Welfare, Haj House, Nampally, Hyderabad.",
+        "te": "ఆన్‌లైన్ పోర్టల్: telanganaepass.cgg.gov.in (ఓవర్సీస్ స్కాలర్‌షిప్ విభాగం). ధృవీకరణ మరియు సహాయం కోసం అన్ని జిల్లా కలెక్టరేట్ (IDOC) లోని DMWO కార్యాలయాలు మరియు హజ్ హౌస్, నాంపల్లి, హైదరాబాద్‌లోని మైనారిటీ సంక్షేమ కమిషనరేట్‌లో సంప్రదించవచ్చు."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Disbursement Component", "Maximum Support", "Release Condition"],
+          "te": ["చెల్లింపు విభాగం", "గరిష్ట సహాయం", "విడుదల షరతు"]
+        },
+        "rows": {
+          "en": [
+            ["1st Installment Tuition/Living Grant", "₹10,00,000", "Upon landing & enrollment confirmation at foreign university"],
+            ["2nd Installment Tuition/Living Grant", "₹10,00,000", "Upon uploading 1st Semester/Term pass marks memo"],
+            ["One-Way Economy Airfare & Visa Fee", "Actual (Economy Class)", "Reimbursed with boarding pass, ticket & visa fee receipt"]
+          ],
+          "te": [
+            ["మొదటి విడత ట్యూషన్/జీవన గ్రాంట్", "₹10,00,000", "విదేశీ విశ్వవిద్యాలయంలో చేరినట్లు ధృవీకరణ అప్‌లోడ్ చేసిన తర్వాత"],
+            ["రెండవ విడత ట్యూషన్/జీవన గ్రాంట్", "₹10,00,000", "మొదటి సెమిస్టర్/టర్మ్ ఉత్తీర్ణత మార్కుల మెమో సమర్పించిన తర్వాత"],
+            ["వన్-వే ఎకానమీ విమాన ఛార్జీ & వీసా ఫీజు", "వాస్తవ ఖర్చు (ఎకానమీ క్లాస్)", "బోర్డింగ్ పాస్, టికెట్ & వీసా రశీదు ఆధారంగా"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Apply only after receiving an unconditional offer letter and valid IELTS/TOEFL/GRE scores, and ensure your MeeSeva Income Certificate is strictly under ₹5 Lakh and issued for the current financial year.",
+        "te": "అన్‌కండీషనల్ అడ్మిషన్ లెటర్ మరియు చెల్లుబాటు అయ్యే IELTS/TOEFL/GRE స్కోర్లు ఉన్న తర్వాతే దరఖాస్తు చేయండి. మీసేవ ఆదాయ ధృవీకరణ పత్రం ప్రస్తుత ఆర్థిక సంవత్సరానికి ₹5 లక్షల లోపు ఉండేలా చూసుకోండి."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": {
+            "en": "Telangana ePASS — Chief Minister's Overseas Scholarship for Minorities",
+            "te": "తెలంగాణ ePASS — ముఖ్యమంత్రి మైనారిటీ ఓవర్సీస్ స్కాలర్‌షిప్ పోర్టల్"
+          },
+          "url": "https://telanganaepass.cgg.gov.in",
+          "goRef": "G.O.Ms.No.24 (MW Dept, 19.05.2015), G.O.Rt.No.126 (17.07.2015), G.O.Ms.No.29 (09.08.2016) & G.O.Ms.No.66 (09.11.2017)",
+          "verify": {
+            "en": "Check Spring/Fall notifications, eligible country list, online application form, and disbursement status.",
+            "te": "స్ప్రింగ్/ఫాల్ నోటిఫికేషన్లు, అర్హత దేశాల జాబితా, ఆన్‌లైన్ దరఖాస్తు మరియు నిధుల విడుదల స్థితిని పరిశీలించండి."
+          }
+        },
+        {
+          "type": "portal",
+          "title": {
+            "en": "Minorities Welfare Department, Government of Telangana",
+            "te": "మైనారిటీ సంక్షేమ శాఖ, తెలంగాణ ప్రభుత్వం"
+          },
+          "url": "https://minorities.telangana.gov.in",
+          "goRef": "Minorities Welfare Department Overseas Scholarship Scheme Guidelines",
+          "verify": {
+            "en": "View department circulars, DMWO office contacts, and official G.O. notifications.",
+            "te": "శాఖాపరమైన సర్క్యులర్లు, DMWO కార్యాలయాల వివరాలు మరియు అధికారిక G.O.లను చూడండి."
+          }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "tgmfc-tgcmfc-economic-support-subsidy",
+      "deptId": "minorities-welfare",
+      "kind": "opportunity",
+      "opportunitySector": "msme-industry",
+      "category": "opportunities-schemes",
+      "officeType": "labour-business",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "TGMFC & TGCMFC Bank-Linked Economic Support Subsidies (Rajiv Yuva Vikasam — Up to 80%–100% Subsidy)",
+        "te": "TGMFC & TGCMFC బ్యాంకు అనుసంధాన ఆర్థిక సహాయ రాయితీ పథకాలు (రాజీవ్ యువ వికాసం — 80%–100% వరకు సబ్సిడీ)"
+      },
+      "summary": {
+        "en": "Subsidized self-employment loans via TGMFC (Muslims, Sikhs, Parsis, Buddhists, Jains) and TGCMFC (Christians) under the Economic Support Scheme and Rajiv Yuva Vikasam for micro-enterprises, petty businesses, transport/e-vehicles, and service units.",
+        "te": "చిరు వ్యాపారాలు, సేవా కేంద్రాలు, రవాణా/ఇ-వాహనాలు మరియు స్వయం ఉపాధి యూనిట్ల స్థాపన కోసం TGMFC మరియు TGCMFC ద్వారా ఆర్థిక సహాయ పథకం మరియు రాజీవ్ యువ వికాసం కింద 80% నుండి 100% వరకు సబ్సిడీతో బ్యాంకు అనుసంధాన రుణాలు లభిస్తాయి."
+      },
+      "facts": {
+        "en": [
+          { "label": "Subsidy Rate", "value": "60%–100% depending on unit slab (Up to ₹5 Lakh cap)" },
+          { "label": "Max Unit Cost", "value": "₹50,000–₹4,00,000 (Rajiv Yuva Vikasam) / Up to ₹10L (ESS)" },
+          { "label": "Apply Mode", "value": "Online via TG OBMMS Portal (tgobmms.cgg.gov.in)" },
+          { "label": "Helpline", "value": "040-23244500 (TGMFC) / District Minorities Office" }
+        ],
+        "te": [
+          { "label": "రాయితీ శాతం", "value": "యూనిట్ వ్యయాన్ని బట్టి 60%–100% వరకు (గరిష్టంగా ₹5 లక్షల పరిమితి)" },
+          { "label": "గరిష్ట యూనిట్ వ్యయం", "value": "₹50,000–₹4,00,000 (రాజీవ్ యువ వికాసం) / ₹10 లక్షల వరకు (ESS)" },
+          { "label": "దరఖాస్తు విధానం", "value": "TG OBMMS పోర్టల్ (tgobmms.cgg.gov.in) ద్వారా ఆన్‌లైన్" },
+          { "label": "హెల్ప్‌లైన్", "value": "040-23244500 (TGMFC) / జిల్లా మైనారిటీ సంక్షేమ కార్యాలయం" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Permanent resident of Telangana belonging to Muslim, Sikh, Parsi, Buddhist, Jain (via TGMFC) or Christian (via TGCMFC) communities.",
+          "Age between 21 and 55 years for most self-employment and transport/business units.",
+          "Annual family income must not exceed ₹1,50,000 in rural areas or ₹2,00,000 in urban areas (or valid White Ration / Food Security Card).",
+          "Applicant must be unemployed and must not have availed a similar corporation subsidy in the preceding 5 years; valid driving licence required for transport units.",
+          "Required documents: Aadhaar Card, Food Security/Ration Card, MeeSeva Income & Caste/Minority Certificate, Bank Passbook, Project Report/Quotation, and Passport Photo."
+        ],
+        "te": [
+          "తెలంగాణ శాశ్వత నివాసి అయి ఉండి ముస్లిం, సిక్కు, పార్సీ, బౌద్ధ, జైన (TGMFC) లేదా క్రిస్టియన్ (TGCMFC) మైనారిటీ వర్గాలకు చెందిన వారై ఉండాలి.",
+          "చాలా వరకు స్వయం ఉపాధి మరియు రవాణా/వ్యాపార యూనిట్లకు వయస్సు 21 నుండి 55 సంవత్సరాల మధ్య ఉండాలి.",
+          "కుటుంబ వార్షిక ఆదాయం గ్రామీణ ప్రాంతాల్లో ₹1,50,000 మరియు పట్టణ ప్రాంతాల్లో ₹2,00,000 మించకూడదు (లేదా చెల్లుబాటు అయ్యే తెల్ల రేషన్ / ఫుడ్ సెక్యూరిటీ కార్డు ఉండాలి).",
+          "నిరుద్యోగి అయి ఉండాలి మరియు గత 5 సంవత్సరాల్లో ఇదే తరహా కార్పొరేషన్ రాయితీ పొంది ఉండకూడదు; రవాణా యూనిట్లకు చెల్లుబాటు అయ్యే డ్రైవింగ్ లైసెన్స్ అవసరం.",
+          "అవసరమైన పత్రాలు: ఆధార్ కార్డు, రేషన్ కార్డు, మీసేవ ఆదాయ & కుల/మైనారిటీ సర్టిఫికెట్, బ్యాంకు పాస్‌బుక్, ప్రాజెక్ట్ రిపోర్ట్/కొటేషన్ మరియు పాస్‌పోర్ట్ ఫోటో."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Step 1: Monitor open scheme notifications on tgobmms.cgg.gov.in and select either Telangana State Minorities Finance Corporation (TGMFC) or Christian Minorities Finance Corporation (TGCMFC).",
+          "Step 2: Register online using your Aadhaar, Ration Card, and mobile number, choose your business sector/unit cost slab, and upload required documents and project quotation.",
+          "Step 3: Submit the printed application at your Mandal Parishad (MPDO) / Municipal office or District Minorities Welfare Office for Mandal/District Screening Committee verification and bank consent.",
+          "Step 4: Once the partner bank sanctions its loan share, the government subsidy is released into the linked loan/escrow account via OBMMS for asset grounding."
+        ],
+        "te": [
+          "దశ 1: tgobmms.cgg.gov.in పోర్టల్‌లో నోటిఫికేషన్ విడుదలైనప్పుడు TGMFC లేదా TGCMFC కార్పొరేషన్‌ను ఎంచుకోండి.",
+          "దశ 2: ఆధార్, రేషన్ కార్డు మరియు మొబైల్ నంబర్‌తో ఆన్‌లైన్‌లో నమోదు చేసుకుని, వ్యాపార యూనిట్ శ్రేణిని ఎంచుకుని పత్రాలు మరియు కొటేషన్‌ను అప్‌లోడ్ చేయండి.",
+          "దశ 3: దరఖాస్తు ప్రింటౌట్‌ను ఎంపీడీఓ / మున్సిపల్ కార్యాలయం లేదా జిల్లా మైనారిటీ సంక్షేమ కార్యాలయంలో సమర్పించి స్క్రీనింగ్ కమిటీ పరిశీలన మరియు బ్యాంకు ఆమోదం పొందండి.",
+          "దశ 4: సంబంధిత బ్యాంకు రుణ వాటాను మంజూరు చేసిన తర్వాత ప్రభుత్వ రాయితీ నిధులు OBMMS ద్వారా బ్యాంకు ఖాతాకు విడుదల చేయబడి యూనిట్ స్థాపించబడుతుంది."
+        ]
+      },
+      "fees": {
+        "en": "₹0 — Free application on TG OBMMS portal. No processing fee charged by TGMFC or TGCMFC; standard bank documentation charges apply only on the bank-loan portion if applicable.",
+        "te": "₹0 — TG OBMMS పోర్టల్‌లో దరఖాస్తు పూర్తిగా ఉచితం. TGMFC లేదా TGCMFC ఎటువంటి ప్రాసెసింగ్ ఫీజు వసూలు చేయవు."
+      },
+      "howToPay": {
+        "en": "No fee payable to the government — the 60%–100% subsidy is credited directly to the bank-linked beneficiary account via OBMMS upon bank loan sanction; for 100% subsidy units (up to ₹50,000), no bank loan repayment is required.",
+        "te": "ప్రభుత్వానికి ఎలాంటి రుసుము చెల్లించాల్సిన అవసరం లేదు — బ్యాంకు రుణం మంజూరైన తర్వాత 60%–100% రాయితీ నేరుగా OBMMS ద్వారా బ్యాంకు అనుసంధాన ఖాతాకు జమ అవుతుంది; ₹50,000 వరకు 100% రాయితీ యూనిట్లకు బ్యాంకు రుణ వాటా ఉండదు."
+      },
+      "whereToAvail": {
+        "en": "Online portal: tgobmms.cgg.gov.in (TG OBMMS). Offline verification & grounding at District Minorities Welfare Officer (DMWO) / ED TGMFC & TGCMFC Offices in District Collectorates (IDOC), MPDO/Municipal Offices, and TGMFC Head Office, Chapal Road, Abids / Haj House, Hyderabad.",
+        "te": "ఆన్‌లైన్ పోర్టల్: tgobmms.cgg.gov.in (TG OBMMS). భౌతిక ధృవీకరణ కోసం జిల్లా కలెక్టరేట్ (IDOC) లోని DMWO / TGMFC & TGCMFC కార్యాలయాలు, MPDO/మున్సిపల్ కార్యాలయాలు మరియు హైదరాబాద్ అబిడ్స్ / హజ్ హౌస్‌లోని ప్రధాన కార్యాలయాన్ని సంప్రదించవచ్చు."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Scheme & Unit Cost Slab", "Government Subsidy", "Bank Loan / Beneficiary Share"],
+          "te": ["పథకం & యూనిట్ వ్యయ శ్రేణి", "ప్రభుత్వ రాయితీ", "బ్యాంకు రుణం / లబ్ధిదారు వాటా"]
+        },
+        "rows": {
+          "en": [
+            ["Rajiv Yuva Vikasam — Up to ₹50,000", "100% Subsidy (up to ₹50,000)", "0% (No bank loan required)"],
+            ["Rajiv Yuva Vikasam — ₹50,001 to ₹1,00,000", "90% Subsidy (up to ₹90,000)", "10% Bank Loan / Share"],
+            ["Rajiv Yuva Vikasam — ₹1,00,001 to ₹2,00,000", "80% Subsidy (up to ₹1,60,000)", "20% Bank Loan / Share"],
+            ["Rajiv Yuva Vikasam — ₹2,00,001 to ₹4,00,000", "70% Subsidy (up to ₹2,80,000)", "30% Bank Loan / Share"],
+            ["TGMFC/TGCMFC ESS — ₹2,00,001 to ₹10,00,000", "60% Subsidy (capped at ₹5,00,000)", "40% Bank Loan / Balance"]
+          ],
+          "te": [
+            ["రాజీవ్ యువ వికాసం — ₹50,000 వరకు", "100% రాయితీ (₹50,000 వరకు)", "0% (బ్యాంకు రుణం అవసరం లేదు)"],
+            ["రాజీవ్ యువ వికాసం — ₹50,001 – ₹1,00,000", "90% రాయితీ (₹90,000 వరకు)", "10% బ్యాంకు రుణం / వాటా"],
+            ["రాజీవ్ యువ వికాసం — ₹1,00,001 – ₹2,00,000", "80% రాయితీ (₹1,60,000 వరకు)", "20% బ్యాంకు రుణం / వాటా"],
+            ["రాజీవ్ యువ వికాసం — ₹2,00,001 – ₹4,00,000", "70% రాయితీ (₹2,80,000 వరకు)", "30% బ్యాంకు రుణం / వాటా"],
+            ["TGMFC/TGCMFC ESS — ₹2,00,001 – ₹10,00,000", "60% రాయితీ (గరిష్టంగా ₹5,00,000)", "40% బ్యాంకు రుణం / మిగిలిన మొత్తం"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Check your CIBIL/loan repayment record and keep an active Aadhaar-seeded savings account at your local service-area bank before applying, because bank consent is the biggest bottleneck for subsidy release.",
+        "te": "దరఖాస్తు చేసే ముందు మీ బ్యాంకు ఖాతా ఆధార్‌తో అనుసంధానమై ఉందో లేదో మరియు పాత రుణ బకాయిలు లేవని నిర్ధారించుకోండి, ఎందుకంటే బ్యాంకు సమ్మతి ఉంటేనే రాయితీ త్వరగా విడుదల అవుతుంది."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": {
+            "en": "Telangana Online Beneficiary Management & Monitoring System (TG OBMMS)",
+            "te": "తెలంగాణ ఆన్‌లైన్ లబ్ధిదారుల నిర్వహణ మరియు పర్యవేక్షణ వ్యవస్థ (TG OBMMS)"
+          },
+          "url": "https://tgobmms.cgg.gov.in",
+          "goRef": "G.O.Ms.No.10 (TGMFC, 15.12.2014), G.O.Ms.No.11 (TGCMFC, 15.12.2014) & Rajiv Yuva Vikasam Guidelines",
+          "verify": {
+            "en": "Apply online for minority economic support loans, track district verification, and print application status.",
+            "te": "మైనారిటీ ఆర్థిక సహాయ రుణాలకు ఆన్‌లైన్ దరఖాస్తు, జిల్లా స్థాయి ధృవీకరణ మరియు దరఖాస్తు స్థితిని తనిఖీ చేయండి."
+          }
+        },
+        {
+          "type": "portal",
+          "title": {
+            "en": "Minorities Welfare Department — Government of Telangana",
+            "te": "మైనారిటీ సంక్షేమ శాఖ — తెలంగాణ ప్రభుత్వం"
+          },
+          "url": "https://minorities.telangana.gov.in",
+          "goRef": "TGMFC & TGCMFC Self-Employment Bank-Linked Subsidy Framework",
+          "verify": {
+            "en": "Verify official notifications, corporation guidelines, and District Minorities Welfare Officer contact details.",
+            "te": "అధికారిక నోటిఫికేషన్లు, కార్పొరేషన్ మార్గదర్శకాలు మరియు DMWO సంప్రదింపు వివరాలను పరిశీలించండి."
+          }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "tgmfc-skill-tailoring-training",
+      "deptId": "minorities-welfare",
+      "kind": "opportunity",
+      "opportunitySector": "youth-skills",
+      "category": "employment-labour",
+      "officeType": "labour-business",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "TGMFC & TGCMFC Free Skill Development & Tailoring / Sewing Machine Training",
+        "te": "TGMFC & TGCMFC ఉచిత నైపుణ్య అభివృద్ధి & టైలరింగ్ / కుట్టు మిషన్ శిక్షణ"
+      },
+      "summary": {
+        "en": "100% government-funded vocational skill training, IT/accounting/technical trades, and tailoring/fashion design courses for unemployed minority youth and women, linked with job placements and self-employment machine/toolkit support.",
+        "te": "నిరుద్యోగ మైనారిటీ యువత మరియు మహిళల కోసం TGMFC మరియు TGCMFC ద్వారా 100% ఉచిత వృత్తి నైపుణ్య శిక్షణ, IT/అకౌంటింగ్/టెక్నికల్ కోర్సులు మరియు టైలరింగ్ శిక్షణతో పాటు ఉద్యోగ మరియు స్వయం ఉపాధి సహాయం అందించబడుతుంది."
+      },
+      "facts": {
+        "en": [
+          { "label": "Training Fee", "value": "₹0 (100% Free Training & Certification)" },
+          { "label": "Course Duration", "value": "45 to 90 Days (Trade-dependent)" },
+          { "label": "Apply Mode", "value": "Online (TG OBMMS) / DMWO District Office" },
+          { "label": "Target Group", "value": "Unemployed Minority Youth & Women (18–45 yrs)" }
+        ],
+        "te": [
+          { "label": "శిక్షణ ఫీజు", "value": "₹0 (100% ఉచిత శిక్షణ & సర్టిఫికేషన్)" },
+          { "label": "కోర్సు వ్యవధి", "value": "45 నుండి 90 రోజులు (ట్రేడ్‌ను బట్టి)" },
+          { "label": "దరఖాస్తు విధానం", "value": "ఆన్‌లైన్ (TG OBMMS) / DMWO జిల్లా కార్యాలయం" },
+          { "label": "లక్ష్యిత వర్గం", "value": "నిరుద్యోగ మైనారిటీ యువత & మహిళలు (18–45 సం.)" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Resident of Telangana belonging to notified minority communities (Muslim, Christian, Sikh, Buddhist, Jain, or Parsi).",
+          "Age generally between 18 and 45 years (widows, divorcees, and destitute women receive priority in tailoring batches).",
+          "Annual family income must not exceed ₹1,50,000 (rural) or ₹2,00,000 (urban).",
+          "Minimum educational qualification varies by trade (8th/10th pass for tailoring/technical trades; Intermediate/Degree for IT, Tally, or office automation).",
+          "Required documents: Aadhaar Card, Minority/Community Certificate, Income Certificate or Ration Card, Educational Qualification Memo, and Passport Photos."
+        ],
+        "te": [
+          "తెలంగాణ నివాసి అయి ఉండి నోటిఫైడ్ మైనారిటీ వర్గాలకు (ముస్లిం, క్రిస్టియన్, సిక్కు, బౌద్ధ, జైన లేదా పార్సీ) చెందిన వారై ఉండాలి.",
+          "వయస్సు సాధారణంగా 18 నుండి 45 సంవత్సరాల మధ్య ఉండాలి (టైలరింగ్ బ్యాచ్‌లలో వితంతువులు, విడాకులు తీసుకున్న మహిళలు మరియు నిరాశ్రయ మహిళలకు ప్రాధాన్యత ఉంటుంది).",
+          "కుటుంబ వార్షిక ఆదాయం గ్రామీణ ప్రాంతాల్లో ₹1,50,000 మరియు పట్టణ ప్రాంతాల్లో ₹2,00,000 మించకూడదు.",
+          "కోర్సును బట్టి కనీస విద్యార్హత (టైలరింగ్/టెక్నికల్ ట్రేడ్లకు 8వ/10వ తరగతి; IT, టాలీ కోసం ఇంటర్/డిగ్రీ) ఉండాలి.",
+          "అవసరమైన పత్రాలు: ఆధార్ కార్డు, మైనారిటీ/కుల ధృవీకరణ పత్రం, ఆదాయ సర్టిఫికెట్ లేదా రేషన్ కార్డు, విద్యా అర్హత మెమో మరియు ఫోటోలు."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Step 1: Watch for batch announcements from District Minorities Welfare Officers (DMWO), TGMFC, or TGCMFC on minorities.telangana.gov.in or tgobmms.cgg.gov.in.",
+          "Step 2: Register online on tgobmms.cgg.gov.in (when open) or submit the physical training application form at your District Minorities Welfare Office / empanelled skill centre.",
+          "Step 3: Attend document verification and batch counselling, then complete the 45–90 day classroom and practical training with minimum required attendance.",
+          "Step 4: Receive government-recognized skill certification and link your certificate for job placement drives or TGMFC sewing machine / self-employment subsidy schemes."
+        ],
+        "te": [
+          "దశ 1: minorities.telangana.gov.in లేదా tgobmms.cgg.gov.in లో DMWO, TGMFC లేదా TGCMFC శిక్షణ బ్యాచ్ ప్రకటనలను గమనించండి.",
+          "దశ 2: tgobmms.cgg.gov.in లో ఆన్‌లైన్‌లో నమోదు చేసుకోండి లేదా జిల్లా మైనారిటీ సంక్షేమ కార్యాలయం / గుర్తింపు పొందిన శిక్షణ కేంద్రంలో దరఖాస్తును సమర్పించండి.",
+          "దశ 3: పత్రాల పరిశీలన మరియు కౌన్సెలింగ్‌కు హాజరై, కనీస హాజరుతో 45–90 రోజుల ప్రాక్టికల్ శిక్షణ పూర్తి చేయండి.",
+          "దశ 4: ప్రభుత్వ గుర్తింపు పొందిన నైపుణ్య సర్టిఫికెట్ పొంది, దాని ద్వారా ఉద్యోగ మేళాలు లేదా TGMFC కుట్టు మిషన్ / స్వయం ఉపాధి రాయితీ పథకాలకు దరఖాస్తు చేయండి."
+        ]
+      },
+      "fees": {
+        "en": "₹0 — 100% free training, training materials, and assessment certification funded by TGMFC / TGCMFC under Minorities Welfare Department.",
+        "te": "₹0 — శిక్షణ, శిక్షణ సామగ్రి మరియు సర్టిఫికేషన్ ఖర్చులు పూర్తిగా TGMFC / TGCMFC ద్వారా ఉచితంగా అందించబడతాయి."
+      },
+      "howToPay": {
+        "en": "No payment required — training centres are paid directly by the government corporation on per-candidate completion and placement milestones.",
+        "te": "ఎలాంటి చెల్లింపు అవసరం లేదు — శిక్షణ పూర్తి మరియు ఉపాధి కల్పన ఆధారంగా ప్రభుత్వమే శిక్షణ సంస్థలకు నేరుగా చెల్లిస్తుంది."
+      },
+      "whereToAvail": {
+        "en": "Online via tgobmms.cgg.gov.in and minorities.telangana.gov.in; offline registration and batch allocation at District Minorities Welfare Officer (DMWO) offices in all District Collectorates (IDOC) and TGMFC / TGCMFC empanelled training institutes.",
+        "te": "ఆన్‌లైన్‌లో tgobmms.cgg.gov.in మరియు minorities.telangana.gov.in ద్వారా; భౌతిక నమోదు కోసం అన్ని జిల్లా కలెక్టరేట్ (IDOC) లోని DMWO కార్యాలయాలు మరియు TGMFC / TGCMFC గుర్తింపు పొందిన శిక్షణ సంస్థలను సంప్రదించవచ్చు."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Training Track", "Fee", "Post-Training Outcome"],
+          "te": ["శిక్షణ విభాగం", "ఫీజు", "శిక్షణ అనంతర ప్రయోజనం"]
+        },
+        "rows": {
+          "en": [
+            ["Tailoring, Zardosi & Garment Making (Women)", "₹0 (Free)", "Eligibility priority for TGMFC free sewing machine / Mahila schemes"],
+            ["IT, Tally GST, DTP & Office Automation", "₹0 (Free)", "Certificate + private sector placement assistance"],
+            ["Electrical, Mobile Repair, AC/Refrigeration & Driving", "₹0 (Free)", "Skill certificate + TGMFC/TGCMFC tool-kit or bank-linked loan linkage"]
+          ],
+          "te": [
+            ["టైలరింగ్, జర్దోసి & గార్మెంట్ మేకింగ్ (మహిళలు)", "₹0 (ఉచితం)", "TGMFC ఉచిత కుట్టు మిషన్ / మహిళా పథకాల్లో ప్రాధాన్యత"],
+            ["IT, టాలీ GST, DTP & ఆఫీస్ ఆటోమేషన్", "₹0 (ఉచితం)", "సర్టిఫికెట్ + ప్రైవేట్ రంగంలో ఉద్యోగ సహాయం"],
+            ["ఎలక్ట్రికల్, మొబైల్ రిపేర్, AC/రిఫ్రిజిరేషన్ & డ్రైవింగ్", "₹0 (ఉచితం)", "నైపుణ్య సర్టిఫికెట్ + స్వయం ఉపాధి రుణ అనుసంధానం"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Women applying for free sewing machine distribution under Indiramma Minority Mahila programs get strong preference if they hold a tailoring training certificate from a TGMFC or DMWO-empanelled batch.",
+        "te": "ఇందిరమ్మ మైనారిటీ మహిళా పథకాల కింద ఉచిత కుట్టు మిషన్ కోసం దరఖాస్తు చేసే మహిళలకు TGMFC లేదా DMWO గుర్తింపు పొందిన టైలరింగ్ శిక్షణ సర్టిఫికెట్ ఉంటే అధిక ప్రాధాన్యత లభిస్తుంది."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": {
+            "en": "Minorities Welfare Department — Skill Development & Training Programs",
+            "te": "మైనారిటీ సంక్షేమ శాఖ — నైపుణ్య అభివృద్ధి & శిక్షణ కార్యక్రమాలు"
+          },
+          "url": "https://minorities.telangana.gov.in",
+          "goRef": "G.O.Ms.No.10 (TGMFC, 15.12.2014) & G.O.Ms.No.11 (TGCMFC, 15.12.2014)",
+          "verify": {
+            "en": "Check official skill training circulars, eligible trades, and district minority office contacts.",
+            "te": "అధికారిక నైపుణ్య శిక్షణ సర్క్యులర్లు, అర్హత కోర్సులు మరియు జిల్లా కార్యాలయ వివరాలను పరిశీలించండి."
+          }
+        },
+        {
+          "type": "portal",
+          "title": {
+            "en": "TG OBMMS — Minority Beneficiary Training & Subsidy Portal",
+            "te": "TG OBMMS — మైనారిటీ శిక్షణ & రాయితీ పోర్టల్"
+          },
+          "url": "https://tgobmms.cgg.gov.in",
+          "goRef": "TGMFC & TGCMFC Skill Training & Self-Employment Guidelines",
+          "verify": {
+            "en": "Submit online applications during open training/subsidy schedules and track approval status.",
+            "te": "నమోదు గడువు సమయంలో ఆన్‌లైన్ దరఖాస్తులు సమర్పించి ఆమోద స్థితిని తనిఖీ చేయండి."
+          }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "shaadi-mubarak-marriage-grant",
+      "deptId": "minorities-welfare",
+      "kind": "welfare",
+      "opportunitySector": "welfare-grant",
+      "category": "family-women-seniors",
+      "officeType": "praja-palana",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "Shaadi Mubarak Scheme (₹1,00,116 Marriage Financial Assistance)",
+        "te": "షాదీ ముబారక్ పథకం (₹1,00,116 వివాహ ఆర్థిక సహాయం)"
+      },
+      "summary": {
+        "en": "One-time financial assistance of ₹1,00,116 for unmarried minority brides from economically weaker families in Telangana to support marriage expenses, credited directly to the bride's mother's bank account.",
+        "te": "తెలంగాణలోని ఆర్థికంగా వెనుకబడిన మైనారిటీ కుటుంబాలకు చెందిన వధువుల వివాహ ఖర్చుల కోసం ప్రభుత్వం ₹1,00,116 ఒకేసారి ఆర్థిక సహాయాన్ని అందిస్తుంది. ఈ మొత్తం నేరుగా వధువు తల్లి బ్యాంకు ఖాతాలో జమ చేయబడుతుంది."
+      },
+      "facts": {
+        "en": [
+          { "label": "Grant Amount", "value": "₹1,00,116 (One-time Direct Grant)" },
+          { "label": "Income Limit", "value": "Combined Family Income ≤ ₹2,00,000/year" },
+          { "label": "Apply Mode", "value": "Online via Telangana ePASS Portal" },
+          { "label": "Age & Window", "value": "Bride ≥ 18 yrs; Apply within 6 months of marriage" }
+        ],
+        "te": [
+          { "label": "సహాయ మొత్తం", "value": "₹1,00,116 (ఒకేసారి నేరుగా ఆర్థిక సహాయం)" },
+          { "label": "ఆదాయ పరిమితి", "value": "కుటుంబ వార్షిక ఆదాయం ≤ ₹2,00,000" },
+          { "label": "దరఖాస్తు విధానం", "value": "తెలంగాణ ePASS పోర్టల్ ద్వారా ఆన్‌లైన్" },
+          { "label": "వయస్సు & గడువు", "value": "వధువు వయస్సు ≥ 18 సం.; వివాహమైన 6 నెలల్లోపు దరఖాస్తు" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Bride must be a permanent resident of Telangana and belong to a notified minority community (Muslim, Christian, Sikh, Buddhist, Jain, or Parsi).",
+          "Bride must have completed 18 years of age on the date of marriage (and groom ≥ 21 years as per legal marriage age).",
+          "Combined annual family income of the bride's parents must not exceed ₹2,00,000 per annum (verified via MeeSeva Income Certificate).",
+          "Must be the bride's first marriage (exceptions apply for widows/divorcees where specified by guidelines) and applied within 6 months of the marriage date.",
+          "Required documents: Bride & Groom Aadhaar Cards, Age Proof (SSC Memo/Birth Certificate), MeeSeva Income & Caste/Minority Certificates, Marriage Certificate (Nikah Nama / Church / Statutory Marriage Certificate), Wedding Invitation Card, Bride's Mother's Bank Passbook (or Bride's if mother is deceased), and Joint Photo."
+        ],
+        "te": [
+          "వధువు తెలంగాణ శాశ్వత నివాసి అయి ఉండి నోటిఫైడ్ మైనారిటీ వర్గానికి (ముస్లిం, క్రిస్టియన్, సిక్కు, బౌద్ధ, జైన లేదా పార్సీ) చెందిన వారై ఉండాలి.",
+          "వివాహ తేదీ నాటికి వధువుకు కనీసం 18 సంవత్సరాలు (వరునికి 21 సంవత్సరాలు) నిండి ఉండాలి.",
+          "వధువు తల్లిదండ్రుల కుటుంబ వార్షిక ఆదాయం ₹2,00,000 మించకూడదు (మీసేవ ఆదాయ ధృవీకరణ పత్రం తప్పనిసరి).",
+          "ఇది వధువుకు మొదటి వివాహమై ఉండాలి మరియు వివాహం జరిగిన 6 నెలల్లోపు దరఖాస్తు చేసుకోవాలి.",
+          "అవసరమైన పత్రాలు: వధూవరుల ఆధార్ కార్డులు, వయస్సు ధృవీకరణ (SSC మెమో/బర్త్ సర్టిఫికెట్), మీసేవ ఆదాయ & కుల/మైనారిటీ సర్టిఫికెట్లు, వివాహ ధృవీకరణ పత్రం (నికాహ్ నామా / చర్చి / వివాహ రిజిస్ట్రేషన్), పెళ్లి శుభలేఖ, వధువు తల్లి బ్యాంకు పాస్‌బుక్ (తల్లి లేని పక్షంలో వధువు ఖాతా) మరియు జంట ఫోటో."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Step 1: Obtain MeeSeva Income Certificate (≤ ₹2,00,000), Minority/Community Certificate, and official Marriage Certificate (Qazi Nikah Nama / Church Certificate / Sub-Registrar certificate).",
+          "Step 2: Visit telanganaepass.cgg.gov.in (Shaadi Mubarak section), fill out bride, groom, parent, and bank account details, and upload scanned copies of all documents.",
+          "Step 3: Submit the printed application along with photocopies at the local Tahsildar (MRO) office for Revenue Inspector / VRO field verification.",
+          "Step 4: After Tahsildar and MLA/Revenue sanction approval, ₹1,00,116 is disbursed directly to the mother's (or bride's) bank account and tracked online on ePASS."
+        ],
+        "te": [
+          "దశ 1: మీసేవ ద్వారా ₹2,00,000 లోపు ఆదాయ ధృవీకరణ పత్రం, మైనారిటీ/కుల సర్టిఫికెట్ మరియు అధికారిక వివాహ ధృవీకరణ పత్రం (నికాహ్ నామా / చర్చి / సబ్-రిజిస్ట్రార్ సర్టిఫికెట్) పొందండి.",
+          "దశ 2: telanganaepass.cgg.gov.in పోర్టల్‌లో షాదీ ముబారక్ విభాగంలో వధూవరుల వివరాలు, తల్లిదండ్రుల వివరాలు మరియు బ్యాంకు ఖాతా వివరాలు నమోదు చేసి పత్రాలను అప్‌లోడ్ చేయండి.",
+          "దశ 3: ఆన్‌లైన్ దరఖాస్తు ప్రింటౌట్ మరియు జిరాక్స్ పత్రాలను స్థానిక తహసీల్దార్ (MRO) కార్యాలయంలో సమర్పించి రెవెన్యూ ఇన్‌స్పెక్టర్ / VRO క్షేత్రస్థాయి విచారణ పూర్తి చేయించండి.",
+          "దశ 4: తహసీల్దార్ మరియు మంజూరు ఆమోదం తర్వాత ₹1,00,116 నేరుగా తల్లి (లేదా వధువు) బ్యాంకు ఖాతాలోకి జమ అవుతుంది; ePASS లో స్టేటస్ ట్రాక్ చేయవచ్చు."
+        ]
+      },
+      "fees": {
+        "en": "₹0 — Free online application on Telangana ePASS (standard ₹45 MeeSeva fee applies only when obtaining prerequisite Income/Caste certificates at a MeeSeva centre).",
+        "te": "₹0 — తెలంగాణ ePASS పోర్టల్‌లో దరఖాస్తు పూర్తిగా ఉచితం (మీసేవలో ఆదాయ/కుల ధృవీకరణ పత్రాలు తీసుకునేటప్పుడు మాత్రమే సాధారణ ₹45 మీసేవ రుసుము వర్తిస్తుంది)."
+      },
+      "howToPay": {
+        "en": "No scheme fee payable — ₹1,00,116 grant is transferred directly via DBT / treasury cheque to the bride's mother's bank account.",
+        "te": "పథకం కోసం ఎలాంటి రుసుము చెల్లించనవసరం లేదు — ₹1,00,116 సహాయం నేరుగా వధువు తల్లి బ్యాంకు ఖాతాలోకి DBT / ట్రెజరీ ద్వారా జమ అవుతుంది."
+      },
+      "whereToAvail": {
+        "en": "Online portal: telanganaepass.cgg.gov.in (Shaadi Mubarak). Verification and physical submission at Mandal Revenue Office (Tahsildar / MRO), District Minorities Welfare Office (DMWO), and MeeSeva Centres for assistance.",
+        "te": "ఆన్‌లైన్ పోర్టల్: telanganaepass.cgg.gov.in (షాదీ ముబారక్). దరఖాస్తు పత్రాల సమర్పణ మరియు విచారణ కోసం మండల రెవెన్యూ కార్యాలయం (తహసీల్దార్ / MRO), జిల్లా మైనారిటీ సంక్షేమ కార్యాలయం (DMWO) మరియు సహాయం కోసం మీసేవ కేంద్రాలను సంప్రదించవచ్చు."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Scheme Milestone", "Grant / Fee", "Key Requirement"],
+          "te": ["పథకం దశ", "సహాయం / రుసుము", "ప్రధాన నిబంధన"]
+        },
+        "rows": {
+          "en": [
+            ["Current Shaadi Mubarak Assistance", "₹1,00,116", "Enhanced from ₹51,000 → ₹75,116 → ₹1,00,116 via G.O.Ms.No.8"],
+            ["ePASS Application & Verification Fee", "₹0 (Free)", "Apply within 6 months of marriage date"],
+            ["MeeSeva Prerequisite Certificates (Income/Caste)", "₹45 per certificate (if not already held)", "Annual income must be ≤ ₹2,00,000"]
+          ],
+          "te": [
+            ["ప్రస్తుత షాదీ ముబారక్ సహాయం", "₹1,00,116", "G.O.Ms.No.8 ద్వారా ₹51,000 → ₹75,116 → ₹1,00,116 కు పెంపు"],
+            ["ePASS దరఖాస్తు & విచారణ ఫీజు", "₹0 (ఉచితం)", "వివాహమైన 6 నెలల్లోపు దరఖాస్తు చేయాలి"],
+            ["మీసేవ ముందస్తు సర్టిఫికెట్లు (ఆదాయ/కుల)", "సర్టిఫికెట్‌కు ₹45 (లేకపోతే)", "వార్షిక ఆదాయం ≤ ₹2,00,000 ఉండాలి"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Ensure the bank passbook uploaded belongs to the bride's mother (unless deceased) with matching Aadhaar and active IFSC code, and verify that the marriage certificate date and bride's age proof match across all documents to avoid Tahsildar rejection.",
+        "te": "అప్‌లోడ్ చేసే బ్యాంకు పాస్‌బుక్ వధువు తల్లి పేరు మీద (ఆమె లేని పక్షంలో వధువు పేరు మీద) ఉండి, ఆధార్ మరియు IFSC కోడ్ సరిగ్గా ఉండేలా చూసుకోండి. తహసీల్దార్ తిరస్కరణను నివారించడానికి వివాహ తేదీ మరియు వయస్సు వివరాలు అన్ని పత్రాల్లో ఒకేలా ఉండాలి."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": {
+            "en": "Telangana ePASS — Shaadi Mubarak Online Application Portal",
+            "te": "తెలంగాణ ePASS — షాదీ ముబారక్ ఆన్‌లైన్ దరఖాస్తు పోర్టల్"
+          },
+          "url": "https://telanganaepass.cgg.gov.in",
+          "goRef": "G.O.Ms.No.25 (Minorities Welfare [Estt-I], 16.07.2016) & G.O.Ms.No.8 (Enhancement to ₹1,00,116)",
+          "verify": {
+            "en": "Submit Shaadi Mubarak applications, upload certificates, and check verification/disbursement status.",
+            "te": "షాదీ ముబారక్ దరఖాస్తులు సమర్పించి, ధృవీకరణ మరియు చెల్లింపు స్థితిని పరిశీలించండి."
+          }
+        },
+        {
+          "type": "portal",
+          "title": {
+            "en": "Minorities Welfare Department — Government of Telangana",
+            "te": "మైనారిటీ సంక్షేమ శాఖ — తెలంగాణ ప్రభుత్వం"
+          },
+          "url": "https://minorities.telangana.gov.in",
+          "goRef": "Shaadi Mubarak Scheme Guidelines",
+          "verify": {
+            "en": "Confirm income limits, eligible communities, and official G.O. notifications.",
+            "te": "ఆదాయ పరిమితులు, అర్హత గల వర్గాలు మరియు అధికారిక G.O. వివరాలను నిర్ధారించుకోండి."
+          }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "tmreis-residential-schools-admissions",
+      "deptId": "minorities-welfare",
+      "kind": "service",
+      "opportunitySector": null,
+      "category": "education-schools",
+      "officeType": "school-deo",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "TMREIS Admissions (204 Telangana Minorities Residential Schools & Junior Colleges)",
+        "te": "TMREIS ప్రవేశాలు (204 తెలంగాణ మైనారిటీ గురుకుల పాఠశాలలు & జూనియర్ కళాశాలలు)"
+      },
+      "summary": {
+        "en": "Free, high-quality English-medium residential schooling (Class V to XII) across 204 TMR Schools and Junior Colleges (including Centres of Excellence for NEET/JEE), providing free hostel accommodation, nutritious food, uniforms, books, and competitive exam coaching.",
+        "te": "204 తెలంగాణ మైనారిటీ గురుకుల పాఠశాలలు మరియు జూనియర్ కళాశాలల్లో (NEET/JEE కోసం సెంటర్స్ ఆఫ్ ఎక్సలెన్స్‌తో సహా) 5వ తరగతి నుండి ఇంటర్మీడియట్ వరకు ఉచిత ఇంగ్లీష్ మీడియం విద్య, హాస్టల్ వసతి, పౌష్టికాహారం, యూనిఫాంలు మరియు పుస్తకాలు పూర్తిగా ఉచితంగా అందించబడతాయి."
+      },
+      "facts": {
+        "en": [
+          { "label": "Admission & Hostel Fee", "value": "₹0 (100% Free Education, Food & Lodging)" },
+          { "label": "Network & Classes", "value": "204 Institutions · Class V to Intermediate (XII)" },
+          { "label": "Apply Mode", "value": "Online via tmreis.telangana.gov.in / TMREIS App" },
+          { "label": "Helpline", "value": "040-23437909 (TMREIS Head Office)" }
+        ],
+        "te": [
+          { "label": "ప్రవేశ & హాస్టల్ ఫీజు", "value": "₹0 (100% ఉచిత విద్య, భోజనం & వసతి)" },
+          { "label": "సంస్థలు & తరగతులు", "value": "204 సంస్థలు · 5వ తరగతి నుండి ఇంటర్ (XII) వరకు" },
+          { "label": "దరఖాస్తు విధానం", "value": "tmreis.telangana.gov.in / TMREIS యాప్ ద్వారా ఆన్‌లైన్" },
+          { "label": "హెల్ప్‌లైన్", "value": "040-23437909 (TMREIS ప్రధాన కార్యాలయం)" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Resident of Telangana; 75% of seats are reserved for minority students (Muslim, Christian, Sikh, Buddhist, Jain, Parsi) and 25% for non-minority students (SC, ST, BC, OC) in Class V.",
+          "Backlog vacancies in Classes VI, VII, and VIII are filled strictly with minority students; Junior College (Inter 1st Year) admissions are open based on SSC/10th GPA merit (and entrance test for COE colleges).",
+          "Annual family income must not exceed ₹1,50,000 (rural) or ₹2,00,000 (urban).",
+          "Age criteria apply per class (e.g., 9–11 years for Class V admission as notified each academic year).",
+          "Required documents: Student Aadhaar Card, Previous Class Study/Bonafide & Transfer Certificate, SSC Marks Memo (for Inter), MeeSeva Income & Caste/Minority Certificate, and Passport Photos."
+        ],
+        "te": [
+          "తెలంగాణ నివాసి అయి ఉండాలి; 5వ తరగతిలో 75% సీట్లు మైనారిటీ విద్యార్థులకు (ముస్లిం, క్రిస్టియన్, సిక్కు, బౌద్ధ, జైన, పార్సీ) మరియు 25% సీట్లు నాన్-మైనారిటీ (SC, ST, BC, OC) విద్యార్థులకు కేటాయించబడతాయి.",
+          "6, 7, 8వ తరగతుల బ్యాక్‌లాగ్ సీట్లు మైనారిటీ విద్యార్థులతో భర్తీ చేయబడతాయి; జూనియర్ కళాశాల (ఇంటర్ ప్రథమ సంవత్సరం) ప్రవేశాలు 10వ తరగతి GPA మెరిట్ (COE కళాశాలలకు ప్రవేశ పరీక్ష) ఆధారంగా ఉంటాయి.",
+          "కుటుంబ వార్షిక ఆదాయం గ్రామీణ ప్రాంతాల్లో ₹1,50,000 మరియు పట్టణ ప్రాంతాల్లో ₹2,00,000 మించకూడదు.",
+          "ప్రతి విద్యా సంవత్సరం నోటిఫికేషన్ ప్రకారం తరగతి వారీగా వయోపరిమితి వర్తిస్తుంది (ఉదా. 5వ తరగతికి 9–11 సంవత్సరాలు).",
+          "అవసరమైన పత్రాలు: విద్యార్థి ఆధార్ కార్డు, స్టడీ/బోనఫైడ్ మరియు TC, 10వ తరగతి మార్కుల మెమో (ఇంటర్ కోసం), మీసేవ ఆదాయ & కుల/మైనారిటీ సర్టిఫికెట్ మరియు ఫోటోలు."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Step 1: During the annual admission notification (Feb–May), visit tmreis.telangana.gov.in or open the official TMREIS Mobile App.",
+          "Step 2: Fill in the online admission application for Class V, backlog Classes VI–VIII, or Intermediate 1st Year (selecting preferred district TMR Schools / COE Junior Colleges).",
+          "Step 3: Track selection results — Class V minority/non-minority selection is conducted via transparent draw/merit rules, while COE Junior Colleges require appearing for the TMREIS CET screening test.",
+          "Step 4: Upon allotment, report to the allotted TMR School/Junior College with original Transfer Certificate, Income Certificate, and Aadhaar for free hostel admission."
+        ],
+        "te": [
+          "దశ 1: వార్షిక ప్రవేశ నోటిఫికేషన్ సమయంలో (ఫిబ్రవరి–మే) tmreis.telangana.gov.in పోర్టల్ లేదా అధికారిక TMREIS మొబైల్ యాప్‌ను తెరవండి.",
+          "దశ 2: 5వ తరగతి, 6–8వ తరగతుల ఖాళీలు లేదా ఇంటర్ ప్రథమ సంవత్సరం కోసం మీకు నచ్చిన జిల్లా TMR పాఠశాలలు / COE కళాశాలలను ఎంచుకుని ఆన్‌లైన్ దరఖాస్తు నింపండి.",
+          "దశ 3: ఎంపిక ఫలితాలను తనిఖీ చేయండి — 5వ తరగతికి లాటరీ/మెరిట్ ద్వారా, COE జూనియర్ కళాశాలలకు TMREIS ప్రవేశ పరీక్ష ద్వారా ఎంపిక జరుగుతుంది.",
+          "దశ 4: సీటు కేటాయించిన తర్వాత అసలు TC, ఆదాయ ధృవీకరణ పత్రం మరియు ఆధార్ కార్డుతో సంబంధిత TMR పాఠశాల/కళాశాలలో హాజరై ఉచిత హాస్టల్ ప్రవేశం పొందండి."
+        ]
+      },
+      "fees": {
+        "en": "₹0 — Zero application fee, zero tuition fee, and zero boarding/lodging charges. Books, uniforms, bedding, medical check-ups, and NEET/JEE/EAMCET coaching are 100% free.",
+        "te": "₹0 — దరఖాస్తు ఫీజు లేదు, ట్యూషన్ ఫీజు లేదు మరియు హాస్టల్/భోజన ఛార్జీలు లేవు. పుస్తకాలు, యూనిఫాంలు, బెడ్డింగ్, వైద్య పరీక్షలు మరియు NEET/JEE/EAMCET కోచింగ్ 100% ఉచితం."
+      },
+      "howToPay": {
+        "en": "No payment required — TMREIS is fully funded by the Government of Telangana; parents do not pay any admission, hostel, or mess fees.",
+        "te": "ఎలాంటి చెల్లింపు అవసరం లేదు — TMREIS సంస్థకు తెలంగాణ ప్రభుత్వం పూర్తి నిధులు సమకూరుస్తుంది; తల్లిదండ్రులు ఎలాంటి ప్రవేశ, హాస్టల్ లేదా మెస్ ఫీజు చెల్లించనవసరం లేదు."
+      },
+      "whereToAvail": {
+        "en": "Online portal: tmreis.telangana.gov.in and TMREIS Mobile App. Offline assistance at any of the 204 TMR Schools/Junior Colleges across 33 districts, District Minorities Welfare Officer (DMWO) offices, and TMREIS Head Office, Abids, Hyderabad (Helpline: 040-23437909).",
+        "te": "ఆన్‌లైన్ పోర్టల్: tmreis.telangana.gov.in మరియు TMREIS మొబైల్ యాప్. భౌతిక సహాయం కోసం 33 జిల్లాల్లోని 204 TMR పాఠశాలలు/జూనియర్ కళాశాలలు, DMWO కార్యాలయాలు మరియు అబిడ్స్, హైదరాబాద్‌లోని TMREIS ప్రధాన కార్యాలయం (హెల్ప్‌లైన్: 040-23437909) ను సంప్రదించవచ్చు."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Admission Stream", "Fee", "Selection & Quota"],
+          "te": ["ప్రవేశ విభాగం", "ఫీజు", "ఎంపిక & కోటా"]
+        },
+        "rows": {
+          "en": [
+            ["Class V (Fresh Intake)", "₹0 (Free)", "75% Minority / 25% Non-Minority via transparent draw/norms"],
+            ["Classes VI, VII & VIII (Backlog Vacancies)", "₹0 (Free)", "Minority students only against vacant seats"],
+            ["Intermediate 1st Year (General / Vocational)", "₹0 (Free)", "Merit based on 10th/SSC GPA"],
+            ["Centres of Excellence (COE Inter + NEET/JEE)", "₹0 (Free)", "TMREIS Screening Test (CET) + Interview"]
+          ],
+          "te": [
+            ["5వ తరగతి (కొత్త ప్రవేశాలు)", "₹0 (ఉచితం)", "నిబంధనల ప్రకారం 75% మైనారిటీ / 25% నాన్-మైనారిటీ"],
+            ["6, 7 & 8వ తరగతులు (బ్యాక్‌లాగ్ ఖాళీలు)", "₹0 (ఉచితం)", "ఖాళీ సీట్లలో మైనారిటీ విద్యార్థులకు మాత్రమే"],
+            ["ఇంటర్మీడియట్ ప్రథమ సంవత్సరం (జనరల్ / వొకేషనల్)", "₹0 (ఉచితం)", "10వ తరగతి / SSC GPA మెరిట్ ఆధారంగా"],
+            ["సెంటర్స్ ఆఫ్ ఎక్సలెన్స్ (COE ఇంటర్ + NEET/JEE)", "₹0 (ఉచితం)", "TMREIS ప్రవేశ పరీక్ష (CET) + ఇంటర్వ్యూ"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Apply early on tmreis.telangana.gov.in and seek help from the nearest TMR School principal if you lack internet access — school helpdesks upload applications free of charge.",
+        "te": "tmreis.telangana.gov.in లో గడువుకు ముందే దరఖాస్తు చేయండి. ఇంటర్నెట్ సదుపాయం లేని తల్లిదండ్రులు సమీపంలోని TMR పాఠశాల ప్రిన్సిపాల్ వద్ద ఉన్న హెల్ప్‌డెస్క్ ద్వారా ఉచితంగా ఆన్‌లైన్ దరఖాస్తు చేయించుకోవచ్చు."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": {
+            "en": "Telangana Minorities Residential Educational Institutions Society (TMREIS)",
+            "te": "తెలంగాణ మైనారిటీ గురుకుల విద్యా సంస్థల సొసైటీ (TMREIS)"
+          },
+          "url": "https://tmreis.telangana.gov.in",
+          "goRef": "TMREIS Society Establishment & Annual Admission Guidelines (G.O.Ms.No.23, MW Dept.)",
+          "verify": {
+            "en": "View all 204 school/college locations, admission schedules, CET hall tickets, and results.",
+            "te": "204 పాఠశాలలు/కళాశాలల వివరాలు, ప్రవేశ షెడ్యూల్, హాల్ టికెట్లు మరియు ఫలితాలను చూడండి."
+          }
+        },
+        {
+          "type": "portal",
+          "title": {
+            "en": "Minorities Welfare Department — Government of Telangana",
+            "te": "మైనారిటీ సంక్షేమ శాఖ — తెలంగాణ ప్రభుత్వం"
+          },
+          "url": "https://minorities.telangana.gov.in",
+          "goRef": "Telangana Minorities Residential Education Policy",
+          "verify": {
+            "en": "Check official department notifications and District Minorities Welfare Officer oversight.",
+            "te": "అధికారిక శాఖ ప్రకటనలు మరియు DMWO పర్యవేక్షణ వివరాలను తనిఖీ చేయండి."
+          }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "minorities-study-circle-free-coaching",
+      "deptId": "minorities-welfare",
+      "kind": "opportunity",
+      "opportunitySector": "youth-skills",
+      "category": "education-schools",
+      "officeType": "school-deo",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "Telangana Minorities Study Circle Free Coaching (UPSC, TGPSC, Banking & Career Counselling)",
+        "te": "తెలంగాణ మైనారిటీ స్టడీ సర్కిల్ ఉచిత కోచింగ్ (UPSC, TGPSC, బ్యాంకింగ్ & కెరీర్ కౌన్సెలింగ్)"
+      },
+      "summary": {
+        "en": "100% government-sponsored free classroom/online coaching, printed study material, digital libraries, and career counselling for minority youth preparing for UPSC Civil Services, TGPSC Group-I/II/III/IV, SSC, RRB, Banking, Police, and TET/DSC exams.",
+        "te": "UPSC సివిల్ సర్వీసెస్, TGPSC గ్రూప్-I/II/III/IV, SSC, RRB, బ్యాంకింగ్, పోలీస్ మరియు TET/DSC వంటి పోటీ పరీక్షలకు సిద్ధమయ్యే మైనారిటీ యువతకు 100% ప్రభుత్వ ఆధ్వర్యంలో ఉచిత కోచింగ్, స్టడీ మెటీరియల్, డిజిటల్ లైబ్రరీ మరియు కెరీర్ కౌన్సెలింగ్ అందించబడుతుంది."
+      },
+      "facts": {
+        "en": [
+          { "label": "Coaching & Library Fee", "value": "₹0 (100% Free Coaching + Study Material)" },
+          { "label": "Exams Covered", "value": "UPSC Civils, TGPSC Groups, SSC, Banking, RRB, TET/DSC" },
+          { "label": "Apply Mode", "value": "Online at tgminoritiesstudycircle.telangana.gov.in" },
+          { "label": "Centres", "value": "Hyderabad HQ & District Study Circle Centres" }
+        ],
+        "te": [
+          { "label": "కోచింగ్ & లైబ్రరీ ఫీజు", "value": "₹0 (100% ఉచిత కోచింగ్ + స్టడీ మెటీరియల్)" },
+          { "label": "పరీక్షలు", "value": "UPSC సివిల్స్, TGPSC గ్రూప్స్, SSC, బ్యాంకింగ్, RRB, TET/DSC" },
+          { "label": "దరఖాస్తు విధానం", "value": "tgminoritiesstudycircle.telangana.gov.in లో ఆన్‌లైన్" },
+          { "label": "కేంద్రాలు", "value": "హైదరాబాద్ ప్రధాన కేంద్రం & జిల్లా స్టడీ సర్కిల్ కేంద్రాలు" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Native of Telangana belonging to a notified minority community (Muslim, Christian, Sikh, Buddhist, Jain, or Parsi).",
+          "Must possess the required qualifying degree or diploma for the target competitive exam (e.g., Bachelor's Degree for UPSC / TGPSC Groups; Inter/B.Ed./D.Ed. for Police/TET/DSC).",
+          "Annual family income must be within the prescribed weaker-section ceiling (typically ≤ ₹2,00,000 or ₹5,00,000 depending on exam batch notification).",
+          "Must not be employed in a permanent government job and must clear the Study Circle entrance/screening test or merit shortlist.",
+          "Required documents: Aadhaar Card, Degree/Qualifying Marks Memo, MeeSeva Income & Minority/Community Certificate, Passport Photos."
+        ],
+        "te": [
+          "తెలంగాణ స్థానికుడై ఉండి నోటిఫైడ్ మైనారిటీ వర్గానికి (ముస్లిం, క్రిస్టియన్, సిక్కు, బౌద్ధ, జైన లేదా పార్సీ) చెందిన వారై ఉండాలి.",
+          "సంబంధిత పోటీ పరీక్షకు తగిన కనీస విద్యార్హత (UPSC/TGPSC గ్రూప్స్‌కు డిగ్రీ; పోలీస్/TET/DSC కు ఇంటర్/B.Ed./D.Ed.) కలిగి ఉండాలి.",
+          "కుటుంబ వార్షిక ఆదాయం నోటిఫికేషన్ ప్రకారం నిర్ణీత పరిమితిలో (సాధారణంగా ₹2,00,000 లేదా ₹5,00,000 లోపు) ఉండాలి.",
+          "శాశ్వత ప్రభుత్వ ఉద్యోగంలో ఉండకూడదు మరియు స్టడీ సర్కిల్ ప్రవేశ/స్క్రీనింగ్ పరీక్ష లేదా మెరిట్ జాబితాలో ఎంపిక కావాలి.",
+          "అవసరమైన పత్రాలు: ఆధార్ కార్డు, డిగ్రీ/విద్యార్హత మార్కుల మెమో, మీసేవ ఆదాయ & మైనారిటీ/కుల ధృవీకరణ పత్రం, పాస్‌పోర్ట్ ఫోటోలు."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Step 1: Monitor batch notifications on tgminoritiesstudycircle.telangana.gov.in and minorities.telangana.gov.in for UPSC, TGPSC, Banking, or Police coaching.",
+          "Step 2: Register online by filling in academic details, exam preference, and uploading Aadhaar, degree memo, and income/community certificates.",
+          "Step 3: Download the screening test hall ticket and appear for the objective entrance exam (or merit verification where applicable).",
+          "Step 4: Selected candidates attend document verification and join free regular classes, mock tests, and digital library sessions at the Hyderabad or district Study Circle."
+        ],
+        "te": [
+          "దశ 1: tgminoritiesstudycircle.telangana.gov.in మరియు minorities.telangana.gov.in లో UPSC, TGPSC, బ్యాంకింగ్ లేదా పోలీస్ కోచింగ్ బ్యాచ్ నోటిఫికేషన్లను గమనించండి.",
+          "దశ 2: విద్యా అర్హతలు, కోరుకున్న పరీక్షను ఎంచుకుని ఆధార్, డిగ్రీ మెమో మరియు ఆదాయ/మైనారిటీ సర్టిఫికెట్లను అప్‌లోడ్ చేసి ఆన్‌లైన్ నమోదు పూర్తి చేయండి.",
+          "దశ 3: స్క్రీనింగ్ పరీక్ష హాల్ టికెట్ డౌన్‌లోడ్ చేసుకుని ఆబ్జెక్టివ్ ప్రవేశ పరీక్షకు (లేదా మెరిట్ పరిశీలనకు) హాజరుకావాలి.",
+          "దశ 4: ఎంపికైన అభ్యర్థులు పత్రాల పరిశీలన తర్వాత హైదరాబాద్ లేదా జిల్లా స్టడీ సర్కిల్‌లో ఉచిత తరగతులు, మాక్ టెస్టులు మరియు డిజిటల్ లైబ్రరీ సౌకర్యాన్ని వినియోగించుకోవచ్చు."
+        ]
+      },
+      "fees": {
+        "en": "₹0 — Application, screening test, classroom coaching, test series, printed study materials, and digital library access are completely free.",
+        "te": "₹0 — దరఖాస్తు, ప్రవేశ పరీక్ష, తరగతి కోచింగ్, మాక్ టెస్టులు, స్టడీ మెటీరియల్ మరియు డిజిటల్ లైబ్రరీ సదుపాయం పూర్తిగా ఉచితం."
+      },
+      "howToPay": {
+        "en": "No payment required — 100% funded by the Minorities Welfare Department, Government of Telangana.",
+        "te": "ఎలాంటి చెల్లింపు అవసరం లేదు — తెలంగాణ ప్రభుత్వ మైనారిటీ సంక్షేమ శాఖ ద్వారా 100% ఉచితంగా నిర్వహించబడుతుంది."
+      },
+      "whereToAvail": {
+        "en": "Online portal: tgminoritiesstudycircle.telangana.gov.in. Physical centres at Telangana Minorities Study Circle & Career Counselling Centre (Abids/Nampally, Hyderabad) and District Study Circle Centres attached to District Minorities Welfare Offices (DMWO).",
+        "te": "ఆన్‌లైన్ పోర్టల్: tgminoritiesstudycircle.telangana.gov.in. భౌతిక కేంద్రాలు: తెలంగాణ మైనారిటీ స్టడీ సర్కిల్ & కెరీర్ కౌన్సెలింగ్ సెంటర్ (అబిడ్స్/నాంపల్లి, హైదరాబాద్) మరియు జిల్లా DMWO కార్యాలయాలకు అనుబంధంగా ఉన్న జిల్లా స్టడీ సర్కిల్ కేంద్రాలు."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Coaching Program", "Fee", "Facilities Included"],
+          "te": ["కోచింగ్ కార్యక్రమం", "ఫీజు", "అందించే సౌకర్యాలు"]
+        },
+        "rows": {
+          "en": [
+            ["UPSC Civil Services (Prelims + Mains + Interview)", "₹0 (Free)", "Residential/Non-residential classes, test series, study books"],
+            ["TGPSC Group-I, II, III & IV Coaching", "₹0 (Free)", "Full syllabus coaching, current affairs & mock tests"],
+            ["Banking, SSC, RRB, Police & TET/DSC", "₹0 (Free)", "Subject coaching, digital library & career counselling"]
+          ],
+          "te": [
+            ["UPSC సివిల్ సర్వీసెస్ (ప్రిలిమ్స్ + మెయిన్స్ + ఇంటర్వ్యూ)", "₹0 (ఉచితం)", "తరగతులు, టెస్ట్ సిరీస్, స్టడీ పుస్తకాలు"],
+            ["TGPSC గ్రూప్-I, II, III & IV కోచింగ్", "₹0 (ఉచితం)", "పూర్తి సిలబస్ బోధన, కరెంట్ అఫైర్స్ & మాక్ టెస్టులు"],
+            ["బ్యాంకింగ్, SSC, RRB, పోలీస్ & TET/DSC", "₹0 (ఉచితం)", "సబ్జెక్ట్ కోచింగ్, డిజిటల్ లైబ్రరీ & కెరీర్ కౌన్సెలింగ్"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Even if you miss a regular classroom batch, register at your District Study Circle for free digital library access, newspaper/magazine reading rooms, and career counselling workshops.",
+        "te": "రెగ్యులర్ కోచింగ్ బ్యాచ్‌లో సీటు రాకపోయినా, జిల్లా స్టడీ సర్కిల్‌లో నమోదు చేసుకుని ఉచిత డిజిటల్ లైబ్రరీ, రీడింగ్ రూమ్ మరియు కెరీర్ కౌన్సెలింగ్ సేవలను వినియోగించుకోవచ్చు."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": {
+            "en": "Telangana Minorities Study Circle & Career Counselling Centre",
+            "te": "తెలంగాణ మైనారిటీ స్టడీ సర్కిల్ & కెరీర్ కౌన్సెలింగ్ కేంద్రం"
+          },
+          "url": "https://tgminoritiesstudycircle.telangana.gov.in",
+          "goRef": "Minorities Welfare Department — Free Coaching & Career Counselling Scheme",
+          "verify": {
+            "en": "Check open competitive exam coaching notifications, online application links, and centre addresses.",
+            "te": "పోటీ పరీక్షల ఉచిత కోచింగ్ నోటిఫికేషన్లు, ఆన్‌లైన్ దరఖాస్తు లింకులు మరియు కేంద్రాల చిరునామాలను పరిశీలించండి."
+          }
+        },
+        {
+          "type": "portal",
+          "title": {
+            "en": "Minorities Welfare Department — Government of Telangana",
+            "te": "మైనారిటీ సంక్షేమ శాఖ — తెలంగాణ ప్రభుత్వం"
+          },
+          "url": "https://minorities.telangana.gov.in",
+          "goRef": "Telangana State Minorities Welfare Study Circle Guidelines",
+          "verify": {
+            "en": "Verify department coaching announcements and helpline information.",
+            "te": "శాఖాపరమైన కోచింగ్ ప్రకటనలు మరియు హెల్ప్‌లైన్ వివరాలను నిర్ధారించుకోండి."
+          }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "waqf-board-eqazzath-marriage-certificate",
+      "deptId": "minorities-welfare",
+      "kind": "service",
+      "opportunitySector": null,
+      "category": "certificates-identity",
+      "officeType": "meeseva",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "Telangana State Waqf Board Services & e-Qazzath Marriage / Divorce Certificate",
+        "te": "తెలంగాణ రాష్ట్ర వక్ఫ్ బోర్డు సేవలు & e-Qazzath వివాహ / విడాకుల ధృవీకరణ పత్రం"
+      },
+      "summary": {
+        "en": "Online application, appointment booking, and certified issuance of Muslim Marriage Certificates (based on Qazi Nikah Nama), Divorce/Khula Certificates, and Waqf property/institution services through the Telangana State Waqf Board e-Qazzath system.",
+        "te": "తెలంగాణ రాష్ట్ర వక్ఫ్ బోర్డు e-Qazzath వ్యవస్థ ద్వారా ఖాజీ జారీ చేసిన నికాహ్ నామా ఆధారంగా ముస్లిం వివాహ ధృవీకరణ పత్రం, విడాకులు/ఖులా సర్టిఫికెట్లు, స్లాట్ బుకింగ్ మరియు వక్ఫ్ ఆస్తుల/సంస్థల సేవలను ఆన్‌లైన్‌లో పొందవచ్చు."
+      },
+      "facts": {
+        "en": [
+          { "label": "Certificate Fee", "value": "₹500 (Fresh) · ₹1,000 (Re-issue / Duplicate)" },
+          { "label": "Service Scope", "value": "Marriage, Divorce/Khula Certs & Waqf Records" },
+          { "label": "Apply Mode", "value": "Online at waqf.telangana.gov.in (e-Qazzath) / MeeSeva" },
+          { "label": "Governing Law", "value": "Waqf Act, 1995 & Kazis Act, 1880" }
+        ],
+        "te": [
+          { "label": "ధృవీకరణ పత్రం ఫీజు", "value": "₹500 (కొత్తది) · ₹1,000 (రీ-ఇష్యూ / డూప్లికేట్)" },
+          { "label": "సేవలు", "value": "వివాహ, విడాకులు/ఖులా సర్టిఫికెట్లు & వక్ఫ్ రికార్డులు" },
+          { "label": "దరఖాస్తు విధానం", "value": "waqf.telangana.gov.in (e-Qazzath) / మీసేవ సహాయం" },
+          { "label": "చట్టం", "value": "వక్ఫ్ చట్టం, 1995 & ఖాజీల చట్టం, 1880" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Muslims whose marriage (Nikah) or divorce/Khula was solemnized in Telangana by an authorized Government Qazi and recorded in the Qazi's official marriage register (Siyahatnama / Booklet).",
+          "Bride and groom must meet the legal marriage age criteria at the time of marriage.",
+          "For Waqf institution/mutawalli or NOC inquiries, applicants must be registered Mutawallis, managing committee members, or affected citizens.",
+          "Required documents for e-Qazzath Marriage Certificate: Original Nikah Nama / Marriage Booklet issued by authorized Qazi, Bride & Groom Aadhaar Cards, Age Proof (SSC/Birth Certificate), Wedding Card, Joint Photographs, and Passport copies (if applying for visa/embassy attestation)."
+        ],
+        "te": [
+          "తెలంగాణలో ప్రభుత్వ గుర్తింపు పొందిన ఖాజీ సమక్షంలో వివాహం (నికాహ్) లేదా విడాకులు/ఖులా జరిగి ఖాజీ అధికారిక రిజిస్టర్ (సియాహత్‌నామా / బుక్‌లెట్) లో నమోదైన ముస్లిం దంపతులు అర్హులు.",
+          "వివాహ సమయానికి వధూవరులు చట్టపరమైన వివాహ వయోపరిమితిని పూర్తి చేసి ఉండాలి.",
+          "వక్ఫ్ సంస్థ/ముతవల్లీ లేదా NOC సేవలకు నమోదిత ముతవల్లీలు, నిర్వహణ కమిటీ సభ్యులు లేదా సంబంధిత పౌరులు దరఖాస్తు చేయవచ్చు.",
+          "వివాహ ధృవీకరణ పత్రానికి అవసరమైన పత్రాలు: గుర్తింపు పొందిన ఖాజీ జారీ చేసిన అసలు నికాహ్ నామా / వివాహ బుక్‌లెట్, వధూవరుల ఆధార్ కార్డులు, వయస్సు ఆధారం (SSC/బర్త్ సర్టిఫికెట్), పెళ్లి కార్డు, జంట ఫోటోలు మరియు పాస్‌పోర్ట్ కాపీలు (వీసా/ఎంబసీ అవసరమైతే)."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Step 1: Visit waqf.telangana.gov.in and open the e-Qazzath / Online Marriage Certificate service portal; register with your mobile number via OTP.",
+          "Step 2: Select Fresh Marriage Certificate, Re-issue Marriage Certificate, or Divorce/Khula Certificate, enter Qazi circle/Nikah details, and upload scanned Nikah Nama and ID documents.",
+          "Step 3: Pay the prescribed processing fee online (Netbanking / Credit or Debit Card / UPI) and book an appointment slot for physical verification.",
+          "Step 4: Visit the Telangana State Waqf Board e-Qazzath counter (Haj House, Nampally) with original Nikah Booklet on the appointment date to verify records and collect/download the certified certificate."
+        ],
+        "te": [
+          "దశ 1: waqf.telangana.gov.in వెబ్‌సైట్‌లోని e-Qazzath / ఆన్‌లైన్ వివాహ ధృవీకరణ పత్రం పోర్టల్‌ను తెరిచి మొబైల్ నంబర్ OTP తో నమోదు చేసుకోండి.",
+          "దశ 2: కొత్త వివాహ సర్టిఫికెట్, రీ-ఇష్యూ లేదా విడాకులు/ఖులా సర్టిఫికెట్ ఎంపిక చేసుకుని ఖాజీ సర్కిల్/నికాహ్ వివరాలు నింపి నికాహ్ నామా మరియు గుర్తింపు పత్రాలను అప్‌లోడ్ చేయండి.",
+          "దశ 3: నిర్ణీత ప్రాసెసింగ్ ఫీజును ఆన్‌లైన్‌లో (నెట్‌బ్యాంకింగ్ / కార్డ్ / UPI) చెల్లించి భౌతిక ధృవీకరణ కోసం అపాయింట్‌మెంట్ స్లాట్ బుక్ చేసుకోండి.",
+          "దశ 4: అపాయింట్‌మెంట్ తేదీన అసలు నికాహ్ బుక్‌లెట్‌తో నాంపల్లి హజ్ హౌస్‌లోని తెలంగాణ రాష్ట్ర వక్ఫ్ బోర్డు e-Qazzath కౌంటర్‌లో పరిశీలన పూర్తి చేసి సర్టిఫికెట్‌ను పొందండి."
+        ]
+      },
+      "fees": {
+        "en": "₹500 for Fresh Marriage / Divorce / Khula Certificate; ₹1,000 for Re-issue, Duplicate, or multiple certified copies (additional MeeSeva user charge applies if submitted via a MeeSeva franchise).",
+        "te": "కొత్త వివాహ / విడాకులు / ఖులా సర్టిఫికెట్‌కు ₹500; రీ-ఇష్యూ, డూప్లికేట్ లేదా అదనపు కాపీలకు ₹1,000 రుసుము (మీసేవ కేంద్రం ద్వారా దరఖాస్తు చేస్తే అదనపు మీసేవ సేవా రుసుము వర్తిస్తుంది)."
+      },
+      "howToPay": {
+        "en": "Online via Credit/Debit Card, Internet Banking, or UPI directly on the e-Qazzath payment gateway (waqf.telangana.gov.in), or Cash/UPI/Card at MeeSeva centres when availing assisted filing.",
+        "te": "e-Qazzath పోర్టల్ (waqf.telangana.gov.in) పేమెంట్ గేట్‌వే ద్వారా క్రెడిట్/డెబిట్ కార్డు, నెట్‌బ్యాంకింగ్ లేదా UPI తో ఆన్‌లైన్‌లో చెల్లించవచ్చు; మీసేవ కేంద్రంలో సహాయం తీసుకుంటే కౌంటర్‌లో నగదు/UPI/కార్డు ద్వారా చెల్లించవచ్చు."
+      },
+      "whereToAvail": {
+        "en": "Online portal: waqf.telangana.gov.in (e-Qazzath) and ts.meeseva.telangana.gov.in (assisted services). Physical verification & Waqf Board Head Office: Telangana State Waqf Board, Razzack Manzil, Haj House Complex, Nampally, Hyderabad - 500001.",
+        "te": "ఆన్‌లైన్ పోర్టల్: waqf.telangana.gov.in (e-Qazzath) మరియు ts.meeseva.telangana.gov.in. భౌతిక ధృవీకరణ మరియు ప్రధాన కార్యాలయం: తెలంగాణ రాష్ట్ర వక్ఫ్ బోర్డు, రజాక్ మంజిల్, హజ్ హౌస్ కాంప్లెక్స్, నాంపల్లి, హైదరాబాద్ - 500001."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Service Type", "Fee", "Delivery / Verification"],
+          "te": ["సేవ రకం", "ఫీజు", "పరిశీలన / జారీ విధానం"]
+        },
+        "rows": {
+          "en": [
+            ["Fresh Marriage Certificate (e-Qazzath)", "₹500", "Online slot + physical verification of original Nikah Nama"],
+            ["Re-issue / Duplicate Marriage Certificate", "₹1,000", "Online request + Qazi record verification"],
+            ["Divorce / Khula Certificate (Fresh / Re-issue)", "₹500 – ₹1,000", "Original Qazi Talaq/Khula register verification"],
+            ["Waqf Property / Mutawalli Grievance & Records", "₹0 (RTI/Statutory fee if applicable)", "Telangana State Waqf Board / District Waqf Inspector"]
+          ],
+          "te": [
+            ["కొత్త వివాహ ధృవీకరణ పత్రం (e-Qazzath)", "₹500", "ఆన్‌లైన్ స్లాట్ + అసలు నికాహ్ నామా భౌతిక పరిశీలన"],
+            ["రీ-ఇష్యూ / డూప్లికేట్ వివాహ సర్టిఫికెట్", "₹1,000", "ఆన్‌లైన్ దరఖాస్తు + ఖాజీ రికార్డు పరిశీలన"],
+            ["విడాకులు / ఖులా సర్టిఫికెట్ (కొత్త / రీ-ఇష్యూ)", "₹500 – ₹1,000", "అసలు ఖాజీ తలాఖ్/ఖులా రిజిస్టర్ పరిశీలన"],
+            ["వక్ఫ్ ఆస్తి / ముతవల్లీ ఫిర్యాదులు & రికార్డులు", "₹0 (RTI/చట్టబద్ధ ఫీజు వర్తిస్తే తప్ప)", "తెలంగాణ రాష్ట్ర వక్ఫ్ బోర్డు / జిల్లా వక్ఫ్ ఇన్‌స్పెక్టర్"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Always verify that your marriage was solemnized by a Telangana State Waqf Board-authorized Qazi and keep the original Siyahatnama/Nikah Booklet safely; for foreign visa apostille, request the bilingual English-Urdu e-Qazzath certificate.",
+        "te": "మీ వివాహాన్ని తెలంగాణ రాష్ట్ర వక్ఫ్ బోర్డు గుర్తింపు పొందిన ఖాజీ నిర్వహించారని నిర్ధారించుకుని అసలు నికాహ్ బుక్‌లెట్‌ను భద్రపరచండి; విదేశీ వీసా/అపోస్టిల్ అవసరాల కోసం ఆంగ్ల-ఉర్దూ e-Qazzath సర్టిఫికెట్ పొందండి."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": {
+            "en": "Telangana State Waqf Board & e-Qazzath Portal",
+            "te": "తెలంగాణ రాష్ట్ర వక్ఫ్ బోర్డు & e-Qazzath పోర్టల్"
+          },
+          "url": "https://waqf.telangana.gov.in",
+          "goRef": "The Waqf Act, 1995 & The Kazis Act, 1880 — e-Qazzath Guidelines",
+          "verify": {
+            "en": "Apply for e-Qazzath Marriage/Divorce certificates, book verification slots, and check Waqf Board notices.",
+            "te": "e-Qazzath వివాహ/విడాకుల సర్టిఫికెట్లకు దరఖాస్తు చేసి స్లాట్ బుక్ చేసుకోండి మరియు వక్ఫ్ బోర్డు ప్రకటనలు చూడండి."
+          }
+        },
+        {
+          "type": "meeseva",
+          "title": {
+            "en": "Telangana MeeSeva Portal",
+            "te": "తెలంగాణ మీసేవ పోర్టల్"
+          },
+          "url": "https://ts.meeseva.telangana.gov.in",
+          "goRef": "Telangana ESD / MeeSeva Citizen Certificate Services",
+          "verify": {
+            "en": "Locate authorized MeeSeva centres for assisted certificate uploads, marriage registration, and fee payments.",
+            "te": "సర్టిఫికెట్ అప్‌లోడ్, వివాహ నమోదు మరియు ఫీజు చెల్లింపుల కోసం సమీప మీసేవ కేంద్రాలను గుర్తించండి."
+          }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "haj-jerusalem-pilgrimage-subsidy",
+      "deptId": "minorities-welfare",
+      "kind": "welfare",
+      "opportunitySector": "tourism-culture",
+      "category": "social-welfare",
+      "officeType": "praja-palana",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "Telangana State Haj Committee Facilitation & Christian Pilgrimage to Jerusalem Subsidy (₹20,000)",
+        "te": "తెలంగాణ రాష్ట్ర హజ్ కమిటీ సేవలు & క్రైస్తవుల జెరూసలేం యాత్ర సబ్సిడీ (₹20,000)"
+      },
+      "summary": {
+        "en": "Official state pilgrimage support under the Minorities Welfare Department: Telangana State Haj Committee handles Haj applications, Qurrah selection, vaccination/training camps, and Hyderabad embarkation, while TGCMFC provides ₹20,000 financial subsidy per eligible Christian pilgrim traveling to the Holy Land of Jerusalem.",
+        "te": "మైనారిటీ సంక్షేమ శాఖ ఆధ్వర్యంలో తెలంగాణ రాష్ట్ర హజ్ కమిటీ హజ్ యాత్రికుల దరఖాస్తులు, ఖుర్రా ఎంపిక, టీకా/శిక్షణ శిబిరాలు మరియు హైదరాబాద్ విమానాశ్రయ ప్రయాణ ఏర్పాట్లను నిర్వహిస్తుంది; అలాగే TGCMFC ద్వారా అర్హులైన క్రైస్తవ యాత్రికులకు జెరూసలేం పవిత్ర భూమి యాత్రకు ఒక్కొక్కరికి ₹20,000 రాయితీ అందించబడుతుంది."
+      },
+      "facts": {
+        "en": [
+          { "label": "Jerusalem Subsidy", "value": "₹20,000 per eligible Christian pilgrim (TGCMFC)" },
+          { "label": "Haj Facilitation", "value": "₹0 State Facilitation (Actual Haj Package via HCoI)" },
+          { "label": "Apply Mode", "value": "Haj: hajcommittee.gov.in · Jerusalem: Minorities Portal / DMWO" },
+          { "label": "Helpline", "value": "040-23298793 (Haj House) · 040-24752227" }
+        ],
+        "te": [
+          { "label": "జెరూసలేం సబ్సిడీ", "value": "అర్హులైన క్రైస్తవ యాత్రికులకు ఒక్కొక్కరికి ₹20,000 (TGCMFC)" },
+          { "label": "హజ్ సహాయం", "value": "₹0 రాష్ట్ర సహాయ సేవ (హజ్ ప్యాకేజీ HCoI ద్వారా చెల్లింపు)" },
+          { "label": "దరఖాస్తు విధానం", "value": "హజ్: hajcommittee.gov.in · జెరూసలేం: మైనారిటీ పోర్టల్ / DMWO" },
+          { "label": "హెల్ప్‌లైన్", "value": "040-23298793 (హజ్ హౌస్) · 040-24752227" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Telangana permanent resident with a valid Indian machine-readable Passport meeting required validity period.",
+          "For Haj (Telangana State Haj Committee): Indian Muslim citizens; priority categories include 65+/70+ senior citizens with companion and Ladies without Mehram (LWM) as per Haj Committee of India annual policy.",
+          "For Christian Jerusalem Pilgrimage (TGCMFC): Must belong to the Christian community (Caste/Community/Baptism/School TC proof), hold a valid Indian Passport, and be physically fit; priority is given to economically weaker sections (White Ration Card holders) and pilgrims aged 50+.",
+          "Required documents: Valid Indian Passport, Aadhaar Card, White Ration Card / Income Certificate, Community/Baptism Certificate (for Jerusalem), Medical Fitness & Vaccination Certificate, and Bank Passbook."
+        ],
+        "te": [
+          "తెలంగాణ శాశ్వత నివాసి అయి ఉండి నిర్దేశిత గడువు గల చెల్లుబాటు అయ్యే భారతీయ పాస్‌పోర్ట్ కలిగి ఉండాలి.",
+          "హజ్ యాత్రకు (రాష్ట్ర హజ్ కమిటీ): భారతీయ ముస్లిం పౌరులు; హజ్ కమిటీ ఆఫ్ ఇండియా వార్షిక విధానం ప్రకారం 65+/70+ వృద్ధులకు (సహాయకులతో) మరియు మెహ్రమ్ లేని మహిళలకు (LWM) ప్రాధాన్యత ఉంటుంది.",
+          "జెరూసలేం యాత్ర సబ్సిడీకి (TGCMFC): క్రైస్తవ వర్గానికి చెందిన వారై ఉండి (కుల/బాప్తిజం/స్కూల్ TC ఆధారం), పాస్‌పోర్ట్ మరియు ఆరోగ్య ధృవీకరణ కలిగి ఉండాలి; తెల్ల రేషన్ కార్డుదారులు మరియు 50 ఏళ్లు పైబడిన వారికి ప్రాధాన్యత ఉంటుంది.",
+          "అవసరమైన పత్రాలు: చెల్లుబాటు అయ్యే భారతీయ పాస్‌పోర్ట్, ఆధార్ కార్డు, తెల్ల రేషన్ కార్డు / ఆదాయ ధృవీకరణ పత్రం, కమ్యూనిటీ/బాప్తిజం సర్టిఫికెట్ (జెరూసలేం కోసం), వైద్య ఫిట్‌నెస్ & టీకా సర్టిఫికెట్ మరియు బ్యాంకు పాస్‌బుక్."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Step 1 (Haj): Apply online on hajcommittee.gov.in (or Haj Suvidha App) during the annual Haj notification window, selecting Hyderabad as the embarkation point and uploading passport/bank details.",
+          "Step 2 (Haj): After digital Qurrah (draw) selection, deposit the Haj installments directly to the Haj Committee of India account, complete meningitis/polio/seasonal vaccination, and attend Telangana Haj Committee orientation camps at Haj House.",
+          "Step 3 (Jerusalem Pilgrimage): Watch for TGCMFC notification on minorities.telangana.gov.in / District Minorities Welfare Offices and submit the online/offline application with Passport, Baptism/Community proof, and White Ration Card.",
+          "Step 4 (Jerusalem Subsidy): Selected pilgrims receive ₹20,000 subsidy via DBT (either prior to travel or upon submission of stamped passport/boarding pass verification through TGCMFC)."
+        ],
+        "te": [
+          "దశ 1 (హజ్): వార్షిక హజ్ నోటిఫికేషన్ సమయంలో hajcommittee.gov.in (లేదా హజ్ సువిధా యాప్) లో హైదరాబాద్ ఎంబార్కేషన్ పాయింట్ ఎంచుకుని పాస్‌పోర్ట్/బ్యాంకు వివరాలతో ఆన్‌లైన్ దరఖాస్తు చేయండి.",
+          "దశ 2 (హజ్): డిజిటల్ ఖుర్రా (డ్రా) లో ఎంపికైన తర్వాత హజ్ కమిటీ ఆఫ్ ఇండియా ఖాతాలో విడతలుగా రుసుము చెల్లించి, టీకాలు వేయించుకుని హజ్ హౌస్‌లో జరిగే శిక్షణ శిబిరాల్లో పాల్గొనండి.",
+          "దశ 3 (జెరూసలేం యాత్ర): minorities.telangana.gov.in లేదా DMWO కార్యాలయాల్లో TGCMFC నోటిఫికేషన్ విడుదలైనప్పుడు పాస్‌పోర్ట్, బాప్తిజం/కుల ఆధారం మరియు తెల్ల రేషన్ కార్డుతో దరఖాస్తు సమర్పించండి.",
+          "దశ 4 (జెరూసలేం రాయితీ): ఎంపికైన యాత్రికులకు ప్రయాణానికి ముందు లేదా పాస్‌పోర్ట్ స్టాంప్/బోర్డింగ్ పాస్ ధృవీకరణ అనంతరం TGCMFC ద్వారా ₹20,000 సబ్సిడీ DBT ద్వారా జమ అవుతుంది."
+        ]
+      },
+      "fees": {
+        "en": "Haj application and state facilitation by Telangana State Haj Committee is ₹0 (pilgrims pay only the actual HCoI travel/accommodation package). Jerusalem Pilgrimage application is ₹0 and eligible selected Christian pilgrims receive ₹20,000 subsidy from TGCMFC.",
+        "te": "తెలంగాణ రాష్ట్ర హజ్ కమిటీ దరఖాస్తు మరియు సహాయ సేవలు ₹0 (యాత్రికులు కేవలం హజ్ కమిటీ ఆఫ్ ఇండియా నిర్ణయించిన అసలు ప్రయాణ/వసతి ఖర్చులు మాత్రమే చెల్లించాలి). జెరూసలేం యాత్ర దరఖాస్తు ₹0 మరియు ఎంపికైన వారికి TGCMFC ₹20,000 సబ్సిడీ అందిస్తుంది."
+      },
+      "howToPay": {
+        "en": "For Haj: Pay HCoI installments via SBI/Union Bank online portal, e-Payment on hajcommittee.gov.in, or designated bank pay-in-slips using your Cover Number. For Jerusalem Subsidy: No payment to government — ₹20,000 grant is transferred via DBT to the pilgrim's bank account.",
+        "te": "హజ్ కోసం: మీ కవర్ నంబర్‌తో hajcommittee.gov.in ఇ-పేమెంట్ లేదా SBI/యూనియన్ బ్యాంకు పోర్టల్/బ్యాంకు పే-ఇన్-స్లిప్ ద్వారా చెల్లించవచ్చు. జెరూసలేం సబ్సిడీ కోసం: ప్రభుత్వానికి ఎలాంటి చెల్లింపు అవసరం లేదు — ₹20,000 గ్రాంట్ యాత్రికుని బ్యాంకు ఖాతాలోకి DBT ద్వారా జమ అవుతుంది."
+      },
+      "whereToAvail": {
+        "en": "Online portals: hajcommittee.gov.in (Haj) and minorities.telangana.gov.in (Jerusalem & Minorities Welfare). Physical offices: Telangana State Haj Committee, Haj House, Opposite Public Gardens, Nampally, Hyderabad - 500001; and District Minorities Welfare Officer (DMWO) / TGCMFC offices at District Collectorates (IDOC).",
+        "te": "ఆన్‌లైన్ పోర్టళ్లు: hajcommittee.gov.in (హజ్) మరియు minorities.telangana.gov.in (జెరూసలేం & మైనారిటీ సంక్షేమం). భౌతిక కార్యాలయాలు: తెలంగాణ రాష్ట్ర హజ్ కమిటీ, హజ్ హౌస్, పబ్లిక్ గార్డెన్స్ ఎదురుగా, నాంపల్లి, హైదరాబాద్ - 500001; మరియు అన్ని జిల్లా కలెక్టరేట్ (IDOC) లోని DMWO / TGCMFC కార్యాలయాలు."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Pilgrimage Program", "Fee / Subsidy", "Key Terms"],
+          "te": ["తీర్థయాత్ర కార్యక్రమం", "ఫీజు / రాయితీ", "ప్రధాన నిబంధనలు"]
+        },
+        "rows": {
+          "en": [
+            ["Haj Pilgrimage Facilitation (TSHC)", "₹0 State Facilitation Fee", "HCoI package paid in installments after Qurrah selection"],
+            ["Jerusalem Holy Land Pilgrimage (TGCMFC)", "₹20,000 Subsidy per Pilgrim", "Christian minority with valid passport; priority to White Ration Card / age 50+"],
+            ["Haj Vaccination & Orientation Camps", "₹0 (Free at Haj House / Districts)", "Mandatory before departure from RGIA Hyderabad"]
+          ],
+          "te": [
+            ["హజ్ యాత్ర సహాయ సేవ (TSHC)", "₹0 రాష్ట్ర సహాయ ఫీజు", "ఖుర్రా ఎంపిక తర్వాత HCoI ప్యాకేజీ విడతల వారీగా చెల్లింపు"],
+            ["జెరూసలేం పవిత్ర భూమి యాత్ర (TGCMFC)", "యాత్రికునికి ₹20,000 రాయితీ", "పాస్‌పోర్ట్ గల క్రైస్తవ మైనారిటీ; తెల్ల రేషన్ కార్డు / 50+ వయస్సు వారికి ప్రాధాన్యత"],
+            ["హజ్ టీకా & శిక్షణ శిబిరాలు", "₹0 (హజ్ హౌస్ / జిల్లాల్లో ఉచితం)", "హైదరాబాద్ RGIA నుండి ప్రయాణానికి ముందు తప్పనిసరి"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Ensure your passport has at least 6–12 months validity before the Haj or Jerusalem notification opens, and never pay middlemen or private agents for Telangana State Haj Committee or TGCMFC Jerusalem subsidy forms.",
+        "te": "హజ్ లేదా జెరూసలేం యాత్ర నోటిఫికేషన్‌కు ముందే మీ పాస్‌పోర్ట్‌కు కనీసం 6–12 నెలల చెల్లుబాటు ఉండేలా చూసుకోండి. రాష్ట్ర హజ్ కమిటీ లేదా TGCMFC జెరూసలేం సబ్సిడీ దరఖాస్తుల కోసం దళారులకు లేదా ప్రైవేట్ ఏజెంట్లకు ఎట్టి పరిస్థితుల్లోనూ డబ్బులు చెల్లించవద్దు."
+      },
+      "sources": [
+        {
+          "type": "national",
+          "title": {
+            "en": "Haj Committee of India — Official Online Application & Guidelines Portal",
+            "te": "హజ్ కమిటీ ఆఫ్ ఇండియా — అధికారిక ఆన్‌లైన్ దరఖాస్తు & మార్గదర్శకాల పోర్టల్"
+          },
+          "url": "https://hajcommittee.gov.in",
+          "goRef": "Haj Committee Act, 2002 & Annual Haj Policy Guidelines",
+          "verify": {
+            "en": "Submit online Haj applications, check Telangana Qurrah selection lists, and download payment receipts.",
+            "te": "ఆన్‌లైన్ హజ్ దరఖాస్తులు సమర్పించి, తెలంగాణ ఖుర్రా ఎంపిక జాబితా మరియు చెల్లింపు రశీదులను పొందండి."
+          }
+        },
+        {
+          "type": "portal",
+          "title": {
+            "en": "Minorities Welfare Department — Government of Telangana (TGCMFC & TSHC)",
+            "te": "మైనారిటీ సంక్షేమ శాఖ — తెలంగాణ ప్రభుత్వం (TGCMFC & TSHC)"
+          },
+          "url": "https://minorities.telangana.gov.in",
+          "goRef": "G.O.Ms.No.11 (TGCMFC, 15.12.2014) & Jerusalem Pilgrimage Financial Assistance Guidelines",
+          "verify": {
+            "en": "Check Jerusalem pilgrimage subsidy notifications, Haj House camp schedules, and DMWO contacts.",
+            "te": "జెరూసలేం యాత్ర సబ్సిడీ ప్రకటనలు, హజ్ హౌస్ శిబిరాల షెడ్యూల్ మరియు DMWO వివరాలను తనిఖీ చేయండి."
+          }
+        }
+      ],
+      "related": []
+    }
+  ]
+}

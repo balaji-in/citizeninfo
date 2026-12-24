@@ -1,0 +1,15 @@
+{
+  "name": "full-catalog-document-review",
+  "description": "Fan out parallel document-reviewer agents across all Telangana Citizens Information guide modules to audit plain-language clarity, bilingual parity, atomicity, and original Act/G.O. deep-link grounding.",
+  "entry": "review_catalog.py",
+  "args": {
+    "type": "object",
+    "properties": {
+      "files": {
+        "type": "array",
+        "items": { "type": "string" },
+        "description": "Optional subset of data/*.js files to review; defaults to all guide modules."
+      }
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "release-ux-verification",
+  "description": "Pre-release quality pipeline combining JavaScript/catalog integrity checks with parallel Desktop (1440x900) and Mobile (390x844) live browser verification across core routes.",
+  "entry": "verify_release.py",
+  "args": {
+    "type": "object",
+    "properties": {
+      "baseUrl": {
+        "type": "string",
+        "description": "Local preview server URL (defaults to http://127.0.0.1:8765)."
+      }
+    }
+  }
+}

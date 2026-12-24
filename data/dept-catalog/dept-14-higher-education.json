@@ -1,0 +1,906 @@
+{
+  "deptId": "higher-education",
+  "deptNum": "14",
+  "deptName": {
+    "en": "Higher Education Department (TGCHE & TGBIE)",
+    "te": "ఉన్నత విద్యా శాఖ (TGCHE & TGBIE)"
+  },
+  "portal": "https://tgche.ac.in",
+  "helpline": "040-23120311 (ePASS) · 1800-180-5522 (Anti-Ragging)",
+  "officialOverview": {
+    "en": "The Telangana Higher Education Department—alongside TGCHE, TGBIE, SBTET, and State Universities—governs intermediate education, centralized college and professional admissions (DOST, TG EAPCET, ICET, LAWCET, ECET, EdCET, PGECET, and TG POLYCET), university certificates and degree equivalency, and campus anti-ragging/grievance protections. It also empowers youth and researchers through Post-Matric Scholarships (ePASS RTF/MTF), ₹20 Lakh Overseas Vidya Nidhi grants, TG-SET/NET research fellowships, HERIF innovation grants, and free competitive exam coaching at state Study Circles.",
+    "te": "తెలంగాణ ఉన్నత విద్యా శాఖ—TGCHE, TGBIE, SBTET మరియు రాష్ట్ర విశ్వవిద్యాలయాల ద్వారా ఇంటర్మీడియట్ విద్య, ఏకీకృత డిగ్రీ & ప్రొఫెషనల్ ప్రవేశాలు (DOST, TG EAPCET, ICET, LAWCET, ECET, EdCET, PGECET, TG POLYCET), యూనివర్సిటీ సర్టిఫికెట్లు, డిగ్రీ ఈక్వివలెన్సీ మరియు యాంటీ-ర్యాగింగ్/విద్యార్థి ఫిర్యాదుల పరిష్కార సేవలను అందిస్తుంది. అదనంగా ePASS పోస్ట్-మెట్రిక్ స్కాలర్‌షిప్‌లు (RTF/MTF), ₹20 లక్షల విదేశీ విద్యా నిధి, TG-SET/NET పరిశోధన ఫెలోషిప్‌లు, HERIF గ్రాంట్లు మరియు స్టడీ సర్కిల్స్‌లో ఉచిత కోచింగ్ అవకాశాలను కల్పిస్తుంది."
+  },
+  "existingUpgrades": {
+    "telangana-epass": {
+      "kind": "welfare",
+      "fees": {
+        "en": "₹0 (Free online application and zero MeeSeva processing charge); covers 100% TAFRC-approved Tuition Fee Reimbursement (RTF, ranging from ₹850 up to ₹6,90,000/year by course group) plus monthly Maintenance Fee (MTF) of ₹500–₹1,500/month.",
+        "te": "₹0 (పూర్తిగా ఉచిత ఆన్‌లైన్ దరఖాస్తు); కోర్సు గ్రూపును బట్టి TAFRC ఆమోదించిన ట్యూషన్ ఫీజు రీయింబర్స్‌మెంట్ (RTF: ఏడాదికి ₹850 నుండి ₹6,90,000 వరకు) మరియు నెలకు ₹500–₹1,500 మెస్/మెయింటెనెన్స్ భత్యం (MTF) అందుతుంది."
+      },
+      "howToPay": {
+        "en": "No payment required — Direct Benefit Transfer (DBT) credited directly to the student's Aadhaar-seeded bank account (MTF) and/or college account (RTF) via IFMIS.",
+        "te": "ఎలాంటి ఫీజు చెల్లించాల్సిన అవసరం లేదు — IFMIS మరియు డైరెక్ట్ బెనిఫిట్ ట్రాన్స్‌ఫర్ (DBT) ద్వారా విద్యార్థి ఆధార్ లింక్ బ్యాంకు ఖాతాకు (MTF) మరియు కాలేజీ ఖాతాకు (RTF) నేరుగా జమ అవుతుంది."
+      },
+      "whereToAvail": {
+        "en": "Online at telanganaepass.cgg.gov.in; document verification and grievance support at College Scholarship Nodal Cell and District Welfare Offices (SC/ST/BC/Minority Welfare at Collectorate IDOC).",
+        "te": "ఆన్‌లైన్ పోర్టల్ telanganaepass.cgg.gov.in లో దరఖాస్తు చేసుకోవచ్చు; పత్రాల పరిశీలన & సహాయం కోసం కాలేజీ స్కాలర్‌షిప్ నోడల్ సెల్ మరియు కలెక్టరేట్ IDOC లోని జిల్లా సంక్షేమ శాఖ (SC/ST/BC/మైనారిటీ) కార్యాలయాలను సంప్రదించాలి."
+      },
+      "goRef": "G.O.Ms.No. 66 SW (Edn.2) Dept., dt. 08-09-2010; G.O.Ms.No. 60 SW (Edn.2) Dept., dt. 27-09-2011; G.O.Ms.No. 32 SW (Edn.2) Dept., dt. 20-05-2017"
+    },
+    "dost-degree-admissions": {
+      "kind": "service",
+      "fees": {
+        "en": "₹200 registration fee in Phase 1 (₹400 in Phase 2, Phase 3, or Special Phase); online seat confirmation fee ₹500 for Government Degree Colleges or ₹1,000 for Private Colleges (₹0 for eligible ePASS scholarship students).",
+        "te": "ఫేజ్ 1 రిజిస్ట్రేషన్ ఫీజు ₹200 (ఫేజ్ 2, 3 లేదా స్పెషల్ ఫేజ్‌లో ₹400); ఆన్‌లైన్ సీటు నిర్ధారణ ఫీజు ప్రభుత్వ కాలేజీలకు ₹500, ప్రైవేట్ కాలేజీలకు ₹1,000 (అర్హులైన ePASS విద్యార్థులకు ₹0)."
+      },
+      "howToPay": {
+        "en": "Online via UPI, NetBanking, Debit/Credit Card, or T-Wallet on the DOST portal or T-App Folio mobile app.",
+        "te": "DOST పోర్టల్ లేదా T-App ఫోలియో యాప్‌లో UPI, నెట్‌బ్యాంకింగ్, డెబిట్/క్రెడిట్ కార్డు లేదా T-Wallet ద్వారా ఆన్‌లైన్‌లో చెల్లించాలి."
+      },
+      "whereToAvail": {
+        "en": "Online at dost.cgg.gov.in and T-App Folio; physical verification and help centres (HLCs) at Government Degree Colleges, State Universities (OU, KU, TU, MGU, PU, SU, TMVV), and TGCHE Office, Masab Tank, Hyderabad.",
+        "te": "dost.cgg.gov.in మరియు T-App ఫోలియోలో ఆన్‌లైన్‌లో; భౌతిక సహాయం ప్రభుత్వ డిగ్రీ కాలేజీ HLCలు, రాష్ట్ర విశ్వవిద్యాలయాలు (OU, KU, TU, MGU, PU, SU, TMVV) మరియు TGCHE కార్యాలయం, మాసబ్ ట్యాంక్, హైదరాబాద్‌లో లభిస్తుంది."
+      },
+      "goRef": "Telangana Universities Common UG Admissions Rules & TGCHE DOST Guidelines (G.O.Ms.No. 16 Higher Education Dept.)"
+    },
+    "intermediate-tgbie-certificates": {
+      "kind": "service",
+      "fees": {
+        "en": "Statutory certificate fees are displayed dynamically on the TGBIE Student Online Services checkout (for Duplicate Marks Memo, Duplicate Pass Certificate, Migration Certificate, Equivalency/Eligibility, Name Correction, and Sealed Overseas/WES Transcripts); Recounting is ₹100/paper and Scanned Copy-cum-Reverification is ₹500–₹800/paper.",
+        "te": "డూప్లికేట్ మార్కుల మెమో, పాస్ సర్టిఫికెట్, మైగ్రేషన్, ఈక్వివలెన్సీ, పేరు సవరణ మరియు WES/విదేశీ సీల్డ్ ట్రాన్స్‌క్రిప్ట్స్ ఫీజులు TGBIE స్టూడెంట్ ఆన్‌లైన్ సర్వీసెస్ పోర్టల్‌లో సేవను బట్టి చూపబడతాయి; రీకౌంటింగ్ పేపర్‌కు ₹100, స్కాన్ కాపీ-రీవెరిఫికేషన్ ₹500–₹800."
+      },
+      "howToPay": {
+        "en": "Online via UPI, NetBanking, or Debit/Credit Card on the TGBIE Student Online Services payment gateway (includes Speed Post / WES dispatch charges where applicable).",
+        "te": "TGBIE స్టూడెంట్ ఆన్‌లైన్ సర్వీసెస్ పేమెంట్ గేట్‌వే ద్వారా UPI, నెట్‌బ్యాంకింగ్ లేదా డెబిట్/క్రెడిట్ కార్డుతో ఆన్‌లైన్‌లో చెల్లించాలి (స్పీడ్ పోస్ట్ / WES పంపిణీ ఛార్జీలు కూడా అందులోనే ఉంటాయి)."
+      },
+      "whereToAvail": {
+        "en": "Online at tgbie.cgg.gov.in (Student Online Services & Know Your Application Status); physical verification and legacy record support at TGBIE Head Office, Vidya Bhavan, Nampally, Hyderabad - 500001 (Helpline: 040-24655027) and Junior College Principals / DIEO offices.",
+        "te": "tgbie.cgg.gov.in (స్టూడెంట్ ఆన్‌లైన్ సర్వీసెస్) లో ఆన్‌లైన్‌లో; భౌతిక విచారణ & పాత రికార్డుల కోసం TGBIE ప్రధాన కార్యాలయం, విద్యా భవన్, నాంపల్లి, హైదరాబాద్ - 500001 (హెల్ప్‌లైన్: 040-24655027) మరియు జూనియర్ కాలేజీ ప్రిన్సిపాల్ / DIEO కార్యాలయాలను సంప్రదించవచ్చు."
+      },
+      "goRef": "Telangana Intermediate Education Act, 1971 (Adapted 2014) & TGBIE Student Online Services Rules"
+    }
+  },
+  "items": [
+    {
+      "id": "tg-cet-entrance-web-counselling",
+      "deptId": "higher-education",
+      "kind": "service",
+      "opportunitySector": null,
+      "category": "education-schools",
+      "subcategoryId": "colleges-scholarships",
+      "officeType": "school-deo",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "TG EAPCET, ICET, LAWCET, ECET, EdCET & PGECET Entrance Exams & Web Counselling",
+        "te": "TG EAPCET, ICET, LAWCET, ECET, EdCET & PGECET ప్రవేశ పరీక్షలు & వెబ్ కౌన్సెలింగ్"
+      },
+      "summary": {
+        "en": "Apply for Telangana state Common Entrance Tests (CETs) and participate in TGCHE centralized web counselling for convener-quota seats in Engineering, Pharmacy, Agriculture, MBA, MCA, Law, B.Ed, and M.Tech/M.Pharm colleges—mandatory to unlock ePASS fee reimbursement.",
+        "te": "తెలంగాణ ఇంజనీరింగ్, ఫార్మసీ, వ్యవసాయం, MBA, MCA, లా, B.Ed మరియు M.Tech/M.Pharm కన్వీనర్ కోటా సీట్ల కోసం TGCHE ప్రవేశ పరీక్షలు మరియు కేంద్రీకృత వెబ్ కౌన్సెలింగ్‌కు దరఖాస్తు చేసే పూర్తి విధానం."
+      },
+      "facts": {
+        "en": [
+          { "label": "Exam App Fee", "value": "₹900 (OC/BC) · ₹500 (SC/ST/PH) single stream" },
+          { "label": "Counselling Fee", "value": "₹1,200 (OC/BC/EWS) · ₹600 (SC/ST)" },
+          { "label": "Apply Mode", "value": "100% Online + HLC Certificate Verification" },
+          { "label": "Governing Body", "value": "TGCHE (tgche.ac.in) & State Universities" }
+        ],
+        "te": [
+          { "label": "పరీక్ష దరఖాస్తు ఫీజు", "value": "₹900 (OC/BC) · ₹500 (SC/ST/PH) ఒక విభాగానికి" },
+          { "label": "కౌన్సెలింగ్ ప్రాసెసింగ్ ఫీజు", "value": "₹1,200 (OC/BC/EWS) · ₹600 (SC/ST)" },
+          { "label": "దరఖాస్తు విధానం", "value": "100% ఆన్‌లైన్ + HLC సర్టిఫికెట్ వెరిఫికేషన్" },
+          { "label": "నిర్వహణ సంస్థ", "value": "TGCHE (tgche.ac.in) & రాష్ట్ర విశ్వవిద్యాలయాలు" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Educational Qualification: Passed or appearing in Class 12 / Intermediate (TG EAPCET), Diploma/B.Sc Maths (TG ECET lateral entry), Bachelor's Degree (TG ICET, TG LAWCET 3-Yr, TG EdCET), or B.E./B.Tech/B.Pharm (TG PGECET) with minimum qualifying marks (45% OC / 40% reserved in most streams).",
+          "Local Status & Residency: Must satisfy Telangana Local / Non-Local status rules (4 consecutive years of study or 7 years residence in Telangana prior to qualifying exam) for 85% local quota seats.",
+          "ePASS Tuition Eligibility: Only candidates allotted seats via official TGCHE web counselling (convener quota) are eligible for Telangana ePASS RTF/MTF; management/NRI quota seats are excluded.",
+          "Required Documents: CET Rank Card & Hall Ticket, Aadhaar Card, SSC & Qualifying Marks Memos, Study/Bonafide Certificates (Class 6 to qualifying exam), Transfer Certificate (TC), and valid MeeSeva Caste, Income, and EWS certificates (if applicable)."
+        ],
+        "te": [
+          "విద్యా అర్హత: ఇంటర్మీడియట్ (TG EAPCET), డిప్లొమా/B.Sc మ్యాథ్స్ (TG ECET), డిగ్రీ (TG ICET, TG LAWCET 3-సం.రాలు, TG EdCET) లేదా B.E./B.Tech/B.Pharm (TG PGECET) కనీస మార్కులతో పాస్ అయి ఉండాలి.",
+          "స్థానికత నియమం: 85% స్థానిక కోటా సీట్ల కోసం తెలంగాణలో కనీసం 4 వరుస సంవత్సరాల విద్యాభ్యాసం లేదా 7 ఏళ్ల నివాస అర్హత ఉండాలి.",
+          "ePASS స్కాలర్‌షిప్ నియమం: TGCHE వెబ్ కౌన్సెలింగ్ (కన్వీనర్ కోటా) ద్వారా సీటు పొందిన విద్యార్థులకు మాత్రమే ePASS ఫీజు రీయింబర్స్‌మెంట్ వర్తిస్తుంది.",
+          "అవసరమైన పత్రాలు: ర్యాంక్ కార్డు & హాల్ టికెట్, ఆధార్, SSC & అర్హత మార్కుల మెమోలు, 6వ తరగతి నుండి స్టడీ/బోనఫైడ్ సర్టిఫికెట్లు, TC, మరియు మీసేవ కుల, ఆదాయ & EWS సర్టిఫికెట్లు."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Step 1: Register and pay the entrance test fee online on the respective TGCHE CET portal (e.g., eapcet.tgche.ac.in, icet.tgche.ac.in, lawcet.tgche.ac.in), download your Hall Ticket, and appear for the Computer-Based Test (CBT).",
+          "Step 2: After ranks are declared, visit the official counselling portal (e.g., tgeapcet.nic.in or *adm.tgche.ac.in), pay the counselling processing fee (₹1,200 OC/BC or ₹600 SC/ST), and book a Help Line Centre (HLC) slot.",
+          "Step 3: Complete online or physical certificate verification at the selected HLC with all original memos, study certificates, caste/income/EWS certificates, and special-category proofs (NCC/CAP/PH/Sports).",
+          "Step 4: Log in with your ROC Form number/password to enter priority-ordered Web Options, freeze options before cutoff, download the Provisional Seat Allotment Order, pay the tuition fee (or claim ₹0 ePASS exemption), self-report online, and report physically to the allotted college."
+        ],
+        "te": [
+          "దశ 1: సంబంధిత TGCHE CET పోర్టల్ (eapcet.tgche.ac.in, icet.tgche.ac.in, lawcet.tgche.ac.in మొదలైనవి) లో దరఖాస్తు ఫీజు చెల్లించి CBT ప్రవేశ పరీక్ష రాయండి.",
+          "దశ 2: ర్యాంకు ప్రకటించిన తర్వాత కౌన్సెలింగ్ పోర్టల్ (tgeapcet.nic.in లేదా *adm.tgche.ac.in) లో ₹1,200 (OC/BC) లేదా ₹600 (SC/ST) ప్రాసెసింగ్ ఫీజు చెల్లించి HLC స్లాట్ బుక్ చేసుకోండి.",
+          "దశ 3: ఎంచుకున్న హెల్ప్ లైన్ సెంటర్ (HLC) వద్ద లేదా ఆన్‌లైన్‌లో ఒరిజినల్ మెమోలు, స్టడీ సర్టిఫికెట్లు, కుల/ఆదాయ/EWS పత్రాల వెరిఫికేషన్ పూర్తి చేయండి.",
+          "దశ 4: ప్రాధాన్యత క్రమంలో వెబ్ ఆప్షన్లు ఇచ్చి సేవ్ చేయండి; సీటు అలాట్ అయిన తర్వాత అలాట్‌మెంట్ ఆర్డర్ డౌన్‌లోడ్ చేసి ఆన్‌లైన్ సెల్ఫ్-రిపోర్టింగ్ మరియు కాలేజీలో భౌతిక రిపోర్టింగ్ పూర్తి చేయండి."
+        ]
+      },
+      "fees": {
+        "en": "Entrance exam application fee: ₹900 (OC/BC) and ₹500 (SC/ST/PH) for a single stream in TG EAPCET (₹1,800 / ₹1,000 for both Engineering & Agriculture/Pharmacy streams; similar ₹900/₹500 base tiers for other TG CETs, plus late fee slabs of ₹250–₹5,000 after deadline). Web counselling processing fee: ₹1,200 (OC/BC/EWS) and ₹600 (SC/ST).",
+        "te": "ప్రవేశ పరీక్ష ఫీజు: TG EAPCET ఒక విభాగానికి ₹900 (OC/BC), ₹500 (SC/ST/PH) (రెండు విభాగాలకు ₹1,800 / ₹1,000; ఇతర CETలకు కూడా దాదాపు ఇదే ఫీజు; ఆలస్య దరఖాస్తుకు ₹250–₹5,000 జరిమానా). వెబ్ కౌన్సెలింగ్ ప్రాసెసింగ్ ఫీజు: ₹1,200 (OC/BC/EWS) మరియు ₹600 (SC/ST)."
+      },
+      "howToPay": {
+        "en": "Online via UPI, NetBanking, Debit/Credit Card, or T-Wallet on the official TGCHE CET & counselling portals (or via TS/TG Online & MeeSeva centres for exam registration).",
+        "te": "అధికారిక TGCHE CET & కౌన్సెలింగ్ పోర్టళ్లలో UPI, నెట్‌బ్యాంకింగ్, డెబిట్/క్రెడిట్ కార్డు లేదా T-Wallet ద్వారా ఆన్‌లైన్‌లో (లేదా మీసేవ / TS ఆన్‌లైన్ కేంద్రాల ద్వారా) చెల్లించవచ్చు."
+      },
+      "whereToAvail": {
+        "en": "Online at tgche.ac.in and dedicated CET portals (eapcet.tgche.ac.in, icetadm.tgche.ac.in, lawcetadm.tgche.ac.in, ecetadm.tgche.ac.in, edcetadm.tgche.ac.in, pgecetadm.tgche.ac.in); physical verification at designated Government Polytechnic/University Help Line Centres (HLCs) across all 33 districts and TGCHE Office, Masab Tank, Hyderabad.",
+        "te": "tgche.ac.in మరియు సంబంధిత CET పోర్టళ్లు (eapcet.tgche.ac.in, icetadm.tgche.ac.in, lawcetadm.tgche.ac.in, ecetadm.tgche.ac.in, edcetadm.tgche.ac.in, pgecetadm.tgche.ac.in) లో ఆన్‌లైన్‌లో; భౌతిక వెరిఫికేషన్ అన్ని జిల్లాల ప్రభుత్వ పాలిటెక్నిక్/యూనివర్సిటీ HLC కేంద్రాలు మరియు TGCHE, మాసబ్ ట్యాంక్, హైదరాబాద్‌లో లభిస్తుంది."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["TGCHE CET Stage / Portal", "OC / BC / EWS Fee", "SC / ST / PH Fee"],
+          "te": ["TGCHE CET దశ / పోర్టల్", "OC / BC / EWS ఫీజు", "SC / ST / PH ఫీజు"]
+        },
+        "rows": {
+          "en": [
+            ["TG EAPCET Exam Fee (Single Stream: E or A&P)", "₹900", "₹500"],
+            ["TG EAPCET Exam Fee (Both Streams: E & A&P)", "₹1,800", "₹1,000"],
+            ["TG ICET / LAWCET / ECET / EdCET / PGECET Exam", "₹900 (approx. base tier)", "₹500–₹600 (per notification)"],
+            ["Web Counselling Processing Fee (All TGCHE CETs)", "₹1,200 (non-refundable)", "₹600 (non-refundable)"]
+          ],
+          "te": [
+            ["TG EAPCET పరీక్ష ఫీజు (ఒక విభాగం: E లేదా A&P)", "₹900", "₹500"],
+            ["TG EAPCET పరీక్ష ఫీజు (రెండు విభాగాలు: E & A&P)", "₹1,800", "₹1,000"],
+            ["TG ICET / LAWCET / ECET / EdCET / PGECET పరీక్ష", "₹900 (సుమారు ప్రాథమిక ఫీజు)", "₹500–₹600 (నోటిఫికేషన్ ప్రకారం)"],
+            ["వెబ్ కౌన్సెలింగ్ ప్రాసెసింగ్ ఫీజు (అన్ని CETలు)", "₹1,200 (తిరిగి ఇవ్వబడదు)", "₹600 (తిరిగి ఇవ్వబడదు)"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Always complete online self-reporting AND pay the initial tuition/confirmation amount before the Phase 1 deadline even if you plan to slide in Phase 2—failure to self-report cancels your allotted seat automatically.",
+        "te": "ఫేజ్ 2లో మెరుగైన కాలేజీకి స్లైడ్ అవ్వాలనుకున్నా సరే, ఫేజ్ 1లో సీటు వచ్చిన వెంటనే గడువు లోపు ఆన్‌లైన్ సెల్ఫ్-రిపోర్టింగ్ మరియు ప్రాథమిక ఫీజు చెల్లింపు తప్పనిసరిగా పూర్తి చేయండి—లేదంటే సీటు రద్దవుతుంది."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": { "en": "Telangana Council of Higher Education (TGCHE) — Official CET & Admission Portal", "te": "తెలంగాణ ఉన్నత విద్యా మండలి (TGCHE) — అధికారిక ప్రవేశాల పోర్టల్" },
+          "url": "https://tgche.ac.in",
+          "goRef": "Telangana Council of Higher Education Act, 1988 (Act 16 of 1988, Adapted 2014) & Telangana Professional Institutions Admission Rules",
+          "verify": { "en": "Verify active CET schedules, convener portals, approved college intake, and TAFRC fee orders.", "te": "ప్రస్తుత CET షెడ్యూల్‌లు, కన్వీనర్ పోర్టళ్లు, ఆమోదించిన సీట్లు మరియు TAFRC ఫీజు ఉత్తర్వులను తనిఖీ చేయండి." }
+        },
+        {
+          "type": "portal",
+          "title": { "en": "TG EAPCET Official Exam & Admission Portal", "te": "TG EAPCET అధికారిక పరీక్ష & కౌన్సెలింగ్ పోర్టల్" },
+          "url": "https://eapcet.tgche.ac.in",
+          "goRef": "TGCHE / JNTUH TG EAPCET Notification & G.O.Ms.No. 73/74 Higher Education Rules",
+          "verify": { "en": "Apply for TG EAPCET, download rank cards, and track web counselling notifications.", "te": "TG EAPCET దరఖాస్తు, ర్యాంక్ కార్డు డౌన్‌లోడ్ మరియు వెబ్ కౌన్సెలింగ్ ప్రకటనలను చూడండి." }
+        },
+        {
+          "type": "portal",
+          "title": { "en": "TG ICET, LAWCET, ECET, EdCET & PGECET Counselling Portals", "te": "TG ICET, LAWCET, ECET, EdCET & PGECET కౌన్సెలింగ్ పోర్టళ్లు" },
+          "url": "https://icetadm.tgche.ac.in",
+          "goRef": "TGCHE Centralized Web Counselling Guidelines (icetadm / lawcetadm / ecetadm / edcetadm / pgecetadm.tgche.ac.in)",
+          "verify": { "en": "Pay processing fees, book HLC verification slots, and submit web options.", "te": "ప్రాసెసింగ్ ఫీజు చెల్లించి, HLC స్లాట్ బుక్ చేసి వెబ్ ఆప్షన్లు ఇవ్వండి." }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "tg-polycet-diploma-admissions",
+      "deptId": "higher-education",
+      "kind": "opportunity",
+      "opportunitySector": "youth-skills",
+      "category": "opportunities-schemes",
+      "subcategoryId": "polytechnic-diploma-skills",
+      "officeType": "school-deo",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "TG POLYCET & Subsidized Government Polytechnic Technical Diplomas",
+        "te": "TG POLYCET & ప్రభుత్వ పాలిటెక్నిక్ రాయితీ టెక్నికల్ డిప్లొమా ప్రవేశాలు"
+      },
+      "summary": {
+        "en": "Gateway for Class 10 students to enter 3-year subsidized Engineering, Non-Engineering, and Pharmacy Diploma programs in Government and Private Polytechnics across Telangana—with annual Govt tuition as low as ₹3,800–₹5,000 and direct 2nd-year B.Tech lateral entry via TG ECET.",
+        "te": "10వ తరగతి పాస్ అయిన విద్యార్థులకు తెలంగాణలోని ప్రభుత్వ & ప్రైవేట్ పాలిటెక్నిక్ కాలేజీలలో 3 ఏళ్ల ఇంజనీరింగ్, నాన్-ఇంజనీరింగ్ మరియు ఫార్మసీ డిప్లొమా ప్రవేశాలు—ప్రభుత్వ పాలిటెక్నిక్‌లలో ఏడాదికి ₹3,800–₹5,000 అతి తక్కువ ఫీజు మరియు TG ECET ద్వారా B.Tech 2వ సంవత్సరంలో నేరుగా ప్రవేశ అవకాశం."
+      },
+      "facts": {
+        "en": [
+          { "label": "Counselling Fee", "value": "₹600 (OC/BC) · ₹300 (SC/ST)" },
+          { "label": "Govt Polytechnic Tuition", "value": "₹3,800–₹5,000 / year (Highly subsidized)" },
+          { "label": "Apply Mode", "value": "Online (SBTET) + HLC Verification" },
+          { "label": "Conducting Board", "value": "SBTET Telangana (Hyderabad)" }
+        ],
+        "te": [
+          { "label": "కౌన్సెలింగ్ ప్రాసెసింగ్ ఫీజు", "value": "₹600 (OC/BC) · ₹300 (SC/ST)" },
+          { "label": "ప్రభుత్వ పాలిటెక్నిక్ ఫీజు", "value": "ఏడాదికి ₹3,800–₹5,000 (భారీ రాయితీ)" },
+          { "label": "దరఖాస్తు విధానం", "value": "ఆన్‌లైన్ (SBTET) + HLC వెరిఫికేషన్" },
+          { "label": "నిర్వహణ బోర్డు", "value": "SBTET తెలంగాణ (హైదరాబాద్)" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Educational Qualification: Passed SSC (Class 10) or equivalent (CBSE/ICSE/NIOS/TOSS) with Mathematics as one of the subjects and at least 35% aggregate marks (no upper age limit).",
+          "Residency / Local Status: Indian nationals satisfying Telangana local/non-local status rules (4 consecutive years study or 7 years residence in Telangana).",
+          "Career & ePASS Advantage: Eligible SC/ST/BC/EBC/Minority students admitted through TG POLYCET counselling receive ePASS Tuition Fee Reimbursement (RTF) and Maintenance Allowance (MTF) plus direct B.Tech 2nd-year entry via TG ECET after Diploma.",
+          "Required Documents: TG POLYCET Rank Card & Hall Ticket, SSC Marks Memo, Study Certificates (Class 4 to 10), Aadhaar Card, Transfer Certificate (TC), and MeeSeva Caste/Income/EWS certificates."
+        ],
+        "te": [
+          "విద్యా అర్హత: కనీసం 35% మార్కులతో మరియు గణితం (Maths) ఒక సబ్జెక్టుగా SSC (10వ తరగతి) లేదా తత్సమాన పరీక్ష పాస్ అయి ఉండాలి (గరిష్ట వయోపరిమితి లేదు).",
+          "స్థానికత నియమం: తెలంగాణ స్థానిక/స్థానికేతర నిబంధనల ప్రకారం కనీసం 4 ఏళ్ల వరుస విద్యాభ్యాసం లేదా 7 ఏళ్ల నివాస అర్హత ఉండాలి.",
+          "కెరీర్ & ePASS ప్రయోజనం: TG POLYCET కౌన్సెలింగ్ ద్వారా ప్రవేశం పొందిన అర్హులకు ePASS ఫీజు రీయింబర్స్‌మెంట్ + మెస్ భత్యం లభిస్తుంది; డిప్లొమా తర్వాత TG ECET ద్వారా నేరుగా B.Tech 2వ ఏడాదిలో చేరవచ్చు.",
+          "అవసరమైన పత్రాలు: POLYCET ర్యాంక్ కార్డు & హాల్ టికెట్, SSC మెమో, 4 నుండి 10వ తరగతి స్టడీ సర్టిఫికెట్లు, ఆధార్, TC మరియు మీసేవ కుల/ఆదాయ/EWS పత్రాలు."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Step 1: Register online on polycet.sbtet.telangana.gov.in (or via designated SBTET Help Centres), pay the entrance application fee, and appear for the offline OMR-based TG POLYCET exam.",
+          "Step 2: Once rank cards are released, log in to tgpolycet.nic.in using your Hall Ticket Number, ICR Number, and Date of Birth to pay the counselling processing fee (₹600 OC/BC or ₹300 SC/ST).",
+          "Step 3: Book a slot and attend physical certificate verification at the nearest Government Polytechnic Help Line Centre (HLC) with all original SSC, study, caste, and income documents.",
+          "Step 4: Submit web options for Government, Aided, and Private Polytechnics (e.g., Civil, CSE, ECE, EEE, Mechanical, AI/ML), download the Provisional Allotment Order, pay the nominal tuition fee online, self-report, and join the allotted polytechnic."
+        ],
+        "te": [
+          "దశ 1: polycet.sbtet.telangana.gov.in లో ఆన్‌లైన్‌లో దరఖాస్తు చేసి TG POLYCET ప్రవేశ పరీక్షకు హాజరు కండి.",
+          "దశ 2: ర్యాంక్ కార్డు విడుదలైన తర్వాత tgpolycet.nic.in లో హాల్ టికెట్, ICR నంబర్ & పుట్టిన తేదీతో లాగిన్ అయి ₹600 (OC/BC) లేదా ₹300 (SC/ST) ప్రాసెసింగ్ ఫీజు చెల్లించండి.",
+          "దశ 3: సమీప ప్రభుత్వ పాలిటెక్నిక్ HLC లో స్లాట్ బుక్ చేసి ఒరిజినల్ SSC మెమో, స్టడీ, కుల/ఆదాయ పత్రాల వెరిఫికేషన్ పూర్తి చేయండి.",
+          "దశ 4: ప్రభుత్వ మరియు ప్రైవేట్ పాలిటెక్నిక్ కాలేజీలు & బ్రాంచ్‌లకు వెబ్ ఆప్షన్లు ఇచ్చి, సీటు అలాట్ అయిన తర్వాత ఆన్‌లైన్‌లో ట్యూషన్ ఫీజు చెల్లించి సెల్ఫ్-రిపోర్టింగ్ మరియు కాలేజీ రిపోర్టింగ్ పూర్తి చేయండి."
+        ]
+      },
+      "fees": {
+        "en": "Counselling processing fee: ₹600 (OC/BC) and ₹300 (SC/ST). Subsidized Government Polytechnic tuition fee is approximately ₹3,800–₹5,000 per year (subject to state fee orders), compared to ₹15,000–₹25,000+ per year in Private Unaided Polytechnics (covered by ePASS RTF for eligible categories).",
+        "te": "కౌన్సెలింగ్ ప్రాసెసింగ్ ఫీజు: ₹600 (OC/BC), ₹300 (SC/ST). ప్రభుత్వ పాలిటెక్నిక్‌లలో ఏడాది ట్యూషన్ ఫీజు సుమారు ₹3,800–₹5,000 మాత్రమే; ప్రైవేట్ పాలిటెక్నిక్‌లలో ఏడాదికి ₹15,000–₹25,000+ ఉంటుంది (అర్హులకు ePASS RTF వర్తిస్తుంది)."
+      },
+      "howToPay": {
+        "en": "Online via NetBanking, Debit/Credit Card, or UPI on polycet.sbtet.telangana.gov.in and tgpolycet.nic.in (or via authorized SBTET/TS Online application centres for exam fee).",
+        "te": "polycet.sbtet.telangana.gov.in మరియు tgpolycet.nic.in పోర్టళ్లలో నెట్‌బ్యాంకింగ్, డెబిట్/క్రెడిట్ కార్డు లేదా UPI ద్వారా ఆన్‌లైన్‌లో చెల్లించాలి."
+      },
+      "whereToAvail": {
+        "en": "Online at polycet.sbtet.telangana.gov.in (exam/ranks), tgpolycet.nic.in (web counselling), and sbtet.telangana.gov.in; physical assistance at all 50+ Government Polytechnics across Telangana and State Board of Technical Education and Training (SBTET), Sankethika Vidya Bhavan, Masab Tank, Hyderabad - 500028.",
+        "te": "polycet.sbtet.telangana.gov.in (పరీక్ష/ర్యాంకులు), tgpolycet.nic.in (కౌన్సెలింగ్) మరియు sbtet.telangana.gov.in లో ఆన్‌లైన్‌లో; భౌతిక సహాయం రాష్ట్రంలోని 50+ ప్రభుత్వ పాలిటెక్నిక్‌లు మరియు SBTET కార్యాలయం, సాంకేతిక విద్యా భవన్, మాసబ్ ట్యాంక్, హైదరాబాద్ - 500028 లో లభిస్తుంది."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Polytechnic Track / Fee Item", "OC / BC Fee", "SC / ST Fee & Support"],
+          "te": ["పాలిటెక్నిక్ విభాగం / ఫీజు", "OC / BC ఫీజు", "SC / ST ఫీజు & సహాయం"]
+        },
+        "rows": {
+          "en": [
+            ["TG POLYCET Counselling Processing Fee", "₹600", "₹300"],
+            ["Government Polytechnic Tuition (Per Year)", "₹3,800–₹5,000 (subsidized)", "₹0 effective (eligible for ePASS RTF + MTF)"],
+            ["Private Unaided Polytechnic (Per Year)", "₹15,000–₹25,000+ (TAFRC slab)", "Full/Partial ePASS RTF for eligible families"],
+            ["Post-Diploma Progression", "Direct 2nd-year B.Tech via TG ECET", "Eligible for TG ECET & ePASS Group-I RTF"]
+          ],
+          "te": [
+            ["TG POLYCET కౌన్సెలింగ్ ప్రాసెసింగ్ ఫీజు", "₹600", "₹300"],
+            ["ప్రభుత్వ పాలిటెక్నిక్ ట్యూషన్ (ఏడాదికి)", "₹3,800–₹5,000 (రాయితీ)", "₹0 (అర్హులకు ePASS RTF + MTF వర్తిస్తుంది)"],
+            ["ప్రైవేట్ పాలిటెక్నిక్ ఫీజు (ఏడాదికి)", "₹15,000–₹25,000+ (TAFRC శ్లాబ్)", "అర్హులైన కుటుంబాలకు ePASS RTF వర్తింపు"],
+            ["డిప్లొమా తర్వాత అవకాశం", "TG ECET ద్వారా నేరుగా B.Tech 2వ ఏడాది", "TG ECET & ePASS గ్రూప్-I రీయింబర్స్‌మెంట్ అర్హత"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Government Polytechnics offer industry-aligned diplomas (including AI, Cloud, Civil, Mechanical, and Pharmacy) at ~1/5th the fee of private colleges—list Govt Polytechnics at the top of your TG POLYCET web options.",
+        "te": "ప్రభుత్వ పాలిటెక్నిక్‌లలో ప్రైవేట్ కాలేజీలతో పోలిస్తే దాదాపు ఐదవ వంతు ఫీజుతోనే నాణ్యమైన డిప్లొమా విద్య లభిస్తుంది—వెబ్ ఆప్షన్లలో ప్రభుత్వ పాలిటెక్నిక్‌లకు మొదటి ప్రాధాన్యత ఇవ్వండి."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": { "en": "TG POLYCET Official Portal — SBTET Telangana", "te": "TG POLYCET అధికారిక పోర్టల్ — SBTET తెలంగాణ" },
+          "url": "https://polycet.sbtet.telangana.gov.in",
+          "goRef": "Telangana State Board of Technical Education and Training (SBTET) Diploma Admission Guidelines",
+          "verify": { "en": "Apply for TG POLYCET, download hall tickets, and check official rank cards.", "te": "TG POLYCET దరఖాస్తు, హాల్ టికెట్ డౌన్‌లోడ్ మరియు ర్యాంక్ కార్డులను పొందండి." }
+        },
+        {
+          "type": "portal",
+          "title": { "en": "TG POLYCET Centralized Web Counselling Portal", "te": "TG POLYCET వెబ్ కౌన్సెలింగ్ పోర్టల్" },
+          "url": "https://tgpolycet.nic.in",
+          "goRef": "Commissioner of Technical Education (CTE) & SBTET Polytechnic Allotment Rules",
+          "verify": { "en": "Pay processing fees, locate Help Line Centres, exercise web options, and download seat allotments.", "te": "కౌన్సెలింగ్ ఫీజు చెల్లింపు, HLC కేంద్రాలు, వెబ్ ఆప్షన్లు మరియు సీటు అలాట్‌మెంట్లను చూడండి." }
+        },
+        {
+          "type": "portal",
+          "title": { "en": "State Board of Technical Education & Training (SBTET) Telangana", "te": "రాష్ట్ర సాంకేతిక విద్యా & శిక్షణ మండలి (SBTET) తెలంగాణ" },
+          "url": "https://sbtet.telangana.gov.in",
+          "goRef": "SBTET Telangana Polytechnic Curriculum, Results & Student Services",
+          "verify": { "en": "Verify approved Government/Private Polytechnics, diploma curricula, and exam notifications.", "te": "ఆమోదిత ప్రభుత్వ/ప్రైవేట్ పాలిటెక్నిక్‌లు, సిలబస్ మరియు పరీక్షల వివరాలను తనిఖీ చేయండి." }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "university-degree-transcripts-migration-verification",
+      "deptId": "higher-education",
+      "kind": "service",
+      "opportunitySector": null,
+      "category": "certificates-identity",
+      "subcategoryId": "university-degrees-transcripts",
+      "officeType": "school-deo",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "State University Degree Verification, Migration & Official Transcripts (JNTUH, OU, KU)",
+        "te": "రాష్ట్ర యూనివర్సిటీ డిగ్రీ వెరిఫికేషన్, మైగ్రేషన్ & ట్రాన్స్‌క్రిప్ట్స్ (JNTUH, OU, KU)"
+      },
+      "summary": {
+        "en": "Apply online or via Examination Branches for Original Degree (OD), Provisional Certificate (PC), Consolidated Marks Memo (CMM), Migration Certificate, WES/Overseas Sealed Transcripts, and Employer Degree Verification across JNTUH, Osmania, Kakatiya, and Telangana State Universities.",
+        "te": "JNTUH, ఉస్మానియా, కాకతీయ మరియు ఇతర తెలంగాణ రాష్ట్ర విశ్వవిద్యాలయాల నుండి ఒరిజినల్ డిగ్రీ (OD), ప్రొవిజనల్ సర్టిఫికెట్ (PC), CMM, మైగ్రేషన్, WES/విదేశీ సీల్డ్ ట్రాన్స్‌క్రిప్ట్స్ మరియు ఉద్యోగ డిగ్రీ వెరిఫికేషన్ పొందే విధానం."
+      },
+      "facts": {
+        "en": [
+          { "label": "JNTUH OD Fee", "value": "₹1,500 (Regular) · ₹4,500 (Tatkal/Pre-Convocation)" },
+          { "label": "Online Portals", "value": "studentservices.jntuh.ac.in · osmania.ac.in" },
+          { "label": "Overseas WES", "value": "Direct digital/sealed university dispatch" },
+          { "label": "Late OD Penalty", "value": "+₹500 / year passed out (JNTUH Post-Convocation)" }
+        ],
+        "te": [
+          { "label": "JNTUH OD ఫీజు", "value": "₹1,500 (రెగ్యులర్) · ₹4,500 (తత్కాల్/ప్రీ-కాన్వొకేషన్)" },
+          { "label": "ఆన్‌లైన్ పోర్టళ్లు", "value": "studentservices.jntuh.ac.in · osmania.ac.in" },
+          { "label": "విదేశీ WES", "value": "నేరుగా డిజిటల్ / సీల్డ్ కవర్ పంపిణీ" },
+          { "label": "ఆలస్య OD రుసుము", "value": "పాస్ అయిన ప్రతి ఏడాదికి +₹500 (JNTUH)" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Eligible Applicants: Alumni and final-year passed-out students of Telangana State Universities—including JNTUH, Osmania University (OU), Kakatiya University (KU), Telangana University (TU), Mahatma Gandhi University (MGU), Palamuru University (PU), Satavahana University (SU), and Telangana Mahila Viswavidyalayam (TMVV)—plus employers/credential agencies seeking verification.",
+          "Prerequisite Status: Must have cleared all semester subjects and hold a Provisional Certificate (PC) and Consolidated Memorandum of Marks (CMM) before applying for Original Degree (OD) or WES Transcripts.",
+          "Required Documents: University Hall Ticket Number, scanned copies of SSC Memo (for name/DOB check), PC & CMM/Individual Marks Memos, Transfer Certificate (for Migration), WES/University Reference Form (for overseas transcripts), and passport-size photo."
+        ],
+        "te": [
+          "అర్హులు: JNTUH, ఉస్మానియా (OU), కాకతీయ (KU), తెలంగాణ (TU), మహాత్మా గాంధీ (MGU), పాలమూరు (PU), శాతవాహన (SU), మరియు తెలంగాణ మహిళా విశ్వవిద్యాలయ విద్యార్థులు, పూర్వ విద్యార్థులు మరియు వెరిఫికేషన్ కోరే సంస్థలు.",
+          "ముందస్తు నియమం: OD లేదా WES ట్రాన్స్‌క్రిప్ట్స్ కోసం అన్ని సెమిస్టర్ సబ్జెక్టులు పాస్ అయి PC మరియు CMM పొంది ఉండాలి.",
+          "అవసరమైన పత్రాలు: యూనివర్సిటీ హాల్ టికెట్ నంబర్, SSC మెమో, PC & CMM/సెమిస్టర్ మెమోల స్కాన్ కాపీలు, TC (మైగ్రేషన్ కోసం), WES రిఫరెన్స్ ఫారమ్ (విదేశీ ట్రాన్స్‌క్రిప్ట్స్ కోసం) మరియు ఫోటో."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Step 1: For JNTUH, register on studentservices.jntuh.ac.in using your Hall Ticket Number; for Osmania (OU), Kakatiya (KU), and other universities, visit the Examination Branch / Student Services section on the university portal.",
+          "Step 2: Select the exact document needed—Original Degree (In/Pre/Post-Convocation), Migration Certificate, Medium of Instruction, Duplicate CMM/PC, Official Sealed Transcripts, WES Electronic Evaluation, or Degree Genuineness Verification.",
+          "Step 3: Upload clear PDF/JPEG scans of your CMM, PC, SSC memo, and WES academic request form (if applying for Canada/US/abroad evaluation) and enter the delivery or WES recipient address.",
+          "Step 4: Pay the prescribed university fee online (or via SBI/Union Bank e-Challan/DD where required for offline counters) and track dispatch status online using your acknowledgement ID."
+        ],
+        "te": [
+          "దశ 1: JNTUH విద్యార్థులు studentservices.jntuh.ac.in లో హాల్ టికెట్ నంబర్‌తో రిజిస్టర్ అవ్వండి; OU, KU మరియు ఇతర యూనివర్సిటీ విద్యార్థులు సంబంధిత ఎగ్జామినేషన్ బ్రాంచ్ / స్టూడెంట్ సర్వీసెస్ పోర్టల్‌ను సందర్శించండి.",
+          "దశ 2: అవసరమైన సేవను ఎంచుకోండి—ఒరిజినల్ డిగ్రీ (OD), మైగ్రేషన్, మీడియం ఆఫ్ ఇన్‌స్ట్రక్షన్, డూప్లికేట్ CMM/PC, సీల్డ్ ట్రాన్స్‌క్రిప్ట్స్, WES వెరిఫికేషన్ లేదా డిగ్రీ జెన్యూన్‌నెస్ వెరిఫికేషన్.",
+          "దశ 3: CMM, PC, SSC మెమో మరియు WES రిక్వెస్ట్ ఫారమ్ (విదేశీ చదువులు/ఉద్యోగాల కోసం) స్కాన్ కాపీలను అప్‌లోడ్ చేసి డెలివరీ చిరునామాను నమోదు చేయండి.",
+          "దశ 4: ఆన్‌లైన్ పేమెంట్ గేట్‌వే (లేదా అవసరమైన చోట బ్యాంక్ చలాన్/DD) ద్వారా యూనివర్సిటీ ఫీజు చెల్లించి అక్నాలెడ్జ్‌మెంట్ నంబర్‌తో స్టేటస్ ట్రాక్ చేయండి."
+        ]
+      },
+      "fees": {
+        "en": "JNTUH Original Degree (OD): ₹1,500 (In-Convocation), ₹4,500 (Pre-Convocation/Tatkal), and ₹1,500 + ₹500/year late fee (Post-Convocation). JNTUH online Migration Certificate: ~₹200. Osmania University Academic Branch charges: ₹3,000 for Equivalency/Eligibility, II Language Exemption, or Syllabus Attestation; ₹3,000–₹15,000 for transfer admissions. Transcript, WES, and genuineness verification fees vary by university and number of transcript sets.",
+        "te": "JNTUH ఒరిజినల్ డిగ్రీ (OD): ₹1,500 (కాన్వొకేషన్), ₹4,500 (తత్కాల్/ప్రీ-కాన్వొకేషన్), మరియు ₹1,500 + పాస్ అయిన ప్రతి ఏడాదికి ₹500 ఆలస్య రుసుము (పోస్ట్-కాన్వొకేషన్). JNTUH ఆన్‌లైన్ మైగ్రేషన్ ఫీజు: ~₹200. ఉస్మానియా యూనివర్సిటీ ఈక్వివలెన్సీ / సిలబస్ అటెస్టేషన్ ఫీజు: ₹3,000; ట్రాన్స్‌ఫర్ ఫీజు ₹3,000–₹15,000."
+      },
+      "howToPay": {
+        "en": "Online via NetBanking, Debit/Credit Card, or UPI on the university student services portal (e.g., studentservices.jntuh.ac.in), or via authorized university bank Challan / Demand Draft (DD) at the University Examination Branch counter where offline submission is specified.",
+        "te": "యూనివర్సిటీ స్టూడెంట్ సర్వీసెస్ పోర్టల్ (ఉదా. studentservices.jntuh.ac.in) లో నెట్‌బ్యాంకింగ్, కార్డు లేదా UPI ద్వారా ఆన్‌లైన్‌లో; లేదా ఆఫ్‌లైన్ కౌంటర్ల వద్ద యూనివర్సిటీ బ్యాంక్ చలాన్ / DD ద్వారా చెల్లించవచ్చు."
+      },
+      "whereToAvail": {
+        "en": "Online at studentservices.jntuh.ac.in (JNTUH, Kukatpally, Hyderabad - 500085), osmania.ac.in (Osmania University Examination Branch, Tarnaka, Hyderabad - 500007), and kakatiya.ac.in (KU Examination Branch, Vidyaranyapuri, Warangal - 506009), as well as respective TU/MGU/PU/SU Examination Branches.",
+        "te": "ఆన్‌లైన్‌లో studentservices.jntuh.ac.in (JNTUH, కూకట్‌పల్లి, హైదరాబాద్), osmania.ac.in (ఉస్మానియా యూనివర్సిటీ ఎగ్జామినేషన్ బ్రాంచ్, తార్నాక, హైదరాబాద్), మరియు kakatiya.ac.in (కాకతీయ యూనివర్సిటీ, వరంగల్) మరియు ఇతర రాష్ట్ర యూనివర్సిటీ పరీక్షల విభాగాలలో పొందవచ్చు."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["University Certificate / Service", "Prescribed Fee", "Processing / Notes"],
+          "te": ["యూనివర్సిటీ సర్టిఫికెట్ / సేవ", "నిర్ణీత ఫీజు", "ప్రాసెసింగ్ / వివరాలు"]
+        },
+        "rows": {
+          "en": [
+            ["JNTUH Original Degree (In-Convocation)", "₹1,500", "Regular passed-out batch via studentservices.jntuh.ac.in"],
+            ["JNTUH Original Degree (Pre-Convocation / Tatkal)", "₹4,500", "Urgent OD issuance before official convocation"],
+            ["JNTUH Post-Convocation OD (Older Batches)", "₹1,500 + ₹500/year late fee", "Calculated per year elapsed since passing out"],
+            ["JNTUH Online Migration Certificate", "₹200 (approx. online)", "Required for admission to other universities"],
+            ["OU Syllabus Attestation / Equivalency / Eligibility", "₹3,000", "Academic Branch, Osmania University"]
+          ],
+          "te": [
+            ["JNTUH ఒరిజినల్ డిగ్రీ (ఇన్-కాన్వొకేషన్)", "₹1,500", "రెగ్యులర్ బ్యాచ్ విద్యార్థులకు studentservices.jntuh.ac.in ద్వారా"],
+            ["JNTUH ఒరిజినల్ డిగ్రీ (తత్కాల్ / ప్రీ-కాన్వొకేషన్)", "₹4,500", "కాన్వొకేషన్ కంటే ముందే అత్యవసర OD కోసం"],
+            ["JNTUH పోస్ట్-కాన్వొకేషన్ OD (పాత బ్యాచ్‌లు)", "₹1,500 + ఏడాదికి ₹500", "పాస్ అయినప్పటి నుండి గడిచిన సంవత్సరాల ఆధారంగా"],
+            ["JNTUH ఆన్‌లైన్ మైగ్రేషన్ సర్టిఫికెట్", "₹200 (సుమారు ఆన్‌లైన్ ఫీజు)", "ఇతర యూనివర్సిటీలలో ప్రవేశానికి అవసరం"],
+            ["OU సిలబస్ అటెస్టేషన్ / ఈక్వివలెన్సీ / ఎలిజిబిలిటీ", "₹3,000", "ఉస్మానియా యూనివర్సిటీ అకడమిక్ బ్రాంచ్"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Apply for your Original Degree (OD) as soon as the In-Convocation notification opens—waiting years adds a ₹500/year late penalty at JNTUH, and for WES Canada/US evaluations, request direct electronic or sealed university dispatch rather than opening the envelope yourself.",
+        "te": "కాన్వొకేషన్ నోటిఫికేషన్ వచ్చిన వెంటనే OD కోసం దరఖాస్తు చేయండి—ఆలస్యం చేస్తే JNTUH లో ఏడాదికి ₹500 జరిమానా పడుతుంది. WES వెరిఫికేషన్ కోసం సీల్డ్ కవర్‌ను ఎప్పుడూ తెరవకండి; యూనివర్సిటీ నుండే నేరుగా పంపించండి."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": { "en": "JNTUH Online Student Services Portal (OD, Transcripts, Migration, WES)", "te": "JNTUH ఆన్‌లైన్ స్టూడెంట్ సర్వీసెస్ పోర్టల్" },
+          "url": "https://studentservices.jntuh.ac.in",
+          "goRef": "JNTUH Examination & Academic Regulations (OD / Transcripts / WES Services)",
+          "verify": { "en": "Apply online for Original Degree, CMM/PC transcripts, Migration, and WES verification.", "te": "OD, ట్రాన్స్‌క్రిప్ట్స్, మైగ్రేషన్ మరియు WES వెరిఫికేషన్ కోసం ఆన్‌లైన్‌లో దరఖాస్తు చేయండి." }
+        },
+        {
+          "type": "portal",
+          "title": { "en": "Osmania University (OU) Academic & Examination Services", "te": "ఉస్మానియా విశ్వవిద్యాలయం (OU) అకడమిక్ & పరీక్షల సేవలు" },
+          "url": "https://www.osmania.ac.in",
+          "goRef": "Telangana Universities Act, 1991 (Act No. 4 of 1991) & OU Academic Branch Fee Schedule",
+          "verify": { "en": "Verify OU Examination Branch schedules, Equivalency/Eligibility rules, and syllabus attestation fees.", "te": "OU పరీక్షల విభాగం, ఈక్వివలెన్సీ నిబంధనలు మరియు సిలబస్ అటెస్టేషన్ ఫీజులను తనిఖీ చేయండి." }
+        },
+        {
+          "type": "portal",
+          "title": { "en": "Kakatiya University (KU) Official Portal & Examination Branch", "te": "కాకతీయ విశ్వవిద్యాలయం (KU) అధికారిక పోర్టల్" },
+          "url": "https://kakatiya.ac.in",
+          "goRef": "Telangana Universities Act, 1991 & Kakatiya University Examination Regulations",
+          "verify": { "en": "Check KU degree verification, migration, and transcript application procedures.", "te": "KU డిగ్రీ వెరిఫికేషన్, మైగ్రేషన్ మరియు ట్రాన్స్‌క్రిప్ట్ వివరాలను చూడండి." }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "tgche-college-affiliation-equivalency-verification",
+      "deptId": "higher-education",
+      "kind": "service",
+      "opportunitySector": null,
+      "category": "education-schools",
+      "subcategoryId": "colleges-scholarships",
+      "officeType": "school-deo",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "TGCHE College Affiliation, Approved Intake & Degree Equivalency Verification",
+        "te": "TGCHE కాలేజీ అఫిలియేషన్, సీట్ల ఆమోదం & డిగ్రీ ఈక్వివలెన్సీ తనిఖీ"
+      },
+      "summary": {
+        "en": "Protect yourself from unapproved colleges and fake degrees: verify TGCHE/University affiliation, approved course intake, and TAFRC-notified tuition fees before admission, and apply for Equivalency/Eligibility Certificates when transferring from outside-state or foreign boards/universities.",
+        "te": "నకిలీ డిగ్రీలు & అనుమతి లేని కాలేజీల బారిన పడకుండా ప్రవేశానికి ముందే TGCHE/యూనివర్సిటీ అఫిలియేషన్, ఆమోదించిన కోర్సులు మరియు TAFRC ట్యూషన్ ఫీజులను తనిఖీ చేయండి; అలాగే ఇతర రాష్ట్ర/విదేశీ అర్హతలకు ఈక్వివలెన్సీ సర్టిఫికెట్ పొందండి."
+      },
+      "facts": {
+        "en": [
+          { "label": "Affiliation Check Fee", "value": "₹0 (Free Public Lists on TGCHE/University)" },
+          { "label": "Equivalency Fee (OU)", "value": "₹3,000 (University Academic Branch)" },
+          { "label": "Apply Mode", "value": "Online Lookup + Academic Branch Filing" },
+          { "label": "Regulators", "value": "TGCHE · UGC · AICTE · State Universities" }
+        ],
+        "te": [
+          { "label": "అఫిలియేషన్ తనిఖీ ఫీజు", "value": "₹0 (TGCHE/యూనివర్సిటీ పోర్టల్‌లో ఉచితం)" },
+          { "label": "ఈక్వివలెన్సీ ఫీజు (OU)", "value": "₹3,000 (యూనివర్సిటీ అకడమిక్ బ్రాంచ్)" },
+          { "label": "దరఖాస్తు విధానం", "value": "ఆన్‌లైన్ తనిఖీ + అకడమిక్ బ్రాంచ్ దరఖాస్తు" },
+          { "label": "నియంత్రణ సంస్థలు", "value": "TGCHE · UGC · AICTE · రాష్ట్ర యూనివర్సిటీలు" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Affiliation Verification: Open to all prospective students, parents, and employers checking any Degree, Engineering, Pharmacy, MBA, MCA, B.Ed, or Law college operating in Telangana.",
+          "Equivalency / Eligibility Certificate: Required for students who completed Class 12/Intermediate or Bachelor's/PG degrees from boards or universities outside Telangana/India (or open/distance universities) and seek admission or public employment recognition in Telangana.",
+          "Recognition Standard: Only degrees awarded by UGC-recognized Universities (Section 2(f)/12(B)) and professional courses approved by AICTE/PCI/BCI/NCTE with active state university affiliation are valid for TGCHE admissions and government jobs.",
+          "Required Documents (for Equivalency): Original & photocopies of qualifying marks memos, Provisional/Degree Certificate, Syllabus/Course structure, Migration Certificate, and AIU Equivalency letter (if foreign degree)."
+        ],
+        "te": [
+          "అఫిలియేషన్ తనిఖీ: తెలంగాణలో ఉన్న ఏదైనా డిగ్రీ, ఇంజనీరింగ్, ఫార్మసీ, MBA, MCA, B.Ed లేదా లా కాలేజీ అనుమతిని విద్యార్థులు, తల్లిదండ్రులు మరియు ఉద్యోగ సంస్థలు ఉచితంగా తనిఖీ చేయవచ్చు.",
+          "ఈక్వివలెన్సీ / ఎలిజిబిలిటీ సర్టిఫికెట్: ఇతర రాష్ట్రాలు, విదేశీ బోర్డులు లేదా యూనివర్సిటీల నుండి 12వ తరగతి/డిగ్రీ/PG పూర్తి చేసి తెలంగాణలో ప్రవేశం లేదా ఉద్యోగం కోరే వారికి అవసరం.",
+          "చట్టబద్ధ గుర్తింపు: UGC గుర్తింపు ఉన్న విశ్వవిద్యాలయాలు మరియు AICTE/PCI/BCI/NCTE ఆమోదం & రాష్ట్ర యూనివర్సిటీ అఫిలియేషన్ ఉన్న కోర్సులు మాత్రమే ప్రభుత్వ ఉద్యోగాలు మరియు ePASS కు చెల్లుబాటు అవుతాయి.",
+          "అవసరమైన పత్రాలు (ఈక్వివలెన్సీకి): మార్కుల మెమోలు, ప్రొవిజనల్/డిగ్రీ సర్టిఫికెట్, సిలబస్ కాపీ, మైగ్రేషన్ సర్టిఫికెట్ మరియు AIU ఈక్వివలెన్సీ పత్రం (విదేశీ డిగ్రీ అయితే)."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Step 1: Visit tgche.ac.in (and the respective CET counselling or DOST college list) to check the college's active affiliation code, approved courses, intake capacity, and TAFRC-fixed tuition fee.",
+          "Step 2: Cross-verify national recognition on ugc.gov.in (for universities and distance/online ODL approvals) before paying any seat booking or admission advance.",
+          "Step 3: If migrating from an outside-state or foreign board/university, apply for an Eligibility/Equivalency Certificate at TGBIE (for Class 12 via tgbie.cgg.gov.in) or the admitting Telangana State University's Academic Branch (e.g., Osmania University Academic Branch).",
+          "Step 4: Submit the qualifying marks memos, migration certificate, and syllabus proof along with the prescribed university equivalency fee and collect the official Equivalency/Eligibility order."
+        ],
+        "te": [
+          "దశ 1: ఏదైనా కాలేజీలో చేరే ముందు tgche.ac.in మరియు సంబంధిత CET/DOST కాలేజీ జాబితాలో ఆ కాలేజీ అఫిలియేషన్ కోడ్, ఆమోదించిన సీట్లు మరియు TAFRC నిర్ణయించిన ఫీజును తనిఖీ చేయండి.",
+          "దశ 2: యూనివర్సిటీ మరియు డిస్టెన్స్/ఆన్‌లైన్ (ODL) డిగ్రీల గుర్తింపును ugc.gov.in లో నిర్ధారించుకున్న తర్వాతే అడ్మిషన్ ఫీజు చెల్లించండి.",
+          "దశ 3: ఇతర రాష్ట్ర/విదేశీ బోర్డు విద్యార్థులు TGBIE (tgbie.cgg.gov.in లో 12వ తరగతికి) లేదా సంబంధిత తెలంగాణ రాష్ట్ర విశ్వవిద్యాలయ అకడమిక్ బ్రాంచ్ (ఉదా. OU) లో ఈక్వివలెన్సీ కోసం దరఖాస్తు చేయండి.",
+          "దశ 4: మార్కుల మెమోలు, మైగ్రేషన్ మరియు సిలబస్ వివరాలతో పాటు నిర్ణీత యూనివర్సిటీ ఫీజు చెల్లించి అధికారిక ఈక్వివలెన్సీ సర్టిఫికెట్ పొందండి."
+        ]
+      },
+      "fees": {
+        "en": "₹0 (Free) to verify college affiliation, course codes, and TAFRC fee ceilings on TGCHE, DOST, and UGC portals. Formal University Equivalency/Eligibility Certificate fee is ₹3,000 at Osmania University Academic Branch (similar nominal statutory charges apply at other state universities and TGBIE).",
+        "te": "TGCHE, DOST మరియు UGC పోర్టళ్లలో కాలేజీ అఫిలియేషన్, కోర్సులు మరియు TAFRC ఫీజుల తనిఖీ ₹0 (పూర్తిగా ఉచితం). ఉస్మానియా యూనివర్సిటీ అకడమిక్ బ్రాంచ్‌లో అధికారిక ఈక్వివలెన్సీ / ఎలిజిబిలిటీ సర్టిఫికెట్ ఫీజు ₹3,000."
+      },
+      "howToPay": {
+        "en": "No payment required for online affiliation lookup; for Equivalency/Eligibility Certificates, pay online on TGBIE Student Services (for Class 12) or via University Academic Branch online/bank Challan payment.",
+        "te": "ఆన్‌లైన్ అఫిలియేషన్ తనిఖీకి ఎలాంటి చెల్లింపు అవసరం లేదు; ఈక్వివలెన్సీ సర్టిఫికెట్ల కోసం TGBIE పోర్టల్‌లో ఆన్‌లైన్‌లో లేదా యూనివర్సిటీ అకడమిక్ బ్రాంచ్ బ్యాంక్ చలాన్/ఆన్‌లైన్ ద్వారా చెల్లించాలి."
+      },
+      "whereToAvail": {
+        "en": "Online at tgche.ac.in, dost.cgg.gov.in, tgbie.cgg.gov.in, and ugc.gov.in; physical equivalency filings at Telangana Council of Higher Education (TGCHE), Masab Tank, Hyderabad - 500028, TGBIE Vidya Bhavan (Nampally), and Academic Branches of OU, JNTUH, KU, TU, MGU, PU, and SU.",
+        "te": "tgche.ac.in, dost.cgg.gov.in, tgbie.cgg.gov.in మరియు ugc.gov.in పోర్టళ్లలో ఆన్‌లైన్‌లో; భౌతిక దరఖాస్తులు TGCHE (మాసబ్ ట్యాంక్), TGBIE (నాంపల్లి), మరియు OU, JNTUH, KU, TU, MGU, PU, SU అకడమిక్ బ్రాంచ్‌లలో లభిస్తాయి."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Verification / Equivalency Service", "Official Fee", "Where to Check / Apply"],
+          "te": ["వెరిఫికేషన్ / ఈక్వివలెన్సీ సేవ", "అధికారిక ఫీజు", "తనిఖీ / దరఖాస్తు స్థలం"]
+        },
+        "rows": {
+          "en": [
+            ["College & Course Affiliation List Lookup", "₹0 (Free)", "tgche.ac.in & CET / DOST official portals"],
+            ["UGC University / ODL / Online Degree Check", "₹0 (Free)", "ugc.gov.in (Fake University & DEB approval lists)"],
+            ["Intermediate (Class 12) Equivalency Certificate", "Dynamic portal fee", "tgbie.cgg.gov.in (Student Online Services)"],
+            ["University Degree Equivalency / Eligibility (OU)", "₹3,000", "Osmania University Academic Branch, Hyderabad"]
+          ],
+          "te": [
+            ["కాలేజీ & కోర్సు అఫిలియేషన్ తనిఖీ", "₹0 (ఉచితం)", "tgche.ac.in & CET / DOST అధికారిక పోర్టళ్లు"],
+            ["UGC యూనివర్సిటీ / డిస్టెన్స్ డిగ్రీ గుర్తింపు", "₹0 (ఉచితం)", "ugc.gov.in (గుర్తింపు & DEB జాబితాలు)"],
+            ["ఇంటర్మీడియట్ (12వ తరగతి) ఈక్వివలెన్సీ", "పోర్టల్‌లో నిర్ణీత ఫీజు", "tgbie.cgg.gov.in (స్టూడెంట్ ఆన్‌లైన్ సర్వీసెస్)"],
+            ["యూనివర్సిటీ డిగ్రీ ఈక్వివలెన్సీ (OU)", "₹3,000", "ఉస్మానియా యూనివర్సిటీ అకడమిక్ బ్రాంచ్, హైదరాబాద్"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Never pay capitation fees or join an unratified college branch outside TGCHE counselling—unaffiliated seats are rejected during degree convocation, ePASS verification, and TGPSC government recruitment.",
+        "te": "TGCHE కౌన్సెలింగ్ వెలుపల అనుమతి లేని కాలేజీ బ్రాంచ్‌లలో చేరకండి లేదా అదనపు డొనేషన్లు కట్టకండి—అఫిలియేషన్ లేని సీట్లకు డిగ్రీ జారీ కాదు మరియు ePASS, TGPSC ఉద్యోగాలలో గుర్తింపు ఉండదు."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": { "en": "Telangana Council of Higher Education (TGCHE) — Affiliation & Regulatory Portal", "te": "తెలంగాణ ఉన్నత విద్యా మండలి (TGCHE) — అఫిలియేషన్ పోర్టల్" },
+          "url": "https://tgche.ac.in",
+          "goRef": "Telangana State Council of Higher Education Act, 1988 & Telangana Universities Act, 1991",
+          "verify": { "en": "Verify state higher education policies, approved college lists, and TAFRC fee notifications.", "te": "రాష్ట్ర ఉన్నత విద్యా నిబంధనలు, ఆమోదించిన కాలేజీల జాబితా మరియు TAFRC ఫీజులను తనిఖీ చేయండి." }
+        },
+        {
+          "type": "national",
+          "title": { "en": "University Grants Commission (UGC) — Recognized Universities & ODL Portal", "te": "యూనివర్సిటీ గ్రాంట్స్ కమిషన్ (UGC) — గుర్తింపు పొందిన విశ్వవిద్యాలయాల పోర్టల్" },
+          "url": "https://www.ugc.gov.in",
+          "goRef": "UGC Act, 1956 (Section 2(f), 12(B) & ODL/Online Regulations)",
+          "verify": { "en": "Confirm whether any state, private, deemed, or distance university is UGC-approved.", "te": "ఏదైనా రాష్ట్ర, ప్రైవేట్, డీమ్డ్ లేదా డిస్టెన్స్ యూనివర్సిటీ UGC ఆమోదం పొందిందో లేదో నిర్ధారించుకోండి." }
+        },
+        {
+          "type": "portal",
+          "title": { "en": "TGBIE Student Online Services (Class 12 Equivalency & Eligibility)", "te": "TGBIE స్టూడెంట్ ఆన్‌లైన్ సర్వీసెస్ (12వ తరగతి ఈక్వివలెన్సీ)" },
+          "url": "https://tgbie.cgg.gov.in",
+          "goRef": "TGBIE Eligibility & Equivalency Guidelines for Other-Board Candidates",
+          "verify": { "en": "Apply online for Intermediate Equivalency/Eligibility Certificates for Telangana admissions.", "te": "ఇతర బోర్డుల విద్యార్థులు తెలంగాణలో ప్రవేశాల కోసం ఇంటర్మీడియట్ ఈక్వివలెన్సీకి దరఖాస్తు చేయండి." }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "tg-set-net-research-fellowships-herif",
+      "deptId": "higher-education",
+      "kind": "opportunity",
+      "opportunitySector": "youth-skills",
+      "category": "opportunities-schemes",
+      "subcategoryId": "research-fellowships-faculty",
+      "officeType": "school-deo",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "TG-SET Assistant Professor Eligibility, PhD Fellowships & HERIF Research Grants",
+        "te": "TG-SET అసిస్టెంట్ ప్రొఫెసర్ అర్హత, PhD ఫెలోషిప్‌లు & HERIF పరిశోధన గ్రాంట్లు"
+      },
+      "summary": {
+        "en": "Qualify for Assistant Professor and Lecturer appointments in Telangana universities and colleges through TG-SET (telanganaset.org), and unlock monthly PhD research stipends and innovation funding via UGC-NET JRF, National Fellowships (SC/ST/OBC/Minority), PMRF, and TGCHE's HERIF foundation.",
+        "te": "TG-SET (telanganaset.org) ద్వారా తెలంగాణ యూనివర్సిటీలు & డిగ్రీ కాలేజీలలో అసిస్టెంట్ ప్రొఫెసర్ అర్హత పొందండి; అలాగే UGC-NET JRF, నేషనల్ ఫెలోషిప్‌లు, PMRF మరియు TGCHE యొక్క HERIF ఫౌండేషన్ ద్వారా నెలవారీ PhD స్టైపెండ్లు & పరిశోధన గ్రాంట్లను పొందండి."
+      },
+      "facts": {
+        "en": [
+          { "label": "TG-SET Exam Fee", "value": "₹2,000 (UR) · ₹1,500 (BC/EWS) · ₹1,000 (SC/ST/PwD)" },
+          { "label": "Fellowship Benefits", "value": "Monthly JRF/SRF Stipend + Contingency Grant" },
+          { "label": "Apply Mode", "value": "Online (telanganaset.org / UGC / Institutional)" },
+          { "label": "Conducting Body", "value": "Osmania University (for Govt of Telangana)" }
+        ],
+        "te": [
+          { "label": "TG-SET పరీక్ష ఫీజు", "value": "₹2,000 (UR) · ₹1,500 (BC/EWS) · ₹1,000 (SC/ST/PwD)" },
+          { "label": "ఫెలోషిప్ ప్రయోజనాలు", "value": "నెలవారీ JRF/SRF స్టైపెండ్ + కంటింజెన్సీ గ్రాంట్" },
+          { "label": "దరఖాస్తు విధానం", "value": "ఆన్‌లైన్ (telanganaset.org / UGC / సంస్థాగత)" },
+          { "label": "నిర్వహణ సంస్థ", "value": "ఉస్మానియా విశ్వవిద్యాలయం (తెలంగాణ ప్రభుత్వం)" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "TG-SET / UGC-NET Qualification: Master's degree (M.A./M.Sc./M.Com./MBA/M.Tech) from a UGC-recognized university with at least 55% marks (50% for BC, SC, ST, PwD, and Transgender candidates); final-year PG students may apply provisionally.",
+          "PhD & JRF Fellowships: Candidates qualifying UGC-NET/CSIR-NET JRF, or SC/ST/OBC/Minority PhD scholars enrolled in regular full-time PhD programs at recognized universities (for National Fellowships NFSC/NFST/NFOBC/MANF).",
+          "HERIF Institutional Grants: Telangana state universities, government colleges, faculty innovators, and research scholars partnering with industry/CSR/alumni through TGCHE's Higher Education Research Innovation Foundation (HERIF).",
+          "Required Documents: PG Consolidated Marks Memo, Degree Certificate, SSC Memo (age/name proof), valid Telangana Caste/EWS/PwD certificate (for fee concession & reservation), and PhD admission/joining report (for fellowship activation)."
+        ],
+        "te": [
+          "TG-SET / UGC-NET అర్హత: UGC గుర్తింపు పొందిన యూనివర్సిటీ నుండి కనీసం 55% మార్కులతో PG డిగ్రీ (BC, SC, ST, PwD మరియు ట్రాన్స్‌జెండర్ అభ్యర్థులకు 50%); చివరి ఏడాది PG విద్యార్థులు కూడా దరఖాస్తు చేయవచ్చు.",
+          "PhD & JRF ఫెలోషిప్‌లు: UGC-NET/CSIR-NET JRF అర్హత సాధించినవారు లేదా గుర్తింపు పొందిన యూనివర్సిటీలలో పూర్తికాల PhD చేస్తున్న SC/ST/OBC/మైనారిటీ పరిశోధకులు (నేషనల్ ఫెలోషిప్‌లకు అర్హులు).",
+          "HERIF పరిశోధన గ్రాంట్లు: TGCHE యొక్క హైయర్ ఎడ్యుకేషన్ రీసెర్చ్ ఇన్నోవేషన్ ఫౌండేషన్ (HERIF) ద్వారా రాష్ట్ర యూనివర్సిటీలు, పరిశోధకులు మరియు ఫ్యాకల్టీ ఇన్నోవేటర్లు నిధులు పొందవచ్చు.",
+          "అవసరమైన పత్రాలు: PG మార్కుల మెమోలు, డిగ్రీ సర్టిఫికెట్, SSC మెమో, చెల్లుబాటు అయ్యే కుల/EWS/PwD సర్టిఫికెట్ మరియు PhD అడ్మిషన్ పత్రం (ఫెలోషిప్ కోసం)."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Step 1 (TG-SET): Visit telanganaset.org during the annual notification window, register with your PG details and subject code, upload photo/signature, and pay the online exam fee before the normal cutoff to avoid ₹1,500–₹3,000 late penalties.",
+          "Step 2 (Exam & Certificate): Appear for the Computer-Based Test (Paper I General + Paper II Subject), check results on telanganaset.org, and complete online/OU certificate verification to download your TG-SET e-Certificate.",
+          "Step 3 (PhD Fellowships): Apply for UGC-NET/CSIR-NET JRF or central/state National Fellowships via UGC/Ministry portals, secure full-time PhD admission in a Telangana university, and submit your Joining Report through the University Registrar/Nodal Officer for monthly DBT fellowship release.",
+          "Step 4 (HERIF & Institutional Grants): Submit research, lab-upgrade, or innovation proposals through your university's Research & Development Cell to TGCHE HERIF or national PMRF/ANRF calls."
+        ],
+        "te": [
+          "దశ 1 (TG-SET): నోటిఫికేషన్ సమయంలో telanganaset.org లో PG వివరాలతో నమోదు చేసుకుని, ₹1,500–₹3,000 ఆలస్య జరిమానా లేకుండా గడువు లోపే ఆన్‌లైన్ ఫీజు చెల్లించండి.",
+          "దశ 2 (పరీక్ష & సర్టిఫికెట్): CBT పరీక్ష (పేపర్-1 & పేపర్-2) రాసి, ఫలితాల తర్వాత సర్టిఫికెట్ వెరిఫికేషన్ పూర్తి చేసి TG-SET ఈ-సర్టిఫికెట్ డౌన్‌లోడ్ చేసుకోండి.",
+          "దశ 3 (PhD ఫెలోషిప్‌లు): UGC-NET/CSIR-NET JRF లేదా నేషనల్ ఫెలోషిప్ పోర్టళ్ల ద్వారా దరఖాస్తు చేసి, యూనివర్సిటీలో PhD ప్రవేశం పొందాక రిజిస్ట్రార్/నోడల్ ఆఫీసర్ ద్వారా జాయినింగ్ రిపోర్ట్ సమర్పించండి.",
+          "దశ 4 (HERIF గ్రాంట్లు): యూనివర్సిటీ R&D సెల్ ద్వారా పరిశోధన & ల్యాబ్ ఆధునీకరణ ప్రతిపాదనలను TGCHE HERIF లేదా జాతీయ పరిశోధన కార్యక్రమాలకు సమర్పించండి."
+        ]
+      },
+      "fees": {
+        "en": "TG-SET Examination Fee: ₹2,000 (General/UR), ₹1,500 (BC/EWS), and ₹1,000 (SC/ST/PwD/Transgender); late submission carries an additional ₹1,500–₹3,000 fine depending on the late window. Fellowship disbursement and HERIF grant applications carry ₹0 processing fee.",
+        "te": "TG-SET పరీక్ష ఫీజు: ₹2,000 (జనరల్/UR), ₹1,500 (BC/EWS), ₹1,000 (SC/ST/PwD/ట్రాన్స్‌జెండర్); ఆలస్య దరఖాస్తులకు తేదీని బట్టి ₹1,500–₹3,000 అదనపు జరిమానా ఉంటుంది. ఫెలోషిప్ మరియు HERIF గ్రాంట్ దరఖాస్తులకు ₹0 ఫీజు."
+      },
+      "howToPay": {
+        "en": "TG-SET fee payable online via Debit/Credit Card, NetBanking, or UPI on telanganaset.org; Research Fellowships and HERIF grants require no fee and disburse monthly stipends/grants via DBT or institutional accounts.",
+        "te": "TG-SET ఫీజును telanganaset.org లో డెబిట్/క్రెడిట్ కార్డు, నెట్‌బ్యాంకింగ్ లేదా UPI ద్వారా ఆన్‌లైన్‌లో చెల్లించాలి; ఫెలోషిప్‌లు & HERIF గ్రాంట్లకు ఫీజు ఉండదు మరియు DBT/సంస్థ ఖాతాల ద్వారా నిధులు అందుతాయి."
+      },
+      "whereToAvail": {
+        "en": "Online at telanganaset.org (TG-SET Cell, Osmania University, Hyderabad - 500007), ugc.gov.in (UGC-NET / National Fellowships), and tgche.ac.in (HERIF / Higher Education Research); physical PhD fellowship verification through Research & Development Cells of OU, JNTUH, KU, HCU, and State Universities.",
+        "te": "telanganaset.org (TG-SET సెల్, ఉస్మానియా యూనివర్సిటీ, హైదరాబాద్), ugc.gov.in (UGC-NET / నేషనల్ ఫెలోషిప్‌లు) మరియు tgche.ac.in (HERIF) పోర్టళ్లలో ఆన్‌లైన్‌లో; భౌతిక ధృవీకరణ OU, JNTUH, KU మరియు ఇతర రాష్ట్ర యూనివర్సిటీల R&D సెల్స్ ద్వారా జరుగుతుంది."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Exam / Research Opportunity", "Fee / Financial Benefit", "Official Eligibility / Scope"],
+          "te": ["పరీక్ష / పరిశోధన అవకాశం", "ఫీజు / ఆర్థిక ప్రయోజనం", "అర్హత / పరిధి"]
+        },
+        "rows": {
+          "en": [
+            ["TG-SET Application (General / UR)", "₹2,000 exam fee", "Assistant Professor eligibility in Telangana HEIs"],
+            ["TG-SET Application (BC / EWS)", "₹1,500 exam fee", "Requires valid Telangana BC / EWS certificate"],
+            ["TG-SET Application (SC / ST / PwD / Transgender)", "₹1,000 exam fee", "50% PG marks minimum eligibility"],
+            ["UGC-NET JRF & National Fellowships (NFSC/NFST/OBC)", "₹0 fellowship fee · Monthly JRF/SRF stipend", "Full-time PhD scholars at recognized universities"],
+            ["TGCHE HERIF Research & Innovation Grants", "₹0 fee · Institutional / CSR / Industry funding", "State universities, faculty & student research labs"]
+          ],
+          "te": [
+            ["TG-SET దరఖాస్తు (జనరల్ / UR)", "₹2,000 పరీక్ష ఫీజు", "తెలంగాణ కాలేజీలు & యూనివర్సిటీలలో అసిస్టెంట్ ప్రొఫెసర్ అర్హత"],
+            ["TG-SET దరఖాస్తు (BC / EWS)", "₹1,500 పరీక్ష ఫీజు", "చెల్లుబాటు అయ్యే తెలంగాణ BC / EWS పత్రం అవసరం"],
+            ["TG-SET దరఖాస్తు (SC / ST / PwD / ట్రాన్స్‌జెండర్)", "₹1,000 పరీక్ష ఫీజు", "PG లో కనీసం 50% మార్కుల అర్హత"],
+            ["UGC-NET JRF & నేషనల్ ఫెలోషిప్‌లు", "₹0 ఫీజు · నెలవారీ JRF/SRF స్టైపెండ్", "గుర్తింపు పొందిన యూనివర్సిటీలలో పూర్తికాల PhD విద్యార్థులకు"],
+            ["TGCHE HERIF పరిశోధన గ్రాంట్లు", "₹0 ఫీజు · పరిశోధన & ల్యాబ్ నిధులు", "రాష్ట్ర యూనివర్సిటీలు, ఫ్యాకల్టీ & పరిశోధకులకు"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Apply during the standard TG-SET window to save ₹1,500–₹3,000 in late fees, and note that TG-SET eligibility applies to Assistant Professor posts within Telangana whereas UGC-NET/JRF qualifies you nationwide plus unlocks PhD fellowships.",
+        "te": "₹1,500–₹3,000 ఆలస్య జరిమానాను నివారించడానికి సాధారణ గడువులోనే TG-SET కు దరఖాస్తు చేయండి. TG-SET తెలంగాణ రాష్ట్ర పోస్టులకు వర్తిస్తుండగా, UGC-NET/JRF దేశవ్యాప్తంగా అసిస్టెంట్ ప్రొఫెసర్ అర్హతతో పాటు PhD ఫెలోషిప్‌కు కూడా ఉపయోగపడుతుంది."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": { "en": "Telangana State Eligibility Test (TG-SET) Official Portal — Osmania University", "te": "తెలంగాణ రాష్ట్ర అర్హత పరీక్ష (TG-SET) అధికారిక పోర్టల్" },
+          "url": "https://www.telanganaset.org",
+          "goRef": "G.O.Ms.No. Higher Education Dept. & UGC SET Accreditation Guidelines (Conducted by Osmania University)",
+          "verify": { "en": "Check TG-SET notification dates, subject syllabus, fee schedule, and e-certificates.", "te": "TG-SET నోటిఫికేషన్ తేదీలు, సిలబస్, ఫీజు వివరాలు మరియు ఈ-సర్టిఫికెట్లను పొందండి." }
+        },
+        {
+          "type": "portal",
+          "title": { "en": "Telangana Council of Higher Education (TGCHE) — HERIF & Academic Initiatives", "te": "TGCHE — HERIF & ఉన్నత విద్యా పరిశోధన కార్యక్రమాలు" },
+          "url": "https://tgche.ac.in",
+          "goRef": "TGCHE Higher Education Research Innovation Foundation (HERIF) Framework",
+          "verify": { "en": "Verify state higher education research initiatives, university guidelines, and circulars.", "te": "రాష్ట్ర ఉన్నత విద్యా పరిశోధన కార్యక్రమాలు, సర్క్యులర్లను తనిఖీ చేయండి." }
+        },
+        {
+          "type": "national",
+          "title": { "en": "UGC National Fellowships & JRF Portal", "te": "UGC నేషనల్ ఫెలోషిప్‌లు & JRF పోర్టల్" },
+          "url": "https://www.ugc.gov.in",
+          "goRef": "UGC JRF / NFSC / NFST / NFOBC Fellowship Scheme Guidelines",
+          "verify": { "en": "Check current monthly JRF/SRF stipend rates, contingency grants, and selection lists.", "te": "ప్రస్తుత నెలవారీ JRF/SRF స్టైపెండ్ రేట్లు మరియు ఎంపిక జాబితాలను తనిఖీ చేయండి." }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "free-net-set-competitive-coaching-study-circles",
+      "deptId": "higher-education",
+      "kind": "opportunity",
+      "opportunitySector": "youth-skills",
+      "category": "opportunities-schemes",
+      "subcategoryId": "free-coaching-overseas-grants",
+      "officeType": "praja-palana",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "Free UGC-NET / TG-SET, Civil Services & Higher-Ed Coaching via State Study Circles",
+        "te": "స్టేట్ స్టడీ సర్కిల్స్ ద్వారా ఉచిత UGC-NET / TG-SET & సివిల్స్ కోచింగ్"
+      },
+      "summary": {
+        "en": "Access 100% free classroom and residential coaching for UGC-NET/TG-SET, UPSC Civil Services, TGPSC Group-I/II, and Banking/SSC—plus stipends up to ₹7,000/month and book grants in select batches—through Telangana SC, ST, BC (Mahatma Jyotiba Phule), and Minorities Study Circles, alongside ₹20 Lakh ePASS Overseas Vidya Nidhi grants.",
+        "te": "తెలంగాణ SC, ST, BC (మహాత్మా జ్యోతిబా ఫూలే) మరియు మైనారిటీ స్టడీ సర్కిల్స్ ద్వారా UGC-NET/TG-SET, UPSC సివిల్స్, TGPSC గ్రూప్-I/II మరియు బ్యాంకింగ్/SSC పరీక్షలకు 100% ఉచిత కోచింగ్ (ఎంపిక చేసిన బ్యాచ్‌లకు నెలకు ₹7,000 వరకు స్టైపెండ్ & పుస్తక గ్రాంట్) మరియు ePASS ₹20 లక్షల విదేశీ విద్యా నిధి గ్రాంట్."
+      },
+      "facts": {
+        "en": [
+          { "label": "Coaching Tuition Fee", "value": "₹0 (100% Free Govt Coaching)" },
+          { "label": "UPSC Batch Stipend", "value": "Up to ₹7,000/mo + ₹10,000 books (Select batches)" },
+          { "label": "Overseas PG/PhD Grant", "value": "Up to ₹20,00,000 + 1-way economy airfare" },
+          { "label": "Apply Portals", "value": "gbcstudycircle.cgg.gov.in · telanganaepass.cgg.gov.in" }
+        ],
+        "te": [
+          { "label": "కోచింగ్ ట్యూషన్ ఫీజు", "value": "₹0 (100% ఉచిత ప్రభుత్వ కోచింగ్)" },
+          { "label": "సివిల్స్ బ్యాచ్ స్టైపెండ్", "value": "నెలకు ₹7,000 వరకు + ₹10,000 పుస్తకాలు (ఎంపిక చేసినవి)" },
+          { "label": "విదేశీ PG/PhD గ్రాంట్", "value": "₹20,00,000 వరకు + వన్-వే విమాన టికెట్" },
+          { "label": "దరఖాస్తు పోర్టళ్లు", "value": "gbcstudycircle.cgg.gov.in · telanganaepass.cgg.gov.in" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Study Circle Free Coaching: Telangana native graduates/postgraduates belonging to SC, ST, BC, EBC, or Minority communities with annual family income generally ≤ ₹2,00,000–₹3,00,000 (₹5,00,000 for select UPSC/long-term batches as notified), selected via merit or entrance screening test.",
+          "UGC-NET / TG-SET Coaching Eligibility: Postgraduate degree holders (or final-year PG students) meeting UGC-NET/TG-SET percentage norms when specialized NET/SET foundation batches are notified by State Study Circles.",
+          "Overseas Vidya Nidhi (SC/ST/BC/EBC/Minority): Telangana native students aged under 35 with family income ≤ ₹5,00,000/year, ≥60% in qualifying degree, GRE/GMAT & IELTS/TOEFL score, and confirmed admission to a recognized PG/PhD program in eligible countries (USA, UK, Australia, Canada, Germany, Japan, Singapore, South Korea, France, New Zealand).",
+          "Required Documents: MeeSeva Caste & Income certificates, Residence/Nativity proof, SSC/Degree/PG Marks Memos, Aadhaar Card, Bank Passbook, and Foreign University I-20/Offer Letter (for Overseas Vidya Nidhi)."
+        ],
+        "te": [
+          "స్టడీ సర్కిల్ ఉచిత కోచింగ్: తెలంగాణ స్థానిక SC, ST, BC, EBC లేదా మైనారిటీ డిగ్రీ/PG అభ్యర్థులు (కుటుంబ ఆదాయం సాధారణంగా ₹2–3 లక్షల లోపు, లేదా నోటిఫికేషన్ ప్రకారం ₹5 లక్షల లోపు) మెరిట్ లేదా ప్రవేశ పరీక్ష ద్వారా ఎంపిక అవుతారు.",
+          "UGC-NET / TG-SET కోచింగ్: స్టడీ సర్కిల్స్ NET/SET బ్యాచ్‌లను ప్రకటించినప్పుడు అర్హత మార్కులతో PG పూర్తి చేసిన (లేదా చివరి ఏడాది) విద్యార్థులు దరఖాస్తు చేయవచ్చు.",
+          "విదేశీ విద్యా నిధి (SC/ST/BC/EBC/మైనారిటీ): 35 ఏళ్ల లోపు తెలంగాణ విద్యార్థులు, కుటుంబ ఆదాయం ≤ ₹5,00,000/ఏడాది, డిగ్రీలో ≥60%, GRE/IELTS/TOEFL స్కోరు మరియు గుర్తింపు పొందిన విదేశీ యూనివర్సిటీలో PG/PhD అడ్మిషన్ కలిగి ఉండాలి.",
+          "అవసరమైన పత్రాలు: మీసేవ కుల & ఆదాయ పత్రాలు, స్థానికత ఆధారం, SSC/డిగ్రీ/PG మెమోలు, ఆధార్, బ్యాంకు పాస్‌బుక్ మరియు విదేశీ అడ్మిషన్ ఆఫర్ లెటర్."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Step 1 (Study Circle Coaching): Monitor admissions on gbcstudycircle.cgg.gov.in (BC Study Circle) or respective SC/ST/Minorities Study Circle portals when batch notifications open for UGC-NET/SET, UPSC, TGPSC, or SSC/Banking.",
+          "Step 2 (Screening & Enrollment): Submit the online application with Aadhaar, caste, income, and degree/PG details, download the hall ticket if a screening test applies, and verify originals at your District Study Circle.",
+          "Step 3 (Overseas Vidya Nidhi): For PG/PhD abroad, apply online under 'Overseas Scholarship Services' on telanganaepass.cgg.gov.in during the Spring/Fall intake window before departure or within prescribed dates.",
+          "Step 4 (Disbursement): Attend Study Circle classes with required attendance to receive monthly stipends via DBT; for Overseas Vidya Nidhi, attend State Selection Committee verification and receive ₹20 Lakh in two installments + airfare."
+        ],
+        "te": [
+          "దశ 1 (స్టడీ సర్కిల్ కోచింగ్): UGC-NET/SET, UPSC, TGPSC లేదా బ్యాంకింగ్ బ్యాచ్‌ల కోసం gbcstudycircle.cgg.gov.in (BC స్టడీ సర్కిల్) లేదా SC/ST/మైనారిటీ స్టడీ సర్కిల్ పోర్టళ్లలో నోటిఫికేషన్ వచ్చినప్పుడు దరఖాస్తు చేయండి.",
+          "దశ 2 (ఎంపిక & నమోదు): ఆధార్, కుల, ఆదాయ మరియు డిగ్రీ/PG వివరాలను అప్‌లోడ్ చేసి, స్క్రీనింగ్ టెస్ట్ (వర్తిస్తే) రాసి జిల్లా స్టడీ సర్కిల్‌లో ఒరిజినల్ పత్రాల పరిశీలన పూర్తి చేయండి.",
+          "దశ 3 (విదేశీ విద్యా నిధి): విదేశాల్లో PG/PhD కోసం telanganaepass.cgg.gov.in లో 'Overseas Scholarship Services' విభాగంలో స్ప్రింగ్/ఫాల్ ఇన్‌టేక్ గడువు లోపు దరఖాస్తు చేయండి.",
+          "దశ 4 (సహాయం పొందడం): స్టడీ సర్కిల్‌లో కనీస హాజరుతో స్టైపెండ్ పొందండి; విదేశీ విద్యా నిధికి కమిటీ ఎంపిక తర్వాత ₹20 లక్షలు రెండు విడతల్లో + విమాన టికెట్ జమ అవుతుంది."
+        ]
+      },
+      "fees": {
+        "en": "₹0 — 100% Free coaching, application, and study support across Telangana State Study Circles and ePASS Overseas Vidya Nidhi. Select long-term UPSC/competitive batches provide monthly stipends (up to ₹7,000/month) and book grants (₹10,000), while Overseas Vidya Nidhi grants up to ₹20,00,000 + one-way economy airfare.",
+        "te": "₹0 — తెలంగాణ స్టడీ సర్కిల్స్ కోచింగ్ మరియు ePASS విదేశీ విద్యా నిధి దరఖాస్తు పూర్తిగా ఉచితం. ఎంపిక చేసిన UPSC/దీర్ఘకాలిక బ్యాచ్‌లలో నెలకు ₹7,000 వరకు స్టైపెండ్ + ₹10,000 పుస్తక గ్రాంట్ లభిస్తుంది; విదేశీ విద్యా నిధి ద్వారా ₹20,00,000 వరకు గ్రాంట్ + వన్-వే విమాన టికెట్ అందుతుంది."
+      },
+      "howToPay": {
+        "en": "No payment required — coaching is free and stipends, book grants, and overseas scholarships are credited directly via DBT to the beneficiary's Aadhaar-seeded bank account.",
+        "te": "ఎలాంటి రుసుము చెల్లించాల్సిన అవసరం లేదు — కోచింగ్ పూర్తిగా ఉచితం మరియు స్టైపెండ్లు, పుస్తక గ్రాంట్లు, విదేశీ స్కాలర్‌షిప్ నిధులు DBT ద్వారా నేరుగా బ్యాంకు ఖాతాలో జమ అవుతాయి."
+      },
+      "whereToAvail": {
+        "en": "Online at gbcstudycircle.cgg.gov.in (BC Study Circle), telanganaepass.cgg.gov.in (Overseas Vidya Nidhi), and telangana.gov.in (SC/ST/Minority Welfare portals); physical coaching centres at Telangana State SC Study Circle (Road No. 14, Banjara Hills, Hyderabad), MJP Telangana BC Study Circle (Saidabad/Hyderabad & 12+ district centres), ST Study Circle (Masab Tank), and Telangana Minorities Study Circle (Abids/Nampally, Hyderabad).",
+        "te": "ఆన్‌లైన్‌లో gbcstudycircle.cgg.gov.in (BC స్టడీ సర్కిల్), telanganaepass.cgg.gov.in (విదేశీ విద్యా నిధి) మరియు telangana.gov.in లో; భౌతిక కేంద్రాలు SC స్టడీ సర్కిల్ (బంజారా హిల్స్, హైదరాబాద్), మహాత్మా జ్యోతిబా ఫూలే BC స్టడీ సర్కిల్ (సైదాబాద్ & జిల్లా కేంద్రాలు), ST స్టడీ సర్కిల్ (మాసబ్ ట్యాంక్) మరియు మైనారిటీ స్టడీ సర్కిల్ (అబిడ్స్/నాంపల్లి, హైదరాబాద్) లో ఉన్నాయి."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["State Study Circle / Grant", "Tuition Fee", "Stipend / Financial Grant"],
+          "te": ["స్టడీ సర్కిల్ / గ్రాంట్ పథకం", "ట్యూషన్ ఫీజు", "స్టైపెండ్ / ఆర్థిక గ్రాంట్"]
+        },
+        "rows": {
+          "en": [
+            ["BC / SC / ST / Minority Study Circles (NET/SET/TGPSC)", "₹0 (Free)", "Free classes, mock tests & library access"],
+            ["UPSC Civil Services Long-Term Batch (BC/SC/ST)", "₹0 (Free)", "Up to ₹7,000/month stipend + ₹10,000 book grant"],
+            ["Ambedkar / MJP / CM Overseas Vidya Nidhi (PG/PhD)", "₹0 (Free application)", "Up to ₹20,00,000 + 1-way airfare (Income ≤ ₹5L/yr)"]
+          ],
+          "te": [
+            ["BC / SC / ST / మైనారిటీ స్టడీ సర్కిల్స్ (NET/SET/TGPSC)", "₹0 (ఉచితం)", "ఉచిత తరగతులు, మాక్ టెస్టులు & లైబ్రరీ సౌకర్యం"],
+            ["UPSC సివిల్ సర్వీసెస్ దీర్ఘకాలిక బ్యాచ్", "₹0 (ఉచితం)", "నెలకు ₹7,000 వరకు స్టైపెండ్ + ₹10,000 పుస్తక గ్రాంట్"],
+            ["అంబేద్కర్ / మహాత్మా ఫూలే / CM విదేశీ విద్యా నిధి", "₹0 (ఉచిత దరఖాస్తు)", "₹20,00,000 వరకు + వన్-వే విమాన టికెట్ (ఆదాయం ≤ ₹5 లక్షలు)"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Track district-level Study Circle notifications right after TGPSC/UGC-NET/UPSC calendars are announced, as seats are filled strictly in short 2–3 week application windows; for Overseas Vidya Nidhi, apply well before visa travel.",
+        "te": "TGPSC/UGC-NET/UPSC క్యాలెండర్లు వచ్చిన వెంటనే స్టడీ సర్కిల్ దరఖాస్తులు కేవలం 2–3 వారాలు మాత్రమే తెరిచి ఉంటాయి కాబట్టి ఎప్పటికప్పుడు తనిఖీ చేయండి; విదేశీ విద్యా నిధికి వీసా ప్రయాణానికి ముందే దరఖాస్తు చేసుకోండి."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": { "en": "Mahatma Jyotiba Phule Telangana BC Study Circle Portal", "te": "మహాత్మా జ్యోతిబా ఫూలే తెలంగాణ BC స్టడీ సర్కిల్ పోర్టల్" },
+          "url": "https://gbcstudycircle.cgg.gov.in",
+          "goRef": "Backward Classes Welfare Dept. Study Circle Coaching & Stipend Guidelines",
+          "verify": { "en": "Apply online for free UPSC, TGPSC, Banking, and competitive exam coaching batches.", "te": "ఉచిత UPSC, TGPSC, బ్యాంకింగ్ మరియు పోటీ పరీక్షల కోచింగ్ బ్యాచ్‌లకు ఆన్‌లైన్‌లో దరఖాస్తు చేయండి." }
+        },
+        {
+          "type": "portal",
+          "title": { "en": "Telangana ePASS — Overseas Vidya Nidhi Scholarship Portal", "te": "తెలంగాణ ePASS — విదేశీ విద్యా నిధి స్కాలర్‌షిప్ పోర్టల్" },
+          "url": "https://telanganaepass.cgg.gov.in",
+          "goRef": "Ambedkar Overseas Vidya Nidhi (G.O.Ms.No. 33 SW) & MJP Overseas Vidya Nidhi (BC/EBC/Minorities) Guidelines",
+          "verify": { "en": "Apply for ₹20 Lakh overseas PG/PhD scholarships and check selection status.", "te": "₹20 లక్షల విదేశీ PG/PhD స్కాలర్‌షిప్‌కు దరఖాస్తు చేసి స్థితిని తనిఖీ చేయండి." }
+        },
+        {
+          "type": "portal",
+          "title": { "en": "Government of Telangana Official Portal — Welfare Study Circles", "te": "తెలంగాణ ప్రభుత్వ అధికారిక పోర్టల్ — సంక్షేమ స్టడీ సర్కిల్స్" },
+          "url": "https://www.telangana.gov.in",
+          "goRef": "Telangana SC, ST, BC & Minority Welfare Study Circle Orders",
+          "verify": { "en": "Verify official state welfare department links and free coaching notices.", "te": "రాష్ట్ర సంక్షేమ శాఖల అధికారిక లింకులు మరియు ఉచిత కోచింగ్ ప్రకటనలను చూడండి." }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "anti-ragging-student-grievance-redressal",
+      "deptId": "higher-education",
+      "kind": "service",
+      "opportunitySector": null,
+      "category": "justice-police",
+      "subcategoryId": "campus-safety-student-rights",
+      "officeType": "police-bharosa",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "24x7 Anti-Ragging Enforcement, UGC e-Samadhaan & Student Grievance Redressal",
+        "te": "24x7 యాంటీ-ర్యాగింగ్ చట్టం, UGC ఇ-సమాధాన్ & విద్యార్థి ఫిర్యాదుల పరిష్కారం"
+      },
+      "summary": {
+        "en": "Report ragging, campus harassment, withholding of original certificates/TC, non-refund of fees, unfair exam evaluation, or discrimination in any Telangana Intermediate, Degree, Polytechnic, or Professional college—backed by the Telangana Prohibition of Ragging Act, 1997 and UGC Grievance Regulations 2023.",
+        "te": "తెలంగాణలోని ఏదైనా ఇంటర్, డిగ్రీ, పాలిటెక్నిక్ లేదా ప్రొఫెషనల్ కాలేజీలో ర్యాగింగ్, వేధింపులు, ఒరిజినల్ సర్టిఫికెట్లు/TC ఆపివేత, ఫీజు వాపసు నిరాకరణ లేదా పరీక్షల అన్యాయాలపై 24x7 టోల్-ఫ్రీ హెల్ప్‌లైన్ మరియు ఆన్‌లైన్ పోర్టళ్ల ద్వారా ఉచితంగా ఫిర్యాదు చేయండి."
+      },
+      "facts": {
+        "en": [
+          { "label": "24x7 Anti-Ragging Helpline", "value": "1800-180-5522 (Toll-Free) · Dial 112" },
+          { "label": "Grievance Filing Fee", "value": "₹0 (100% Free Emergency & Online Redressal)" },
+          { "label": "Resolution SLA", "value": "20 Working Days (UGC e-Samadhaan)" },
+          { "label": "State Law", "value": "Telangana Prohibition of Ragging Act, 1997" }
+        ],
+        "te": [
+          { "label": "24x7 యాంటీ-ర్యాగింగ్ హెల్ప్‌లైన్", "value": "1800-180-5522 (టోల్-ఫ్రీ) · అత్యవసరం 112" },
+          { "label": "ఫిర్యాదు ఫీజు", "value": "₹0 (పూర్తిగా ఉచిత సేవ)" },
+          { "label": "పరిష్కార గడువు", "value": "20 పని దినాలు (UGC ఇ-సమాధాన్)" },
+          { "label": "రాష్ట్ర చట్టం", "value": "తెలంగాణ ర్యాగింగ్ నిషేధ చట్టం, 1997" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Protected Persons: Any student, parent, or guardian enrolled in (or seeking admission/exit from) any Junior College, Polytechnic, Degree, Engineering, Medical, Law, B.Ed, or University institution in Telangana.",
+          "Zero-Tolerance Offenses: Any physical or verbal ragging, forced acts, cyber-ragging, or intimidation inside campuses, hostels, buses, or off-campus stays is a cognizable, non-bailable offense under the Telangana Prohibition of Ragging Act, 1997 (Act No. 26 of 1997).",
+          "Academic & Financial Grievances Covered (UGC Regulations 2023): Denial of admission against merit, withholding original SSC/Inter/Degree certificates or Transfer Certificate (TC), non-refund of fees on cancellation within UGC timelines, exam/evaluation delays, and caste/gender/disability discrimination.",
+          "Required Details: Student/Complainant name (anonymous reporting allowed on Anti-Ragging Helpline), College/University name, incident date/description, and supporting fee receipts, emails, or screenshots (if applicable)."
+        ],
+        "te": [
+          "అర్హులు: తెలంగాణలోని జూనియర్, పాలిటెక్నిక్, డిగ్రీ, ఇంజనీరింగ్, మెడికల్, లా, B.Ed కాలేజీలు లేదా యూనివర్సిటీలలో చదువుతున్న లేదా ప్రవేశం/బదిలీ కోరుతున్న విద్యార్థులు మరియు తల్లిదండ్రులు.",
+          "ర్యాగింగ్ నిషేధ చట్టం: క్యాంపస్, హాస్టల్ లేదా బయట ఎక్కడైనా భౌతిక/మానసిక/సైబర్ ర్యాగింగ్ చేయడం తెలంగాణ ర్యాగింగ్ నిషేధ చట్టం, 1997 (చట్టం నం. 26/1997) ప్రకారం కఠిన నేరం.",
+          "UGC 2023 ఫిర్యాదుల పరిధి: మెరిట్‌కు విరుద్ధంగా ప్రవేశ నిరాకరణ, ఒరిజినల్ సర్టిఫికెట్లు లేదా TC ఆపివేయడం, అడ్మిషన్ రద్దు చేసినా ఫీజు వాపసు ఇవ్వకపోవడం, పరీక్షా ఫలితాల జాప్యం మరియు వివక్ష.",
+          "అవసరమైన వివరాలు: ఫిర్యాదుదారుని వివరాలు (యాంటీ-ర్యాగింగ్‌లో గోప్యంగా ఉంచవచ్చు), కాలేజీ/యూనివర్సిటీ పేరు, ఘటన వివరాలు మరియు ఫీజు రసీదు/స్క్రీన్‌షాట్ ఆధారాలు."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Step 1 (Emergency Ragging): Call the 24x7 National Anti-Ragging Helpline 1800-180-5522 (or email helpline@antiragging.in / dial Telangana Police 112) immediately; complaints trigger automated alerts to the College Principal, Anti-Ragging Squad, and local Police.",
+          "Step 2 (Mandatory Annual Undertaking): Every admitted college student and parent must submit the free annual online Anti-Ragging Undertaking on antiragging.in and note the reference number for college registration.",
+          "Step 3 (College SGRC & University Ombudsperson): For fee refunds, certificate withholding, or academic grievances, file a written complaint with the college's Student Grievance Redressal Committee (SGRC); if unresolved, appeal to the University Ombudsperson.",
+          "Step 4 (UGC e-Samadhaan & TGCHE Escalation): Log in to samadhaan.ugc.ac.in (tracked with a 20-working-day SLA) or escalate to TGCHE / SBTET / TGBIE / local Police station (under Ragging Act 1997) if the institution ignores statutory directions."
+        ],
+        "te": [
+          "దశ 1 (అత్యవసర ర్యాగింగ్ ఫిర్యాదు): వెంటనే 24x7 జాతీయ యాంటీ-ర్యాగింగ్ హెల్ప్‌లైన్ 1800-180-5522 కు కాల్ చేయండి (లేదా helpline@antiragging.in కు మెయిల్ / తెలంగాణ పోలీస్ 112 కు కాల్ చేయండి); కాలేజీ ప్రిన్సిపాల్, స్క్వాడ్ మరియు పోలీసులకు తక్షణ అలర్ట్ వెళుతుంది.",
+          "దశ 2 (వార్షిక అండర్‌టేకింగ్): కాలేజీలో చేరిన ప్రతి విద్యార్థి మరియు తల్లిదండ్రులు antiragging.in లో ఉచిత ఆన్‌లైన్ యాంటీ-ర్యాగింగ్ అండర్‌టేకింగ్ సమర్పించాలి.",
+          "దశ 3 (SGRC & అంబుడ్స్‌పర్సన్): ఫీజు వాపసు, సర్టిఫికెట్ల ఆపివేత లేదా పరీక్షా సమస్యలపై ముందుగా కాలేజీలోని స్టూడెంట్ గ్రీవెన్స్ రిడ్రెసల్ కమిటీ (SGRC) కి ఫిర్యాదు చేయండి; పరిష్కారం కాకపోతే యూనివర్సిటీ అంబుడ్స్‌పర్సన్‌కు అప్పీల్ చేయండి.",
+          "దశ 4 (UGC ఇ-సమాధాన్ & TGCHE): సంస్థ స్పందించకపోతే samadhaan.ugc.ac.in లో (20 పని దినాల గడువు) ఫిర్యాదు నమోదు చేయండి లేదా TGCHE / SBTET / TGBIE / పోలీసులను ఆశ్రయించండి."
+        ]
+      },
+      "fees": {
+        "en": "₹0 — 100% Free emergency helpline, online anti-ragging undertaking, SGRC/Ombudsperson appeal, and UGC e-Samadhaan grievance registration.",
+        "te": "₹0 — 24x7 హెల్ప్‌లైన్, ఆన్‌లైన్ యాంటీ-ర్యాగింగ్ అండర్‌టేకింగ్, SGRC/అంబుడ్స్‌పర్సన్ అప్పీల్ మరియు UGC ఇ-సమాధాన్ ఫిర్యాదు పూర్తిగా ఉచితం."
+      },
+      "howToPay": {
+        "en": "No payment required — all campus safety, anti-ragging, and student grievance portals and helplines are free government/statutory services.",
+        "te": "ఎలాంటి చెల్లింపు అవసరం లేదు — క్యాంపస్ భద్రత, యాంటీ-ర్యాగింగ్ మరియు విద్యార్థి ఫిర్యాదుల సేవలన్నీ పూర్తిగా ఉచితం."
+      },
+      "whereToAvail": {
+        "en": "Online at antiragging.in and samadhaan.ugc.ac.in; 24x7 Toll-Free Helpline 1800-180-5522 (helpline@antiragging.in) and Telangana Emergency 112; physical redressal via College Anti-Ragging Committee / SGRC, University Ombudsperson, Local Police Station, and TGCHE Office, Masab Tank, Hyderabad - 500028.",
+        "te": "ఆన్‌లైన్‌లో antiragging.in మరియు samadhaan.ugc.ac.in; 24x7 టోల్-ఫ్రీ హెల్ప్‌లైన్ 1800-180-5522 (helpline@antiragging.in) మరియు తెలంగాణ ఎమర్జెన్సీ 112; భౌతికంగా కాలేజీ SGRC / యాంటీ-ర్యాగింగ్ కమిటీ, యూనివర్సిటీ అంబుడ్స్‌పర్సన్, సమీప పోలీస్ స్టేషన్ మరియు TGCHE, మాసబ్ ట్యాంక్, హైదరాబాద్‌లలో ఫిర్యాదు చేయవచ్చు."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Offense / Grievance Category", "Legal / Regulatory Provision", "Penalty / Action"],
+          "te": ["నేరం / ఫిర్యాదు విభాగం", "చట్టం / నిబంధన", "చర్య / శిక్ష"]
+        },
+        "rows": {
+          "en": [
+            ["Ragging / Harassment (General)", "Telangana Prohibition of Ragging Act, 1997 (Act 26/1997)", "6 months to 5 years imprisonment + fine + dismissal & debarment"],
+            ["Severe Ragging / Abetment to Suicide", "Telangana Prohibition of Ragging Act, 1997 & BNS", "Up to 10 years / rigorous imprisonment + criminal prosecution"],
+            ["Institution Failing to Act on Ragging", "Act 26 of 1997 & UGC Anti-Ragging Regulations", "Head of institution penalized; UGC grant/affiliation withdrawal"],
+            ["Withholding Certificates / Fee Non-Refund", "UGC Student Grievance Redressal Regulations, 2023", "SGRC / Ombudsperson / e-Samadhaan order within 20 working days"]
+          ],
+          "te": [
+            ["ర్యాగింగ్ / వేధింపులు (సాధారణ)", "తెలంగాణ ర్యాగింగ్ నిషేధ చట్టం, 1997 (చట్టం 26/1997)", "6 నెలల నుండి 5 ఏళ్ల జైలు శిక్ష + జరిమానా + కాలేజీ నుండి బహిష్కరణ"],
+            ["తీవ్ర ర్యాగింగ్ / ఆత్మహత్య ప్రేరేపణ", "తెలంగాణ ర్యాగింగ్ నిషేధ చట్టం, 1997 & BNS", "10 ఏళ్ల వరకు కఠిన కారాగార శిక్ష + క్రిమినల్ కేసు"],
+            ["కాలేజీ యాజమాన్యం చర్య తీసుకోకపోతే", "చట్టం 26/1997 & UGC యాంటీ-ర్యాగింగ్ నిబంధనలు", "సంస్థ అధిపతిపై చర్య; UGC గ్రాంట్లు/అఫిలియేషన్ రద్దు"],
+            ["సర్టిఫికెట్లు ఆపివేత / ఫీజు వాపసు నిరాకరణ", "UGC విద్యార్థి ఫిర్యాదుల పరిష్కార నిబంధనలు, 2023", "20 పని దినాల్లో SGRC / అంబుడ్స్‌పర్సన్ / ఇ-సమాధాన్ ద్వారా చర్య"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Colleges are legally barred by UGC from retaining your original Class 10/12 certificates as collateral—always submit self-attested copies after verification and report any refusal on UGC e-Samadhaan.",
+        "te": "UGC నిబంధనల ప్రకారం ఏ కాలేజీ కూడా మీ ఒరిజినల్ 10వ/ఇంటర్ సర్టిఫికెట్లను పూచీకత్తుగా ఉంచుకోకూడదు—వెరిఫికేషన్ తర్వాత సెల్ఫ్-అటెస్టెడ్ కాపీలు మాత్రమే ఇవ్వండి, నిరాకరిస్తే UGC ఇ-సమాధాన్‌లో ఫిర్యాదు చేయండి."
+      },
+      "sources": [
+        {
+          "type": "national",
+          "title": { "en": "National Anti-Ragging Portal (UGC) — 24x7 Distress & Undertaking", "te": "జాతీయ యాంటీ-ర్యాగింగ్ పోర్టల్ (UGC)" },
+          "url": "https://www.antiragging.in",
+          "goRef": "Telangana Prohibition of Ragging Act, 1997 (Act No. 26 of 1997) & UGC Curbing the Menace of Ragging Regulations, 2009",
+          "verify": { "en": "File ragging complaints 24x7 or submit mandatory annual student/parent anti-ragging undertakings.", "te": "24x7 ర్యాగింగ్ ఫిర్యాదులు నమోదు చేయండి లేదా వార్షిక యాంటీ-ర్యాగింగ్ అండర్‌టేకింగ్ సమర్పించండి." }
+        },
+        {
+          "type": "national",
+          "title": { "en": "UGC e-Samadhaan — Single-Window Student Grievance Portal", "te": "UGC ఇ-సమాధాన్ — విద్యార్థి ఫిర్యాదుల పరిష్కార పోర్టల్" },
+          "url": "https://samadhaan.ugc.ac.in",
+          "goRef": "UGC (Redressal of Grievances of Students) Regulations, 2023",
+          "verify": { "en": "Lodge and track university/college grievances (certificates, fee refunds, exams, SGRC appeals).", "te": "సర్టిఫికెట్లు, ఫీజు వాపసు, పరీక్షలు మరియు SGRC అప్పీళ్లపై ఫిర్యాదులు నమోదు చేసి ట్రాక్ చేయండి." }
+        },
+        {
+          "type": "portal",
+          "title": { "en": "Telangana Council of Higher Education (TGCHE) — State University Oversight", "te": "తెలంగాణ ఉన్నత విద్యా మండలి (TGCHE) — విశ్వవిద్యాలయ పర్యవేక్షణ" },
+          "url": "https://tgche.ac.in",
+          "goRef": "TGCHE Act, 1988 & State SGRC / Ombudsperson Compliance Directives",
+          "verify": { "en": "Access state higher education regulatory contacts and official circulars.", "te": "రాష్ట్ర ఉన్నత విద్యా నియంత్రణ అధికారులు మరియు అధికారిక సర్క్యులర్లను చూడండి." }
+        }
+      ],
+      "related": []
+    }
+  ]
+}

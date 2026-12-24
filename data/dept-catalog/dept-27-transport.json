@@ -1,0 +1,1043 @@
+{
+  "deptId": "transport",
+  "deptNum": "27",
+  "deptName": {
+    "en": "Transport Department (RTA, TGSRTC & Hyderabad Metro)",
+    "te": "రవాణా శాఖ (RTA, TGSRTC & హైదరాబాద్ మెట్రో)"
+  },
+  "portal": "https://www.tgtransport.net",
+  "helpline": "040-69440000 (TGSRTC) · 040-23332555 (Metro)",
+  "officialOverview": {
+    "en": "The Telangana Transport Department regulates motor vehicle registration, driving licences, commercial permits, fitness testing, pollution control, and road tax enforcement through Regional Transport Authorities (RTA), while operating public bus transit via TGSRTC and urban rapid transit with Hyderabad Metro Rail. Citizens can access digital RTA services, zero-fare Mahalakshmi bus travel for women, 100% EV road tax exemption, vehicle scrapping tax rebates, and livelihood or business licences for commercial transport, driving schools, and emission testing centres.",
+    "te": "తెలంగాణ రవాణా శాఖ ప్రాంతీయ రవాణా అధికారుల (RTA) ద్వారా వాహన రిజిస్ట్రేషన్లు, డ్రైవింగ్ లైసెన్సులు, కమర్షియల్ పర్మిట్లు, ఫిట్‌నెస్ పరీక్షలు, కాలుష్య నియంత్రణ మరియు రోడ్డు పన్నులను నిర్వహిస్తుంది; అలాగే TGSRTC ద్వారా ప్రజా బస్సు సేవలను మరియు హైదరాబాద్ మెట్రో రైల్ ద్వారా నగర రవాణా సేవలను అందిస్తుంది. పౌరులు ఆన్‌లైన్ RTA సేవలు, మహిళలకు మహాలక్ష్మి ఉచిత బస్సు ప్రయాణం, EV 100% రోడ్డు పన్ను మినహాయింపు, వాహన స్క్రాపింగ్ పన్ను రాయితీలు, కమర్షియల్ పర్మిట్లు, డ్రైవింగ్ స్కూల్ మరియు PUC కేంద్రాల లైసెన్సులను పొందవచ్చు."
+  },
+  "existingUpgrades": {
+    "learners-licence-llr": {
+      "kind": "service",
+      "fees": {
+        "en": "₹150 statutory Learner's Licence fee per class of vehicle (plus ₹50 test fee where applicable under CMVR Rule 32) and applicable Telangana RTA portal user/service charges (MeeSeva service charge extra if applied via MeeSeva).",
+        "te": "వాహన వర్గానికి ₹150 లెర్నర్స్ లైసెన్స్ ఫీజు (CMVR రూల్ 32 ప్రకారం వర్తిస్తే ₹50 పరీక్ష ఫీజు అదనం) మరియు తెలంగాణ RTA పోర్టల్ యూజర్/సేవా చార్జీలు (మీసేవ ద్వారా దరఖాస్తు చేస్తే మీసేవ రుసుము అదనం)."
+      },
+      "howToPay": {
+        "en": "Pay online via the TG Transport / Sarathi Parivahan payment gateway using UPI, Netbanking, or Debit/Credit Card, T-Wallet, or by Cash/UPI/Card at MeeSeva Centres.",
+        "te": "TG ట్రాన్స్‌పోర్ట్ / సారథి పరివాహన్ పోర్టల్‌లో UPI, నెట్‌బ్యాంకింగ్, డెబిట్/క్రెడిట్ కార్డు ద్వారా, T-Wallet ద్వారా లేదా మీసేవ కేంద్రాలలో నగదు/UPI/కార్డు ద్వారా చెల్లించవచ్చు."
+      },
+      "whereToAvail": {
+        "en": "Online via https://www.tgtransport.net and https://sarathi.parivahan.gov.in (Aadhaar e-KYC contactless LLR or slot booking), or in person at your jurisdictional Regional Transport Office (RTO / RTA) and MeeSeva Centres.",
+        "te": "ఆన్‌లైన్‌లో https://www.tgtransport.net మరియు https://sarathi.parivahan.gov.in (ఆధార్ e-KYC ద్వారా ఇంటి నుండే లేదా స్లాట్ బుకింగ్) ద్వారా, లేదా మీ పరిధిలోని RTA / RTO కార్యాలయం మరియు మీసేవ కేంద్రాలలో పొందవచ్చు."
+      },
+      "goRef": "Motor Vehicles Act, 1988 (Sections 7–8) & Central Motor Vehicles Rules, 1989 (Rules 10–13, Rule 32)"
+    },
+    "hsrp-number-plates": {
+      "kind": "service",
+      "fees": {
+        "en": "No separate government tax; vendor fitment charges for pre-April 2019 vehicles are typically ~₹400–₹500 for two-wheelers and ~₹700–₹1,200 for four-wheelers/commercial vehicles including colour-coded fuel sticker (included in ex-showroom price for vehicles sold on or after April 2019).",
+        "te": "ప్రత్యేక ప్రభుత్వ పన్ను లేదు; ఏప్రిల్ 2019కు ముందు రిజిస్టర్ అయిన వాహనాలకు అధీకృత వెండర్ ద్వారా బిగింపు రుసుము ద్విచక్ర వాహనాలకు సుమారు ₹400–₹500 మరియు కార్లు/కమర్షియల్ వాహనాలకు కలర్-కోడెడ్ స్టిక్కర్‌తో కలిపి సుమారు ₹700–₹1,200 (ఏప్రిల్ 2019 తర్వాత కొత్త వాహనాల ధరలోనే ఇది కలిసి ఉంటుంది)."
+      },
+      "howToPay": {
+        "en": "Pay online during HSRP booking on the SIAM / authorized HSRP vendor portal using UPI, Netbanking, or Debit/Credit Card.",
+        "te": "SIAM / అధీకృత HSRP వెండర్ పోర్టల్‌లో బుకింగ్ చేసేటప్పుడు UPI, నెట్‌బ్యాంకింగ్ లేదా డెబిట్/క్రెడిట్ కార్డు ద్వారా ఆన్‌లైన్‌లో చెల్లించాలి."
+      },
+      "whereToAvail": {
+        "en": "Online booking at https://www.tgtransport.net (HSRP links) or https://bookmyhsrp.com / SIAM portal (https://www.siam.in), with plate fitment at authorized vehicle dealerships or designated RTA HSRP fitment centres.",
+        "te": "https://www.tgtransport.net లేదా SIAM అధీకృత HSRP బుకింగ్ పోర్టల్‌లో ఆన్‌లైన్‌లో బుక్ చేసి, అధీకృత వాహన డీలర్‌షిప్ లేదా నిర్దేశిత RTA HSRP ఫిట్‌మెంట్ కేంద్రంలో బిగించుకోవచ్చు."
+      },
+      "goRef": "Central Motor Vehicles Rules, 1989 (Rule 50) & MoRTH G.S.R. 1162(E) dated 04.12.2018 (Mandatory HSRP & Colour-Coded Sticker)"
+    },
+    "hyderabad-metro": {
+      "kind": "service",
+      "fees": {
+        "en": "Distance-based point-to-point fare ₹10 to ₹60 across corridors (Smart Card users receive up to 10% off-peak / standard card discounts where applicable); Contactless Smart Card non-refundable issuance cost ₹100 (minimum initial recharge ₹100); Hyderabad Metro + TGSRTC Common Pass costs ₹275 (1-Day) and ₹4,000 (Monthly).",
+        "te": "దూరాన్ని బట్టి మెట్రో టికెట్ ధర ₹10 నుండి ₹60 వరకు ఉంటుంది (స్మార్ట్ కార్డుపై వర్తించే తగ్గింపులు ఉంటాయి); కాంటాక్ట్‌లెస్ స్మార్ట్ కార్డు జారీ రుసుము ₹100 (తిరిగి ఇవ్వబడదు, కనీస రీచార్జ్ ₹100); హైదరాబాద్ మెట్రో + TGSRTC కామన్ పాస్ ధర ₹275 (1-రోజు) మరియు ₹4,000 (నెలవారీ)."
+      },
+      "howToPay": {
+        "en": "Pay via WhatsApp QR ticketing (+91 83411 46468 using UPI/GPay/PhonePe/Paytm/RuPay), T-Savaari app, PhonePe/Paytm Metro QR, Contactless Smart Card tap, or Cash/UPI at station ticket counters and Ticket Vending Machines (TVMs).",
+        "te": "వాట్సాప్ QR టికెటింగ్ (+91 83411 46468 నంబర్‌కు UPI/GPay/PhonePe/Paytm/RuPay ద్వారా), T-Savaari యాప్, PhonePe/Paytm మెట్రో QR, స్మార్ట్ కార్డు లేదా స్టేషన్ టికెట్ కౌంటర్లు/TVM లలో నగదు/UPI ద్వారా చెల్లించవచ్చు."
+      },
+      "whereToAvail": {
+        "en": "All 57 operational Hyderabad Metro Rail stations (Red, Blue, and Green Lines), official WhatsApp bot (+91 83411 46468), T-Savaari mobile app, and https://www.ltmetro.com / HMRL portal.",
+        "te": "హైదరాబాద్ మెట్రో రైల్‌లోని అన్ని 57 స్టేషన్లు (రెడ్, బ్లూ, గ్రీన్ లైన్లు), అధికారిక వాట్సాప్ నంబర్ (+91 83411 46468), T-Savaari యాప్ మరియు https://www.ltmetro.com / HMRL ద్వారా పొందవచ్చు."
+      },
+      "goRef": "Metro Railways (Operation and Maintenance) Act, 2002 & Hyderabad Metro Rail Fare Fixation / HMRL Concession Guidelines"
+    },
+    "ev-road-tax-exemption": {
+      "kind": "welfare",
+      "fees": {
+        "en": "₹0 Road Tax and ₹0 Registration Fee (100% exemption) for eligible Electric Vehicles (electric 2-wheelers, private cars, commercial passenger cabs, 3-wheelers, and light goods carriers) purchased and registered in Telangana up to 31 December 2026 (subject to policy extension); nominal smart card / portal user charges may still apply.",
+        "te": "31 డిసెంబర్ 2026 వరకు తెలంగాణలో కొనుగోలు చేసి రిజిస్టర్ చేసిన అర్హులైన ఎలక్ట్రిక్ వాహనాలకు (EV 2-వీలర్లు, ప్రైవేట్ కార్లు, కమర్షియల్ క్యాబ్‌లు, 3-వీలర్లు, లైట్ గూడ్స్ వాహనాలు) 100% రోడ్డు పన్ను మరియు రిజిస్ట్రేషన్ ఫీజు మినహాయింపు (₹0 పన్ను); నామమాత్రపు స్మార్ట్ కార్డు/పోర్టల్ చార్జీలు వర్తించవచ్చు."
+      },
+      "howToPay": {
+        "en": "No road tax or registration fee payment required — exemption is applied automatically at the dealer-point Vahan/TG Transport registration module; any nominal smart card/user fee is paid online via the TG Transport portal or dealer.",
+        "te": "రోడ్డు పన్ను లేదా రిజిస్ట్రేషన్ ఫీజు చెల్లించాల్సిన అవసరం లేదు — వాహన డీలర్ వద్ద ఆన్‌లైన్ రిజిస్ట్రేషన్ సమయంలోనే మినహాయింపు ఆటోమేటిక్‌గా వర్తిస్తుంది; నామమాత్రపు స్మార్ట్ కార్డు/యూజర్ ఫీజును TG ట్రాన్స్‌పోర్ట్ పోర్టల్ ద్వారా చెల్లించాలి."
+      },
+      "whereToAvail": {
+        "en": "Automatically processed through authorized EV dealers at the time of Temporary/Permanent Registration on https://www.tgtransport.net and https://transport.telangana.gov.in, or verified at the jurisdictional RTO / RTA Office.",
+        "te": "కొత్త EV కొనుగోలు సమయంలో అధీకృత డీలర్ల వద్ద https://www.tgtransport.net మరియు https://transport.telangana.gov.in పోర్టల్ ద్వారా ఆటోమేటిక్‌గా లభిస్తుంది; లేదా స్థానిక RTO / RTA కార్యాలయంలో ధృవీకరించవచ్చు."
+      },
+      "goRef": "G.O.Ms.No. 41, Transport, Roads & Buildings (Tr.I) Department dated 16.11.2024 (Telangana EV Policy Road Tax & Registration Exemption)"
+    },
+    "rta-driving-licence": {
+      "kind": "service",
+      "fees": {
+        "en": "₹200 Driving Licence issue fee + ₹300 driving test fee (per vehicle class) + ₹200 Smart Card fee + applicable portal/postal service charges under CMVR Rule 32.",
+        "te": "డ్రైవింగ్ లైసెన్స్ జారీ ఫీజు ₹200 + డ్రైవింగ్ టెస్ట్ ఫీజు ₹300 (వాహన వర్గానికి) + స్మార్ట్ కార్డు ఫీజు ₹200 + వర్తించే పోర్టల్/పోస్టల్ సేవా చార్జీలు (CMVR రూల్ 32 ప్రకారం)."
+      },
+      "howToPay": {
+        "en": "Pay online during slot booking via TG Transport / Sarathi Parivahan portal using UPI, Netbanking, or Debit/Credit Card, T-Wallet, or Cash/UPI at MeeSeva Centres.",
+        "te": "స్లాట్ బుకింగ్ సమయంలో TG ట్రాన్స్‌పోర్ట్ / సారథి పరివాహన్ పోర్టల్‌లో UPI, నెట్‌బ్యాంకింగ్, డెబిట్/క్రెడిట్ కార్డు ద్వారా, T-Wallet లేదా మీసేవ కేంద్రాలలో నగదు/UPI ద్వారా చెల్లించవచ్చు."
+      },
+      "whereToAvail": {
+        "en": "Apply and book test slots online at https://www.tgtransport.net or https://sarathi.parivahan.gov.in, and appear for the automated driving track test at your jurisdictional RTA / RTO Testing Track.",
+        "te": "https://www.tgtransport.net లేదా https://sarathi.parivahan.gov.in పోర్టల్‌లో దరఖాస్తు మరియు స్లాట్ బుక్ చేసి, మీ పరిధిలోని RTA / RTO ఆటోమేటెడ్ డ్రైవింగ్ టెస్ట్ ట్రాక్ వద్ద హాజరుకావాలి."
+      },
+      "goRef": "Motor Vehicles Act, 1988 (Sections 9–10) & Central Motor Vehicles Rules, 1989 (Rules 14–16, Rule 32)"
+    },
+    "dl-renewal-address-duplicate": {
+      "kind": "service",
+      "fees": {
+        "en": "₹200 statutory renewal/change/duplicate DL fee + ₹200 Smart Card fee (₹300 additional late fee per year or part thereof if renewed after the grace period under CMVR Rule 32), plus portal/postal charges.",
+        "te": "DL పునరుద్ధరణ/చిరునామా మార్పు/డూప్లికేట్ ఫీజు ₹200 + స్మార్ట్ కార్డు ఫీజు ₹200 (గడువు ముగిసిన తర్వాత పునరుద్ధరిస్తే సంవత్సరానికి ₹300 అదనపు లేట్ ఫీజు), మరియు పోర్టల్/పోస్టల్ చార్జీలు."
+      },
+      "howToPay": {
+        "en": "Pay online on TG Transport / Sarathi Parivahan via UPI, Netbanking, or Debit/Credit Card, T-Wallet, or at MeeSeva Centres via Cash/UPI/Card.",
+        "te": "TG ట్రాన్స్‌పోర్ట్ / సారథి పరివాహన్ పోర్టల్‌లో UPI, నెట్‌బ్యాంకింగ్, కార్డు ద్వారా, T-Wallet లేదా మీసేవ కేంద్రాలలో నగదు/UPI/కార్డు ద్వారా చెల్లించవచ్చు."
+      },
+      "whereToAvail": {
+        "en": "Online via https://www.tgtransport.net or https://sarathi.parivahan.gov.in (contactless Aadhaar services available for many updates), or at your jurisdictional RTA / RTO Office and MeeSeva Centres.",
+        "te": "ఆన్‌లైన్‌లో https://www.tgtransport.net లేదా https://sarathi.parivahan.gov.in ద్వారా, లేదా మీ పరిధిలోని RTA / RTO కార్యాలయం మరియు మీసేవ కేంద్రాలలో పొందవచ్చు."
+      },
+      "goRef": "Motor Vehicles Act, 1988 (Sections 14–15) & Central Motor Vehicles Rules, 1989 (Rules 18, 26, 32)"
+    },
+    "international-driving-permit-idp": {
+      "kind": "service",
+      "fees": {
+        "en": "₹1,000 statutory IDP fee (valid for 1 year or till DL expiry, whichever is earlier) under CMVR Rule 32, plus applicable Telangana RTA portal user/service charges.",
+        "te": "₹1,000 చట్టబద్ధమైన IDP ఫీజు (1 సంవత్సరం లేదా DL గడువు వరకు, ఏది ముందైతే అది చెల్లుబాటు) మరియు వర్తించే తెలంగాణ RTA పోర్టల్ యూజర్/సేవా చార్జీలు."
+      },
+      "howToPay": {
+        "en": "Pay online via TG Transport / Sarathi Parivahan portal using UPI, Netbanking, or Debit/Credit Card, T-Wallet, or at MeeSeva Centres.",
+        "te": "TG ట్రాన్స్‌పోర్ట్ / సారథి పరివాహన్ పోర్టల్‌లో UPI, నెట్‌బ్యాంకింగ్, కార్డు ద్వారా, T-Wallet లేదా మీసేవ కేంద్రాలలో చెల్లించవచ్చు."
+      },
+      "whereToAvail": {
+        "en": "Apply online at https://www.tgtransport.net or https://sarathi.parivahan.gov.in with passport, visa, and valid Indian DL, and complete verification at your jurisdictional RTA / RTO Office.",
+        "te": "పాస్‌పోర్ట్, వీసా మరియు చెల్లుబాటు అయ్యే భారతీయ DL తో https://www.tgtransport.net లేదా https://sarathi.parivahan.gov.in లో ఆన్‌లైన్‌లో దరఖాస్తు చేసి, మీ పరిధిలోని RTA / RTO కార్యాలయంలో ధృవీకరణ పూర్తి చేయాలి."
+      },
+      "goRef": "Motor Vehicles Act, 1988 & Central Motor Vehicles Rules, 1989 (Rule 14(2), Rule 32, Form 4A / Form 6A)"
+    },
+    "new-vehicle-rc-renewal": {
+      "kind": "service",
+      "fees": {
+        "en": "Statutory registration/renewal fee under CMVR Rule 81: ₹300 (2-wheeler) / ₹600 (non-transport LMV car); 15-year private RC renewal fee ₹1,000 (2-wheeler) / ₹5,000 (LMV car) plus ₹300–₹500/month late fee after expiry, ₹200 Smart Card fee, Green Tax where applicable, and Telangana Life Tax (9%–20% of vehicle cost depending on vehicle category, price slab, and first/second vehicle status).",
+        "te": "CMVR రూల్ 81 ప్రకారం రిజిస్ట్రేషన్ ఫీజు: ₹300 (2-వీలర్) / ₹600 (LMV కారు); 15 ఏళ్ల RC పునరుద్ధరణ ఫీజు ₹1,000 (2-వీలర్) / ₹5,000 (LMV కారు) (గడువు దాటితే నెలకు ₹300–₹500 లేట్ ఫీజు), ₹200 స్మార్ట్ కార్డు ఫీజు, గ్రీన్ ట్యాక్స్ మరియు తెలంగాణ లైఫ్ ట్యాక్స్ (వాహన వర్గం, ధర స్లాబ్ మరియు మొదటి/రెండవ వాహనాన్ని బట్టి 9%–20%)."
+      },
+      "howToPay": {
+        "en": "Pay online through https://www.tgtransport.net or Vahan payment gateway via UPI, Netbanking, Debit/Credit Card, IFMIS Cyber Treasury e-Challan, T-Wallet, or at MeeSeva Centres.",
+        "te": "https://www.tgtransport.net లేదా వాహన్ పోర్టల్‌లో UPI, నెట్‌బ్యాంకింగ్, డెబిట్/క్రెడిట్ కార్డు, IFMIS సైబర్ ట్రెజరీ ఇ-చలానా, T-Wallet లేదా మీసేవ కేంద్రాలలో చెల్లించవచ్చు."
+      },
+      "whereToAvail": {
+        "en": "New vehicle registration is initiated at authorized vehicle dealers via https://www.tgtransport.net; 15-year RC renewal and vehicle inspection are handled online on https://www.tgtransport.net / https://vahan.parivahan.gov.in with physical inspection at your jurisdictional RTA / RTO Office.",
+        "te": "కొత్త వాహన రిజిస్ట్రేషన్ డీలర్ వద్ద https://www.tgtransport.net ద్వారా జరుగుతుంది; 15 ఏళ్ల RC పునరుద్ధరణకు https://www.tgtransport.net / https://vahan.parivahan.gov.in లో దరఖాస్తు చేసి మీ పరిధిలోని RTA / RTO కార్యాలయంలో వాహన తనిఖీ చేయించుకోవాలి."
+      },
+      "goRef": "Telangana Motor Vehicles Taxation Act, 1963 & Central Motor Vehicles Rules, 1989 (Rules 47, 52, 81)"
+    },
+    "vehicle-rc-transfer": {
+      "kind": "service",
+      "fees": {
+        "en": "50% of statutory registration fee under CMVR Rule 81: ₹150 (2-wheeler), ₹300 (non-transport LMV car), ₹500–₹750 (goods/passenger transport vehicles), plus ₹200 Smart Card fee and Telangana RTA portal/postal user charges.",
+        "te": "CMVR రూల్ 81 ప్రకారం రిజిస్ట్రేషన్ ఫీజులో సగం: ₹150 (2-వీలర్), ₹300 (LMV కారు), ₹500–₹750 (రవాణా వాహనాలు), అదనంగా ₹200 స్మార్ట్ కార్డు ఫీజు మరియు తెలంగాణ RTA పోర్టల్/పోస్టల్ సేవా చార్జీలు."
+      },
+      "howToPay": {
+        "en": "Pay online on https://www.tgtransport.net or Vahan using UPI, Netbanking, Debit/Credit Card, T-Wallet, or at MeeSeva Centres via Cash/UPI/Card.",
+        "te": "https://www.tgtransport.net లేదా వాహన్ పోర్టల్‌లో UPI, నెట్‌బ్యాంకింగ్, కార్డు ద్వారా, T-Wallet లేదా మీసేవ కేంద్రాలలో నగదు/UPI/కార్డు ద్వారా చెల్లించవచ్చు."
+      },
+      "whereToAvail": {
+        "en": "Initiate Form 29 & Form 30 online at https://www.tgtransport.net or https://vahan.parivahan.gov.in and submit signed forms, original RC, insurance, PUC, and ID proofs at the buyer/seller jurisdictional RTA / RTO Office.",
+        "te": "https://www.tgtransport.net లేదా https://vahan.parivahan.gov.in లో ఫారం 29 & ఫారం 30 ఆన్‌లైన్‌లో నమోదు చేసి, సంతకం చేసిన ఫారాలు, అసలు RC, బీమా, PUC మరియు ID ప్రూఫ్‌లతో సంబంధిత RTA / RTO కార్యాలయంలో సమర్పించాలి."
+      },
+      "goRef": "Motor Vehicles Act, 1988 (Section 50) & Central Motor Vehicles Rules, 1989 (Rule 55, Rule 81, Forms 29 & 30)"
+    },
+    "vehicle-hypothecation-removal": {
+      "kind": "service",
+      "fees": {
+        "en": "₹0 separate central termination tax under CMVR Rule 81 for simple Form 35 cancellation, plus ₹200 Smart Card RC re-issue fee and applicable Telangana RTA portal/postal user charges.",
+        "te": "సాధారణ ఫారం 35 హైపోథికేషన్ రద్దుకు ప్రత్యేక కేంద్ర రుసుము లేదు (₹0), కానీ కొత్త RC జారీ కోసం ₹200 స్మార్ట్ కార్డు ఫీజు మరియు తెలంగాణ RTA పోర్టల్/పోస్టల్ సేవా చార్జీలు వర్తిస్తాయి."
+      },
+      "howToPay": {
+        "en": "Pay online via https://www.tgtransport.net or Vahan portal using UPI, Netbanking, Debit/Credit Card, T-Wallet, or at MeeSeva Centres.",
+        "te": "https://www.tgtransport.net లేదా వాహన్ పోర్టల్‌లో UPI, నెట్‌బ్యాంకింగ్, కార్డు ద్వారా, T-Wallet లేదా మీసేవ కేంద్రాలలో చెల్లించవచ్చు."
+      },
+      "whereToAvail": {
+        "en": "Online via https://www.tgtransport.net or https://vahan.parivahan.gov.in (faceless e-Form 35 supported by participating banks) or by submitting Bank NOC + Form 35 at your jurisdictional RTA / RTO Office.",
+        "te": "https://www.tgtransport.net లేదా https://vahan.parivahan.gov.in ద్వారా ఆన్‌లైన్‌లో (భాగస్వామ్య బ్యాంకులకు ఫేస్‌లెస్ సేవ) లేదా బ్యాంకు NOC మరియు ఫారం 35 తో మీ పరిధిలోని RTA / RTO కార్యాలయంలో పొందవచ్చు."
+      },
+      "goRef": "Motor Vehicles Act, 1988 (Section 51) & Central Motor Vehicles Rules, 1989 (Rule 61, Rule 81, Form 35)"
+    },
+    "vehicle-interstate-noc": {
+      "kind": "service",
+      "fees": {
+        "en": "Nominal court fee stamp (₹3) / statutory processing & Telangana RTA portal user charges for Form 28 NOC issuance; upon re-registration in Telangana, pro-rata Life Tax based on vehicle age/depreciated invoice value plus new RC & Smart Card fees (₹300/₹600 + ₹200) apply.",
+        "te": "ఫారం 28 NOC జారీకి నామమాత్రపు కోర్టు ఫీజు స్టాంప్ (₹3) / పోర్టల్ యూజర్ చార్జీలు; ఇతర రాష్ట్ర వాహనాన్ని తెలంగాణలో రీ-రిజిస్టర్ చేసేటప్పుడు వాహన వయస్సు ఆధారంగా లైఫ్ ట్యాక్స్ మరియు కొత్త RC & స్మార్ట్ కార్డు ఫీజులు (₹300/₹600 + ₹200) వర్తిస్తాయి."
+      },
+      "howToPay": {
+        "en": "Pay online via https://www.tgtransport.net or Vahan using UPI, Netbanking, Debit/Credit Card, IFMIS e-Challan, or at MeeSeva / RTA cash counters.",
+        "te": "https://www.tgtransport.net లేదా వాహన్ పోర్టల్‌లో UPI, నెట్‌బ్యాంకింగ్, కార్డు, IFMIS ఇ-చలానా ద్వారా లేదా మీసేవ/RTA కౌంటర్లలో చెల్లించవచ్చు."
+      },
+      "whereToAvail": {
+        "en": "Apply for Form 28 NOC at the parent state RTO / https://vahan.parivahan.gov.in (with NCRB police clearance and chassis pencil print), and apply for Telangana re-registration at https://www.tgtransport.net and your local Telangana RTA / RTO Office.",
+        "te": "మాతృ రాష్ట్ర RTO / https://vahan.parivahan.gov.in లో ఫారం 28 NOC పొంది, తెలంగాణలో రీ-రిజిస్ట్రేషన్ కోసం https://www.tgtransport.net మరియు మీ స్థానిక తెలంగాణ RTA / RTO కార్యాలయాన్ని సంప్రదించాలి."
+      },
+      "goRef": "Motor Vehicles Act, 1988 (Sections 47–48) & Central Motor Vehicles Rules, 1989 (Rules 54, 58, 81, Form 28)"
+    },
+    "duplicate-rc-certificate": {
+      "kind": "service",
+      "fees": {
+        "en": "50% of statutory registration fee under CMVR Rule 81 (₹150 for 2-wheelers, ₹300 for non-transport LMV cars, ₹500–₹750 for transport vehicles) + ₹200 Smart Card fee + applicable Telangana RTA portal/postal service charges.",
+        "te": "CMVR రూల్ 81 ప్రకారం రిజిస్ట్రేషన్ ఫీజులో సగం (2-వీలర్లకు ₹150, LMV కార్లకు ₹300, రవాణా వాహనాలకు ₹500–₹750) + ₹200 స్మార్ట్ కార్డు ఫీజు + వర్తించే తెలంగాణ RTA పోర్టల్/పోస్టల్ సేవా చార్జీలు."
+      },
+      "howToPay": {
+        "en": "Pay online via https://www.tgtransport.net or Vahan using UPI, Netbanking, Debit/Credit Card, T-Wallet, or Cash/UPI at MeeSeva Centres.",
+        "te": "https://www.tgtransport.net లేదా వాహన్ పోర్టల్‌లో UPI, నెట్‌బ్యాంకింగ్, కార్డు ద్వారా, T-Wallet లేదా మీసేవ కేంద్రాలలో నగదు/UPI ద్వారా చెల్లించవచ్చు."
+      },
+      "whereToAvail": {
+        "en": "Apply in Form 26 online at https://www.tgtransport.net or https://vahan.parivahan.gov.in (attach Police FIR / e-Lost report for lost/stolen RC and financier NOC if hypothecated), and verify at your jurisdictional RTA / RTO Office.",
+        "te": "పోగొట్టుకున్న/దొంగిలించబడిన RC కోసం పోలీస్ FIR / e-Lost నివేదికతో ఫారం 26 ను https://www.tgtransport.net లేదా https://vahan.parivahan.gov.in లో దరఖాస్తు చేసి మీ పరిధిలోని RTA / RTO కార్యాలయంలో పొందవచ్చు."
+      },
+      "goRef": "Motor Vehicles Act, 1988 (Section 41) & Central Motor Vehicles Rules, 1989 (Rule 53, Rule 81, Form 26)"
+    },
+    "tgsrtc-free-bus": {
+      "kind": "welfare",
+      "fees": {
+        "en": "₹0 (Free — Zero-Ticket) for eligible Telangana-domiciled girls, women of all ages, and transgender persons on TGSRTC Palle Velugu, Express, City Ordinary, and Metro Express buses within Telangana state limits.",
+        "te": "₹0 (ఉచితం — జీరో టికెట్) — తెలంగాణ రాష్ట్ర సరిహద్దుల్లో TGSRTC పల్లె వెలుగు, ఎక్స్‌ప్రెస్, సిటీ ఆర్డినరీ మరియు మెట్రో ఎక్స్‌ప్రెస్ బస్సులలో తెలంగాణ నివాసితులైన బాలికలు, అన్ని వయసుల మహిళలు మరియు ట్రాన్స్‌జెండర్ వ్యక్తులకు ఉచిత ప్రయాణం."
+      },
+      "howToPay": {
+        "en": "No payment required — show original Telangana domicile identity proof (e.g. Aadhaar, Voter ID) to the bus conductor to receive a ₹0 Zero-Ticket (fare is reimbursed by the Government of Telangana to TGSRTC).",
+        "te": "ఎటువంటి చెల్లింపు అవసరం లేదు — బస్సు కండక్టర్‌కు తెలంగాణ చిరునామా గల ఒరిజినల్ గుర్తింపు కార్డు (ఆధార్, ఓటర్ ID మొదలైనవి) చూపితే ₹0 జీరో-టికెట్ జారీ చేస్తారు (ప్రభుత్వం TGSRTC కి ఛార్జీని చెల్లిస్తుంది)."
+      },
+      "whereToAvail": {
+        "en": "Directly board any eligible TGSRTC bus across Telangana (no pre-registration required); scheme info and grievances at https://tgsrtc.telangana.gov.in or helpline 040-69440000.",
+        "te": "ముందస్తు రిజిస్ట్రేషన్ లేకుండానే తెలంగాణలోని అర్హమైన TGSRTC బస్సుల్లో నేరుగా ప్రయాణించవచ్చు; వివరాలకు https://tgsrtc.telangana.gov.in లేదా హెల్ప్‌లైన్ 040-69440000."
+      },
+      "goRef": "G.O.Ms.No. 47, Transport, Roads & Buildings Department dated 08.12.2023 (Mahalakshmi Free Bus Travel Scheme)"
+    },
+    "tgsrtc-student-commuter-passes": {
+      "kind": "welfare",
+      "fees": {
+        "en": "Student passes are heavily subsidized (including ₹0 free travel up to 20 km for eligible girl students up to Class 10 / 12 years and subsidized monthly/quarterly slabs for college students, valid on City Ordinary & Metro Express); general Monthly Season Ticket (MST) passes cost ₹1,400 (Ordinary), ₹1,600 (Metro Express), and ₹1,800 (Metro Deluxe), plus ID card issuance fee.",
+        "te": "విద్యార్థి బస్సు పాస్‌లకు భారీ రాయితీ ఉంటుంది (అర్హులైన విద్యార్థినులకు నిర్దిష్ట తరగతి/దూరం వరకు ఉచిత పాస్, కళాశాల విద్యార్థులకు రాయితీ నెలవారీ/త్రైమాసిక పాస్‌లు — సిటీ ఆర్డినరీ & మెట్రో ఎక్స్‌ప్రెస్‌లో చెల్లుబాటు); సాధారణ నెలవారీ పాస్‌లు: ఆర్డినరీ ₹1,400, మెట్రో ఎక్స్‌ప్రెస్ ₹1,600, మెట్రో డీలక్స్ ₹1,800 (ID కార్డు రుసుము అదనం)."
+      },
+      "howToPay": {
+        "en": "Pay online during TGSRTC bus pass application via UPI, Netbanking, or Debit/Credit Card on the TGSRTC portal, or by Cash/UPI at TGSRTC Bus Pass Counters.",
+        "te": "TGSRTC పోర్టల్‌లో ఆన్‌లైన్ దరఖాస్తు సమయంలో UPI, నెట్‌బ్యాంకింగ్, కార్డు ద్వారా లేదా TGSRTC బస్సు పాస్ కౌంటర్లలో నగదు/UPI ద్వారా చెల్లించవచ్చు."
+      },
+      "whereToAvail": {
+        "en": "Apply online at https://tgsrtcpass.com / https://tgsrtc.telangana.gov.in (linked through institution verification for students) and collect/renew passes at designated TGSRTC Bus Pass Counters across Hyderabad and district depots.",
+        "te": "విద్యార్థులు విద్యా సంస్థ ధృవీకరణతో https://tgsrtcpass.com / https://tgsrtc.telangana.gov.in లో ఆన్‌లైన్‌లో దరఖాస్తు చేసి, హైదరాబాద్ మరియు జిల్లా డిపోలలోని TGSRTC బస్సు పాస్ కౌంటర్లలో పాస్ పొందవచ్చు/పునరుద్ధరించవచ్చు."
+      },
+      "goRef": "TGSRTC Bus Pass Tariff Circulars & Telangana School/College Student Concession Orders"
+    }
+  },
+  "items": [
+    {
+      "id": "commercial-vehicle-permits-goods-cab-aitp",
+      "deptId": "transport",
+      "kind": "opportunity",
+      "opportunitySector": "msme-industry",
+      "category": "opportunities-schemes",
+      "subcategoryId": "commercial-transport-permits",
+      "officeType": "rta",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "Commercial Vehicle Permits: Goods Carriage, Auto/Cab Contract Carriage & All-India Tourist Permit (AITP)",
+        "te": "కమర్షియల్ వాహన పర్మిట్లు: గూడ్స్ క్యారేజ్, ఆటో/క్యాబ్ కాంట్రాక్ట్ క్యారేజ్ & ఆల్-ఇండియా టూరిస్ట్ పర్మిట్ (AITP)"
+      },
+      "summary": {
+        "en": "Owner-drivers, fleet operators, and logistics entrepreneurs can obtain statutory state Goods Carriage (Form PUCA), Contract Carriage for autos/cabs/maxi cabs (Form PCOA), Temporary Permits (Form P.T.A.), Goods National Permits, and All-India Tourist Permits (AITP) online to legally operate commercial passenger and cargo transport across Telangana and India.",
+        "te": "స్వయం ఉపాధి డ్రైవర్లు, ఫ్లీట్ నిర్వాహకులు మరియు లాజిస్టిక్స్ వ్యాపారులు తెలంగాణలో మరియు దేశవ్యాప్తంగా కమర్షియల్ ప్రయాణీకుల, సరుకు రవాణా వాహనాలను చట్టబద్ధంగా నడపడానికి గూడ్స్ క్యారేజ్ (ఫారం PUCA), ఆటో/క్యాబ్/మ్యాక్సీ క్యాబ్ కాంట్రాక్ట్ క్యారేజ్ (ఫారం PCOA), తాత్కాలిక పర్మిట్ (ఫారం P.T.A.), నేషనల్ పర్మిట్ మరియు ఆల్-ఇండియా టూరిస్ట్ పర్మిట్ (AITP) ను ఆన్‌లైన్‌లో పొందవచ్చు."
+      },
+      "facts": {
+        "en": [
+          { "label": "Permit Validity", "value": "5 years for regular Pucca / National / AITP permits; up to 4 months for Temporary Permits" },
+          { "label": "Key Forms", "value": "Form PUCA (Goods), Form PCOA (Contract Carriage), Form P.T.A. (Temp), Form 45/46 (AITP)" },
+          { "label": "Apply Mode", "value": "Online via TG Transport / Vahan National Permit & AITP Portals" },
+          { "label": "Authority / SLA", "value": "Secretary, Regional Transport Authority (RTA) · 7–15 working days" }
+        ],
+        "te": [
+          { "label": "పర్మిట్ గడువు", "value": "రెగ్యులర్ పక్కా / నేషనల్ / AITP పర్మిట్లకు 5 ఏళ్లు; తాత్కాలిక పర్మిట్లకు గరిష్టంగా 4 నెలలు" },
+          { "label": "ప్రధాన ఫారాలు", "value": "ఫారం PUCA (గూడ్స్), ఫారం PCOA (కాంట్రాక్ట్), ఫారం P.T.A. (తాత్కాలిక), ఫారం 45/46 (AITP)" },
+          { "label": "దరఖాస్తు విధానం", "value": "TG ట్రాన్స్‌పోర్ట్ / వాహన్ నేషనల్ పర్మిట్ & AITP పోర్టల్స్ ద్వారా ఆన్‌లైన్" },
+          { "label": "అధికారి / గడువు", "value": "సెక్రటరీ, ప్రాంతీయ రవాణా అధికారి (RTA) · 7–15 పని దినాలు" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Registered owner of a valid transport-category vehicle (Goods Carrier, Three-Wheeler Auto, Motor Cab, Maxi Cab, or Tourist Bus) registered in Telangana.",
+          "Vehicle must hold an active Fitness Certificate (FC), valid third-party/comprehensive motor insurance, and active Pollution Under Control (PUC) certificate.",
+          "All Telangana quarterly motor vehicle tax dues and Green Tax (if vehicle exceeds 7/8 years) must be cleared up to date.",
+          "AITP vehicles must meet tourist vehicle age and specification norms under All India Tourist Vehicles (Permit) Rules, 2023.",
+          "Required documents: RC, Fitness Certificate, Insurance, PUC, current quarter Tax Receipt, Aadhaar/PAN, Address Proof, and Financier NOC (if hypothecated for permit transfer/variation)."
+        ],
+        "te": [
+          "తెలంగాణలో రిజిస్టర్ అయిన చెల్లుబాటు అయ్యే రవాణా వర్గపు వాహనం (గూడ్స్ క్యారియర్, ఆటో, మోటార్ క్యాబ్, మ్యాక్సీ క్యాబ్ లేదా టూరిస్ట్ బస్సు) యజమాని అయి ఉండాలి.",
+          "వాహనానికి చెల్లుబాటు అయ్యే ఫిట్‌నెస్ సర్టిఫికెట్ (FC), బీమా మరియు కాలుష్య నియంత్రణ (PUC) సర్టిఫికెట్ తప్పనిసరిగా ఉండాలి.",
+          "తెలంగాణ త్రైమాసిక మోటారు వాహన పన్ను బకాయిలు మరియు వర్తిస్తే గ్రీన్ ట్యాక్స్ పూర్తిగా చెల్లించి ఉండాలి.",
+          "AITP వాహనాలు ఆల్ ఇండియా టూరిస్ట్ వెహికల్స్ (పర్మిట్) రూల్స్, 2023 ప్రకారం వయస్సు మరియు సౌకర్య ప్రమాణాలను కలిగి ఉండాలి.",
+          "అవసరమైన పత్రాలు: RC, ఫిట్‌నెస్ సర్టిఫికెట్, బీమా, PUC, ప్రస్తుత త్రైమాసిక పన్ను రసీదు, ఆధార్/పాన్, చిరునామా రుజువు మరియు హైపోథికేషన్ ఉంటే ఫైనాన్షియర్ NOC."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Visit https://www.tgtransport.net (for state Goods/Contract/Temporary permits) or https://vahan.parivahan.gov.in/npermit and https://vahan.parivahan.gov.in/aitp (for National Permit / AITP).",
+          "Enter your Vehicle Registration Number and last 5 digits of the Chassis Number to authenticate and select the permit service (Fresh, Renewal, Duplicate, Variation, or Temporary Permit).",
+          "Upload scanned copies of RC, FC, Insurance, PUC, and Tax proof, and verify financier NOC if required.",
+          "Pay the state permit fee, user charges, and composite National/AITP tax online and download the digitally signed Permit / Authorization PDF (collect countersigned endorsement at RTA if required)."
+        ],
+        "te": [
+          "రాష్ట్ర గూడ్స్/కాంట్రాక్ట్/తాత్కాలిక పర్మిట్ల కోసం https://www.tgtransport.net లోకి, లేదా నేషనల్/AITP పర్మిట్ల కోసం https://vahan.parivahan.gov.in/npermit మరియు https://vahan.parivahan.gov.in/aitp పోర్టల్‌లోకి వెళ్లండి.",
+          "వాహన రిజిస్ట్రేషన్ నంబర్ మరియు ఛాసిస్ నంబర్ చివరి 5 అంకెలను నమోదు చేసి, కావలసిన పర్మిట్ సేవను (కొత్తది, పునరుద్ధరణ, డూప్లికేట్ లేదా తాత్కాలిక పర్మిట్) ఎంచుకోండి.",
+          "RC, FC, బీమా, PUC మరియు పన్ను రసీదుల స్కాన్ కాపీలను అప్‌లోడ్ చేయండి.",
+          "రాష్ట్ర పర్మిట్ ఫీజు, యూజర్ చార్జీలు మరియు నేషనల్/AITP కాంపోజిట్ పన్నును ఆన్‌లైన్‌లో చెల్లించి, డిజిటల్ సంతకం చేసిన పర్మిట్ / ఆథరైజేషన్‌ను డౌన్‌లోడ్ చేసుకోండి."
+        ]
+      },
+      "fees": {
+        "en": "State permit application/grant fees vary by vehicle class under TSMV Rules (typically ₹500–₹2,500 for Goods/Contract Carriage 5-year permits and ₹200–₹500 for Temporary Permits, plus ₹500 home-state authorization fee and portal user charges). Goods National Permit carries an annual consolidated composite fee (typically ₹16,500/year nationwide), while AITP composite fees under 2023 Rules depend on seating/AC tier (quarterly/annual slabs).",
+        "te": "రాష్ట్ర పర్మిట్ దరఖాస్తు/జారీ ఫీజులు వాహన వర్గాన్ని బట్టి TSMV రూల్స్ ప్రకారం ఉంటాయి (గూడ్స్/కాంట్రాక్ట్ క్యారేజ్ 5 ఏళ్ల పర్మిట్లకు సాధారణంగా ₹500–₹2,500, తాత్కాలిక పర్మిట్లకు ₹200–₹500, అదనంగా ₹500 ఆథరైజేషన్ ఫీజు మరియు పోర్టల్ యూజర్ చార్జీలు). గూడ్స్ నేషనల్ పర్మిట్‌కు వార్షిక కాంపోజిట్ ఫీజు (సుమారు ₹16,500/సంవత్సరం) మరియు AITP కు 2023 నిబంధనల ప్రకారం సీటింగ్/AC ఆధారంగా త్రైమాసిక/వార్షిక ఫీజులు వర్తిస్తాయి."
+      },
+      "howToPay": {
+        "en": "Pay online via TG Transport / Vahan National Permit & AITP payment gateways using UPI, Netbanking, or Debit/Credit Card, IFMIS Cyber Treasury e-Challan, or at MeeSeva Centres / RTA Checkpost counters.",
+        "te": "TG ట్రాన్స్‌పోర్ట్ / వాహన్ నేషనల్ పర్మిట్ & AITP పేమెంట్ గేట్‌వేలో UPI, నెట్‌బ్యాంకింగ్, డెబిట్/క్రెడిట్ కార్డు, IFMIS సైబర్ ట్రెజరీ ఇ-చలానా ద్వారా లేదా మీసేవ/RTA కౌంటర్లలో చెల్లించవచ్చు."
+      },
+      "whereToAvail": {
+        "en": "Online via https://www.tgtransport.net, https://vahan.parivahan.gov.in/npermit, and https://vahan.parivahan.gov.in/aitp; physical verification and interstate checkpost temporary permits at jurisdictional Regional Transport Offices (RTA / RTO) across all 33 Telangana districts and border checkposts.",
+        "te": "ఆన్‌లైన్‌లో https://www.tgtransport.net, https://vahan.parivahan.gov.in/npermit మరియు https://vahan.parivahan.gov.in/aitp ద్వారా; భౌతిక ధృవీకరణ మరియు తాత్కాలిక పర్మిట్ల కోసం తెలంగాణలోని 33 జిల్లాల RTA / RTO కార్యాలయాలు మరియు సరిహద్దు చెక్‌పోస్టులలో పొందవచ్చు."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Permit Category", "Form / Portal", "Fee / Validity Notes"],
+          "te": ["పర్మిట్ రకం", "ఫారం / పోర్టల్", "ఫీజు / గడువు వివరాలు"]
+        },
+        "rows": {
+          "en": [
+            ["State Goods Carriage Permit", "Form PUCA (tgtransport.net)", "₹500–₹2,500 by GVW tier + user charges · Valid 5 years"],
+            ["Auto / Cab / Maxi Cab Contract Carriage", "Form PCOA (tgtransport.net)", "₹500–₹2,000 by seating tier + user charges · Valid 5 years"],
+            ["Temporary / Special Permit", "Form P.T.A. (tgtransport.net)", "₹200–₹500 + prorated tax · Valid up to 4 months"],
+            ["National Permit (Goods)", "Vahan NPermit Portal", "State fee + ₹16,500/yr consolidated national composite fee"],
+            ["All-India Tourist Permit (AITP)", "Form 45 / 46 (Vahan AITP)", "₹500 authorization + quarterly/annual tourist vehicle slab fee"]
+          ],
+          "te": [
+            ["రాష్ట్ర గూడ్స్ క్యారేజ్ పర్మిట్", "ఫారం PUCA (tgtransport.net)", "వాహన బరువును బట్టి ₹500–₹2,500 + యూజర్ చార్జీలు · 5 ఏళ్లు"],
+            ["ఆటో / క్యాబ్ / మ్యాక్సీ క్యాబ్ కాంట్రాక్ట్ పర్మిట్", "ఫారం PCOA (tgtransport.net)", "సీటింగ్ ఆధారంగా ₹500–₹2,000 + యూజర్ చార్జీలు · 5 ఏళ్లు"],
+            ["తాత్కాలిక / ప్రత్యేక పర్మిట్", "ఫారం P.T.A. (tgtransport.net)", "₹200–₹500 + ప్రో-రేటా పన్ను · గరిష్టంగా 4 నెలలు"],
+            ["నేషనల్ పర్మిట్ (గూడ్స్)", "వాహన్ NPermit పోర్టల్", "రాష్ట్ర ఫీజు + సంవత్సరానికి ₹16,500 జాతీయ కాంపోజిట్ ఫీజు"],
+            ["ఆల్-ఇండియా టూరిస్ట్ పర్మిట్ (AITP)", "ఫారం 45 / 46 (వాహన్ AITP)", "₹500 ఆథరైజేషన్ + త్రైమాసిక/వార్షిక టూరిస్ట్ వాహన ఫీజు"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Apply for permit renewal at least 15 days before expiry to avoid compounding fines and checkpost detention; always verify that your quarterly Telangana motor vehicle tax and Fitness Certificate are current before initiating online permit payment.",
+        "te": "జరిమానాలు మరియు చెక్‌పోస్టు నిలుపుదలను నివారించడానికి గడువు ముగియడానికి కనీసం 15 రోజుల ముందే పర్మిట్ పునరుద్ధరణకు దరఖాస్తు చేయండి; ఆన్‌లైన్ చెల్లింపుకు ముందు త్రైమాసిక పన్ను మరియు ఫిట్‌నెస్ సర్టిఫికెట్ అప్‌డేట్ అయ్యాయో లేదో సరిచూసుకోండి."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": { "en": "Telangana Transport Department — Online Permits Portal", "te": "తెలంగాణ రవాణా శాఖ — ఆన్‌లైన్ పర్మిట్ల పోర్టల్" },
+          "url": "https://www.tgtransport.net",
+          "goRef": "Telangana Motor Vehicles Rules, 1989 (Rule 171 — Forms PUCA, PCOA, P.T.A.)",
+          "verify": { "en": "Apply for state Goods, Contract Carriage, and Temporary permits and pay fees online.", "te": "రాష్ట్ర గూడ్స్, కాంట్రాక్ట్ క్యారేజ్ మరియు తాత్కాలిక పర్మిట్ల కోసం దరఖాస్తు మరియు ఫీజు చెల్లింపు." }
+        },
+        {
+          "type": "national",
+          "title": { "en": "MoRTH Vahan — National Permit & All-India Tourist Permit (AITP)", "te": "కేంద్ర రహదారి రవాణా శాఖ — నేషనల్ & ఆల్-ఇండియా టూరిస్ట్ పర్మిట్ పోర్టల్" },
+          "url": "https://vahan.parivahan.gov.in/aitp",
+          "goRef": "Motor Vehicles Act, 1988 (Sections 66–88) & All India Tourist Vehicles (Permit) Rules, 2023",
+          "verify": { "en": "Verify AITP / National Permit eligibility, pay composite taxes, and download authorization.", "te": "AITP / నేషనల్ పర్మిట్ అర్హత, కాంపోజిట్ పన్ను చెల్లింపు మరియు ఆథరైజేషన్ డౌన్‌లోడ్." }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "vehicle-fitness-certificate-automated-testing-station",
+      "deptId": "transport",
+      "kind": "service",
+      "opportunitySector": null,
+      "category": "transport-driving",
+      "subcategoryId": "fitness-and-ats",
+      "officeType": "rta",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "Vehicle Fitness Certificate (FC) & Automated Testing Station (ATS) Inspection",
+        "te": "వాహన ఫిట్‌నెస్ సర్టిఫికెట్ (FC) & ఆటోమేటెడ్ టెస్టింగ్ స్టేషన్ (ATS) తనిఖీ"
+      },
+      "summary": {
+        "en": "All commercial transport vehicles require periodic Fitness Certificate (FC) renewal (every 2 years up to 8 years of age, and annually thereafter), while Telangana is transitioning manual RTA fitness inspections to 37 sanctioned Automated Testing Stations (ATS) under G.O.Ms.No. 28 for objective, machine-based roadworthiness testing.",
+        "te": "అన్ని కమర్షియల్ రవాణా వాహనాలకు నిర్ణీత కాలానికి ఒకసారి ఫిట్‌నెస్ సర్టిఫికెట్ (FC) పునరుద్ధరణ తప్పనిసరి (8 ఏళ్ల వరకు ప్రతి 2 ఏళ్లకోసారి, ఆ తర్వాత ప్రతి సంవత్సరం). తెలంగాణ ప్రభుత్వం G.O.Ms.No. 28 కింద మాన్యువల్ తనిఖీల స్థానంలో 37 ఆటోమేటెడ్ టెస్టింగ్ స్టేషన్లను (ATS) మంజూరు చేసింది."
+      },
+      "facts": {
+        "en": [
+          { "label": "FC Test Fee", "value": "Manual: ₹200–₹600 · Automated (ATS): ₹400–₹1,000 + ₹200 FC grant/renewal fee" },
+          { "label": "Late Renewal Penalty", "value": "₹50 per day of delay after expiry of previous Fitness Certificate (CMVR Rule 81)" },
+          { "label": "Apply Mode", "value": "Online slot booking via TG Transport / Vahan AFMS + physical inspection" },
+          { "label": "State Rollout", "value": "37 ATS centres sanctioned across Telangana (G.O.Ms.No. 28, dated 30.09.2024)" }
+        ],
+        "te": [
+          { "label": "FC పరీక్ష ఫీజు", "value": "మాన్యువల్: ₹200–₹600 · ఆటోమేటెడ్ (ATS): ₹400–₹1,000 + ₹200 FC జారీ ఫీజు" },
+          { "label": "ఆలస్య జరిమానా", "value": "గడువు ముగిసిన తర్వాత ప్రతి రోజు ఆలస్యానికి ₹50 (CMVR రూల్ 81)" },
+          { "label": "దరఖాస్తు విధానం", "value": "TG ట్రాన్స్‌పోర్ట్ / వాహన్ పోర్టల్‌లో ఆన్‌లైన్ స్లాట్ బుకింగ్ + వాహన తనిఖీ" },
+          { "label": "రాష్ట్ర విస్తరణ", "value": "తెలంగాణలో 37 ATS కేంద్రాలు మంజూరు (G.O.Ms.No. 28, తేదీ 30.09.2024)" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Mandatory for all transport/commercial vehicles (new vehicles get 2-year initial FC; renewals every 2 years up to 8 years old, and every 1 year after 8 years).",
+          "Private (non-transport) vehicles require fitness inspection upon completing 15 years at the time of RC renewal (every 5 years thereafter).",
+          "Entrepreneurs/operators seeking to establish an Automated Testing Station (ATS) must comply with CMVR Rule 175 equipment, land, and registration norms under the Transport Commissioner.",
+          "Required documents: Original RC, valid Insurance, active PUC certificate, up-to-date Telangana Road Tax & Green Tax receipts, HSRP compliance, and Speed Governor / AIS-140 GPS certificate (for applicable commercial categories)."
+        ],
+        "te": [
+          "అన్ని కమర్షియల్ వాహనాలకు తప్పనిసరి (కొత్త వాహనాలకు 2 ఏళ్ల FC; 8 ఏళ్ల వరకు ప్రతి 2 ఏళ్లకోసారి, 8 ఏళ్లు దాటాక ప్రతి సంవత్సరం పునరుద్ధరణ).",
+          "ప్రైవేట్ వాహనాలకు 15 ఏళ్లు పూర్తయిన తర్వాత RC పునరుద్ధరణ సమయంలో (తదుపరి ప్రతి 5 ఏళ్లకు) ఫిట్‌నెస్ తనిఖీ అవసరం.",
+          "ఆటోమేటెడ్ టెస్టింగ్ స్టేషన్ (ATS) స్థాపించాలనుకునే సంస్థలు CMVR రూల్ 175 ప్రకారం పరికరాలు, భూమి మరియు రవాణా కమిషనర్ నిబంధనలను పాటించాలి.",
+          "అవసరమైన పత్రాలు: అసలు RC, చెల్లుబాటు అయ్యే బీమా, PUC సర్టిఫికెట్, రోడ్డు పన్ను & గ్రీన్ ట్యాక్స్ రసీదులు, HSRP మరియు వర్తించే వాహనాలకు స్పీడ్ గవర్నర్ / GPS ధృవీకరణ."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Log in to https://www.tgtransport.net or https://vahan.parivahan.gov.in (Fitness / AFMS module) with your Registration Number and last 5 digits of the Chassis Number.",
+          "Select 'Fitness Certificate Issue / Renewal', pay the prescribed test fee + ₹200 FC fee online, and book an inspection slot at your jurisdictional RTA inspection track or operational Automated Testing Station (ATS).",
+          "Present the vehicle physically at the RTA / ATS lane on the booked date with original RC, Insurance, PUC, tax receipt, reflective tapes, and HSRP.",
+          "Upon passing automated brake, suspension, headlight, emission, and chassis checks, Form 38 Fitness Certificate is issued and updated digitally in Vahan / RTA m-Wallet."
+        ],
+        "te": [
+          "https://www.tgtransport.net లేదా https://vahan.parivahan.gov.in పోర్టల్‌లో వాహన రిజిస్ట్రేషన్ నంబర్ మరియు ఛాసిస్ నంబర్ చివరి 5 అంకెలతో లాగిన్ అవ్వండి.",
+          "'Fitness Certificate Issue / Renewal' ఎంచుకుని, పరీక్ష ఫీజు + ₹200 FC ఫీజును ఆన్‌లైన్‌లో చెల్లించి RTA ట్రాక్ లేదా ATS కేంద్రంలో స్లాట్ బుక్ చేయండి.",
+          "బుక్ చేసిన తేదీన అసలు RC, బీమా, PUC, పన్ను రసీదు, రిఫ్లెక్టివ్ టేప్ మరియు HSRP తో వాహనాన్ని భౌతికంగా పరీక్షకు తీసుకెళ్లండి.",
+          "బ్రేక్, సస్పెన్షన్, హెడ్‌లైట్, కాలుష్య పరీక్షలలో ఉత్తీర్ణత సాధించిన తర్వాత ఫారం 38 ఫిట్‌నెస్ సర్టిఫికెట్ జారీ చేయబడి Vahan / RTA m-Wallet లో అప్‌డేట్ అవుతుంది."
+        ]
+      },
+      "fees": {
+        "en": "Under CMVR Rule 81, Fitness Test fee is: Two-wheeler ₹200 (Manual) / ₹400 (ATS); Three-wheeler / LMV / Quadricycle ₹400 (Manual) / ₹600 (ATS); Medium or Heavy Motor Vehicle ₹600 (Manual) / ₹1,000 (ATS). Add ₹200 for grant/renewal of Fitness Certificate, ₹50/day late fee after expiry, and applicable state portal user charges.",
+        "te": "CMVR రూల్ 81 ప్రకారం ఫిట్‌నెస్ పరీక్ష ఫీజు: ద్విచక్ర వాహనం ₹200 (మాన్యువల్) / ₹400 (ATS); త్రిచక్ర / LMV వాహనం ₹400 (మాన్యువల్) / ₹600 (ATS); మధ్యస్థ లేదా భారీ మోటార్ వాహనం ₹600 (మాన్యువల్) / ₹1,000 (ATS). అదనంగా ₹200 FC జారీ/పునరుద్ధరణ ఫీజు, గడువు దాటితే రోజుకు ₹50 లేట్ ఫీజు మరియు పోర్టల్ యూజర్ చార్జీలు ఉంటాయి."
+      },
+      "howToPay": {
+        "en": "Pay online during FC slot booking on https://www.tgtransport.net or Vahan using UPI, Netbanking, Debit/Credit Card, IFMIS Cyber Treasury e-Challan, or at MeeSeva Centres.",
+        "te": "FC స్లాట్ బుకింగ్ సమయంలో https://www.tgtransport.net లేదా వాహన్ పోర్టల్‌లో UPI, నెట్‌బ్యాంకింగ్, కార్డు, IFMIS సైబర్ ట్రెజరీ ఇ-చలానా ద్వారా లేదా మీసేవ కేంద్రాలలో చెల్లించవచ్చు."
+      },
+      "whereToAvail": {
+        "en": "Book online at https://www.tgtransport.net or https://vahan.parivahan.gov.in; physical inspection at jurisdictional Regional Transport Offices (RTA / RTO) or designated Automated Testing Stations (ATS) across Telangana.",
+        "te": "https://www.tgtransport.net లేదా https://vahan.parivahan.gov.in లో ఆన్‌లైన్‌లో బుక్ చేసి, మీ పరిధిలోని RTA / RTO కార్యాలయాలు లేదా తెలంగాణలోని నిర్దేశిత ఆటోమేటెడ్ టెస్టింగ్ స్టేషన్లలో (ATS) తనిఖీ చేయించుకోవాలి."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Vehicle Class", "Manual RTA Test Fee", "Automated Testing Station (ATS) Fee"],
+          "te": ["వాహన వర్గం", "మాన్యువల్ RTA పరీక్ష ఫీజు", "ఆటోమేటెడ్ టెస్టింగ్ స్టేషన్ (ATS) ఫీజు"]
+        },
+        "rows": {
+          "en": [
+            ["Motorcycle (2-Wheeler)", "₹200 (+ ₹200 FC fee)", "₹400 (+ ₹200 FC fee)"],
+            ["Three-Wheeler / LMV / Quadricycle", "₹400 (+ ₹200 FC fee)", "₹600 (+ ₹200 FC fee)"],
+            ["Medium / Heavy Goods or Passenger Vehicle", "₹600 (+ ₹200 FC fee)", "₹1,000 (+ ₹200 FC fee)"],
+            ["Delayed FC Renewal Penalty", "₹50 per day of delay", "₹50 per day of delay"]
+          ],
+          "te": [
+            ["మోటార్ సైకిల్ (2-వీలర్)", "₹200 (+ ₹200 FC ఫీజు)", "₹400 (+ ₹200 FC ఫీజు)"],
+            ["త్రిచక్ర వాహనం / LMV", "₹400 (+ ₹200 FC ఫీజు)", "₹600 (+ ₹200 FC ఫీజు)"],
+            ["మధ్యస్థ / భారీ రవాణా వాహనం", "₹600 (+ ₹200 FC ఫీజు)", "₹1,000 (+ ₹200 FC ఫీజు)"],
+            ["ఆలస్య పునరుద్ధరణ జరిమానా", "రోజుకు ₹50", "రోజుకు ₹50"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Do not miss your FC renewal deadline — the ₹50/day late fee accrues every calendar day including holidays! If a vehicle fails an ATS test, you can rectify the defect and apply for a re-test rather than paying full penalties.",
+        "te": "FC పునరుద్ధరణ గడువు దాటకండి — ఆలస్యానికి సెలవు దినాలతో సహా ప్రతి రోజుకు ₹50 జరిమానా పడుతుంది! ATS పరీక్షలో లోపం వస్తే దాన్ని సరిచేసి రీ-టెస్ట్‌కు హాజరుకావచ్చు."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": { "en": "Telangana Transport Department — Fitness Certificate & VVMP/ATS Orders", "te": "తెలంగాణ రవాణా శాఖ — ఫిట్‌నెస్ సర్టిఫికెట్ & ATS ఉత్తర్వులు" },
+          "url": "https://www.tgtransport.net",
+          "goRef": "G.O.Ms.No. 28, Transport, Roads & Buildings Dept. dated 30.09.2024 & CMVR Rules 62, 81, 175",
+          "verify": { "en": "Verify FC slot booking, fee schedule, and ATS rollout status in Telangana.", "te": "తెలంగాణలో FC స్లాట్ బుకింగ్, ఫీజు వివరాలు మరియు ATS కేంద్రాల స్థితిని తెలుసుకోండి." }
+        },
+        {
+          "type": "national",
+          "title": { "en": "Parivahan Sewa — Automated Fitness Management System (AFMS)", "te": "పరివాహన్ సేవ — ఆటోమేటెడ్ ఫిట్‌నెస్ మేనేజ్‌మెంట్ సిస్టమ్ (AFMS)" },
+          "url": "https://vahan.parivahan.gov.in",
+          "goRef": "Central Motor Vehicles Rules, 1989 (Rule 81 & Rule 175)",
+          "verify": { "en": "Check vehicle fitness validity, book ATS slots, and download Form 38 FC.", "te": "వాహన ఫిట్‌నెస్ గడువు తనిఖీ, ATS స్లాట్ బుకింగ్ మరియు ఫారం 38 డౌన్‌లోడ్." }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "puc-certificate-emission-testing-centre-licence",
+      "deptId": "transport",
+      "kind": "opportunity",
+      "opportunitySector": "green-energy",
+      "category": "opportunities-schemes",
+      "subcategoryId": "puc-emission-testing-centre",
+      "officeType": "rta",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "Pollution Under Control (PUC) Certificate & Emission Testing Centre Licence (Form L.T.S)",
+        "te": "కాలుష్య నియంత్రణ (PUC) సర్టిఫికెట్ & ఎమిషన్ టెస్టింగ్ సెంటర్ లైసెన్స్ (ఫారం L.T.S)"
+      },
+      "summary": {
+        "en": "Every motor vehicle older than one year must carry a valid PUC certificate (₹50–₹100 testing fee across Telangana). At the same time, entrepreneurs, workshops, and fuel-station operators can apply to the Secretary, RTA in Form L.T.S.A for a Form L.T.S licence to set up an authorized Pollution Testing Station and earn per-test revenue.",
+        "te": "ఒక సంవత్సరం దాటిన ప్రతి మోటార్ వాహనానికి చెల్లుబాటు అయ్యే PUC సర్టిఫికెట్ తప్పనిసరి (తెలంగాణలో పరీక్ష ఫీజు ₹50–₹100). అలాగే యువ పారిశ్రామికవేత్తలు, వర్క్‌షాప్‌లు మరియు పెట్రోల్ బంకుల నిర్వాహకులు సెక్రటరీ, RTA కు ఫారం L.T.S.A లో దరఖాస్తు చేసి అధీకృత పొల్యూషన్ టెస్టింగ్ సెంటర్ లైసెన్స్ (ఫారం L.T.S) పొంది ఆదాయం సంపాదించవచ్చు."
+      },
+      "facts": {
+        "en": [
+          { "label": "Citizen PUC Fee", "value": "Petrol 2W ₹50 · Petrol 3W ₹60 · Petrol/CNG/LPG 4W ₹75 · All Diesel ₹100" },
+          { "label": "PUC Validity", "value": "1 year for BS-IV / BS-VI vehicles; 6 months for older vehicles" },
+          { "label": "Centre Licence", "value": "Form L.T.S.A (Grant) / Form L.T.S.AR (Renewal) → Licence in Form L.T.S" },
+          { "label": "Authority", "value": "Secretary, Regional Transport Authority (RTA) & Vahan PUC Portal" }
+        ],
+        "te": [
+          { "label": "పౌర PUC ఫీజు", "value": "పెట్రోల్ 2W ₹50 · పెట్రోల్ 3W ₹60 · పెట్రోల్/CNG/LPG 4W ₹75 · డీజిల్ వాహనాలు ₹100" },
+          { "label": "PUC గడువు", "value": "BS-IV / BS-VI వాహనాలకు 1 సంవత్సరం; పాత వాహనాలకు 6 నెలలు" },
+          { "label": "సెంటర్ లైసెన్స్", "value": "ఫారం L.T.S.A (కొత్తది) / ఫారం L.T.S.AR (పునరుద్ధరణ) → ఫారం L.T.S లైసెన్స్" },
+          { "label": "అధికారి", "value": "సెక్రటరీ, ప్రాంతీయ రవాణా అధికారి (RTA) & వాహన్ PUC పోర్టల్" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "For Vehicle Owners: All motor vehicles after 1 year from initial registration must pass tailpipe emission tests (CO/HC for petrol/CNG/LPG; smoke density for diesel) at an authorized PUC centre.",
+          "For PUC Centre Applicants (Entrepreneurs): Must own or lease suitable accessible premises (with safe parking space not obstructing traffic), ARAI/ICAT-approved calibrated gas analyser & smoke meter, computer/webcam/printer linked to Vahan PUC, and qualified operator.",
+          "Required documents (Centre Licence): Form L.T.S.A, premises lease/ownership proof, ARAI/ICAT equipment calibration certificates, operator technical qualification/experience proof, Aadhaar/PAN, and prescribed security/licence fee challan."
+        ],
+        "te": [
+          "వాహన యజమానులకు: మొదటి రిజిస్ట్రేషన్ జరిగిన 1 సంవత్సరం తర్వాత అన్ని వాహనాలు అధీకృత PUC కేంద్రంలో కాలుష్య పరీక్ష చేయించుకోవాలి.",
+          "PUC సెంటర్ దరఖాస్తుదారులకు: ట్రాఫిక్‌కు అంతరాయం కలగని పార్కింగ్ వసతి గల స్థలం (సొంతం లేదా లీజు), ARAI/ICAT ఆమోదిత కాలిబ్రేటెడ్ గ్యాస్ అనలైజర్ & స్మోక్ మీటర్, వాహన్ PUC తో అనుసంధానించిన కంప్యూటర్/వెబ్‌క్యామ్/ప్రింటర్ మరియు అర్హత గల ఆపరేటర్ ఉండాలి.",
+          "అవసరమైన పత్రాలు (సెంటర్ లైసెన్స్): ఫారం L.T.S.A, స్థలం లీజు/యాజమాన్య పత్రం, ARAI/ICAT పరికరాల కాలిబ్రేషన్ సర్టిఫికెట్లు, ఆపరేటర్ అర్హత పత్రాలు, ఆధార్/పాన్ మరియు ఫీజు చలానా."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Vehicle Owners: Drive to any authorized Telangana PUC centre (fixed booth or fuel pump kiosk); the operator photographs the number plate via Vahan PUC webcam and runs the probe test.",
+          "Receive the printed QR-coded PUC Certificate (auto-synced to Vahan, mParivahan, and Telangana RTA m-Wallet) and pay the fixed fee (₹50–₹100).",
+          "Centre Entrepreneurs: Submit Form L.T.S.A with equipment calibration certificates and site details to the jurisdictional Secretary, RTA (or state Vehicular Pollution Management System portal).",
+          "After RTA Motor Vehicle Inspector (MVI) site & machine inspection and fee payment, Form L.T.S Licence is issued and onboarded onto https://puc.parivahan.gov.in."
+        ],
+        "te": [
+          "వాహన యజమానులు: అధీకృత తెలంగాణ PUC కేంద్రానికి (బూత్ లేదా పెట్రోల్ బంక్) వెళ్లండి; ఆపరేటర్ వాహన్ PUC వెబ్‌క్యామ్ ద్వారా నంబర్ ప్లేట్ ఫోటో తీసి ఎగ్జాస్ట్ పరీక్ష చేస్తారు.",
+          "QR కోడ్ గల PUC సర్టిఫికెట్ (వాహన్ మరియు RTA m-Wallet లో ఆటోమేటిక్‌గా అప్‌డేట్ అవుతుంది) పొంది నిర్ణీత ఫీజు (₹50–₹100) చెల్లించండి.",
+          "సెంటర్ వ్యాపారులు: పరికరాల కాలిబ్రేషన్ పత్రాలు మరియు స్థల వివరాలతో ఫారం L.T.S.A ను స్థానిక సెక్రటరీ, RTA కార్యాలయంలో సమర్పించండి.",
+          "RTA మోటార్ వెహికల్ ఇన్‌స్పెక్టర్ (MVI) తనిఖీ మరియు ఫీజు చెల్లింపు తర్వాత ఫారం L.T.S లైసెన్స్ జారీ చేయబడి https://puc.parivahan.gov.in లో అనుసంధానించబడుతుంది."
+        ]
+      },
+      "fees": {
+        "en": "Revised Telangana PUC testing fees for vehicle owners: Petrol Two-Wheelers ₹50, Petrol Three-Wheelers (Auto/CNG/LPG) ₹60, Petrol/CNG/LPG Four-Wheelers ₹75, and Diesel Vehicles ₹100. For PUC Centre Entrepreneurs, statutory Form L.T.S licence/renewal fees and security deposit/testing portal registration charges apply as notified by the Telangana Transport Department.",
+        "te": "తెలంగాణలో వాహన యజమానులకు సవరించిన PUC పరీక్ష ఫీజులు: పెట్రోల్ 2-వీలర్లు ₹50, పెట్రోల్ 3-వీలర్లు (ఆటో/CNG/LPG) ₹60, పెట్రోల్/CNG/LPG 4-వీలర్లు ₹75, మరియు డీజిల్ వాహనాలకు ₹100. PUC సెంటర్ లైసెన్స్ (ఫారం L.T.S) పొందే వ్యాపారులకు రవాణా శాఖ నిర్ణయించిన లైసెన్స్/పునరుద్ధరణ ఫీజులు మరియు పోర్టల్ రిజిస్ట్రేషన్ చార్జీలు వర్తిస్తాయి."
+      },
+      "howToPay": {
+        "en": "Vehicle owners pay ₹50–₹100 via UPI or Cash directly at the authorized PUC Testing Centre. PUC Centre Licence applicants pay statutory licence/renewal fees via IFMIS Cyber Treasury e-Challan, Demand Draft, or TG Transport online portal.",
+        "te": "వాహన యజమానులు ₹50–₹100 ఫీజును అధీకృత PUC కేంద్రంలో UPI లేదా నగదు ద్వారా చెల్లించవచ్చు. PUC సెంటర్ లైసెన్స్ దరఖాస్తుదారులు IFMIS సైబర్ ట్రెజరీ ఇ-చలానా, డిమాండ్ డ్రాఫ్ట్ లేదా TG ట్రాన్స్‌పోర్ట్ పోర్టల్ ద్వారా ఫీజు చెల్లించాలి."
+      },
+      "whereToAvail": {
+        "en": "Vehicle PUC testing: Authorized PUC centres at fuel stations and transport hubs across Telangana (check nearest centre or download e-PUC at https://puc.parivahan.gov.in). Centre Licence (Form L.T.S): Jurisdictional Regional Transport Office (RTA / RTO) and https://www.tgtransport.net.",
+        "te": "వాహన PUC పరీక్ష: తెలంగాణలోని పెట్రోల్ బంకులు మరియు రవాణా కేంద్రాలలోని అధీకృత PUC కేంద్రాలు (https://puc.parivahan.gov.in లో వివరాల తనిఖీ). సెంటర్ లైసెన్స్ (ఫారం L.T.S): స్థానిక RTA / RTO కార్యాలయం మరియు https://www.tgtransport.net."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Service / Vehicle Category", "Prescribed Fee / Form", "Validity / Authority"],
+          "te": ["సేవ / వాహన వర్గం", "నిర్ణీత ఫీజు / ఫారం", "గడువు / అధికారి"]
+        },
+        "rows": {
+          "en": [
+            ["Petrol Two-Wheeler PUC Test", "₹50", "6 months (BS-I/II/III) · 1 year (BS-IV/VI)"],
+            ["Petrol / CNG / LPG Three-Wheeler PUC Test", "₹60", "6 months – 1 year per emission norm"],
+            ["Petrol / CNG / LPG Four-Wheeler PUC Test", "₹75", "6 months (older) · 1 year (BS-IV/VI)"],
+            ["Diesel Vehicle (All Categories) PUC Test", "₹100", "6 months – 1 year per emission norm"],
+            ["PUC Testing Centre Licence", "Form L.T.S.A / L.T.S.AR → Form L.T.S", "Secretary, RTA (with ARAI/ICAT calibrated machines)"]
+          ],
+          "te": [
+            ["పెట్రోల్ 2-వీలర్ PUC పరీక్ష", "₹50", "6 నెలలు (BS-I/II/III) · 1 ఏడు (BS-IV/VI)"],
+            ["పెట్రోల్ / CNG / LPG 3-వీలర్ PUC పరీక్ష", "₹60", "6 నెలలు – 1 సంవత్సరం"],
+            ["పెట్రోల్ / CNG / LPG 4-వీలర్ PUC పరీక్ష", "₹75", "6 నెలలు (పాతవి) · 1 ఏడు (BS-IV/VI)"],
+            ["డీజిల్ వాహనం (అన్ని వర్గాలు) PUC పరీక్ష", "₹100", "6 నెలలు – 1 సంవత్సరం"],
+            ["PUC టెస్టింగ్ సెంటర్ లైసెన్స్", "ఫారం L.T.S.A / L.T.S.AR → ఫారం L.T.S", "సెక్రటరీ, RTA (ARAI/ICAT పరికరాలతో)"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Driving without a valid PUC attracts a ₹1,000–₹2,000 challan under MV Act Section 190(2) and blocks Fitness Certificate, Insurance renewal, and RC transfer online. Always confirm your PUC certificate appears in https://puc.parivahan.gov.in and RTA m-Wallet immediately after testing.",
+        "te": "చెల్లుబాటు అయ్యే PUC లేకుండా వాహనం నడిపితే MV చట్టం సెక్షన్ 190(2) కింద ₹1,000–₹2,000 జరిమానా పడుతుంది మరియు FC, బీమా, RC బదిలీ నిలిచిపోతాయి. పరీక్ష చేయించిన వెంటనే మీ PUC https://puc.parivahan.gov.in మరియు RTA m-Wallet లో అప్‌డేట్ అయ్యిందో లేదో చూసుకోండి."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": { "en": "Telangana Transport Department — Vehicular Pollution & Testing Centre Rules", "te": "తెలంగాణ రవాణా శాఖ — వాహన కాలుష్య నియంత్రణ & టెస్టింగ్ సెంటర్ నిబంధనలు" },
+          "url": "https://www.tgtransport.net",
+          "goRef": "Central Motor Vehicles Rules, 1989 (Rule 115) & TSMV Rules (Forms L.T.S.A, L.T.S.AR, L.T.S)",
+          "verify": { "en": "Verify authorized PUC testing centre locations, rates, and licensing rules.", "te": "అధీకృత PUC కేంద్రాల వివరాలు, ఫీజులు మరియు లైసెన్సింగ్ నిబంధనలను పరిశీలించండి." }
+        },
+        {
+          "type": "national",
+          "title": { "en": "MoRTH Vahan PUC — Citizen e-PUC Verification & Download", "te": "పరివాహన్ Vahan PUC — ఆన్‌లైన్ PUC ధృవీకరణ & డౌన్‌లోడ్" },
+          "url": "https://puc.parivahan.gov.in",
+          "goRef": "Motor Vehicles Act, 1988 (Section 190(2)) & CMVR Rule 115(7)",
+          "verify": { "en": "Verify live PUC status and download digital PUC certificate by registration number.", "te": "వాహన నంబర్‌తో లైవ్ PUC స్థితిని తనిఖీ చేసి డిజిటల్ సర్టిఫికెట్ డౌన్‌లోడ్ చేసుకోండి." }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "registered-vehicle-scrapping-facility-rvsf-tax-rebate",
+      "deptId": "transport",
+      "kind": "welfare",
+      "opportunitySector": "green-energy",
+      "category": "transport-driving",
+      "subcategoryId": "vehicle-scrapping-rebate",
+      "officeType": "rta",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "Registered Vehicle Scrapping Facility (RVSF) & Motor Vehicle Tax Rebate (VVMP / VFMP)",
+        "te": "రిజిస్టర్డ్ వెహికల్ స్క్రాపింగ్ ఫెసిలిటీ (RVSF) & మోటారు వాహన పన్ను రాయితీ (VVMP)"
+      },
+      "summary": {
+        "en": "Under Telangana's Vehicle Fleet Modernization Policy (G.O.Ms.No. 28), owners who voluntarily scrap end-of-life vehicles at an authorized RVSF receive scrap value plus a tradable Certificate of Deposit (CoD) that unlocks ₹1,000–₹50,000 Life Tax rebates on new private vehicles, a 10% quarterly tax concession for commercial vehicles (up to 8 years), and a one-time waiver of pending Green Tax and quarterly tax penalties.",
+        "te": "తెలంగాణ వాహన ఆధునీకరణ విధానం (G.O.Ms.No. 28) ప్రకారం, పాత వాహనాలను అధీకృత RVSF లో స్క్రాప్ చేసే యజమానులకు స్క్రాప్ విలువతో పాటు సర్టిఫికెట్ ఆఫ్ డిపాజిట్ (CoD) లభిస్తుంది. దీనితో కొత్త ప్రైవేట్ వాహనాలపై ₹1,000–₹50,000 పన్ను రాయితీ, కమర్షియల్ వాహనాలకు 8 ఏళ్ల వరకు 10% పన్ను తగ్గింపు, మరియు పాత గ్రీన్ ట్యాక్స్/జరిమానాల మాఫీ పొందవచ్చు."
+      },
+      "facts": {
+        "en": [
+          { "label": "Private Vehicle Rebate", "value": "Cars: ₹10,000–₹50,000 by ex-showroom slab · 2-Wheelers: ₹1,000–₹5,000 (CoD redemption)" },
+          { "label": "Commercial Rebate", "value": "10% quarterly/annual Motor Vehicle Tax concession for up to 8 years (up to 25%/15% central cap)" },
+          { "label": "Arrears Waiver", "value": "One-time 100% waiver on pending Green Tax & quarterly tax penalties for 8+ yr / 15+ yr ELVs" },
+          { "label": "Governing Policy", "value": "G.O.Ms.No. 28 (30.09.2024) · Apply via vscrap.parivahan.gov.in" }
+        ],
+        "te": [
+          { "label": "ప్రైవేట్ వాహన రాయితీ", "value": "కార్లు: ధరను బట్టి ₹10,000–₹50,000 · 2-వీలర్లు: ₹1,000–₹5,000 (CoD ద్వారా)" },
+          { "label": "కమర్షియల్ రాయితీ", "value": "8 ఏళ్ల వరకు త్రైమాసిక/వార్షిక పన్నుపై 10% రాయితీ (కేంద్ర 25%/15% మార్గదర్శకాలకు లోబడి)" },
+          { "label": "బకాయిల మాఫీ", "value": "8 ఏళ్లు (కమర్షియల్) / 15 ఏళ్లు (ప్రైవేట్) దాటిన వాహనాల పాత గ్రీన్ ట్యాక్స్, జరిమానాల మాఫీ" },
+          { "label": "ఉత్తర్వు / పోర్టల్", "value": "G.O.Ms.No. 28 (30.09.2024) · vscrap.parivahan.gov.in" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Voluntary scrapping of non-transport (private) vehicles older than 15 years or transport (commercial) vehicles older than 8 years, or unfit/damaged vehicles registered in Telangana.",
+          "Vehicle must not have active police theft cases, court attachments, or pending criminal seizures; financier NOC required if still under hypothecation.",
+          "To claim Motor Vehicle Tax concession, the vehicle must be scrapped only at an authorized Registered Vehicle Scrapping Facility (RVSF) registered under VScrap.",
+          "Required documents: Original RC, Owner Aadhaar & PAN, Cancelled Cheque / Bank details (for scrap payout), Form 2 (VScrap application), and Financier NOC if applicable."
+        ],
+        "te": [
+          "తెలంగాణలో రిజిస్టర్ అయి 15 ఏళ్లు దాటిన ప్రైవేట్ వాహనాలు, 8 ఏళ్లు దాటిన కమర్షియల్ వాహనాలు లేదా పనికిరాని/ప్రమాదానికి గురైన వాహనాలను స్వచ్ఛందంగా స్క్రాప్ చేయవచ్చు.",
+          "వాహనంపై పోలీసు దొంగతనం కేసులు లేదా కోర్టు అటాచ్‌మెంట్లు ఉండకూడదు; లోన్ ఉంటే బ్యాంకు NOC అవసరం.",
+          "పన్ను రాయితీ పొందాలంటే వాహనాన్ని VScrap లో నమోదైన అధీకృత RVSF కేంద్రంలోనే స్క్రాప్ చేయాలి.",
+          "అవసరమైన పత్రాలు: అసలు RC, యజమాని ఆధార్ & పాన్, క్యాన్సిల్ చేసిన చెక్/బ్యాంకు వివరాలు, ఫారం 2 (VScrap దరఖాస్తు), మరియు వర్తిస్తే బ్యాంకు NOC."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Apply online on https://vscrap.parivahan.gov.in using your Vehicle Registration Number, Chassis Number, and Owner details, and select an authorized Telangana RVSF (such as operational RVSFs in Ranga Reddy / Hyderabad region).",
+          "Schedule vehicle pickup or drop-off at the RVSF; the facility weighs the vehicle, pays the agreed metal scrap value directly to your bank account, and removes the chassis plate.",
+          "The RVSF issues a digital Certificate of Vehicle Scrapping (CVS) and a tradable Certificate of Deposit (CoD) on Vahan, automatically initiating RC deregistration and one-time waiver of eligible Green Tax / penalty dues.",
+          "Present your CoD at the automobile dealership when buying a new vehicle of the same category to avail Telangana's Motor Vehicle Tax rebate (₹1,000–₹50,000 or 10% transport tax concession) plus OEM discounts."
+        ],
+        "te": [
+          "https://vscrap.parivahan.gov.in లో వాహన నంబర్, ఛాసిస్ నంబర్ మరియు యజమాని వివరాలతో లాగిన్ అయి తెలంగాణలోని అధీకృత RVSF కేంద్రాన్ని ఎంచుకోండి.",
+          "వాహనాన్ని RVSF కేంద్రానికి అప్పగించండి; అక్కడ తూకం వేసి ఒప్పుకున్న స్క్రాప్ విలువను మీ బ్యాంకు ఖాతాకు చెల్లిస్తారు మరియు ఛాసిస్ ప్లేట్ తొలగిస్తారు.",
+          "RVSF కేంద్రం డిజిటల్ స్క్రాపింగ్ సర్టిఫికెట్ (CVS) మరియు సర్టిఫికెట్ ఆఫ్ డిపాజిట్ (CoD) జారీ చేస్తుంది; వాహన RC రద్దయి పాత గ్రీన్ ట్యాక్స్/జరిమానాల మాఫీ వర్తిస్తుంది.",
+          "కొత్త వాహనం కొనుగోలు చేసేటప్పుడు డీలర్ వద్ద CoD సమర్పించి తెలంగాణ మోటారు వాహన పన్ను రాయితీ (₹1,000–₹50,000 లేదా 10% రాయితీ) మరియు తయారీదారుల డిస్కౌంట్లను పొందండి."
+        ]
+      },
+      "fees": {
+        "en": "₹0 government application fee on VScrap portal — instead, the owner receives scrap metal payout plus a Certificate of Deposit (CoD) granting ₹10,000–₹50,000 Life Tax rebate on new private cars, ₹1,000–₹5,000 on 2-wheelers, 10% quarterly tax concession on commercial vehicles for up to 8 years (under Telangana G.O.Ms.No. 28 aligning with central up-to-25% framework), and 100% waiver of pending Green Tax/penalties during the notified window.",
+        "te": "VScrap పోర్టల్‌లో ప్రభుత్వ దరఖాస్తు ఫీజు ₹0 — బదులుగా యజమానికి స్క్రాప్ డబ్బుతో పాటు కొత్త ప్రైవేట్ కార్లపై ₹10,000–₹50,000, 2-వీలర్లపై ₹1,000–₹5,000 పన్ను రాయితీ, కమర్షియల్ వాహనాలకు 8 ఏళ్ల వరకు 10% పన్ను తగ్గింపు (కేంద్ర 25% గరిష్ట మార్గదర్శకాలకు అనుగుణంగా తెలంగాణ G.O.Ms.No. 28 ప్రకారం) మరియు పాత గ్రీన్ ట్యాక్స్/జరిమానాల 100% మాఫీ లభిస్తాయి."
+      },
+      "howToPay": {
+        "en": "No fee payable to government — scrap value is transferred directly to the vehicle owner's bank account by the RVSF, and the tax rebate is deducted automatically from Life Tax / Quarterly Tax at new vehicle registration on TG Transport / Vahan.",
+        "te": "ప్రభుత్వానికి ఎటువంటి ఫీజు చెల్లించనవసరం లేదు — స్క్రాప్ విలువ RVSF నుండి నేరుగా యజమాని బ్యాంకు ఖాతాలో జమ అవుతుంది, మరియు పన్ను రాయితీ కొత్త వాహన రిజిస్ట్రేషన్ సమయంలో ఆటోమేటిక్‌గా మినహాయించబడుతుంది."
+      },
+      "whereToAvail": {
+        "en": "Online via https://vscrap.parivahan.gov.in and https://www.tgtransport.net; physical scrapping at MoRTH/Telangana-authorized Registered Vehicle Scrapping Facilities (RVSFs), and tax rebate redemption at authorized dealerships / jurisdictional RTA Offices.",
+        "te": "ఆన్‌లైన్‌లో https://vscrap.parivahan.gov.in మరియు https://www.tgtransport.net ద్వారా; భౌతిక స్క్రాపింగ్ తెలంగాణ అధీకృత RVSF కేంద్రాలలో మరియు పన్ను రాయితీ కొత్త వాహన డీలర్లు / స్థానిక RTA కార్యాలయాలలో పొందవచ్చు."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["New Vehicle Category / Price Slab", "Telangana Tax Rebate (via CoD)", "Additional Policy Benefit"],
+          "te": ["కొత్త వాహన వర్గం / ధర స్లాబ్", "తెలంగాణ పన్ను రాయితీ (CoD ద్వారా)", "అదనపు ప్రయోజనం"]
+        },
+        "rows": {
+          "en": [
+            ["Private 2-Wheelers (up to ₹5 Lakh)", "₹1,000 – ₹5,000 Life Tax rebate", "100% Green Tax & penalty waiver on ELV"],
+            ["Private Cars (up to ₹5 Lakh)", "₹10,000 Life Tax rebate", "100% Green Tax & penalty waiver on ELV"],
+            ["Private Cars (₹5 Lakh – ₹10 Lakh)", "₹20,000 Life Tax rebate", "Scrap payout + OEM discounts"],
+            ["Private Cars (₹10 Lakh – ₹15 Lakh)", "₹30,000 Life Tax rebate", "Scrap payout + OEM discounts"],
+            ["Private Cars (₹15 Lakh – ₹20 Lakh)", "₹40,000 Life Tax rebate", "Scrap payout + OEM discounts"],
+            ["Private Cars (Above ₹20 Lakh)", "₹50,000 Life Tax rebate", "Scrap payout + OEM discounts"],
+            ["Commercial / Transport & Tractors", "10% quarterly/annual tax rebate (up to 8 yrs)", "100% Green Tax & quarterly penalty waiver"]
+          ],
+          "te": [
+            ["ప్రైవేట్ 2-వీలర్లు (₹5 లక్షల లోపు)", "₹1,000 – ₹5,000 లైఫ్ ట్యాక్స్ రాయితీ", "పాత వాహన గ్రీన్ ట్యాక్స్ & జరిమానా 100% మాఫీ"],
+            ["ప్రైవేట్ కార్లు (₹5 లక్షల లోపు)", "₹10,000 లైఫ్ ట్యాక్స్ రాయితీ", "పాత వాహన గ్రీన్ ట్యాక్స్ & జరిమానా 100% మాఫీ"],
+            ["ప్రైవేట్ కార్లు (₹5 లక్షలు – ₹10 లక్షలు)", "₹20,000 లైఫ్ ట్యాక్స్ రాయితీ", "స్క్రాప్ మొత్తం + డీలర్ డిస్కౌంట్లు"],
+            ["ప్రైవేట్ కార్లు (₹10 లక్షలు – ₹15 లక్షలు)", "₹30,000 లైఫ్ ట్యాక్స్ రాయితీ", "స్క్రాప్ మొత్తం + డీలర్ డిస్కౌంట్లు"],
+            ["ప్రైవేట్ కార్లు (₹15 లక్షలు – ₹20 లక్షలు)", "₹40,000 లైఫ్ ట్యాక్స్ రాయితీ", "స్క్రాప్ మొత్తం + డీలర్ డిస్కౌంట్లు"],
+            ["ప్రైవేట్ కార్లు (₹20 లక్షల పైబడి)", "₹50,000 లైఫ్ ట్యాక్స్ రాయితీ", "స్క్రాప్ మొత్తం + డీలర్ డిస్కౌంట్లు"],
+            ["కమర్షియల్ / రవాణా వాహనాలు & ట్రాక్టర్లు", "8 ఏళ్ల వరకు 10% పన్ను రాయితీ", "పాత గ్రీన్ ట్యాక్స్ & త్రైమాసిక జరిమానా మాఫీ"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Never sell a 15-year-old vehicle to an unauthorized scrap dealer without RVSF deregistration — if the chassis number isn't scrapped via VScrap, you remain legally liable for future challans and miss out on the Certificate of Deposit (CoD) tax rebate.",
+        "te": "15 ఏళ్లు దాటిన వాహనాన్ని VScrap/RVSF ద్వారా కాకుండా అనధికార స్క్రాప్ వ్యాపారులకు అమ్మకండి — RC రద్దు కాకపోతే భవిష్యత్తు జరిమానాలకు మీరే బాధ్యులవుతారు మరియు పన్ను రాయితీ CoD కోల్పోతారు."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": { "en": "Telangana Transport Department — Vehicle Fleet Modernization Policy (G.O.Ms.No. 28)", "te": "తెలంగాణ రవాణా శాఖ — వాహన ఆధునీకరణ విధానం (G.O.Ms.No. 28)" },
+          "url": "https://www.tgtransport.net",
+          "goRef": "G.O.Ms.No. 28, Transport, Roads & Buildings Department dated 30.09.2024",
+          "verify": { "en": "Verify Telangana RVSF list, tax concession slabs, and arrears waiver rules.", "te": "తెలంగాణలోని RVSF కేంద్రాలు, పన్ను రాయితీ స్లాబ్‌లు మరియు బకాయిల మాఫీ నియమాలను తనిఖీ చేయండి." }
+        },
+        {
+          "type": "national",
+          "title": { "en": "MoRTH VScrap — Voluntary Vehicle-Fleet Modernization Programme Portal", "te": "కేంద్ర MoRTH VScrap — వాహన స్క్రాపింగ్ పోర్టల్" },
+          "url": "https://vscrap.parivahan.gov.in",
+          "goRef": "Motor Vehicles (Registration and Functions of Vehicle Scrapping Facility) Rules, 2021 & CMVR Rule 51A",
+          "verify": { "en": "Submit online scrapping request, track RVSF pickup, and verify CoD.", "te": "ఆన్‌లైన్ స్క్రాపింగ్ దరఖాస్తు, RVSF ట్రాకింగ్ మరియు CoD ధృవీకరణ." }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "motor-driving-training-school-licence-hmv-badge",
+      "deptId": "transport",
+      "kind": "opportunity",
+      "opportunitySector": "youth-skills",
+      "category": "opportunities-schemes",
+      "subcategoryId": "driving-school-hmv-badge",
+      "officeType": "rta",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "Motor Driving Training School Licence (Form 12/13) & Heavy Motor Vehicle (HMV) Transport Badge",
+        "te": "మోటార్ డ్రైవింగ్ ట్రైనింగ్ స్కూల్ లైసెన్స్ (ఫారం 12/13) & హెవీ మోటార్ వెహికల్ (HMV) బ్యాడ్జ్"
+      },
+      "summary": {
+        "en": "Training entrepreneurs can obtain or renew an official Motor Driving School Licence in Form 13 (₹10,000 fee) under CMVR Rules 24–27 to impart certified driver training, while aspiring commercial drivers can complete Form 5 training and obtain an HMV / Transport Vehicle Badge endorsement (₹100 endorsement + ₹200 smart card) to drive trucks, buses, and cabs.",
+        "te": "శిక్షణా సంస్థలు CMVR రూల్స్ 24–27 ప్రకారం ₹10,000 ఫీజుతో ఫారం 13 మోటార్ డ్రైవింగ్ స్కూల్ లైసెన్స్ పొంది ధృవీకృత డ్రైవర్ శిక్షణ ఇవ్వవచ్చు. అలాగే వాణిజ్య డ్రైవర్లు కావాలనుకునే యువత ఫారం 5 శిక్షణ పూర్తి చేసి ₹100 ఎండార్స్‌మెంట్ ఫీజు (+ ₹200 స్మార్ట్ కార్డు) తో HMV / ట్రాన్స్‌పోర్ట్ వెహికల్ బ్యాడ్జ్ పొంది బస్సులు, లారీలు, క్యాబ్‌లు నడపవచ్చు."
+      },
+      "facts": {
+        "en": [
+          { "label": "School Licence Fee", "value": "₹10,000 (Issue or Renewal in Form 12/13) · ₹5,000 Duplicate Licence" },
+          { "label": "HMV Badge Fee", "value": "₹100 Transport endorsement/badge fee + ₹200 Smart Card + ₹300 test fee + user charges" },
+          { "label": "Key Forms", "value": "Form 12 & 13 (Driving School) · Form 1A, Form 4, Form 5 (HMV / Transport DL)" },
+          { "label": "Validity / SLA", "value": "Driving School Licence valid 5 years · HMV DL valid 5 years (3 yrs for hazardous goods)" }
+        ],
+        "te": [
+          { "label": "స్కూల్ లైసెన్స్ ఫీజు", "value": "₹10,000 (ఫారం 12/13 జారీ లేదా పునరుద్ధరణ) · ₹5,000 డూప్లికేట్ లైసెన్స్" },
+          { "label": "HMV బ్యాడ్జ్ ఫీజు", "value": "₹100 ట్రాన్స్‌పోర్ట్ బ్యాడ్జ్ ఫీజు + ₹200 స్మార్ట్ కార్డు + ₹300 టెస్ట్ ఫీజు + యూజర్ చార్జీలు" },
+          { "label": "ప్రధాన ఫారాలు", "value": "ఫారం 12 & 13 (డ్రైవింగ్ స్కూల్) · ఫారం 1A, ఫారం 4, ఫారం 5 (HMV / ట్రాన్స్‌పోర్ట్ DL)" },
+          { "label": "గడువు", "value": "డ్రైవింగ్ స్కూల్ లైసెన్స్ 5 ఏళ్లు · HMV DL 5 ఏళ్లు (ప్రమాదకర సరుకులకు 3 ఏళ్లు)" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "For Driving School Licence (Form 12/13): Adequate classroom & parking premises, dual-control instruction vehicle(s) with valid RC/FC/Insurance/PUC, qualified instructor(s) with minimum 5 years driving experience & mechanical certificate, traffic sign charts, and engine/gear cut-section models per CMVR Rule 24.",
+          "For HMV / Transport Badge Endorsement: Minimum age 20 years, must hold a valid LMV Driving Licence for at least 1 year (or 1 year LMV-TR / medium experience per class), and pass medical fitness (Form 1A) regardless of age.",
+          "Applicants for a Transport / HMV licence must submit Form 5 Training Certificate issued by a licensed Motor Driving School.",
+          "Required documents: Form 12 + vehicle/instructor proofs (for schools); valid LLR/DL, Form 1A Medical Certificate, Form 5 Training Certificate, Aadhaar, and address proof (for HMV drivers)."
+        ],
+        "te": [
+          "డ్రైవింగ్ స్కూల్ లైసెన్స్ (ఫారం 12/13): తరగతి గది & పార్కింగ్ స్థలం, డ్యూయల్-కంట్రోల్ శిక్షణ వాహనాలు (RC/FC/బీమా/PUC తో), కనీసం 5 ఏళ్ల అనుభవం మరియు మెకానికల్ సర్టిఫికెట్ గల ఇన్‌స్ట్రక్టర్, ట్రాఫిక్ సైన్ చార్టులు మరియు వాహన మోడల్స్ ఉండాలి (CMVR రూల్ 24).",
+          "HMV / ట్రాన్స్‌పోర్ట్ బ్యాడ్జ్: కనీసం 20 ఏళ్ల వయస్సు, కనీసం 1 సంవత్సరం LMV డ్రైవింగ్ లైసెన్స్ అనుభవం మరియు వయస్సుతో సంబంధం లేకుండా డాక్టర్ మెడికల్ సర్టిఫికెట్ (ఫారం 1A) తప్పనిసరి.",
+          "ట్రాన్స్‌పోర్ట్ / HMV లైసెన్స్ దరఖాస్తుదారులు అధీకృత మోటార్ డ్రైవింగ్ స్కూల్ నుండి పొందిన ఫారం 5 శిక్షణ సర్టిఫికెట్ సమర్పించాలి.",
+          "అవసరమైన పత్రాలు: స్కూల్స్ కోసం ఫారం 12, వాహన/ఇన్‌స్ట్రక్టర్ పత్రాలు; HMV డ్రైవర్ల కోసం చెల్లుబాటు అయ్యే LLR/DL, ఫారం 1A, ఫారం 5 మరియు ఆధార్."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Driving School Setup: Prepare premises, dual-control training vehicle(s), instructor credentials, and teaching aids as mandated by CMVR Rule 24.",
+          "Submit Form 12 application along with ₹10,000 statutory fee via https://sarathi.parivahan.gov.in / jurisdictional RTA Office; undergo Motor Vehicle Inspector (MVI) physical inspection to receive Form 13 Licence.",
+          "HMV / Transport Driver Badge: Obtain LLR for Transport/HMV class, complete mandatory practical & theory course at a Form 13 licensed driving school to get Form 5, and get Form 1A medical certificate from a registered doctor.",
+          "Apply for Addition of Class / Transport Endorsement (Badge) on https://www.tgtransport.net or https://sarathi.parivahan.gov.in, pay fees online, and pass the HMV track test at the RTA."
+        ],
+        "te": [
+          "డ్రైవింగ్ స్కూల్ ఏర్పాటు: CMVR రూల్ 24 ప్రకారం స్థలం, డ్యూయల్-కంట్రోల్ శిక్షణ వాహనాలు, ఇన్‌స్ట్రక్టర్ అర్హతలు మరియు బోధనా పరికరాలను సిద్ధం చేయండి.",
+          "https://sarathi.parivahan.gov.in లేదా స్థానిక RTA కార్యాలయంలో ₹10,000 ఫీజుతో ఫారం 12 దరఖాస్తు సమర్పించండి; MVI తనిఖీ అనంతరం ఫారం 13 లైసెన్స్ జారీ అవుతుంది.",
+          "HMV / ట్రాన్స్‌పోర్ట్ బ్యాడ్జ్: ట్రాన్స్‌పోర్ట్ వర్గానికి LLR పొంది, అధీకృత డ్రైవింగ్ స్కూల్‌లో శిక్షణ పూర్తి చేసి ఫారం 5 మరియు డాక్టర్ నుండి ఫారం 1A మెడికల్ సర్టిఫికెట్ తీసుకోండి.",
+          "https://www.tgtransport.net లేదా https://sarathi.parivahan.gov.in లో క్లాస్ అడిషన్ / ట్రాన్స్‌పోర్ట్ బ్యాడ్జ్ కోసం దరఖాస్తు చేసి, ఫీజు చెల్లించి RTA ట్రాక్ వద్ద HMV డ్రైవింగ్ టెస్ట్‌లో ఉత్తీర్ణత సాధించండి."
+        ]
+      },
+      "fees": {
+        "en": "Motor Driving School Licence (Form 12/13): ₹10,000 for fresh issue or 5-year renewal; ₹5,000 for duplicate licence (CMVR Rule 32). HMV / Transport Badge Endorsement: ₹100 badge/authorization fee + ₹200 DL addition/endorsement + ₹300 driving test fee + ₹200 Smart Card fee + applicable portal/postal charges (Form 5 training tuition is charged separately by private driving schools).",
+        "te": "మోటార్ డ్రైవింగ్ స్కూల్ లైసెన్స్ (ఫారం 12/13): కొత్తది లేదా 5 ఏళ్ల పునరుద్ధరణకు ₹10,000; డూప్లికేట్ లైసెన్స్‌కు ₹5,000 (CMVR రూల్ 32). HMV / ట్రాన్స్‌పోర్ట్ బ్యాడ్జ్: ₹100 బ్యాడ్జ్ ఫీజు + ₹200 క్లాస్ అడిషన్ + ₹300 డ్రైవింగ్ టెస్ట్ ఫీజు + ₹200 స్మార్ట్ కార్డు ఫీజు + పోర్టల్/పోస్టల్ చార్జీలు (ఫారం 5 శిక్షణ ఫీజు డ్రైవింగ్ స్కూల్‌ను బట్టి విడిగా ఉంటుంది)."
+      },
+      "howToPay": {
+        "en": "Pay online via Sarathi Parivahan / TG Transport payment gateway using UPI, Netbanking, or Debit/Credit Card, IFMIS Cyber Treasury e-Challan, or at MeeSeva Centres.",
+        "te": "సారథి పరివాహన్ / TG ట్రాన్స్‌పోర్ట్ పోర్టల్‌లో UPI, నెట్‌బ్యాంకింగ్, కార్డు ద్వారా, IFMIS సైబర్ ట్రెజరీ ఇ-చలానా లేదా మీసేవ కేంద్రాలలో చెల్లించవచ్చు."
+      },
+      "whereToAvail": {
+        "en": "Online via https://www.tgtransport.net and https://sarathi.parivahan.gov.in (Driving School Services & DL Services); physical inspection, Form 13 issuance, and HMV track tests at jurisdictional RTA / RTO Offices across Telangana.",
+        "te": "ఆన్‌లైన్‌లో https://www.tgtransport.net మరియు https://sarathi.parivahan.gov.in (డ్రైవింగ్ స్కూల్ సేవలు & DL సేవలు) ద్వారా; భౌతిక తనిఖీ, ఫారం 13 జారీ మరియు HMV ట్రాక్ పరీక్షలు తెలంగాణలోని మీ పరిధిలోని RTA / RTO కార్యాలయాలలో జరుగుతాయి."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Licence / Endorsement Service", "Statutory Fee (CMVR Rule 32)", "Form & Validity"],
+          "te": ["లైసెన్స్ / బ్యాడ్జ్ సేవ", "చట్టబద్ధమైన ఫీజు (CMVR రూల్ 32)", "ఫారం & గడువు"]
+        },
+        "rows": {
+          "en": [
+            ["Motor Driving School Licence (New / Renewal)", "₹10,000 + user charges", "Form 12 (Application) → Form 13 (5 years)"],
+            ["Motor Driving School Duplicate Licence", "₹5,000 + user charges", "Form 12 / Form 13"],
+            ["Transport / HMV Badge Endorsement", "₹100 badge + ₹200 DL + ₹300 test + ₹200 Smart Card", "Form 1A + Form 5 + Form 4 (Valid 5 years)"]
+          ],
+          "te": [
+            ["మోటార్ డ్రైవింగ్ స్కూల్ లైసెన్స్ (కొత్త / పునరుద్ధరణ)", "₹10,000 + యూజర్ చార్జీలు", "ఫారం 12 (దరఖాస్తు) → ఫారం 13 (5 ఏళ్లు)"],
+            ["డ్రైవింగ్ స్కూల్ డూప్లికేట్ లైసెన్స్", "₹5,000 + యూజర్ చార్జీలు", "ఫారం 12 / ఫారం 13"],
+            ["ట్రాన్స్‌పోర్ట్ / HMV బ్యాడ్జ్ ఎండార్స్‌మెంట్", "₹100 బ్యాడ్జ్ + ₹200 DL + ₹300 టెస్ట్ + ₹200 కార్డు", "ఫారం 1A + ఫారం 5 + ఫారం 4 (5 ఏళ్లు)"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Before enrolling in any driving school for a commercial Form 5 certificate, verify its active Form 13 licence number on Sarathi Parivahan — certificates from unapproved schools are rejected during RTA verification.",
+        "te": "కమర్షియల్ ఫారం 5 శిక్షణ కోసం ఏదైనా డ్రైవింగ్ స్కూల్‌లో చేరే ముందు సారథి పరివాహన్‌లో దాని ఫారం 13 లైసెన్స్ చెల్లుబాటును తనిఖీ చేసుకోండి — అనధికార స్కూళ్ల సర్టిఫికెట్లను RTA తిరస్కరిస్తుంది."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": { "en": "Telangana Transport Department — Driving Schools & Transport Licences", "te": "తెలంగాణ రవాణా శాఖ — డ్రైవింగ్ స్కూల్స్ & ట్రాన్స్‌పోర్ట్ లైసెన్సులు" },
+          "url": "https://www.tgtransport.net",
+          "goRef": "Central Motor Vehicles Rules, 1989 (Rules 24–27, Rule 32 — Forms 5, 12, 13)",
+          "verify": { "en": "Check licensed driving schools and transport DL requirements in Telangana.", "te": "తెలంగాణలో అధీకృత డ్రైవింగ్ స్కూళ్లు మరియు ట్రాన్స్‌పోర్ట్ DL నిబంధనలను పరిశీలించండి." }
+        },
+        {
+          "type": "national",
+          "title": { "en": "Sarathi Parivahan — Driving School Licence & Transport DL Portal", "te": "సారథి పరివాహన్ — డ్రైవింగ్ స్కూల్ లైసెన్స్ & ట్రాన్స్‌పోర్ట్ DL పోర్టల్" },
+          "url": "https://sarathi.parivahan.gov.in",
+          "goRef": "Motor Vehicles Act, 1988 (Sections 9, 12) & CMVR Rule 32",
+          "verify": { "en": "Apply online for Form 12 Driving School Licence or Transport/HMV badge addition.", "te": "ఫారం 12 డ్రైవింగ్ స్కూల్ లైసెన్స్ లేదా HMV బ్యాడ్జ్ కోసం ఆన్‌లైన్‌లో దరఖాస్తు చేయండి." }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "rta-m-wallet-digital-vehicle-documents",
+      "deptId": "transport",
+      "kind": "service",
+      "opportunitySector": null,
+      "category": "transport-driving",
+      "subcategoryId": "digital-transport-documents",
+      "officeType": "rta",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "RTA m-Wallet: Official Digital Driving Licence, RC, Insurance & PUC",
+        "te": "RTA m-Wallet: అధికారిక డిజిటల్ డ్రైవింగ్ లైసెన్స్, RC, బీమా & PUC"
+      },
+      "summary": {
+        "en": "Telangana Transport Department's official RTA m-Wallet app lets vehicle owners and drivers fetch, store, and display legally valid digital copies of their Driving Licence, Registration Certificate (RC), Motor Insurance, and PUC certificates directly on their smartphone without carrying physical originals.",
+        "te": "తెలంగాణ రవాణా శాఖ అధికారిక RTA m-Wallet యాప్ ద్వారా వాహన యజమానులు మరియు డ్రైవర్లు తమ డ్రైవింగ్ లైసెన్స్, వాహన రిజిస్ట్రేషన్ (RC), బీమా మరియు PUC సర్టిఫికెట్ల చట్టబద్ధమైన డిజిటల్ కాపీలను స్మార్ట్‌ఫోన్‌లో నిల్వ చేసుకుని, భౌతిక పత్రాలు లేకుండానే తనిఖీల సమయంలో చూపించవచ్చు."
+      },
+      "facts": {
+        "en": [
+          { "label": "App Fee", "value": "₹0 (Free official Telangana Government mobile application)" },
+          { "label": "Documents Supported", "value": "Driving Licence (DL), Vehicle RC, Insurance, PUC, and LLR" },
+          { "label": "Legal Validity", "value": "Legally accepted by Telangana Traffic Police & RTA inspectors (no physical paper needed)" },
+          { "label": "Platform", "value": "Android & iOS (RTA m-Wallet) + DigiLocker / mParivahan" }
+        ],
+        "te": [
+          { "label": "యాప్ రుసుము", "value": "₹0 (తెలంగాణ ప్రభుత్వ ఉచిత అధికారిక మొబైల్ యాప్)" },
+          { "label": "లభించే పత్రాలు", "value": "డ్రైవింగ్ లైసెన్స్ (DL), వాహన RC, బీమా, PUC మరియు LLR" },
+          { "label": "చట్టబద్ధత", "value": "తెలంగాణ ట్రాఫిక్ పోలీసు మరియు RTA తనిఖీలలో చట్టబద్ధంగా ఆమోదించబడుతుంది" },
+          { "label": "వేదిక", "value": "Android & iOS (RTA m-Wallet) + డిజీలాకర్ / mParivahan" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Any citizen holding a Telangana-issued Driving Licence (DL / LLR) or owning a Telangana-registered motor vehicle (TS / TG series).",
+          "Active mobile number for OTP-based one-time app registration.",
+          "Required inputs: Name, Mobile Number, DL Number & Date of Birth (for DL), and Vehicle Registration Number & last digits of Chassis/Engine Number (for RC)."
+        ],
+        "te": [
+          "తెలంగాణ జారీ చేసిన డ్రైవింగ్ లైసెన్స్ (DL / LLR) లేదా తెలంగాణలో రిజిస్టర్ అయిన వాహనం (TS / TG సిరీస్) ఉన్న ప్రతి పౌరుడు అర్హులు.",
+          "OTP ఆధారిత రిజిస్ట్రేషన్ కోసం యాక్టివ్ మొబైల్ నంబర్ అవసరం.",
+          "అవసరమైన వివరాలు: పేరు, మొబైల్ నంబర్, DL నంబర్ & పుట్టిన తేదీ (DL కోసం), మరియు వాహన రిజిస్ట్రేషన్ నంబర్ & ఛాసిస్/ఇంజిన్ నంబర్ వివరాలు (RC కోసం)."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Download the official 'RTA m-Wallet' app published by Transport Department, Government of Telangana from Google Play Store or Apple App Store.",
+          "Register using your name, email, and mobile number, and verify via the SMS OTP.",
+          "Tap 'Add DL' and enter your DL number and Date of Birth; tap 'Add RC' and enter your vehicle number and chassis/engine digits to fetch real-time Transport Department records.",
+          "Show the in-app digital DL, RC, Insurance, and PUC screen to Traffic Police or RTA officials during roadside inspections (works offline once fetched)."
+        ],
+        "te": [
+          "Google Play Store లేదా Apple App Store నుండి తెలంగాణ రవాణా శాఖ అధికారిక 'RTA m-Wallet' యాప్‌ను డౌన్‌లోడ్ చేసుకోండి.",
+          "మీ పేరు, ఇమెయిల్ మరియు మొబైల్ నంబర్ నమోదు చేసి SMS OTP ద్వారా రిజిస్టర్ అవ్వండి.",
+          "'Add DL' పై నొక్కి DL నంబర్ & పుట్టిన తేదీ, అలాగే 'Add RC' పై నొక్కి వాహన నంబర్ & ఛాసిస్/ఇంజిన్ అంకెలు నమోదు చేసి మీ అధికారిక పత్రాలను పొందండి.",
+          "రోడ్డు తనిఖీల సమయంలో ట్రాఫిక్ పోలీసులకు లేదా RTA అధికారులకు యాప్‌లోని డిజిటల్ DL, RC, బీమా మరియు PUC లను చూపించండి (ఒక్కసారి డౌన్‌లోడ్ అయ్యాక ఆఫ్‌లైన్‌లోనూ కనిపిస్తాయి)."
+        ]
+      },
+      "fees": {
+        "en": "₹0 (Free) — No download, subscription, or document fetch fees on RTA m-Wallet (or DigiLocker / mParivahan).",
+        "te": "₹0 (ఉచితం) — RTA m-Wallet (లేదా డిజీలాకర్ / mParivahan) డౌన్‌లోడ్ లేదా పత్రాల నిల్వకు ఎటువంటి రుసుము లేదు."
+      },
+      "howToPay": {
+        "en": "No payment required — 100% free digital citizen service by the Telangana Transport Department.",
+        "te": "ఎటువంటి చెల్లింపు అవసరం లేదు — తెలంగాణ రవాణా శాఖ అందించే 100% ఉచిత డిజిటల్ పౌర సేవ."
+      },
+      "whereToAvail": {
+        "en": "Official 'RTA m-Wallet' mobile app (Google Play / Apple App Store), linked to https://www.tgtransport.net and https://transport.telangana.gov.in; national equivalents also available on DigiLocker (https://www.digilocker.gov.in) and NextGen mParivahan.",
+        "te": "అధికారిక 'RTA m-Wallet' మొబైల్ యాప్ (Google Play / App Store), https://www.tgtransport.net; అలాగే జాతీయ స్థాయిలో డిజీలాకర్ (https://www.digilocker.gov.in) మరియు NextGen mParivahan యాప్‌లలో కూడా పొందవచ్చు."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Digital Document / Feature", "Fee", "Verification & Validity"],
+          "te": ["డిజిటల్ పత్రం / ఫీచర్", "రుసుము", "ధృవీకరణ & చెల్లుబాటు"]
+        },
+        "rows": {
+          "en": [
+            ["Driving Licence (DL) / LLR in RTA m-Wallet", "₹0 (Free)", "Live sync with Telangana RTA · Valid across Telangana"],
+            ["Vehicle RC, Insurance & PUC in RTA m-Wallet", "₹0 (Free)", "Auto-updated from Vahan/Insurance/PUC databases"],
+            ["DigiLocker / NextGen mParivahan e-DL & e-RC", "₹0 (Free)", "Valid across all Indian states under IT Act & CMVR Rule 139"]
+          ],
+          "te": [
+            ["RTA m-Wallet లో డ్రైవింగ్ లైసెన్స్ (DL) / LLR", "₹0 (ఉచితం)", "తెలంగాణ RTA తో లైవ్ సింక్ · రాష్ట్రవ్యాప్తంగా చెల్లుబాటు"],
+            ["RTA m-Wallet లో వాహన RC, బీమా & PUC", "₹0 (ఉచితం)", "వాహన్/బీమా/PUC డేటాబేస్ నుండి ఆటో-అప్‌డేట్"],
+            ["డిజీలాకర్ / mParivahan e-DL & e-RC", "₹0 (ఉచితం)", "CMVR రూల్ 139 కింద భారతదేశమంతటా చెల్లుబాటు"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Photos or PDF scans saved in your phone gallery are NOT legally valid substitutes — always display documents inside the official RTA m-Wallet, DigiLocker, or NextGen mParivahan app, and refresh your RC inside the app right after renewing insurance or PUC.",
+        "te": "ఫోన్ గ్యాలరీలోని ఫోటోలు లేదా PDF కాపీలు చట్టబద్ధంగా చెల్లవు — ఎల్లప్పుడూ అధికారిక RTA m-Wallet, డిజీలాకర్ లేదా mParivahan యాప్ లోపల మాత్రమే పత్రాలను చూపించండి మరియు బీమా/PUC పునరుద్ధరించిన వెంటనే యాప్‌లో రిఫ్రెష్ చేయండి."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": { "en": "Telangana Transport Department — RTA m-Wallet Citizen Service", "te": "తెలంగాణ రవాణా శాఖ — RTA m-Wallet పౌర సేవ" },
+          "url": "https://www.tgtransport.net",
+          "goRef": "Motor Vehicles Act, 1988 (Section 139) & Central Motor Vehicles Rules, 1989 (Rule 139 — Electronic Document Production)",
+          "verify": { "en": "Download links and instructions for official Telangana RTA m-Wallet app.", "te": "అధికారిక తెలంగాణ RTA m-Wallet యాప్ లింకులు మరియు సూచనలను పరిశీలించండి." }
+        },
+        {
+          "type": "national",
+          "title": { "en": "Parivahan Sewa — Digital RC & DL Legal Equivalence (CMVR Rule 139)", "te": "పరివాహన్ సేవ — డిజిటల్ RC & DL చట్టబద్ధత (CMVR రూల్ 139)" },
+          "url": "https://parivahan.gov.in",
+          "goRef": "MoRTH Advisory RT-11036/64/2017-MVL & Information Technology Act, 2000",
+          "verify": { "en": "Verify nationwide acceptance of electronic DL and RC documents during enforcement checks.", "te": "తనిఖీల సమయంలో డిజిటల్ DL మరియు RC లకు దేశవ్యాప్త ఆమోదాన్ని ధృవీకరించండి." }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "fancy-choice-registration-number-e-bidding",
+      "deptId": "transport",
+      "kind": "service",
+      "opportunitySector": null,
+      "category": "transport-driving",
+      "subcategoryId": "fancy-number-ebidding",
+      "officeType": "rta",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "Fancy & Choice Vehicle Registration Numbers: Online Reservation & E-Bidding",
+        "te": "ఫ్యాన్సీ & ఛాయిస్ వాహన రిజిస్ట్రేషన్ నంబర్లు: ఆన్‌లైన్ రిజర్వేషన్ & ఇ-బిడ్డింగ్"
+      },
+      "summary": {
+        "en": "Vehicle buyers in Telangana can reserve special, VIP, or choice registration numbers (such as 9999, 0001, 0009, 6666, or running choice numbers) through the Transport Department's daily online e-bidding portal, with fixed base reservation slabs starting from ₹1,000 for running numbers up to ₹1,50,000 for super-elite digits.",
+        "te": "తెలంగాణలో కొత్త వాహన కొనుగోలుదారులు రవాణా శాఖ రోజువారీ ఆన్‌లైన్ ఇ-బిడ్డింగ్ పోర్టల్ ద్వారా ప్రత్యేక, VIP లేదా ఛాయిస్ రిజిస్ట్రేషన్ నంబర్లను (9999, 0001, 0009, 6666 మొదలైనవి) రిజర్వ్ చేసుకోవచ్చు. సాధారణ రన్నింగ్ నంబర్లకు ₹1,000 నుండి సూపర్ ఫ్యాన్సీ నంబర్లకు ₹1,50,000 వరకు బేస్ ఫీజు స్లాబ్‌లు ఉన్నాయి."
+      },
+      "facts": {
+        "en": [
+          { "label": "Base Fee Range", "value": "₹1,000 (Running) · ₹3,000/₹6,000 (2W/4W Choice) · ₹20,000–₹1,50,000 (Special Slabs)" },
+          { "label": "Daily Schedule", "value": "Application: 8:00 AM–1:00 PM · Online Bidding: 2:00 PM–4:00 PM (working days)" },
+          { "label": "Refund / Forfeiture", "value": "90% refund (10% deducted) if outbid; 100% forfeited if you skip bidding or miss 15-day reg" },
+          { "label": "Allotment Deadline", "value": "Vehicle must be presented for registration at RTO within 15 days of allotment" }
+        ],
+        "te": [
+          { "label": "బేస్ ఫీజు స్లాబ్‌లు", "value": "₹1,000 (రన్నింగ్) · ₹3,000/₹6,000 (2W/4W ఛాయిస్) · ₹20,000–₹1,50,000 (ప్రత్యేక నంబర్లు)" },
+          { "label": "రోజువారీ సమయం", "value": "దరఖాస్తు: ఉదయం 8:00–మధ్యాహ్నం 1:00 · ఇ-బిడ్డింగ్: మధ్యాహ్నం 2:00–4:00 (పని దినాలు)" },
+          { "label": "వాపసు / కోత నియమం", "value": "బిడ్ ఓడిపోతే 90% వాపసు (10% కట్); బిడ్డింగ్‌లో పాల్గొనకపోతే 100% జప్తు" },
+          { "label": "రిజిస్ట్రేషన్ గడువు", "value": "నంబర్ పొందిన 15 రోజులలోపు వాహనాన్ని RTO వద్ద రిజిస్టర్ చేయించాలి" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Owner of a newly purchased vehicle holding a valid Temporary Registration (TR) number issued in Telangana, or existing registered owner eligible under transfer/re-assignment rules.",
+          "Number must be applied within the currently open series at the jurisdictional RTA / RTO.",
+          "Required details: Temporary Registration (TR) number, Chassis/Engine number, Owner Name, Mobile Number, and Bank/Payment details for reservation fee and online bidding."
+        ],
+        "te": [
+          "తెలంగాణలో చెల్లుబాటు అయ్యే తాత్కాలిక రిజిస్ట్రేషన్ (TR) నంబర్ ఉన్న కొత్త వాహన యజమానులు అర్హులు.",
+          "మీ పరిధిలోని RTA / RTO లో ప్రస్తుతం నడుస్తున్న సిరీస్ లోపల ఉన్న నంబర్‌కు మాత్రమే దరఖాస్తు చేయాలి.",
+          "అవసరమైన వివరాలు: తాత్కాలిక రిజిస్ట్రేషన్ (TR) నంబర్, ఛాసిస్/ఇంజిన్ నంబర్, యజమాని పేరు, మొబైల్ నంబర్ మరియు ఫీజు చెల్లింపు వివరాలు."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Visit https://tgtransport.net/ebidding/ on a working day between 8:00 AM and 1:00 PM and check available fancy/choice numbers in your RTA's active series.",
+          "Enter your TR number and vehicle details, select your desired number, and pay the prescribed base reservation fee online before 1:00 PM.",
+          "If you are the sole applicant, the number is allotted automatically after 1:00 PM; if multiple applicants apply for the same number, participate in the live e-bidding session between 2:00 PM and 4:00 PM.",
+          "Download the Special Number Allotment Letter (if outbid, 90% refund is processed automatically) and produce the vehicle at your jurisdictional RTA Office within 15 days to complete permanent registration."
+        ],
+        "te": [
+          "పని దినాలలో ఉదయం 8:00 నుండి మధ్యాహ్నం 1:00 గంటల మధ్య https://tgtransport.net/ebidding/ లోకి వెళ్లి మీ RTA లో అందుబాటులో ఉన్న నంబర్లను చూడండి.",
+          "TR నంబర్ మరియు వాహన వివరాలు నమోదు చేసి, కోరుకున్న నంబర్‌ను ఎంచుకుని మధ్యాహ్నం 1:00 లోపు బేస్ రిజర్వేషన్ ఫీజు చెల్లించండి.",
+          "మీరు ఒక్కరే దరఖాస్తు చేస్తే మధ్యాహ్నం 1:00 తర్వాత నంబర్ కేటాయించబడుతుంది; ఒకే నంబర్‌కు ఎక్కువ మంది దరఖాస్తు చేస్తే మధ్యాహ్నం 2:00 నుండి 4:00 గంటల వరకు జరిగే ఆన్‌లైన్ ఇ-బిడ్డింగ్‌లో పాల్గొనండి.",
+          "గెలిచిన తర్వాత అలాట్‌మెంట్ లెటర్ డౌన్‌లోడ్ చేసుకుని 15 రోజులలోపు మీ పరిధిలోని RTA కార్యాలయంలో వాహన శాశ్వత రిజిస్ట్రేషన్ పూర్తి చేయండి (బిడ్ ఓడిపోతే 90% మొత్తం తిరిగి వస్తుంది)."
+        ]
+      },
+      "fees": {
+        "en": "Revised base reservation slabs under Telangana Motor Vehicles Rules (Rule 81 amendment): 9999 = ₹1,50,000; 1, 9, 6666 = ₹1,00,000; 99, 999, 3333, 4444, 5555, 7777 = ₹50,000; 5, 6, 7, 123, 333, 1234, 2727, 3456, 6789, 8888 = ₹40,000; 3, 111, 234, 5678, 1818, 1999 = ₹30,000; 2, 4, 8, 77, 786, 4567, 4777 = ₹20,000; Other choice numbers = ₹6,000 (4-wheelers) / ₹3,000 (2-wheelers); Current running number reservation = ₹1,000. Competitive bidding increases final price.",
+        "te": "తెలంగాణ మోటార్ వెహికల్స్ రూల్స్ (రూల్ 81 సవరణ) ప్రకారం బేస్ రిజర్వేషన్ ఫీజులు: 9999 = ₹1,50,000; 1, 9, 6666 = ₹1,00,000; 99, 999, 3333, 4444, 5555, 7777 = ₹50,000; 5, 6, 7, 123, 333, 1234, 2727, 3456, 6789, 8888 = ₹40,000; 3, 111, 234, 5678, 1818, 1999 = ₹30,000; 2, 4, 8, 77, 786, 4567, 4777 = ₹20,000; సాధారణ ఛాయిస్ నంబర్లు = ₹6,000 (4-వీలర్లు) / ₹3,000 (2-వీలర్లు); కరెంట్ రన్నింగ్ నంబర్ = ₹1,000. పోటీ బిడ్డింగ్‌లో ధర పెరగవచ్చు."
+      },
+      "howToPay": {
+        "en": "Pay online exclusively through the Telangana Transport e-Bidding portal payment gateway using Netbanking, Debit Card, or Credit Card (ensure sufficient daily transaction limit before 2:00 PM bidding).",
+        "te": "తెలంగాణ రవాణా శాఖ ఇ-బిడ్డింగ్ పోర్టల్ పేమెంట్ గేట్‌వేలో నెట్‌బ్యాంకింగ్, డెబిట్ కార్డు లేదా క్రెడిట్ కార్డు ద్వారా మాత్రమే ఆన్‌లైన్‌లో చెల్లించాలి (మధ్యాహ్నం 2:00 బిడ్డింగ్‌కు ముందే బ్యాంకు ట్రాన్సాక్షన్ లిమిట్ చూసుకోండి)."
+      },
+      "whereToAvail": {
+        "en": "Online e-bidding at https://tgtransport.net/ebidding/ and https://www.tgtransport.net; physical permanent vehicle registration after winning the number at your jurisdictional Regional Transport Office (RTA / RTO).",
+        "te": "ఆన్‌లైన్ ఇ-బిడ్డింగ్ https://tgtransport.net/ebidding/ మరియు https://www.tgtransport.net లో; నంబర్ గెలుచుకున్న తర్వాత భౌతిక శాశ్వత రిజిస్ట్రేషన్ మీ పరిధిలోని RTA / RTO కార్యాలయంలో జరుగుతుంది."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Number Tier / Category", "Examples", "Minimum Base Reservation Fee"],
+          "te": ["నంబర్ కేటగిరీ", "ఉదాహరణలు", "కనీస బేస్ రిజర్వేషన్ ఫీజు"]
+        },
+        "rows": {
+          "en": [
+            ["Top Super Fancy", "9999", "₹1,50,000"],
+            ["Tier-1 Elite", "0001, 0009, 6666", "₹1,00,000"],
+            ["Tier-2 Repeating / VIP", "0099, 0999, 3333, 4444, 5555, 7777", "₹50,000"],
+            ["Tier-3 Sequence / Fancy", "0005, 0006, 0007, 1234, 3456, 6789, 8888", "₹40,000"],
+            ["Tier-4 Popular Fancy", "0003, 0111, 0234, 1818, 1999, 5678", "₹30,000"],
+            ["Tier-5 Standard Fancy", "0002, 0004, 0008, 0077, 0786, 4567, 4777", "₹20,000"],
+            ["General Choice (Non-VIP)", "Any unlisted number in active series", "₹6,000 (4-Wheeler) · ₹3,000 (2-Wheeler)"],
+            ["Running Number Reservation", "Current running series number", "₹1,000"]
+          ],
+          "te": [
+            ["టాప్ సూపర్ ఫ్యాన్సీ", "9999", "₹1,50,000"],
+            ["టైర్-1 ఎలైట్", "0001, 0009, 6666", "₹1,00,000"],
+            ["టైర్-2 రిపీటింగ్ / VIP", "0099, 0999, 3333, 4444, 5555, 7777", "₹50,000"],
+            ["టైర్-3 సీక్వెన్స్ / ఫ్యాన్సీ", "0005, 0006, 0007, 1234, 3456, 6789, 8888", "₹40,000"],
+            ["టైర్-4 పాపులర్ ఫ్యాన్సీ", "0003, 0111, 0234, 1818, 1999, 5678", "₹30,000"],
+            ["టైర్-5 స్టాండర్డ్ ఫ్యాన్సీ", "0002, 0004, 0008, 0077, 0786, 4567, 4777", "₹20,000"],
+            ["సాధారణ ఛాయిస్ నంబర్", "ప్రస్తుత సిరీస్‌లోని ఇతర నంబర్లు", "₹6,000 (4-వీలర్) · ₹3,000 (2-వీలర్)"],
+            ["రన్నింగ్ నంబర్ రిజర్వేషన్", "ప్రస్తుతం నడుస్తున్న సిరీస్ నంబర్", "₹1,000"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Never apply for a fancy number unless you are available to log in between 2:00 PM and 4:00 PM on the same day — if multiple bidders apply and you fail to participate in the 2–4 PM bidding window, 100% of your reservation fee is forfeited (only active outbid participants get the 90% refund).",
+        "te": "అదే రోజు మధ్యాహ్నం 2:00 నుండి 4:00 గంటల మధ్య లాగిన్ కాగలరని నిర్ధారించుకున్నాకే దరఖాస్తు చేయండి — ఒకవేళ మీరు బిడ్డింగ్ సమయంలో పాల్గొనకపోతే 100% ఫీజు జప్తు అవుతుంది (బిడ్డింగ్‌లో పాల్గొని ఓడిపోయిన వారికి మాత్రమే 90% వాపసు వస్తుంది)."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": { "en": "Telangana Transport Department — Special Number Online e-Bidding Portal", "te": "తెలంగాణ రవాణా శాఖ — ప్రత్యేక నంబర్ల ఆన్‌లైన్ ఇ-బిడ్డింగ్ పోర్టల్" },
+          "url": "https://tgtransport.net/ebidding/",
+          "goRef": "Telangana Motor Vehicles Rules, 1989 (Rule 81 — Reservation of Special Registration Numbers Amendment)",
+          "verify": { "en": "Check live available numbers, slab fee structure, and participate in daily 2–4 PM bidding.", "te": "అందుబాటులో ఉన్న నంబర్లు, ఫీజు స్లాబ్‌లను తనిఖీ చేసి మధ్యాహ్నం 2–4 బిడ్డింగ్‌లో పాల్గొనండి." }
+        },
+        {
+          "type": "portal",
+          "title": { "en": "Telangana Transport Department — Official Citizen Portal", "te": "తెలంగాణ రవాణా శాఖ — అధికారిక పౌర పోర్టల్" },
+          "url": "https://www.tgtransport.net",
+          "goRef": "Motor Vehicles Act, 1988 (Section 41) & TSMV Rules",
+          "verify": { "en": "Verify vehicle permanent registration procedures and RTA office jurisdictions.", "te": "శాశ్వత వాహన రిజిస్ట్రేషన్ విధానాలు మరియు RTA కార్యాలయ పరిధులను తెలుసుకోండి." }
+        }
+      ],
+      "related": []
+    }
+  ]
+}

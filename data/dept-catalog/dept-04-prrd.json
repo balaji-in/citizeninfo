@@ -1,0 +1,1205 @@
+{
+  "deptId": "prrd",
+  "deptNum": "04",
+  "deptName": {
+    "en": "Panchayat Raj & Rural Development (PR&RD)",
+    "te": "పంచాయతీ రాజ్ & గ్రామీణాభివృద్ధి శాఖ"
+  },
+  "portal": "https://pr.telangana.gov.in",
+  "helpline": "1800-200-1001 (RD/MGNREGS) · 1800-599-4007 (Water)",
+  "officialOverview": {
+    "en": "The Telangana Panchayat Raj & Rural Development Department delivers Gram Panchayat civic services (house tax, building and layout permissions, birth/death certificates), rural piped drinking water under Mission Bhagiratha, and 100-day guaranteed MGNREGS employment. It also funds major rural welfare and entrepreneurship initiatives including PMAY-Gramin housing, Swachh Bharat toilet grants, Indira Mahila Shakti SHG micro-enterprises and solar plants, Stree Nidhi loans, and free youth skill training under RSETI and DDU-GKY.",
+    "te": "తెలంగాణ పంచాయతీ రాజ్ & గ్రామీణాభివృద్ధి శాఖ గ్రామ పంచాయతీ పౌర సేవలు (ఇంటి పన్ను, భవన/లేఅవుట్ అనుమతులు, జనన/మరణ పత్రాలు), మిషన్ భగీరథ ద్వారా సురక్షిత తాగునీరు మరియు MGNREGS ద్వారా ఏటా 100 రోజుల ఉపాధి హామీని అందిస్తుంది. అలాగే PMAY-గ్రామీణ గృహ నిర్మాణం, స్వచ్ఛ భారత్ మరుగుదొడ్ల గ్రాంట్, ఇందిర మహిళా శక్తి SHG వ్యాపారాలు & సోలార్ ప్లాంట్లు, స్త్రీ నిధి రుణాలు, RSETI & DDU-GKY ఉచిత గ్రామీణ నైపుణ్య శిక్షణను అందిస్తుంది."
+  },
+  "existingUpgrades": {
+    "rural-gram-panchayat": {
+      "kind": "service",
+      "fees": {
+        "en": "Rural Birth & Death registration within 21 days is ₹0 (MeeSeva user charge ₹35–₹62/₹80 for extra/delayed prints); House Tax (Inti Pannu) and GP Trade Licence fees follow Gram Panchayat assessment slabs; Small residential building permission fees are calculated per sq. m. built-up area + labour cess.",
+        "te": "21 రోజుల్లోపు గ్రామీణ జనన/మరణ నమోదు ₹0 (అదనపు/ఆలస్య ప్రింట్లకు మీసేవ యూజర్ ఛార్జీ ₹35–₹62/₹80); ఇంటి పన్ను & ట్రేడ్ లైసెన్స్ ఫీజులు పంచాయతీ శ్లాబ్ ప్రకారం; చిన్న భవన అనుమతి ఫీజులు నిర్మాణ విస్తీర్ణం & లేబర్ సెస్ ఆధారంగా ఉంటాయి."
+      },
+      "howToPay": {
+        "en": "Pay online via ePanchayat (epanchayat.telangana.gov.in) or TG-bPASS (tgbpass.telangana.gov.in) using UPI, Netbanking, or Debit/Credit Card; or pay at MeeSeva Centres (Cash/UPI/Card) and Gram Panchayat offices against an official numbered ePanchayat receipt.",
+        "te": "ఇ-పంచాయతీ (epanchayat.telangana.gov.in) లేదా TG-bPASS (tgbpass.telangana.gov.in) లో UPI/నెట్‌బ్యాంకింగ్/కార్డు ద్వారా, లేదా మీసేవ కేంద్రాల్లో (నగదు/UPI/కార్డు), లేదా గ్రామ పంచాయతీ కార్యాలయంలో అధికారిక నంబర్ గల రసీదు ద్వారా చెల్లించండి."
+      },
+      "whereToAvail": {
+        "en": "Online at epanchayat.telangana.gov.in, tgbpass.telangana.gov.in, and ts.meeseva.telangana.gov.in; physically at your Gram Panchayat Office (Panchayat Secretary), Mandal Parishad Development Officer (MPDO) office, or nearest MeeSeva Centre.",
+        "te": "ఆన్‌లైన్‌లో epanchayat.telangana.gov.in, tgbpass.telangana.gov.in మరియు ts.meeseva.telangana.gov.in లో; నేరుగా గ్రామ పంచాయతీ కార్యాలయం (పంచాయతీ సెక్రటరీ), MPDO కార్యాలయం లేదా సమీప మీసేవ కేంద్రంలో పొందవచ్చు."
+      },
+      "goRef": "Telangana Panchayat Raj Act, 2018 (Act No. 5 of 2018, Sections 64–79 & Section 114)"
+    },
+    "indira-mahila-shakti-shg": {
+      "kind": "opportunity",
+      "fees": {
+        "en": "₹0 application or registration fee to join an SHG or apply for Vaddi Leni Runalu (0% effective interest bank linkage up to ₹10 lakh–₹20 lakh with 100% state interest reimbursement); ₹0 member fee for ₹10 lakh accident insurance and ₹2 lakh SHG loan waiver cover.",
+        "te": "SHGలో చేరడానికి లేదా వడ్డీ లేని రుణాలకు (₹10 లక్షల–₹20 లక్షల వరకు 100% వడ్డీ రీయింబర్స్‌మెంట్) దరఖాస్తు ఫీజు ₹0; ₹10 లక్షల ప్రమాద బీమా & ₹2 లక్షల రుణ మాఫీ కవర్‌కు సభ్యత్వ ఫీజు ₹0."
+      },
+      "howToPay": {
+        "en": "No fee payable — bank linkage loans and Vaddi Leni Runalu interest reimbursements are credited directly to the SHG bank account via Direct Benefit Transfer (DBT) / bank linkage; monthly EMIs are repaid to the linked bank branch or via VO/TLF digital collection.",
+        "te": "ఎటువంటి ఫీజు చెల్లించాల్సిన అవసరం లేదు — బ్యాంకు రుణాలు & వడ్డీ లేని రుణాల రీయింబర్స్‌మెంట్ నేరుగా SHG బ్యాంకు ఖాతాలోకి DBT / బ్యాంకు లింకేజ్ ద్వారా జమ అవుతాయి; నెలవారీ కిస్తీలు బ్యాంకు లేదా VO/TLF ద్వారా చెల్లించాలి."
+      },
+      "whereToAvail": {
+        "en": "Online via SERP (serp.telangana.gov.in) and MEPMA (efms.serp.telangana.gov.in/MEPMATG/); physically through Village Organization Assistants (VOAs), Mandal Mahila Samakhyas (MMS), and District DRDA offices (rural) or Ward Community Organizers and Municipal MEPMA offices (urban).",
+        "te": "ఆన్‌లైన్‌లో SERP (serp.telangana.gov.in) & MEPMA (efms.serp.telangana.gov.in/MEPMATG/) ద్వారా; గ్రామాల్లో VOAలు, మండల మహిళా సమాఖ్య & జిల్లా DRDA కార్యాలయాల్లో, పట్టణాల్లో వార్డు కమ్యూనిటీ ఆర్గనైజర్లు & మున్సిపల్ MEPMA కార్యాలయాల్లో పొందవచ్చు."
+      },
+      "goRef": "Indira Mahila Shakti Policy & Vaddi Leni Runalu Guidelines (PR&RD / SERP & MA&UD / MEPMA)"
+    },
+    "mgnregs-100-day-work": {
+      "kind": "welfare",
+      "fees": {
+        "en": "₹0 — Completely free statutory employment guarantee. Job Card issuance (within 15 days) and work demand filing are ₹0; Telangana notified MGNREGS wage rate is ₹307/day (FY 2025–26 MoRD notification, revised from ₹300/day in FY 2024–25) paid on task measurement, plus 10% extra allowance if worksite exceeds 5 km.",
+        "te": "₹0 — పూర్తిగా ఉచిత చట్టబద్ధ ఉపాధి హామీ పథకం. జాబ్ కార్డు జారీ & పని డిమాండ్ నమోదు ₹0; తెలంగాణ నోటిఫైడ్ వేతన రేటు రోజుకు ₹307 (FY 2025–26 కేంద్ర గ్రామీణాభివృద్ధి శాఖ నోటిఫికేషన్; పని కొలత ఆధారంగా చెల్లింపు) మరియు 5 కి.మీ దాటితే 10% అదనపు భత్యం."
+      },
+      "howToPay": {
+        "en": "No payment required — earned wages are credited directly to the worker's Aadhaar-seeded (NPCI/ABPS-mapped) bank or post-office savings account within 15 days of muster roll closure via Direct Benefit Transfer (DBT).",
+        "te": "ఎటువంటి చెల్లింపు అవసరం లేదు — చేసిన పని వేతనం మస్టర్ రోల్ ముగిసిన 15 రోజుల్లోపు కార్మికుడి ఆధార్-సీడెడ్ (NPCI/ABPS) బ్యాంకు లేదా పోస్టాఫీసు ఖాతాలో DBT ద్వారా నేరుగా జమ అవుతుంది."
+      },
+      "whereToAvail": {
+        "en": "Online muster roll and payment tracking at nrega.telangana.gov.in and nrega.nic.in; physically at your Gram Panchayat Office (Panchayat Secretary / Field Assistant / Mate) or Mandal Parishad Development Officer (MPDO) office.",
+        "te": "ఆన్‌లైన్ మస్టర్ రోల్ & చెల్లింపుల తనిఖీ కోసం nrega.telangana.gov.in & nrega.nic.in; నేరుగా గ్రామ పంచాయతీ కార్యాలయం (పంచాయతీ సెక్రటరీ / ఫీల్డ్ అసిస్టెంట్) లేదా MPDO కార్యాలయంలో సంప్రదించవచ్చు."
+      },
+      "goRef": "Mahatma Gandhi National Rural Employment Guarantee Act, 2005 (MGNREGA) & MoRD Wage Rate Notification FY 2025–26"
+    },
+    "mission-bhagiratha-rural-water": {
+      "kind": "service",
+      "fees": {
+        "en": "₹0 for standard rural Functional Household Tap Connection (FHTC) installation and 24×7 water-quality lab/Field Test Kit checks; Gram Panchayats may collect a nominal monthly household water user fee only where notified by GP resolution.",
+        "te": "గ్రామీణ ఇంటింటి నల్లా కనెక్షన్ (FHTC) ఏర్పాటు మరియు 24×7 నీటి నాణ్యత పరీక్షలు ₹0 (ఉచితం); గ్రామ పంచాయతీ తీర్మానం ప్రకారం నామమాత్రపు నెలవారీ నీటి వినియోగ ఛార్జీ మాత్రమే వర్తించవచ్చు."
+      },
+      "howToPay": {
+        "en": "No fee payable for new rural tap connection requests or pipeline/quality complaints; where a Gram Panchayat collects a monthly water user charge, pay at the Gram Panchayat Office / ePanchayat against an official numbered GP receipt.",
+        "te": "కొత్త నల్లా కనెక్షన్ దరఖాస్తులకు లేదా ఫిర్యాదులకు ఫీజు లేదు; పంచాయతీ నెలవారీ నీటి రుసుము వసూలు చేసే గ్రామాల్లో పంచాయతీ కార్యాలయం / ఇ-పంచాయతీలో అధికారిక రసీదు తీసుకుని చెల్లించాలి."
+      },
+      "whereToAvail": {
+        "en": "Online via Mission Bhagiratha portal (missionbhagiratha.telangana.gov.in) or ePanchayat (epanchayat.telangana.gov.in), or 24×7 toll-free helpline 1800-599-4007; physically at your Gram Panchayat Office (Panchayat Secretary / Village Waterman) or RWS&S Mandal Assistant Engineer (AE) office.",
+        "te": "ఆన్‌లైన్‌లో missionbhagiratha.telangana.gov.in లేదా epanchayat.telangana.gov.in ద్వారా, లేదా 24×7 టోల్-ఫ్రీ 1800-599-4007లో; నేరుగా గ్రామ పంచాయతీ కార్యాలయం (సెక్రటరీ / వాటర్‌మ్యాన్) లేదా మండల RWS&S AE కార్యాలయంలో పొందవచ్చు."
+      },
+      "goRef": "Telangana RWS&S Mission Bhagiratha Operational Guidelines & Jal Jeevan Mission (FHTC) 100 LPCD Norms"
+    }
+  },
+  "items": [
+    {
+      "id": "indira-mahila-shakti-solar-plants",
+      "deptId": "prrd",
+      "kind": "opportunity",
+      "opportunitySector": "green-energy",
+      "category": "opportunities-schemes",
+      "subcategoryId": "indira-mahila-shakti-enterprises",
+      "officeType": "praja-palana",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "Indira Mahila Shakti SHG Solar Power Plants (1 MW Decentralized Units)",
+        "te": "ఇందిర మహిళా శక్తి SHG సోలార్ పవర్ ప్లాంట్లు (1 MW వికేంద్రీకృత యూనిట్లు)"
+      },
+      "summary": {
+        "en": "Under Telangana's 1,000 MW green-energy target for women Self-Help Groups, Mandal Mahila Samakhyas (MMS) can set up and operate 1 MW ground-mounted solar power plants with TGREDCO technical support and 25-year DISCOM Power Purchase Agreements at ₹3.13/kWh.",
+        "te": "మహిళా స్వయం సహాయక సంఘాల కోసం తెలంగాణ నిర్దేశించిన 1,000 MW గ్రీన్-ఎనర్జీ లక్ష్యంలో భాగంగా, మండల మహిళా సమాఖ్యలు (MMS) TGREDCO సాంకేతిక సహకారంతో 1 MW సోలార్ ప్లాంట్లను ఏర్పాటు చేసి DISCOMలతో యూనిట్‌కు ₹3.13 చొప్పున PPA ద్వారా స్థిర ఆదాయం పొందవచ్చు."
+      },
+      "facts": {
+        "en": [
+          { "label": "Plant Capacity", "value": "1 MW per Mandal Mahila Samakhya (1,000 MW state target)" },
+          { "label": "Approved PPA Tariff", "value": "₹3.13 / kWh (TSERC approved rate with TGSPDCL / TGNPDCL)" },
+          { "label": "Est. Gross Revenue", "value": "~₹4.5 Lakh – ₹5 Lakh / month (~18.3L units/year)" },
+          { "label": "Nodal Agencies", "value": "SERP Telangana + TGREDCO + District DRDA" }
+        ],
+        "te": [
+          { "label": "ప్లాంట్ సామర్థ్యం", "value": "మండల మహిళా సమాఖ్యకు 1 MW (రాష్ట్ర లక్ష్యం 1,000 MW)" },
+          { "label": "ఆమోదిత PPA టారిఫ్", "value": "యూనిట్‌కు ₹3.13 (TGSPDCL / TGNPDCL తో ఒప్పందం)" },
+          { "label": "అంచనా స్థూల ఆదాయం", "value": "నెలకు ~₹4.5 లక్షలు – ₹5 లక్షలు (~18.3L యూనిట్లు/ఏడాది)" },
+          { "label": "నోడల్ సంస్థలు", "value": "SERP తెలంగాణ + TGREDCO + జిల్లా DRDA" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Registered Rural Women Federations: Active Mandal Mahila Samakhyas (MMS) / Zilla Samakhyas federated under SERP (Society for Elimination of Rural Poverty) with clean audit and active bank-linkage track record.",
+          "Land Requirement: Availability of ~4 acres of non-agricultural / barren government land (allotted/leased via District Collectorate) or suitable federation-leased land near an 11 kV / 33 kV DISCOM substation.",
+          "Financial & Technical Readiness: MMS must pass a formal General Body resolution, mobilize margin contribution / bank project loan (supported under Indira Mahila Shakti credit linkage), and sign a Power Purchase Agreement (PPA) with TGSPDCL or TGNPDCL.",
+          "Required Documents: MMS registration certificate, General Body resolution, last 3 years audited financial statements, bank linkage track record, and Revenue/Collectorate land allotment or lease proceedings."
+        ],
+        "te": [
+          "నమోదిత గ్రామీణ మహిళా సమాఖ్యలు: SERP పరిధిలో చురుకుగా ఉండి, స్వచ్ఛమైన ఆడిట్ మరియు బ్యాంకు రుణ చెల్లింపు చరిత్ర గల మండల మహిళా సమాఖ్యలు (MMS) / జిల్లా సమాఖ్యలు అర్హులు.",
+          "భూమి అవసరం: 11 kV / 33 kV DISCOM సబ్‌స్టేషన్‌కు సమీపంలో దాదాపు 4 ఎకరాల సాగుకు పనికిరాని ప్రభుత్వ భూమి (కలెక్టర్ ద్వారా కేటాయింపు/లీజు) లేదా తగిన లీజు భూమి అందుబాటులో ఉండాలి.",
+          "ఆర్థిక & సాంకేతిక నిబంధన: MMS సాధారణ సభ తీర్మానం చేసి, బ్యాంకు ప్రాజెక్ట్ రుణం సమకూర్చుకుని TGSPDCL లేదా TGNPDCL తో దీర్ఘకాలిక PPA ఒప్పందం చేసుకోవాలి.",
+          "అవసరమైన పత్రాలు: MMS రిజిస్ట్రేషన్ పత్రం, తీర్మాన కాపీ, గత 3 ఏళ్ల ఆడిట్ నివేదికలు, బ్యాంకు స్టేట్‌మెంట్, మరియు రెవెన్యూ/కలెక్టరేట్ భూమి కేటాయింపు ఉత్తర్వులు."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Pass a Mandal Mahila Samakhya (MMS) General Body resolution expressing willingness to set up a 1 MW Indira Mahila Shakti Solar Power Plant and submit it to the District Rural Development Officer (DRDO / PD DRDA).",
+          "DRDA and District Collectorate identify ~4 acres of barren/government land near a local 33/11 kV substation and forward the site for joint technical feasibility inspection by TGREDCO and the concerned DISCOM.",
+          "Upon feasibility clearance, TGREDCO facilitates EPC vendor empanelment/tendering and the MMS executes the Power Purchase Agreement (PPA) with TGSPDCL or TGNPDCL at the TSERC-approved ₹3.13/kWh tariff.",
+          "Secure project term loan financing via SERP bank linkage, complete plant installation and grid synchronization with TGREDCO inspection, and receive monthly energy-bill payments directly into the MMS escrow/project bank account."
+        ],
+        "te": [
+          "1 MW ఇందిర మహిళా శక్తి సోలార్ పవర్ ప్లాంట్ ఏర్పాటు కోసం MMS సాధారణ సభ తీర్మానం చేసి జిల్లా గ్రామీణాభివృద్ధి అధికారి (PD DRDA) కు సమర్పించండి.",
+          "స్థానిక 33/11 kV సబ్‌స్టేషన్ సమీపంలో సుమారు 4 ఎకరాల ప్రభుత్వ/బంజరు భూమిని DRDA & కలెక్టరేట్ గుర్తించి, TGREDCO మరియు DISCOM సంయుక్త సాంకేతిక పరిశీలనకు పంపుతాయి.",
+          "సాంకేతిక అనుమతి లభించిన తర్వాత, TGREDCO ద్వారా EPC టెండర్/వెండర్ ఎంపిక పూర్తి చేసి TSERC ఆమోదిత ₹3.13/యూనిట్ ధరకు TGSPDCL/TGNPDCL తో PPA ఒప్పందం చేసుకుంటారు.",
+          "SERP బ్యాంకు లింకేజ్ ద్వారా ప్రాజెక్ట్ రుణం పొంది ప్లాంట్‌ను గ్రిడ్‌కు అనుసంధానం చేస్తారు; ప్రతి నెలా విద్యుత్ విక్రయ ఆదాయం నేరుగా MMS బ్యాంకు ఖాతాలో జమ అవుతుంది."
+        ]
+      },
+      "fees": {
+        "en": "₹0 application fee to SERP/DRDA for MMS proposals. Standard TGREDCO/DISCOM technical feasibility, grid connectivity, and net/gross metering statutory charges apply per TSERC norms; project capex is funded via bank term loan + MMS margin.",
+        "te": "SERP / DRDA వద్ద MMS ప్రతిపాదనలకు దరఖాస్తు ఫీజు ₹0. TSERC నిబంధనల ప్రకారం TGREDCO/DISCOM సాంకేతిక పరిశీలన & గ్రిడ్ కనెక్టివిటీ రుసుములు వర్తిస్తాయి; ప్రాజెక్ట్ వ్యయం బ్యాంకు టర్మ్ లోన్ + MMS వాటా ద్వారా సమకూరుతుంది."
+      },
+      "howToPay": {
+        "en": "No application fee payable to SERP or DRDA. Any statutory DISCOM/TGREDCO connectivity or registration fees are paid officially via DD / RTGS / official TGREDCO or DISCOM e-payment portal from the MMS project account.",
+        "te": "SERP లేదా DRDAకు ఎలాంటి దరఖాస్తు ఫీజు చెల్లించనవసరం లేదు. DISCOM/TGREDCO కనెక్టివిటీ రుసుములు MMS ప్రాజెక్ట్ ఖాతా నుండి అధికారిక DD / RTGS / ఆన్‌లైన్ పోర్టల్ ద్వారా మాత్రమే చెల్లించాలి."
+      },
+      "whereToAvail": {
+        "en": "Online portals: serp.telangana.gov.in and tgredco.telangana.gov.in; physically at your District Rural Development Agency (DRDA — Collectorate IDOC), Mandal Mahila Samakhya (MMS) office, and District TGREDCO Office.",
+        "te": "ఆన్‌లైన్‌లో serp.telangana.gov.in మరియు tgredco.telangana.gov.in పోర్టళ్లలో; నేరుగా జిల్లా DRDA (కలెక్టరేట్ IDOC), మండల మహిళా సమాఖ్య కార్యాలయం మరియు జిల్లా TGREDCO కార్యాలయంలో సంప్రదించవచ్చు."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Solar Project Parameter", "Approved Specification / Rate", "Operational Note"],
+          "te": ["సోలార్ ప్రాజెక్ట్ అంశం", "ఆమోదిత ప్రమాణం / రేటు", "నిర్వహణ వివరాలు"]
+        },
+        "rows": {
+          "en": [
+            ["Standard MMS Plant Size", "1 MW (Ground-Mounted Solar)", "Requires ~4 acres near 33/11 kV substation"],
+            ["TSERC Approved PPA Tariff", "₹3.13 per kWh (unit)", "Long-term PPA with TGSPDCL / TGNPDCL"],
+            ["Estimated Annual Generation", "~18.3 Lakh kWh / year", "Yields ~₹4.5L–₹5L gross monthly billing"],
+            ["Technical & Nodal Support", "TGREDCO + SERP / DRDA", "Pilot plants operational in Khammam & Vikarabad"]
+          ],
+          "te": [
+            ["ప్రామాణిక MMS ప్లాంట్ పరిమాణం", "1 MW (గ్రౌండ్-మౌంటెడ్ సోలార్)", "33/11 kV సబ్‌స్టేషన్ వద్ద ~4 ఎకరాల భూమి అవసరం"],
+            ["TSERC ఆమోదిత PPA టారిఫ్", "యూనిట్‌కు ₹3.13", "TGSPDCL / TGNPDCL తో దీర్ఘకాలిక PPA ఒప్పందం"],
+            ["అంచనా వార్షిక ఉత్పత్తి", "ఏడాదికి ~18.3 లక్షల యూనిట్లు", "నెలకు ~₹4.5L–₹5L స్థూల బిల్లింగ్ ఆదాయం"],
+            ["సాంకేతిక & నోడల్ సహకారం", "TGREDCO + SERP / DRDA", "ఖమ్మం & వికారాబాద్ జిల్లాల్లో పైలట్ ప్లాంట్లు ప్రారంభం"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Select government/leased land within 2–3 km of an existing 33/11 kV substation with sufficient evacuation capacity—long transmission line extensions can sharply inflate project capital cost and reduce net MMS profit after loan EMIs.",
+        "te": "విద్యుత్ తరలింపు సామర్థ్యం ఉన్న 33/11 kV సబ్‌స్టేషన్‌కు 2–3 కి.మీ లోపు ఉన్న ప్రభుత్వ లేదా లీజు భూమిని ఎంచుకోండి—దూరం పెరిగితే లైన్ ఖర్చు పెరిగి MMS నికర లాభం తగ్గుతుంది."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": {
+            "en": "SERP Telangana — Indira Mahila Shakti & SHG Enterprises",
+            "te": "SERP తెలంగాణ — ఇందిర మహిళా శక్తి & SHG వ్యాపారాలు"
+          },
+          "url": "https://serp.telangana.gov.in",
+          "goRef": "Indira Mahila Shakti SHG 1,000 MW Solar Initiative (PR&RD / SERP & Energy Dept)",
+          "verify": {
+            "en": "Verify SERP circulars, MMS eligibility, and district DRDA contact details for SHG solar projects.",
+            "te": "SHG సోలార్ ప్రాజెక్టులకు SERP సర్క్యులర్లు, MMS అర్హత & జిల్లా DRDA వివరాలు చూడండి."
+          }
+        },
+        {
+          "type": "portal",
+          "title": {
+            "en": "TGREDCO — Telangana Renewable Energy Development Corporation",
+            "te": "TGREDCO — తెలంగాణ పునరుత్పాదక ఇంధన అభివృద్ధి సంస్థ"
+          },
+          "url": "https://tgredco.telangana.gov.in",
+          "goRef": "TSERC Approved ₹3.13/kWh Tariff & TGREDCO Solar Implementation Guidelines",
+          "verify": {
+            "en": "Verify solar technical feasibility norms, vendor empanelment, and grid synchronization procedures.",
+            "te": "సోలార్ సాంకేతిక అర్హతలు, వెండర్ల ఎంపిక & గ్రిడ్ అనుసంధాన నిబంధనలను పరిశీలించండి."
+          }
+        },
+        {
+          "type": "portal",
+          "title": {
+            "en": "Panchayat Raj & Rural Development Department, Telangana",
+            "te": "పంచాయతీ రాజ్ & గ్రామీణాభివృద్ధి శాఖ, తెలంగాణ"
+          },
+          "url": "https://pr.telangana.gov.in",
+          "goRef": "Telangana PR&RD Rural Livelihood & Green Energy Convergence Guidelines",
+          "verify": {
+            "en": "Check official PR&RD announcements and rural enterprise notifications.",
+            "te": "PR&RD అధికారిక ప్రకటనలు మరియు గ్రామీణ ఉపాధి ఉత్తర్వులను తనిఖీ చేయండి."
+          }
+        }
+      ],
+      "related": [
+        "indira-mahila-shakti-shg",
+        "indira-mahila-shakti-enterprises",
+        "stree-nidhi-shg-loans"
+      ]
+    },
+    {
+      "id": "indira-mahila-shakti-enterprises",
+      "deptId": "prrd",
+      "kind": "opportunity",
+      "opportunitySector": "women-shg",
+      "category": "opportunities-schemes",
+      "subcategoryId": "indira-mahila-shakti-enterprises",
+      "officeType": "praja-palana",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "Indira Mahila Shakti Micro-Enterprises: Canteens, Petrol Bunks, Paddy Procurement & Saree Units",
+        "te": "ఇందిర మహిళా శక్తి సూక్ష్మ వ్యాపారాలు: క్యాంటీన్లు, పెట్రోల్ బంకులు, ధాన్యం కొనుగోలు & చీరల యూనిట్లు"
+      },
+      "summary": {
+        "en": "Government-backed commercial business verticals reserved for rural SHGs and Village/Mandal federations under SERP: Indira Mahila Shakti Canteens at public offices/hospitals, SHG-run Petrol Bunks, MSP Paddy Procurement Centres, and Stitching/Saree distribution & weaving units.",
+        "te": "SERP పరిధిలోని గ్రామీణ మహిళా సంఘాలు & సమాఖ్యల కోసం ప్రభుత్వ కార్యాలయాలు/ఆసుపత్రుల్లో ఇందిర మహిళా శక్తి క్యాంటీన్లు, SHG పెట్రోల్ బంకులు, MSP ధాన్యం కొనుగోలు కేంద్రాలు, స్కూల్ యూనిఫాం కుట్టు & చీరల యూనిట్లు వంటి వ్యాపార అవకాశాలు."
+      },
+      "facts": {
+        "en": [
+          { "label": "Credit Backing", "value": "0% net interest up to ₹10L–₹20L (Vaddi Leni Runalu)" },
+          { "label": "Enterprise Verticals", "value": "Canteens, Petrol Bunks, Paddy Centres, Stitching/Sarees" },
+          { "label": "Govt Space / Priority", "value": "Collectorates, Hospitals, Bus Stands & MSP Centres" },
+          { "label": "Nodal Agency", "value": "SERP / District DRDA (pr.telangana.gov.in)" }
+        ],
+        "te": [
+          { "label": "రుణ సహకారం", "value": "₹10L–₹20L వరకు 0% వడ్డీ (వడ్డీ లేని రుణాలు)" },
+          { "label": "వ్యాపార విభాగాలు", "value": "క్యాంటీన్లు, పెట్రోల్ బంకులు, ధాన్యం కేంద్రాలు, కుట్టు/చీరలు" },
+          { "label": "ప్రభుత్వ స్థలం / ప్రాధాన్యత", "value": "కలెక్టరేట్లు, ఆసుపత్రులు, బస్టాండ్లు & MSP కేంద్రాలు" },
+          { "label": "నోడల్ సంస్థ", "value": "SERP / జిల్లా DRDA (pr.telangana.gov.in)" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Active Rural SHG / Village Organization (VO) / MMS: Women members (18–60 years) belonging to active Grade-A/B SHGs federated with SERP (or urban MEPMA for municipal canteens) with regular savings and zero loan defaults.",
+          "Sector-Specific Readiness: For Canteens — FSSAI hygiene compliance and 4–6 committed SHG members; for Petrol Bunks — MMS/Federation resolution + Oil Marketing Company (BPCL/IOCL/HPCL) site norms; for Paddy Procurement — VO capacity to manage weighing, tarpaulins, and OPMS data entry.",
+          "Apparel & Saree Verticals: SHGs trained in tailoring get priority contracts for Government School uniform stitching, while weaver collectives and SHGs participate in state saree production/distribution drives.",
+          "Required Documents: SHG/VO/MMS registration & grading certificate, group resolution, member Aadhaar & bank passbooks, PAN card of federation, and FSSAI/trade licence where applicable."
+        ],
+        "te": [
+          "చురుకైన గ్రామీణ SHG / VO / MMS: SERP లో నమోదై క్రమం తప్పకుండా పొదుపు & రుణ చెల్లింపులు చేస్తున్న గ్రేడ్-A/B మహిళా సంఘాలు (18–60 ఏళ్లు) అర్హులు.",
+          "వ్యాపారాల వారీ అర్హతలు: క్యాంటీన్లకు FSSAI ఆహార భద్రతా ప్రమాణాలు & 4–6 మంది సభ్యులు; పెట్రోల్ బంకులకు MMS తీర్మానం & BPCL/IOCL/HPCL స్థల నిబంధనలు; ధాన్యం కొనుగోలుకు కాంటా & OPMS నిర్వహణ సామర్థ్యం ఉండాలి.",
+          "కుట్టు & చీరల యూనిట్లు: కుట్టు శిక్షణ పొందిన SHGలకు ప్రభుత్వ పాఠశాలల యూనిఫారాల కుట్టు కాంట్రాక్టులు; స్థానిక చేనేత/మహిళా సంఘాలకు చీరల తయారీ & పంపిణీ పనుల్లో ప్రాధాన్యత.",
+          "అవసరమైన పత్రాలు: SHG/VO/MMS గ్రేడింగ్ సర్టిఫికెట్, సంఘం తీర్మానం, సభ్యుల ఆధార్ & బ్యాంకు పాస్‌బుక్‌లు, సమాఖ్య పాన్ కార్డు, వర్తించేచోట FSSAI/ట్రేడ్ లైసెన్స్."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Select an enterprise vertical (Indira Mahila Shakti Canteen, Petrol Bunk, Paddy Procurement Centre, Mahila Mart, or Stitching Unit) and pass a formal SHG / VO / MMS resolution.",
+          "Submit the enterprise proposal with member details and grading report to your Mandal Samakhya / APM (Assistant Project Manager) and District Rural Development Agency (DRDA).",
+          "Obtain space allotment or institutional work order (e.g., Collectorate/Hospital canteen space, Civil Supplies Paddy Procurement Centre allotment, or School Education uniform work order) and apply for Vaddi Leni Runalu bank linkage or Stree Nidhi working capital.",
+          "Complete mandatory FSSAI registration / skill orientation, launch operations with digital billing, and claim commission or sales proceeds directly into the SHG/VO bank account."
+        ],
+        "te": [
+          "మహిళా శక్తి క్యాంటీన్, పెట్రోల్ బంకు, ధాన్యం కొనుగోలు కేంద్రం, మహిళా మార్ట్ లేదా కుట్టు యూనిట్లలో ఒక వ్యాపారాన్ని ఎంచుకుని SHG / VO / MMS తీర్మానం చేయండి.",
+          "సభ్యుల వివరాలు & గ్రేడింగ్ నివేదికతో కూడిన ప్రతిపాదనను మండల సమాఖ్య / APM ద్వారా జిల్లా DRDA కార్యాలయానికి సమర్పించండి.",
+          "స్థలం కేటాయింపు లేదా ప్రభుత్వ వర్క్ ఆర్డర్ (కలెక్టరేట్/ఆసుపత్రి క్యాంటీన్, పౌరసరఫరాల ధాన్యం కేంద్రం లేదా స్కూల్ యూనిఫాం ఆర్డర్) పొంది, వడ్డీ లేని బ్యాంకు రుణం లేదా స్త్రీ నిధి వర్కింగ్ క్యాపిటల్ తీసుకోండి.",
+          "FSSAI రిజిస్ట్రేషన్/శిక్షణ పూర్తి చేసి డిజిటల్ బిల్లింగ్‌తో వ్యాపారం ప్రారంభించండి; కమిషన్ లేదా అమ్మకపు ఆదాయం నేరుగా సంఘం/VO ఖాతాలో జమ అవుతుంది."
+        ]
+      },
+      "fees": {
+        "en": "₹0 proposal fee to SERP/DRDA; government-allotted canteen/mart spaces carry subsidized nominal rent/free space per district Collectorate terms. Statutory FSSAI basic registration (₹100/year) or GP Trade Licence fees apply where required.",
+        "te": "SERP / DRDA కు ప్రతిపాదన ఫీజు ₹0; ప్రభుత్వ కార్యాలయాలు/ఆసుపత్రుల్లో క్యాంటీన్ స్థలాలు కలెక్టరేట్ నిబంధనల ప్రకారం ఉచితంగా లేదా నామమాత్రపు అద్దెకు కేటాయిస్తారు. వర్తించేచోట FSSAI రిజిస్ట్రేషన్ (₹100/ఏడాది) లేదా ట్రేడ్ లైసెన్స్ ఫీజు మాత్రమే ఉంటుంది."
+      },
+      "howToPay": {
+        "en": "No fee payable to SERP/DRDA for enterprise allotment. Working capital loans are disbursed via bank linkage / Stree Nidhi directly to the SHG/VO account; FSSAI (foscos.fssai.gov.in) or GP licence fees are paid online via UPI/Netbanking/ePanchayat.",
+        "te": "వ్యాపార కేటాయింపుకు ఎటువంటి ఫీజు చెల్లించనవసరం లేదు. వర్కింగ్ క్యాపిటల్ రుణాలు నేరుగా సంఘం ఖాతాలో జమ అవుతాయి; FSSAI లేదా పంచాయతీ లైసెన్స్ ఫీజులు ఆన్‌లైన్‌లో UPI/నెట్‌బ్యాంకింగ్/ఇ-పంచాయతీ ద్వారా చెల్లించాలి."
+      },
+      "whereToAvail": {
+        "en": "Online at serp.telangana.gov.in and pr.telangana.gov.in; physically at your Village Organization (VO), Mandal Mahila Samakhya (MMS / SERP APM office), and District Rural Development Agency (DRDA) at the District Collectorate.",
+        "te": "ఆన్‌లైన్‌లో serp.telangana.gov.in మరియు pr.telangana.gov.in లో; నేరుగా గ్రామ సంఘం (VO), మండల మహిళా సమాఖ్య (SERP APM కార్యాలయం) మరియు జిల్లా కలెక్టరేట్‌లోని DRDA కార్యాలయంలో సంప్రదించవచ్చు."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Enterprise Vertical", "Support / Revenue Model", "Partner / Nodal Body"],
+          "te": ["వ్యాపార విభాగం", "సహాయం / ఆదాయ విధానం", "భాగస్వామ్య / నోడల్ సంస్థ"]
+        },
+        "rows": {
+          "en": [
+            ["Indira Mahila Shakti Canteens", "Allotted space in Collectorates, Govt Hospitals & Bus Stands + 0% SHG loan", "SERP / DRDA & District Collectorate"],
+            ["SHG Petrol Bunks", "Allotted govt/leased land + OMC dealer margin (e.g., BPCL partnership)", "MMS / Zilla Samakhya + OMCs + DRDA"],
+            ["Paddy Procurement Centres (PPC)", "Commission per quintal of MSP paddy procured via VO", "SERP / VOs + Telangana Civil Supplies Corp."],
+            ["Uniform Stitching & Saree Units", "Guaranteed Govt School uniform stitching orders & saree supply linkage", "SERP SHGs + School Education / Handlooms"]
+          ],
+          "te": [
+            ["ఇందిర మహిళా శక్తి క్యాంటీన్లు", "కలెక్టరేట్లు, ప్రభుత్వ ఆసుపత్రులు & బస్టాండ్లలో స్థలం + 0% రుణం", "SERP / DRDA & జిల్లా కలెక్టరేట్"],
+            ["SHG పెట్రోల్ బంకులు", "ప్రభుత్వ/లీజు స్థలం + ఆయిల్ కంపెనీ (BPCL మొదలైనవి) డీలర్ మార్జిన్", "MMS / జిల్లా సమాఖ్య + OMCలు + DRDA"],
+            ["ధాన్యం కొనుగోలు కేంద్రాలు (PPC)", "VOల ద్వారా MSP ధాన్యం కొనుగోలుపై క్వింటాల్‌కు కమిషన్", "SERP / VOలు + పౌరసరఫరాల సంస్థ"],
+            ["యూనిఫాం కుట్టు & చీరల యూనిట్లు", "ప్రభుత్వ స్కూల్ యూనిఫారాల కుట్టు ఆర్డర్లు & చీరల ఉత్పత్తి లింకేజ్", "SERP SHGలు + విద్యా శాఖ / చేనేత"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "For Paddy Procurement Centres and Canteens, designate 2–3 digitally literate SHG members for OPMS entry, UPI payments, and stock ledgers—transparent daily accounting speeds up Civil Supplies commission releases and repeat government work orders.",
+        "te": "ధాన్యం కొనుగోలు కేంద్రాలు & క్యాంటీన్లలో OPMS ఎంట్రీ, UPI చెల్లింపులు & స్టాక్ రికార్డుల నిర్వహణకు 2–3 మంది డిజిటల్ అవగాహన ఉన్న సభ్యులను నియమించండి—పారదర్శక ఖాతాల వల్ల కమిషన్లు త్వరగా విడుదల అవుతాయి."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": {
+            "en": "SERP Telangana — Indira Mahila Shakti Micro-Enterprises",
+            "te": "SERP తెలంగాణ — ఇందిర మహిళా శక్తి సూక్ష్మ వ్యాపారాలు"
+          },
+          "url": "https://serp.telangana.gov.in",
+          "goRef": "Indira Mahila Shakti Mission Guidelines (PR&RD / SERP)",
+          "verify": {
+            "en": "Verify SHG enterprise verticals, District DRDA contacts, and Vaddi Leni Runalu bank linkage norms.",
+            "te": "SHG వ్యాపార విభాగాలు, జిల్లా DRDA వివరాలు & వడ్డీ లేని రుణ నిబంధనలను పరిశీలించండి."
+          }
+        },
+        {
+          "type": "portal",
+          "title": {
+            "en": "Government of Telangana Official Portal — Indira Mahila Shakti Initiatives",
+            "te": "తెలంగాణ ప్రభుత్వ అధికారిక పోర్టల్ — ఇందిర మహిళా శక్తి"
+          },
+          "url": "https://www.telangana.gov.in",
+          "goRef": "State Flagship Women Empowerment Policy (Canteens, Solar, Petrol Bunks & PPCs)",
+          "verify": {
+            "en": "Verify official state press releases and policy orders on SHG canteens, petrol bunks, and sarees.",
+            "te": "మహిళా శక్తి క్యాంటీన్లు, పెట్రోల్ బంకులు & చీరల పథకంపై ప్రభుత్వ అధికారిక ప్రకటనలు చూడండి."
+          }
+        },
+        {
+          "type": "portal",
+          "title": {
+            "en": "Panchayat Raj & Rural Development Department, Telangana",
+            "te": "పంచాయతీ రాజ్ & గ్రామీణాభివృద్ధి శాఖ, తెలంగాణ"
+          },
+          "url": "https://pr.telangana.gov.in",
+          "goRef": "Telangana PR&RD / DRDA Enterprise Implementation Circulars",
+          "verify": {
+            "en": "Check PR&RD department circulars and district implementation updates.",
+            "te": "PR&RD శాఖ సర్క్యులర్లు మరియు జిల్లాల వారీ అమలు వివరాలను తనిఖీ చేయండి."
+          }
+        }
+      ],
+      "related": [
+        "indira-mahila-shakti-shg",
+        "indira-mahila-shakti-solar-plants",
+        "stree-nidhi-shg-loans"
+      ]
+    },
+    {
+      "id": "stree-nidhi-shg-loans",
+      "deptId": "prrd",
+      "kind": "opportunity",
+      "opportunitySector": "women-shg",
+      "category": "opportunities-schemes",
+      "subcategoryId": "indira-mahila-shakti-enterprises",
+      "officeType": "praja-palana",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "Stree Nidhi Collateral-Free SHG Livelihood & Micro-Enterprise Loans",
+        "te": "స్త్రీ నిధి: తాకట్టు లేని SHG జీవనోపాధి & సూక్ష్మ వ్యాపార రుణాలు"
+      },
+      "summary": {
+        "en": "Fast-track, collateral-free credit for rural and urban SHG women via Stree Nidhi Credit Cooperative Federation Ltd. (jointly promoted by Govt of Telangana & Mandal Samakhyas) to fund dairy, kirana, tailoring, agriculture inputs, and micro-enterprises within 48–72 hours of VO approval.",
+        "te": "తెలంగాణ ప్రభుత్వం & మండల సమాఖ్యల సంయుక్త సంస్థ అయిన స్త్రీ నిధి క్రెడిట్ కోఆపరేటివ్ ఫెడరేషన్ ద్వారా SHG మహిళలకు ఎటువంటి ఆస్తి తాకట్టు లేకుండా పాడి, కిరాణా, కుట్టు, వ్యవసాయ & చిన్న వ్యాపారాలకు 48–72 గంటల్లో తక్షణ రుణాలు."
+      },
+      "facts": {
+        "en": [
+          { "label": "Collateral / Guarantee", "value": "₹0 Collateral (Group peer guarantee via VO)" },
+          { "label": "Interest & Subvention", "value": "~11% p.a. base rate; 0% net under Vaddi Leni Runalu up to ₹10L SHG limit" },
+          { "label": "Repayment Tenure", "value": "24 to 36 months (Monthly EMIs)" },
+          { "label": "Portal & App", "value": "streenidhi.telangana.gov.in · Mana Stree Nidhi App" }
+        ],
+        "te": [
+          { "label": "ఆస్తి తాకట్టు", "value": "₹0 తాకట్టు (గ్రామ సంఘం పూచీకత్తుపై రుణం)" },
+          { "label": "వడ్డీ & రాయితీ", "value": "సహకార వడ్డీ ~11%/ఏడాది; ₹10L వరకు VLR కింద 0% నికర వడ్డీ" },
+          { "label": "తిరిగి చెల్లింపు గడువు", "value": "24 నుండి 36 నెలలు (నెలవారీ కిస్తీలు)" },
+          { "label": "పోర్టల్ & యాప్", "value": "streenidhi.telangana.gov.in · మన స్త్రీ నిధి యాప్" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Active SHG Membership: Woman must be an active member of a SERP (rural) or MEPMA (urban) Self-Help Group for at least 3–6 months with regular monthly thrift savings.",
+          "Repayment Track Record: Applicant's SHG and Village Organization (VO) / Slum-Level Federation (SLF) must have regular EMI repayment status with no overdue defaults.",
+          "Approved Purpose: Loans are sanctioned for productive livelihoods (buffalo/dairy, sheep/goat rearing, kirana shop, tailoring, beauty parlour, petty trade, agri-inputs) or urgent family consumption needs.",
+          "Required Documents: Aadhaar card, active SHG/personal bank passbook, SHG & VO/SLF digital loan resolution via VOA/Community Organizer, and micro-credit plan (MCP)."
+        ],
+        "te": [
+          "చురుకైన SHG సభ్యత్వం: గ్రామీణ SERP లేదా పట్టణ MEPMA మహిళా సంఘంలో కనీసం 3–6 నెలలుగా సభ్యురాలిగా ఉండి క్రమంగా పొదుపు చేస్తుండాలి.",
+          "రుణ చెల్లింపు చరిత్ర: దరఖాస్తుదారు సంఘం మరియు గ్రామ సంఘం (VO) / SLF లో ఎలాంటి బకాయిలు లేకుండా సకాలంలో కిస్తీలు చెల్లిస్తుండాలి.",
+          "రుణ ఉద్దేశ్యం: పాడి పశువులు, గొర్రెలు/మేకలు, కిరాణా దుకాణం, టైలరింగ్, చిన్న వ్యాపారం, వ్యవసాయ అవసరాలు వంటి జీవనోపాధి పనులకు రుణం మంజూరవుతుంది.",
+          "అవసరమైన పత్రాలు: ఆధార్ కార్డు, బ్యాంకు పాస్‌బుక్, VOA ద్వారా SHG & VO డిజిటల్ తీర్మానం మరియు మైక్రో క్రెడిట్ ప్లాన్ (MCP)."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Present your livelihood requirement at your weekly/monthly SHG meeting and pass a group resolution requesting a Stree Nidhi loan.",
+          "Your Village Organization Assistant (VOA) or Ward Community Organizer verifies your SHG savings/repayment ledger and uploads the digital loan application on streenidhi.telangana.gov.in / Mana Stree Nidhi mobile app.",
+          "The Village Organization (VO) / Mandal Samakhya committee approves the Micro-Credit Plan (MCP) digitally; Stree Nidhi regional/central system validates credit limits automatically.",
+          "Sanctioned loan funds are transferred directly into the SHG/member's linked bank account within 48–72 hours of approval; repay EMIs monthly through your VOA or designated bank channel."
+        ],
+        "te": [
+          "మీ మహిళా సంఘం సమావేశంలో మీ జీవనోపాధి అవసరాన్ని తెలిపి, స్త్రీ నిధి రుణం కోసం సంఘం తీర్మానం చేయించుకోండి.",
+          "గ్రామ సంఘ సహాయకురాలు (VOA) / కమ్యూనిటీ ఆర్గనైజర్ మీ పొదుపు & బకాయిల వివరాలను పరిశీలించి streenidhi.telangana.gov.in లేదా మన స్త్రీ నిధి యాప్‌లో ఆన్‌లైన్ దరఖాస్తు అప్‌లోడ్ చేస్తారు.",
+          "గ్రామ సంఘం (VO) / మండల సమాఖ్య కమిటీ మైక్రో క్రెడిట్ ప్లాన్‌ను డిజిటల్‌గా ఆమోదిస్తుంది; స్త్రీ నిధి సిస్టమ్ రుణ పరిమితిని స్వయంచాలకంగా నిర్ధారిస్తుంది.",
+          "ఆమోదం పొందిన 48–72 గంటల్లో రుణ మొత్తం నేరుగా బ్యాంకు ఖాతాలో జమ అవుతుంది; నెలవారీ కిస్తీలను VOA లేదా బ్యాంకు ద్వారా సకాలంలో చెల్లించండి."
+        ]
+      },
+      "fees": {
+        "en": "₹0 middleman or agent fee; ₹0 property mortgage/collateral required. Stree Nidhi charges a cooperative interest rate (~11% p.a. on reducing balance), and SHGs maintaining zero-default repayment qualify for Vaddi Leni Runalu state interest subvention up to the ₹10 lakh SHG limit.",
+        "te": "మధ్యవర్తి ఫీజు ₹0; ఎటువంటి ఆస్తి తాకట్టు అవసరం లేదు. స్త్రీ నిధి సహకార వడ్డీ రేటు (తగ్గుతున్న బ్యాలెన్స్‌పై ~11%/ఏడాది) వర్తిస్తుంది; సకాలంలో చెల్లించే సంఘాలకు ₹10 లక్షల పరిమితి వరకు వడ్డీ లేని రుణాల రాయితీ వర్తిస్తుంది."
+      },
+      "howToPay": {
+        "en": "No upfront fee payable for applying. Monthly loan EMIs are repaid through your VOA/SHG digital collection on the Mana Stree Nidhi app or deposited directly into the designated Stree Nidhi / SHG linked bank account with an instant SMS/digital receipt.",
+        "te": "దరఖాస్తు సమయంలో ఎటువంటి రుసుము చెల్లించనవసరం లేదు. నెలవారీ కిస్తీలను మన స్త్రీ నిధి యాప్ ద్వారా VOA వద్ద లేదా నిర్దేశిత స్త్రీ నిధి / SHG బ్యాంకు ఖాతాలో జమ చేసి తక్షణ SMS/డిజిటల్ రసీదు పొందాలి."
+      },
+      "whereToAvail": {
+        "en": "Online at streenidhi.telangana.gov.in and Mana Stree Nidhi Android app; physically through your Village Organization Assistant (VOA), Mandal Mahila Samakhya (MMS), District Stree Nidhi / DRDA office, or Urban Slum Federation (SLF).",
+        "te": "ఆన్‌లైన్‌లో streenidhi.telangana.gov.in & మన స్త్రీ నిధి యాప్‌లో; నేరుగా గ్రామ సంఘ సహాయకురాలు (VOA), మండల మహిళా సమాఖ్య (MMS), జిల్లా స్త్రీ నిధి / DRDA కార్యాలయం లేదా పట్టణ SLF ద్వారా పొందవచ్చు."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Loan Feature", "Standard Term / Limit", "Notes"],
+          "te": ["రుణ అంశం", "ప్రమాణం / పరిమితి", "వివరాలు"]
+        },
+        "rows": {
+          "en": [
+            ["Individual Livelihood Loan", "Up to ₹1,00,000+ (based on SHG cycle & VO grade)", "No property collateral; VO peer guarantee"],
+            ["SHG / Group Enterprise Limit", "Scales up to ₹10L+ under bank/VLR convergence", "Eligible for 100% interest subvention on timely EMI"],
+            ["Interest Rate & Tenure", "~11% p.a. reducing; 24–36 months EMI", "Instant SMS confirmation on every repayment"],
+            ["Disbursement Speed", "48–72 hours post digital VO approval", "Direct bank transfer without middlemen"]
+          ],
+          "te": [
+            ["వ్యక్తిగత జీవనోపాధి రుణం", "₹1,00,000+ వరకు (సంఘం సైకిల్ & VO గ్రేడ్ బట్టి)", "ఆస్తి తాకట్టు లేదు; గ్రామ సంఘం హామీ"],
+            ["సంఘం / గ్రూప్ వ్యాపార పరిమితి", "బ్యాంకు/VLR సమన్వయంతో ₹10L+ వరకు", "సకాలంలో చెల్లింపుపై 100% వడ్డీ రాయితీ అర్హత"],
+            ["వడ్డీ రేటు & గడువు", "~11%/ఏడాది (తగ్గుతున్న బ్యాలెన్స్); 24–36 నెలలు", "ప్రతి కిస్తీ చెల్లింపుపై తక్షణ SMS రసీదు"],
+            ["రుణ విడుదల సమయం", "డిజిటల్ VO ఆమోదం తర్వాత 48–72 గంటలు", "మధ్యవర్తులు లేకుండా నేరుగా బ్యాంకు ఖాతాలో జమ"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Always insist on the automated SMS receipt from Stree Nidhi whenever you hand over an EMI to your VOA—never pay without verifying your updated loan balance on the Mana Stree Nidhi app or portal.",
+        "te": "VOAకు నెలవారీ కిస్తీ ఇచ్చిన వెంటనే స్త్రీ నిధి నుండి వచ్చే ఆటోమేటిక్ SMS రసీదును తప్పక సరిచూసుకోండి—మన స్త్రీ నిధి యాప్‌లో మీ బకాయి తగ్గిందో లేదో ఎప్పటికప్పుడు తనిఖీ చేసుకోండి."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": {
+            "en": "Stree Nidhi Credit Cooperative Federation Ltd., Telangana",
+            "te": "స్త్రీ నిధి క్రెడిట్ కోఆపరేటివ్ ఫెడరేషన్ లిమిటెడ్, తెలంగాణ"
+          },
+          "url": "https://streenidhi.telangana.gov.in",
+          "goRef": "Telangana Mutually Aided Cooperative Societies Act / Stree Nidhi Credit Guidelines",
+          "verify": {
+            "en": "Check SHG/VO loan status, MIS reports, and district Stree Nidhi nodal contacts.",
+            "te": "SHG/VO రుణ స్థితి, MIS నివేదికలు మరియు జిల్లా స్త్రీ నిధి అధికారుల వివరాలను చూడండి."
+          }
+        },
+        {
+          "type": "portal",
+          "title": {
+            "en": "SERP Telangana — Vaddi Leni Runalu & Bank Linkage",
+            "te": "SERP తెలంగాణ — వడ్డీ లేని రుణాలు & బ్యాంకు లింకేజ్"
+          },
+          "url": "https://serp.telangana.gov.in",
+          "goRef": "Telangana Vaddi Leni Runalu ₹10 Lakh SHG Limit Policy",
+          "verify": {
+            "en": "Verify Vaddi Leni Runalu interest reimbursement rules for timely SHG repayments.",
+            "te": "సకాలంలో చెల్లించే SHGలకు వడ్డీ రీయింబర్స్‌మెంట్ నిబంధనలను పరిశీలించండి."
+          }
+        }
+      ],
+      "related": [
+        "indira-mahila-shakti-shg",
+        "indira-mahila-shakti-enterprises",
+        "rseti-rural-self-employment-training"
+      ]
+    },
+    {
+      "id": "rseti-rural-self-employment-training",
+      "deptId": "prrd",
+      "kind": "opportunity",
+      "opportunitySector": "youth-skills",
+      "category": "opportunities-schemes",
+      "subcategoryId": "rural-skill-entrepreneurship",
+      "officeType": "labour-business",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "RSETI Free Residential Rural Self-Employment & Entrepreneurship Training",
+        "te": "RSETI: గ్రామీణ యువతకు ఉచిత నివాస స్వయం ఉపాధి & వ్యాపార శిక్షణ"
+      },
+      "summary": {
+        "en": "District-level Rural Self Employment Training Institutes (RSETIs), anchored by Lead Commercial Banks with MoRD & SERP/DRDA support, offer 100% free 1–6 week residential skill courses (food, hostel, tools included) plus 2-year handholding and MUDRA/PMEGP bank loan linkage for rural youth aged 18–45.",
+        "te": "ప్రతి జిల్లాలో లీడ్ బ్యాంకులు & MoRD/SERP సహకారంతో నడిచే RSETI కేంద్రాల్లో 18–45 ఏళ్ల గ్రామీణ యువతకు ఉచిత భోజనం & వసతితో 1–6 వారాల స్వయం ఉపాధి శిక్షణ, సర్టిఫికెట్ మరియు MUDRA/PMEGP బ్యాంకు రుణ సహకారం లభిస్తాయి."
+      },
+      "facts": {
+        "en": [
+          { "label": "Training & Hostel Fee", "value": "₹0 (100% Free Training, Food & Lodging)" },
+          { "label": "Eligible Age", "value": "18 to 45 years (Rural unemployed youth)" },
+          { "label": "Course Duration", "value": "1 to 6 weeks (60+ self-employment trades)" },
+          { "label": "Post-Training Support", "value": "2-year handholding + MUDRA / PMEGP credit linkage" }
+        ],
+        "te": [
+          { "label": "శిక్షణ & వసతి ఫీజు", "value": "₹0 (పూర్తిగా ఉచిత శిక్షణ, భోజనం & హాస్టల్)" },
+          { "label": "వయోపరిమితి", "value": "18 నుండి 45 సంవత్సరాలు (గ్రామీణ నిరుద్యోగ యువత)" },
+          { "label": "శిక్షణ కాలం", "value": "1 నుండి 6 వారాలు (60+ స్వయం ఉపాధి కోర్సులు)" },
+          { "label": "శిక్షణ తర్వాత సహాయం", "value": "2 ఏళ్ల మార్గదర్శకత్వం + MUDRA / PMEGP బ్యాంకు రుణ సహాయం" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Age & Residency: Unemployed rural youth aged 18 to 45 years residing in Gram Panchayat areas of Telangana.",
+          "Priority Categories: BPL / rural poor households, SHG women and their family members, MGNREGS job-card family youth, and aspiring micro-entrepreneurs (even with basic literacy for trade courses).",
+          "Commitment: Willingness to attend full-time residential training at the district RSETI campus and launch a self-employment unit post-training.",
+          "Required Documents: Aadhaar card, Ration/BPL card or SHG/MGNREGS proof, educational certificate (if applicable), bank passbook, and 2 passport photographs."
+        ],
+        "te": [
+          "వయస్సు & నివాసం: తెలంగాణలోని గ్రామ పంచాయతీ ప్రాంతాలకు చెందిన 18 నుండి 45 సంవత్సరాల మధ్య వయస్సు గల గ్రామీణ నిరుద్యోగ యువతీ యువకులు.",
+          "ప్రాధాన్యత వర్గాలు: BPL / గ్రామీణ పేద కుటుంబాలు, SHG మహిళలు & వారి కుటుంబ సభ్యులు, MGNREGS జాబ్ కార్డు కుటుంబాల యువతకు ప్రాధాన్యత.",
+          "శిక్షణ నిబద్ధత: జిల్లా RSETI క్యాంపస్‌లో పూర్తి స్థాయి నివాస శిక్షణకు హాజరై శిక్షణ అనంతరం స్వయం ఉపాధి ప్రారంభించే ఆసక్తి ఉండాలి.",
+          "అవసరమైన పత్రాలు: ఆధార్ కార్డు, రేషన్/BPL కార్డు లేదా SHG/జాబ్ కార్డు రుజువు, విద్యార్హత పత్రాలు, బ్యాంకు పాస్‌బుక్ మరియు 2 పాస్‌పోర్ట్ ఫోటోలు."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Check upcoming batch schedules at your District RSETI centre (anchored by the district's Lead Bank such as SBI, Union Bank, Canara Bank, etc.) or via your Mandal Samakhya / DRDA office.",
+          "Submit the free RSETI admission form offline at the district RSETI office, through your SERP Village Organization Assistant (VOA), or during Mandal skill mobilization camps.",
+          "Attend brief counselling/interview for trade selection (e.g., Dairy & Vermicompost, Tailoring, AC/Fridge Repair, Mobile Repair, Beauty Parlour, Poultry, Food Processing) and join the 1–6 week free residential batch.",
+          "Complete practical assessment to receive the NCVET/MoRD-recognized RSETI certificate, then work with RSETI faculty (2-year handholding) to submit a project report for MUDRA, Stree Nidhi, or PMEGP bank credit."
+        ],
+        "te": [
+          "మీ జిల్లా RSETI కేంద్రం (SBI, యూనియన్ బ్యాంక్, కెనరా బ్యాంక్ వంటి లీడ్ బ్యాంకుల ఆధ్వర్యంలో) లేదా మండల సమాఖ్య / DRDA కార్యాలయంలో రాబోయే బ్యాచ్‌ల షెడ్యూల్ తెలుసుకోండి.",
+          "జిల్లా RSETI కార్యాలయంలో నేరుగా లేదా SERP VOA / మండల నైపుణ్య శిబిరాల ద్వారా ఉచిత ప్రవేశ దరఖాస్తు సమర్పించండి.",
+          "పాడి పరిశ్రమ, టైలరింగ్, AC/ఫ్రిడ్జ్ రిపేర్, మొబైల్ రిపేర్, బ్యూటీ పార్లర్, పౌల్ట్రీ, ఫుడ్ ప్రాసెసింగ్ వంటి కోర్సుల్లో ఒకదాన్ని ఎంపిక చేసుకుని 1–6 వారాల ఉచిత నివాస శిక్షణ పొందండి.",
+          "ప్రాక్టికల్ పరీక్ష పూర్తి చేసి RSETI సర్టిఫికెట్ పొందిన తర్వాత, RSETI అధ్యాపకుల సహకారంతో (2 ఏళ్ల హ్యాండ్‌హోల్డింగ్) MUDRA, స్త్రీ నిధి లేదా PMEGP బ్యాంకు రుణం కోసం ప్రాజెక్ట్ రిపోర్ట్ సమర్పించండి."
+        ]
+      },
+      "fees": {
+        "en": "₹0 — Completely free of cost. Tuition, workshop tools/raw materials, shared hostel accommodation, meals, and assessment certification are fully funded by the Sponsor Bank and Ministry of Rural Development (MoRD).",
+        "te": "₹0 — పూర్తిగా ఉచితం. శిక్షణ, ప్రాక్టికల్ సామగ్రి, హాస్టల్ వసతి, భోజనం మరియు సర్టిఫికేషన్ ఖర్చులన్నీ స్పాన్సర్ బ్యాంకు & కేంద్ర గ్రామీణాభివృద్ధి శాఖ (MoRD) భరిస్తాయి."
+      },
+      "howToPay": {
+        "en": "No payment required at any stage — RSETI training, boarding, and lodging are 100% free. Do not pay any agent or middleman for admission or bank loan forwarding.",
+        "te": "ఏ దశలోనూ డబ్బు చెల్లించాల్సిన అవసరం లేదు — RSETI శిక్షణ, భోజనం & వసతి 100% ఉచితం. ప్రవేశం లేదా బ్యాంకు రుణం కోసం మధ్యవర్తులకు డబ్బు ఇవ్వకండి."
+      },
+      "whereToAvail": {
+        "en": "Online directories and guidelines at nirdpr.org.in/rseti/, rural.gov.in, and serp.telangana.gov.in; physically at your District RSETI Campus, District DRDA office, Lead District Manager (LDM) bank office, or Mandal Mahila Samakhya.",
+        "te": "ఆన్‌లైన్ వివరాలు nirdpr.org.in/rseti/, rural.gov.in మరియు serp.telangana.gov.in లో; నేరుగా మీ జిల్లా RSETI క్యాంపస్, జిల్లా DRDA కార్యాలయం, LDM బ్యాంకు కార్యాలయం లేదా మండల మహిళా సమాఖ్యలో సంప్రదించవచ్చు."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["RSETI Program Aspect", "Standard Provision", "Details"],
+          "te": ["RSETI శిక్షణ అంశం", "అధికారిక సదుపాయం", "వివరాలు"]
+        },
+        "rows": {
+          "en": [
+            ["Fee, Hostel & Food", "₹0 (100% Free Residential)", "Funded by MoRD & Sponsor Commercial Bank"],
+            ["Course Duration & Trades", "1 to 6 weeks · 60+ trades", "Agri-allied, Technical Repair, Apparel, Food, Services"],
+            ["Target Age & Group", "18–45 years (Rural youth)", "Priority to BPL, SHG families & MGNREGS households"],
+            ["Credit & Handholding", "2-year follow-up support", "Project report help for MUDRA / PMEGP / Stree Nidhi loans"]
+          ],
+          "te": [
+            ["ఫీజు, వసతి & భోజనం", "₹0 (100% ఉచిత నివాస శిక్షణ)", "MoRD & స్పాన్సర్ బ్యాంకు ద్వారా పూర్తి నిధులు"],
+            ["కోర్సు కాలం & ట్రేడ్లు", "1 నుండి 6 వారాలు · 60+ కోర్సులు", "వ్యవసాయ అనుబంధ, టెక్నికల్ రిపేర్, కుట్టు, ఫుడ్, సేవలు"],
+            ["వయోపరిమితి & అర్హత", "18–45 ఏళ్లు (గ్రామీణ యువత)", "BPL, SHG & MGNREGS కుటుంబాలకు ప్రాధాన్యత"],
+            ["రుణ సహకారం", "2 ఏళ్ల నిరంతర మార్గదర్శకత్వం", "MUDRA / PMEGP / స్త్రీ నిధి రుణాలకు ప్రాజెక్ట్ రిపోర్ట్ సహాయం"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "An RSETI completion certificate significantly boosts bank confidence when applying for PM MUDRA or PMEGP self-employment loans—ask the RSETI Director for a formal credit-linkage forwarding letter to your nearest Lead Bank branch.",
+        "te": "PM ముద్రా లేదా PMEGP స్వయం ఉపాధి రుణాలకు దరఖాస్తు చేసేటప్పుడు RSETI సర్టిఫికెట్ బ్యాంకులకు బలమైన నమ్మకాన్ని ఇస్తుంది—మీ సమీప బ్యాంకు బ్రాంచ్‌కు RSETI డైరెక్టర్ ద్వారా సిఫార్సు లేఖ తీసుకోండి."
+      },
+      "sources": [
+        {
+          "type": "national",
+          "title": {
+            "en": "NIRDPR — RSETI National Portal & District Directory",
+            "te": "NIRDPR — RSETI జాతీయ పోర్టల్ & జిల్లాల డైరెక్టరీ"
+          },
+          "url": "https://nirdpr.org.in/rseti/",
+          "goRef": "Ministry of Rural Development (MoRD) RSETI Scheme Guidelines",
+          "verify": {
+            "en": "Verify district RSETI centres, course durations, and MoRD residential norms.",
+            "te": "జిల్లాల వారీగా RSETI కేంద్రాలు, కోర్సుల కాలవ్యవధి & MoRD నిబంధనలను పరిశీలించండి."
+          }
+        },
+        {
+          "type": "national",
+          "title": {
+            "en": "Ministry of Rural Development (MoRD), Government of India",
+            "te": "కేంద్ర గ్రామీణాభివృద్ధి మంత్రిత్వ శాఖ (MoRD)"
+          },
+          "url": "https://rural.gov.in",
+          "goRef": "MoRD Rural Self-Employment Training Institutes Framework",
+          "verify": {
+            "en": "Verify national RSETI policy guidelines and bank credit linkage mandates.",
+            "te": "జాతీయ RSETI విధాన మార్గదర్శకాలు & బ్యాంకు రుణ సహకార వివరాలను చూడండి."
+          }
+        },
+        {
+          "type": "portal",
+          "title": {
+            "en": "SERP Telangana — Rural Livelihoods & Skill Convergence",
+            "te": "SERP తెలంగాణ — గ్రామీణ జీవనోపాధి & నైపుణ్య సమన్వయం"
+          },
+          "url": "https://serp.telangana.gov.in",
+          "goRef": "Telangana PR&RD / SERP District RSETI Mobilization Circulars",
+          "verify": {
+            "en": "Connect with District DRDA and Mandal Samakhya teams for batch schedules.",
+            "te": "బ్యాచ్ షెడ్యూల్స్ కోసం జిల్లా DRDA & మండల సమాఖ్యల వివరాలను చూడండి."
+          }
+        }
+      ],
+      "related": [
+        "ddu-gky-rural-youth-skills",
+        "stree-nidhi-shg-loans",
+        "indira-mahila-shakti-enterprises"
+      ]
+    },
+    {
+      "id": "ddu-gky-rural-youth-skills",
+      "deptId": "prrd",
+      "kind": "opportunity",
+      "opportunitySector": "youth-skills",
+      "category": "opportunities-schemes",
+      "subcategoryId": "rural-skill-entrepreneurship",
+      "officeType": "labour-business",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "DDU-GKY / EGMM Free Placement-Linked Skill Training for Rural Youth",
+        "te": "DDU-GKY / EGMM: గ్రామీణ యువతకు ఉచిత నైపుణ్య శిక్షణ & ఉద్యోగ కల్పన"
+      },
+      "summary": {
+        "en": "Deen Dayal Upadhyaya Grameen Kaushalya Yojana (DDU-GKY), implemented in Telangana by EGMM under PR&RD/SERP, offers 100% free 3–12 month residential and non-residential vocational training (with free hostel, food, uniforms & travel) and a mandatory ≥70% job placement guarantee at minimum wages or higher.",
+        "te": "తెలంగాణ PR&RD / SERP పరిధిలోని EGMM ద్వారా అమలయ్యే DDU-GKY పథకం కింద గ్రామీణ యువతకు ఉచిత వసతి, భోజనం, యూనిఫారాలతో 3–12 నెలల వృత్తి విద్యా శిక్షణ మరియు కనీసం 70% మందికి కనీస వేతనం లేదా అంతకంటే ఎక్కువ జీతంతో ఉద్యోగ కల్పన లభిస్తుంది."
+      },
+      "facts": {
+        "en": [
+          { "label": "Training & Hostel Fee", "value": "₹0 (Free training, food, lodging, uniform & tablets/books)" },
+          { "label": "Eligible Age", "value": "15–35 years (Up to 45 yrs for Women, SC/ST, PwDs, PVTGs)" },
+          { "label": "Placement Mandate", "value": "≥70% trained youth placed in regular wage jobs" },
+          { "label": "State Agency & Portals", "value": "EGMM Telangana · kaushal.rural.gov.in · ddugky.gov.in" }
+        ],
+        "te": [
+          { "label": "శిక్షణ & హాస్టల్ ఫీజు", "value": "₹0 (ఉచిత శిక్షణ, భోజనం, వసతి, యూనిఫాం & పుస్తకాలు)" },
+          { "label": "వయోపరిమితి", "value": "15–35 ఏళ్లు (మహిళలు, SC/ST, దివ్యాంగులు, PVTGలకు 45 ఏళ్ల వరకు)" },
+          { "label": "ఉద్యోగ హామీ", "value": "శిక్షణ పొందిన వారిలో కనీసం 70% మందికి రెగ్యులర్ ఉద్యోగాలు" },
+          { "label": "రాష్ట్ర సంస్థ & పోర్టల్స్", "value": "EGMM తెలంగాణ · kaushal.rural.gov.in · ddugky.gov.in" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Rural Poor Youth (Age 15–35; up to 45): Rural youth residing in Telangana Gram Panchayats; upper age limit relaxed to 45 years for women, SC/ST, Persons with Disabilities (PwDs), and Particularly Vulnerable Tribal Groups (PVTGs).",
+          "Household Qualification: Youth from BPL/white ration card families, MGNREGS job-card households (15+ days work), SHG member families (SERP), or AAY/RSBY rural households.",
+          "Education Level: Courses available from Class 5/8/10 pass up to Intermediate/ITI/Graduates across sectors like Retail, Healthcare, Hospitality, Logistics, IT/ITeS, Apparel, and Electronics.",
+          "Required Documents: Aadhaar card, Ration/BPL card or MGNREGS Job Card / SHG certificate, caste certificate (if SC/ST/BC), educational marks memo, active bank passbook, and 3 photos."
+        ],
+        "te": [
+          "గ్రామీణ పేద యువత (15–35 ఏళ్లు; 45 ఏళ్ల వరకు): తెలంగాణ గ్రామ పంచాయతీల్లో నివసించే యువత; మహిళలు, SC/ST, దివ్యాంగులు & PVTGలకు గరిష్ట వయోపరిమితి 45 సంవత్సరాల వరకు సడలింపు.",
+          "కుటుంబ అర్హత: BPL/తెల్ల రేషన్ కార్డు కుటుంబాలు, MGNREGS జాబ్ కార్డు (15+ రోజుల పని), లేదా SERP మహిళా సంఘాల కుటుంబ సభ్యులు అర్హులు.",
+          "విద్యార్హత: 5వ/8వ/10వ తరగతి నుండి ఇంటర్/ITI/డిగ్రీ వరకు రిటైల్, హెల్త్‌కేర్, హాస్పిటాలిటీ, లాజిస్టిక్స్, IT, ఎలక్ట్రానిక్స్ వంటి రంగాల్లో కోర్సులు ఉంటాయి.",
+          "అవసరమైన పత్రాలు: ఆధార్ కార్డు, రేషన్/BPL కార్డు లేదా జాబ్ కార్డు / SHG పత్రం, కుల ధృవపత్రం, మార్కుల మెమో, బ్యాంకు పాస్‌బుక్ మరియు 3 ఫోటోలు."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Register online on the Kaushal Bharat portal (kaushal.rural.gov.in) or attend an EGMM / District DRDA job & skill mobilization camp at your Mandal Parishad or Gram Panchayat.",
+          "Undergo free aptitude counselling with the EGMM/DDU-GKY Project Implementing Agency (PIA) to choose an industry-aligned trade (3 to 12 months duration).",
+          "Join the residential or non-residential training batch—receive free study kit, uniforms, English/IT/soft-skills training (EWRC), and free food & hostel accommodation for residential batches.",
+          "Pass the third-party Sector Skill Council assessment, receive your NCVET/SSC certificate, attend guaranteed placement drives, and avail post-placement travel/settling support (tracked for 12 months)."
+        ],
+        "te": [
+          "కౌశల్ భారత్ పోర్టల్ (kaushal.rural.gov.in) లో ఆన్‌లైన్‌లో నమోదు చేసుకోండి లేదా మీ మండలం/గ్రామ పంచాయతీలో జరిగే EGMM / DRDA నైపుణ్య శిబిరాలకు హాజరవ్వండి.",
+          "EGMM / DDU-GKY ప్రాజెక్ట్ అమలు సంస్థ (PIA) కౌన్సిలింగ్ ద్వారా మీ ఆసక్తికి తగ్గ 3 నుండి 12 నెలల ఉద్యోగ ఆధారిత కోర్సును ఎంచుకోండి.",
+          "ఉచిత శిక్షణ, పుస్తకాలు, యూనిఫారాలు, ఇంగ్లీష్/కంప్యూటర్ (EWRC) శిక్షణ మరియు నివాస బ్యాచ్‌లకు ఉచిత హాస్టల్ & భోజన సదుపాయంతో కోర్సు పూర్తి చేయండి.",
+          "సెక్టార్ స్కిల్ కౌన్సిల్ పరీక్షలో ఉత్తీర్ణత సాధించి సర్టిఫికెట్ పొందిన తర్వాత క్యాంపస్ ప్లేస్‌మెంట్ల ద్వారా ఉద్యోగం పొందండి; ఉద్యోగంలో చేరిన తర్వాత పోస్ట్-ప్లేస్‌మెంట్ సహాయం కూడా అందుతుంది."
+        ]
+      },
+      "fees": {
+        "en": "₹0 — 100% Government-funded. Tuition, NCVET assessment, uniforms, learning kits, food, and hostel accommodation (for residential centres) are completely free, plus post-placement support allowances where applicable.",
+        "te": "₹0 — 100% ప్రభుత్వ నిధులతో ఉచితం. శిక్షణ, పరీక్ష ఫీజు, యూనిఫాం, పుస్తకాలు, భోజనం మరియు హాస్టల్ వసతి పూర్తిగా ఉచితం; ఉద్యోగం వచ్చిన తర్వాత స్థిరపడేందుకు భత్యం కూడా లభిస్తుంది."
+      },
+      "howToPay": {
+        "en": "No fee payable by the candidate or parent at any point. Post-placement allowances (where applicable under DDU-GKY norms) are credited via DBT to the trainee's bank account.",
+        "te": "విద్యార్థులు లేదా తల్లిదండ్రులు ఏ దశలోనూ ఒక్క రూపాయి కూడా చెల్లించాల్సిన అవసరం లేదు. వర్తించే పోస్ట్-ప్లేస్‌మెంట్ భత్యాలు నేరుగా అభ్యర్థి బ్యాంకు ఖాతాలో DBT ద్వారా జమ అవుతాయి."
+      },
+      "whereToAvail": {
+        "en": "Online at kaushal.rural.gov.in and ddugky.gov.in; physically at Telangana EGMM / EWRC centres, District Rural Development Agency (DRDA) skill wings, and Mandal Samakhya mobilization desks.",
+        "te": "ఆన్‌లైన్‌లో kaushal.rural.gov.in మరియు ddugky.gov.in లో; నేరుగా తెలంగాణ EGMM / EWRC శిక్షణ కేంద్రాలు, జిల్లా DRDA నైపుణ్య విభాగం మరియు మండల సమాఖ్యల వద్ద దరఖాస్తు చేసుకోవచ్చు."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["DDU-GKY / EGMM Component", "Entitlement / Norm", "Verification"],
+          "te": ["DDU-GKY / EGMM అంశం", "అర్హత / సదుపాయం", "పరిశీలన"]
+        },
+        "rows": {
+          "en": [
+            ["Training, Food & Hostel", "₹0 (Fully funded residential / non-residential)", "Includes uniform, tablet/books & SSC exam fee"],
+            ["Duration & Trades", "3, 6, 9, or 12 months (576–2,304 hours)", "Retail, Healthcare, IT, Hospitality, Logistics, etc."],
+            ["Placement Guarantee", "Minimum 70% placement of trained candidates", "Regular job paying ≥ statutory minimum wage"],
+            ["Post-Placement Support", "₹1,000–₹1,500/month (2–6 months depending on city)", "Direct DBT transfer to trainee bank account"]
+          ],
+          "te": [
+            ["శిక్షణ, భోజనం & వసతి", "₹0 (పూర్తిగా ఉచిత నివాస/రోజువారీ శిక్షణ)", "యూనిఫాం, పుస్తకాలు & పరీక్ష ఫీజు ఉచితం"],
+            ["కోర్సు కాలం & రంగాలు", "3, 6, 9 లేదా 12 నెలలు (576–2,304 గంటలు)", "రిటైల్, హెల్త్‌కేర్, IT, హాస్పిటాలిటీ, లాజిస్టిక్స్"],
+            ["ఉద్యోగ హామీ", "శిక్షణ పొందిన వారిలో కనీసం 70% ప్లేస్‌మెంట్", "కనీస వేతనం లేదా అంతకంటే ఎక్కువ జీతంతో ఉద్యోగం"],
+            ["పోస్ట్-ప్లేస్‌మెంట్ భత్యం", "నెలకు ₹1,000–₹1,500 (నగరం బట్టి 2–6 నెలలు)", "నేరుగా అభ్యర్థి బ్యాంకు ఖాతాలో DBT జమ"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Before joining any private DDU-GKY training centre, verify on kaushal.rural.gov.in that the Project Implementing Agency (PIA) is officially active in Telangana and always confirm the promised job location and take-home salary in writing before accepting placement.",
+        "te": "ఏదైనా ప్రైవేట్ శిక్షణ కేంద్రంలో చేరే ముందు అది kaushal.rural.gov.in లో తెలంగాణకు ఆమోదిత PIA నా కాదా సరిచూసుకోండి మరియు ఉద్యోగంలో చేరే ముందే జీతం & ఉద్యోగ స్థలం వివరాలను రాతపూర్వకంగా తీసుకోండి."
+      },
+      "sources": [
+        {
+          "type": "national",
+          "title": {
+            "en": "DDU-GKY Official Portal — Ministry of Rural Development",
+            "te": "DDU-GKY అధికారిక పోర్టల్ — కేంద్ర గ్రామీణాభివృద్ధి శాఖ"
+          },
+          "url": "https://ddugky.gov.in",
+          "goRef": "DDU-GKY Standard Operating Procedures (SOP) & MoRD Placement Guidelines",
+          "verify": {
+            "en": "Verify DDU-GKY eligibility, age relaxations, ≥70% placement norms, and active Telangana PIAs.",
+            "te": "DDU-GKY అర్హతలు, వయోపరిమితి సడలింపులు, ≥70% ఉద్యోగ నిబంధనలు & ఆమోదిత కేంద్రాలను చూడండి."
+          }
+        },
+        {
+          "type": "national",
+          "title": {
+            "en": "Kaushal Bharat Portal — Rural Youth Candidate Registration",
+            "te": "కౌశల్ భారత్ పోర్టల్ — గ్రామీణ యువత ఆన్‌లైన్ నమోదు"
+          },
+          "url": "https://kaushal.rural.gov.in",
+          "goRef": "National DDU-GKY Candidate Mobilization & Tracking Portal",
+          "verify": {
+            "en": "Register online for free skill training courses and search nearby Telangana training centres.",
+            "te": "ఉచిత నైపుణ్య శిక్షణ కోసం ఆన్‌లైన్‌లో నమోదు చేసుకుని సమీప కేంద్రాలను వెతకండి."
+          }
+        },
+        {
+          "type": "portal",
+          "title": {
+            "en": "SERP & PR&RD Telangana — EGMM State Nodal Implementation",
+            "te": "SERP & PR&RD తెలంగాణ — EGMM రాష్ట్ర నోడల్ అమలు"
+          },
+          "url": "https://serp.telangana.gov.in",
+          "goRef": "Telangana PR&RD / EGMM DDU-GKY State Implementation Framework",
+          "verify": {
+            "en": "Check Telangana District DRDA skill mobilization contacts and EWRC centres.",
+            "te": "జిల్లా DRDA నైపుణ్య విభాగాలు మరియు EGMM-EWRC కేంద్రాల వివరాలను తనిఖీ చేయండి."
+          }
+        }
+      ],
+      "related": [
+        "rseti-rural-self-employment-training",
+        "mgnregs-100-day-work",
+        "indira-mahila-shakti-shg"
+      ]
+    },
+    {
+      "id": "swachh-bharat-gramin-ihhl",
+      "deptId": "prrd",
+      "kind": "welfare",
+      "opportunitySector": "welfare-grant",
+      "category": "government-rural",
+      "subcategoryId": "rural-sanitation-housing",
+      "officeType": "praja-palana",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "Swachh Bharat Mission (Grameen) IHHL ₹12,000 Household Toilet Grant",
+        "te": "స్వచ్ఛ భారత్ మిషన్ (గ్రామీణ): ఇంటింటి మరుగుదొడ్డి నిర్మాణానికి ₹12,000 గ్రాంట్"
+      },
+      "summary": {
+        "en": "Eligible rural households in Telangana without a functional toilet receive ₹12,000 direct financial assistance under Swachh Bharat Mission (Grameen) Phase II to build an Individual Household Latrine (IHHL) with twin-pit / safe-disposal infrastructure, transferred via Aadhaar DBT after geo-tagged verification.",
+        "te": "తెలంగాణ గ్రామీణ ప్రాంతాల్లో మరుగుదొడ్డి లేని అర్హులైన కుటుంబాలకు స్వచ్ఛ భారత్ మిషన్ (గ్రామీణ) ఫేజ్-II కింద వ్యక్తిగత మరుగుదొడ్డి (IHHL) నిర్మాణానికి ₹12,000 ఆర్థిక సహాయం ఆధార్-లింక్డ్ DBT ద్వారా జియో-ట్యాగ్ పరిశీలన తర్వాత బ్యాంకు ఖాతాలో జమ అవుతుంది."
+      },
+      "facts": {
+        "en": [
+          { "label": "Grant Amount", "value": "₹12,000 per household (100% subsidy, non-repayable)" },
+          { "label": "Disbursement Mode", "value": "Direct Benefit Transfer (DBT) in 2 stages after geo-tagging" },
+          { "label": "Application Fee", "value": "₹0 (Free via sbm.gov.in or Gram Panchayat)" },
+          { "label": "Official Portal", "value": "sbm.gov.in · pr.telangana.gov.in" }
+        ],
+        "te": [
+          { "label": "గ్రాంట్ మొత్తం", "value": "కుటుంబానికి ₹12,000 (100% రాయితీ, తిరిగి చెల్లించనవసరం లేదు)" },
+          { "label": "చెల్లింపు విధానం", "value": "జియో-ట్యాగ్ ఫోటోల తర్వాత 2 విడతల్లో DBT జమ" },
+          { "label": "దరఖాస్తు ఫీజు", "value": "₹0 (sbm.gov.in లేదా గ్రామ పంచాయతీ ద్వారా ఉచితం)" },
+          { "label": "అధికారిక పోర్టల్", "value": "sbm.gov.in · pr.telangana.gov.in" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "No Existing Toilet: Rural household living in a Telangana Gram Panchayat that does not have an existing functional toilet and has not previously received an IHHL subsidy.",
+          "BPL & Identified APL Categories: All BPL / white ration card rural families, plus identified APL households belonging to SC/ST, small and marginal farmers, landless labourers with homestead, physically handicapped persons, and women-headed households.",
+          "PMAY-G / Indiramma Convergence: Newly sanctioned rural houses without a toilet can avail the ₹12,000 IHHL grant in convergence with housing assistance.",
+          "Required Documents: Aadhaar card, active Aadhaar-seeded bank passbook, Gram Panchayat House/Assessment number or ration card, and mobile number for OTP registration."
+        ],
+        "te": [
+          "మరుగుదొడ్డి లేని కుటుంబాలు: తెలంగాణ గ్రామ పంచాయతీలో నివసిస్తూ, ఇప్పటివరకు మరుగుదొడ్డి లేని మరియు గతంలో IHHL సబ్సిడీ పొందని గ్రామీణ కుటుంబాలు అర్హులు.",
+          "BPL & గుర్తింపు పొందిన APL వర్గాలు: అన్ని BPL/తెల్ల రేషన్ కార్డు కుటుంబాలతో పాటు SC/ST, చిన్న/సన్నకారు రైతులు, భూమి లేని కూలీలు, దివ్యాంగులు & మహిళా యజమానుల APL కుటుంబాలు అర్హులు.",
+          "గృహ నిర్మాణ సమన్వయం: PMAY-G లేదా ఇందిరమ్మ ఇళ్ల కింద కొత్తగా ఇల్లు కట్టుకునేవారు మరుగుదొడ్డి నిర్మాణానికి ₹12,000 గ్రాంట్‌ను కలిపి పొందవచ్చు.",
+          "అవసరమైన పత్రాలు: ఆధార్ కార్డు, ఆధార్-లింక్డ్ బ్యాంకు పాస్‌బుక్, పంచాయతీ ఇంటి నంబర్ / రేషన్ కార్డు మరియు OTP కోసం మొబైల్ నంబర్."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Apply online via Citizen Registration on sbm.gov.in (using your mobile number as Login ID) OR submit a written request with Aadhaar & bank passbook to your Gram Panchayat Secretary / Village Water & Sanitation Committee.",
+          "Gram Panchayat Secretary / MPDO team conducts physical verification to confirm the household does not already have a toilet and approves the IHHL application on the SBM-G MIS.",
+          "Construct the toilet following twin-leach-pit or septic-tank sanitation standards; the Panchayat Secretary / Field Assistant uploads geo-tagged before-and-after construction photos.",
+          "Track your sanction and DBT payment status on sbm.gov.in; ₹12,000 is credited directly to your Aadhaar-seeded bank account (typically in two installments or post-completion verification)."
+        ],
+        "te": [
+          "sbm.gov.in పోర్టల్‌లో Citizen Registration ద్వారా ఆన్‌లైన్‌లో దరఖాస్తు చేయండి లేదా గ్రామ పంచాయతీ సెక్రటరీకి ఆధార్ & బ్యాంకు పాస్‌బుక్‌తో దరఖాస్తు ఇవ్వండి.",
+          "పంచాయతీ సెక్రటరీ / MPDO సిబ్బంది మీ ఇంటికి వచ్చి మరుగుదొడ్డి లేదని నిర్ధారించుకుని SBM-G పోర్టల్‌లో ఆమోదిస్తారు.",
+          "రెండు గుంతల (ట్విన్-పిట్) లేదా సెప్టిక్ ట్యాంక్ పద్ధతిలో మరుగుదొడ్డి నిర్మాణం పూర్తి చేయండి; పంచాయతీ సిబ్బంది నిర్మాణానికి ముందు & తర్వాత జియో-ట్యాగ్ ఫోటోలు అప్‌లోడ్ చేస్తారు.",
+          "sbm.gov.in లో మీ దరఖాస్తు & చెల్లింపు స్థితిని తనిఖీ చేసుకోండి; ₹12,000 నేరుగా మీ ఆధార్-లింక్డ్ బ్యాంకు ఖాతాలో జమ అవుతుంది."
+        ]
+      },
+      "fees": {
+        "en": "₹0 — Completely free government sanitation welfare grant. Eligible beneficiaries receive ₹12,000 financial incentive (no application fee, no deduction, no repayment).",
+        "te": "₹0 — పూర్తిగా ఉచిత ప్రభుత్వ పారిశుద్ధ్య సంక్షేమ గ్రాంట్. అర్హులైన కుటుంబాలకు ₹12,000 ప్రోత్సాహకం అందుతుంది (ఎలాంటి దరఖాస్తు ఫీజు లేదా కోత ఉండదు)."
+      },
+      "howToPay": {
+        "en": "No fee payable by the citizen — the ₹12,000 grant is credited directly to the beneficiary's Aadhaar-linked bank account via Direct Benefit Transfer (DBT).",
+        "te": "పౌరులు ఎలాంటి రుసుము చెల్లించనవసరం లేదు — ₹12,000 గ్రాంట్ నేరుగా లబ్ధిదారుని ఆధార్-లింక్డ్ బ్యాంకు ఖాతాలో DBT ద్వారా జమ అవుతుంది."
+      },
+      "whereToAvail": {
+        "en": "Online at sbm.gov.in (Citizen IHHL Application); physically at your Gram Panchayat Office (Panchayat Secretary), Mandal Parishad Development Officer (MPDO) office, or District Water & Sanitation Mission (DWSM / DRDA).",
+        "te": "ఆన్‌లైన్‌లో sbm.gov.in (Citizen IHHL Application) ద్వారా; నేరుగా గ్రామ పంచాయతీ కార్యాలయం (సెక్రటరీ), MPDO కార్యాలయం లేదా జిల్లా నీటి & పారిశుద్ధ్య మిషన్ (DWSM / DRDA) లో పొందవచ్చు."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["SBM-G IHHL Component", "Grant / Norm", "Payment Condition"],
+          "te": ["SBM-G IHHL అంశం", "గ్రాంట్ / ప్రమాణం", "చెల్లింపు నిబంధన"]
+        },
+        "rows": {
+          "en": [
+            ["Total IHHL Financial Incentive", "₹12,000 per eligible rural household", "100% Central-State grant; non-repayable"],
+            ["Installment / Verification Mode", "2 installments or post-completion DBT", "Requires geo-tagged photos by GP Secretary"],
+            ["Technical Sanitation Standard", "Twin-pit / safe onsite containment + superstructure", "Water availability & safe faecal sludge disposal"],
+            ["Grievance / Escalation", "MPDO / District Collectorate DWSM / 1800-200-1001", "Check application status online on sbm.gov.in"]
+          ],
+          "te": [
+            ["మొత్తం IHHL ఆర్థిక ప్రోత్సాహకం", "అర్హులైన గ్రామీణ కుటుంబానికి ₹12,000", "100% కేంద్ర-రాష్ట్ర గ్రాంట్; తిరిగి చెల్లించనవసరం లేదు"],
+            ["విడతల / పరిశీలన విధానం", "2 విడతల్లో లేదా పూర్తి తర్వాత DBT", "GP సెక్రటరీ జియో-ట్యాగ్ ఫోటోలు తప్పనిసరి"],
+            ["నిర్మాణ సాంకేతిక ప్రమాణం", "ట్విన్-పిట్ / సురక్షిత ట్యాంక్ & పైకప్పు", "నీటి వసతి & సురక్షిత వ్యర్థాల నిర్వహణ"],
+            ["ఫిర్యాదులు / సహాయం", "MPDO / జిల్లా DWSM / 1800-200-1001", "sbm.gov.in లో ఆన్‌లైన్ స్థితిని చూడవచ్చు"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Build a twin-leach-pit toilet instead of an unscientific single pit or open drain—twin pits automatically convert waste into safe compost over time and are mandatory to pass SBM-G geo-tag verification without rejection.",
+        "te": "ఒకే గుంత కాకుండా శాస్త్రీయమైన రెండు గుంతల (ట్విన్-పిట్) మరుగుదొడ్డి నిర్మించండి—ఇది వ్యర్థాలను ఎరువుగా మారుస్తుంది మరియు SBM-G జియో-ట్యాగ్ తనిఖీలో ఎటువంటి అభ్యంతరం లేకుండా ఆమోదం పొందుతుంది."
+      },
+      "sources": [
+        {
+          "type": "national",
+          "title": {
+            "en": "Swachh Bharat Mission (Grameen) Official Portal — IHHL Application",
+            "te": "స్వచ్ఛ భారత్ మిషన్ (గ్రామీణ) అధికారిక పోర్టల్ — IHHL దరఖాస్తు"
+          },
+          "url": "https://sbm.gov.in",
+          "goRef": "Swachh Bharat Mission (Grameen) Phase II Operational Guidelines (Ministry of Jal Shakti)",
+          "verify": {
+            "en": "Apply online for IHHL ₹12,000 grant, track application status, and view village ODF+ reports.",
+            "te": "IHHL ₹12,000 గ్రాంట్ కోసం ఆన్‌లైన్‌లో దరఖాస్తు చేసి స్థితిని తనిఖీ చేయండి."
+          }
+        },
+        {
+          "type": "portal",
+          "title": {
+            "en": "Telangana Panchayat Raj & Rural Development (PR&RD) Portal",
+            "te": "తెలంగాణ పంచాయతీ రాజ్ & గ్రామీణాభివృద్ధి శాఖ (PR&RD)"
+          },
+          "url": "https://pr.telangana.gov.in",
+          "goRef": "Telangana PR&RD / DWSM Rural Sanitation Implementation Guidelines",
+          "verify": {
+            "en": "Verify district sanitation mission guidelines and Gram Panchayat execution norms.",
+            "te": "జిల్లా పారిశుద్ధ్య మిషన్ నిబంధనలు & గ్రామ పంచాయతీ అమలు వివరాలను చూడండి."
+          }
+        }
+      ],
+      "related": [
+        "pmay-gramin-rural-housing",
+        "rural-gram-panchayat",
+        "mission-bhagiratha-rural-water"
+      ]
+    },
+    {
+      "id": "pmay-gramin-rural-housing",
+      "deptId": "prrd",
+      "kind": "welfare",
+      "opportunitySector": "housing-urban",
+      "category": "housing-property",
+      "subcategoryId": "rural-sanitation-housing",
+      "officeType": "praja-palana",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "PMAY-Gramin Rural Housing Grant & Indiramma Indlu Convergence",
+        "te": "PMAY-గ్రామీణ గృహ నిర్మాణ గ్రాంట్ & ఇందిరమ్మ ఇళ్ల సమన్వయం"
+      },
+      "summary": {
+        "en": "Pradhan Mantri Awaas Yojana - Gramin (PMAY-G) provides ₹1.20 lakh unit assistance (₹1.30 lakh in notified hilly/IAP areas) plus 90–95 days of MGNREGS labour wages and ₹12,000 SBM-G toilet grant to houseless/kutcha-house rural families. In Telangana, PMAY-G is converged with the state's ₹5 lakh Indiramma Indlu housing scheme.",
+        "te": "గ్రామీణ ప్రాంతాల్లో ఇల్లు లేని లేదా పూరిళ్లలో నివసించే కుటుంబాలకు PMAY-గ్రామీణ కింద ₹1.20 లక్షల నిర్మాణ సహాయం (కొండ/IAP ప్రాంతాల్లో ₹1.30 లక్షలు), 90–95 రోజుల MGNREGS ఉపాధి వేతనాలు & ₹12,000 మరుగుదొడ్డి గ్రాంట్ అందుతాయి. తెలంగాణలో ఇది ₹5 లక్షల ఇందిరమ్మ ఇళ్ల పథకంతో సమన్వయం చేయబడింది."
+      },
+      "facts": {
+        "en": [
+          { "label": "PMAY-G Unit Grant", "value": "₹1.20 Lakh (Plain) · ₹1.30 Lakh (Hilly/IAP)" },
+          { "label": "State Convergence", "value": "Up to ₹5 Lakh total with Telangana Indiramma Indlu" },
+          { "label": "MGNREGS + Toilet", "value": "90–95 days unskilled wages + ₹12,000 IHHL (SBM-G)" },
+          { "label": "Official Portals", "value": "pmayg.nic.in · pr.telangana.gov.in" }
+        ],
+        "te": [
+          { "label": "PMAY-G యూనిట్ గ్రాంట్", "value": "₹1.20 లక్షలు (మైదాన) · ₹1.30 లక్షలు (కొండ/IAP)" },
+          { "label": "రాష్ట్ర పథక సమన్వయం", "value": "తెలంగాణ ఇందిరమ్మ ఇళ్ల కింద మొత్తం ₹5 లక్షల వరకు సహాయం" },
+          { "label": "MGNREGS + మరుగుదొడ్డి", "value": "90–95 రోజుల ఉపాధి వేతనం + ₹12,000 IHHL (SBM-G)" },
+          { "label": "అధికారిక పోర్టల్స్", "value": "pmayg.nic.in · pr.telangana.gov.in" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "SECC 2011 / Awaas+ / Gram Sabha Verification: Houseless rural families or households living in 0, 1, or 2 room kutcha-wall and kutcha-roof houses listed in the PMAY-G Permanent Waitlist (Awaas+) and prioritized/verified by Gram Sabha.",
+          "Exclusion Criteria: Families owning a pucca house, motorized two/three/four-wheeler or fishing boat, mechanized agricultural equipment, Kisan Credit Card ≥₹50,000, or having a government employee / income-tax payer are excluded under PMAY-G norms.",
+          "House Specification & Woman Ownership: Minimum 25 sq. m. pucca house with hygienic cooking space; allotment is strictly in the name of the woman or jointly with husband.",
+          "Required Documents: Aadhaar card, active Aadhaar-seeded bank passbook, MGNREGS Job Card (for 90/95-day labour convergence), land/patta proof (or govt house-site allotment), and Praja Paalana / Gram Sabha verification ID."
+        ],
+        "te": [
+          "SECC 2011 / ఆవాస్+ / గ్రామ సభ ఆమోదం: ఇల్లు లేని లేదా 0, 1, 2 గదుల మట్టి గోడలు/తాటాకు పైకప్పు ఇళ్లలో నివసించే PMAY-G వెయిట్‌లిస్ట్ & గ్రామ సభ ఆమోదించిన కుటుంబాలు అర్హులు.",
+          "అనర్హత నిబంధనలు: ఇప్పటికే పక్కా ఇల్లు ఉన్నవారు, మోటారు వాహనాలు, వ్యవసాయ యంత్రాలు, ₹50,000+ కిసాన్ క్రెడిట్ కార్డు ఉన్నవారు లేదా ప్రభుత్వ ఉద్యోగులు/ఆదాయపు పన్ను చెల్లింపుదారులు అనర్హులు.",
+          "నిర్మాణ ప్రమాణం & మహిళా యాజమాన్యం: కనీసం 25 చ.మీ పక్కా ఇల్లు & వంటగది ఉండాలి; ఇంటి మంజూరు మహిళ పేరు మీద లేదా భార్యాభర్తల ఉమ్మడి పేరు మీద ఉంటుంది.",
+          "అవసరమైన పత్రాలు: ఆధార్ కార్డు, ఆధార్-లింక్డ్ బ్యాంకు పాస్‌బుక్, MGNREGS జాబ్ కార్డు, ఇంటి స్థలం పట్టా/పత్రాలు మరియు ప్రజాపాలన / గ్రామ సభ నమోదు వివరాలు."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Check your name in the PMAY-G Permanent Waitlist / Awaas+ beneficiary list on pmayg.nic.in (Stakeholders -> IAY/PMAYG Beneficiary) or during your village Gram Sabha.",
+          "Once prioritized by the Gram Sabha and sanctioned by the MPDO/District Housing team, receive your PMAY-G House Sanction Order (and check state Indiramma Indlu convergence eligibility).",
+          "Construct the house in stages (Foundation/Basement, Lintel/Walls, Roof Slab, Completion); get each stage geo-tagged on the AwaasApp by the Panchayat/Housing official.",
+          "Receive phased DBT installments directly into your Aadhaar-seeded bank account, plus 90–95 days of MGNREGS construction wages and ₹12,000 SBM-G toilet assistance."
+        ],
+        "te": [
+          "pmayg.nic.in (Stakeholders -> IAY/PMAYG Beneficiary) లో లేదా మీ గ్రామ సభలో PMAY-G / ఆవాస్+ లబ్ధిదారుల జాబితాలో మీ పేరు ఉందో లేదో తనిఖీ చేసుకోండి.",
+          "గ్రామ సభ ఆమోదం & MPDO/హౌసింగ్ అధికారుల మంజూరు తర్వాత PMAY-G మంజూరు ఉత్తర్వు పొందండి (తెలంగాణ ఇందిరమ్మ ఇళ్ల సమన్వయ అర్హతను కూడా పరిశీలించండి).",
+          "పునాది, గోడలు, రూఫ్ శ్లాబ్ & తుది పూర్తి దశల వారీగా నిర్మాణం చేపట్టి, ప్రతి దశలో పంచాయతీ/హౌసింగ్ అధికారి ద్వారా AwaasApp లో జియో-ట్యాగ్ ఫోటోలు తీయించండి.",
+          "ప్రతి దశ పూర్తయిన వెంటనే మీ ఆధార్-లింక్డ్ బ్యాంకు ఖాతాలో విడతల వారీగా DBT నిధులు, అదనంగా 90–95 రోజుల MGNREGS వేతనం & ₹12,000 మరుగుదొడ్డి గ్రాంట్ పొందండి."
+        ]
+      },
+      "fees": {
+        "en": "₹0 — Completely free government housing welfare scheme. PMAY-G provides ₹1.20 lakh (plain) / ₹1.30 lakh (hilly/IAP) + 90–95 MGNREGS workdays + ₹12,000 IHHL, and converges in Telangana with ₹5 lakh Indiramma Indlu assistance for eligible beneficiaries.",
+        "te": "₹0 — పూర్తిగా ఉచిత ప్రభుత్వ గృహ నిర్మాణ పథకం. PMAY-G కింద ₹1.20 లక్షలు (మైదాన) / ₹1.30 లక్షలు (కొండ/IAP) + 90–95 MGNREGS పని దినాలు + ₹12,000 మరుగుదొడ్డి గ్రాంట్, మరియు తెలంగాణ ఇందిరమ్మ ఇళ్ల కింద అర్హులకు ₹5 లక్షల వరకు సహాయం అందుతుంది."
+      },
+      "howToPay": {
+        "en": "No payment required — all housing installments, MGNREGS wages, and SBM-G toilet grants are credited directly to the beneficiary's bank account via Direct Benefit Transfer (DBT).",
+        "te": "ఎటువంటి డబ్బు చెల్లించాల్సిన అవసరం లేదు — గృహ నిర్మాణ విడతలు, MGNREGS వేతనాలు & మరుగుదొడ్డి గ్రాంట్ అన్నీ నేరుగా లబ్ధిదారుని బ్యాంకు ఖాతాలో DBT ద్వారా జమ అవుతాయి."
+      },
+      "whereToAvail": {
+        "en": "Online at pmayg.nic.in and pr.telangana.gov.in; physically at your Gram Panchayat Office (Gram Sabha / Panchayat Secretary), Mandal Parishad Development Officer (MPDO) office, and District Housing / Collectorate Praja Palana desk.",
+        "te": "ఆన్‌లైన్‌లో pmayg.nic.in మరియు pr.telangana.gov.in లో; నేరుగా గ్రామ పంచాయతీ కార్యాలయం (గ్రామ సభ / సెక్రటరీ), MPDO కార్యాలయం మరియు జిల్లా హౌసింగ్ / కలెక్టరేట్ ప్రజాపాలన కేంద్రంలో సంప్రదించవచ్చు."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Housing & Convergence Component", "Financial Support", "Condition"],
+          "te": ["గృహ నిర్మాణ & సమన్వయ అంశం", "ఆర్థిక సహాయం", "నిబంధన"]
+        },
+        "rows": {
+          "en": [
+            ["PMAY-G Unit Grant (Plain / Hilly-IAP)", "₹1.20 Lakh / ₹1.30 Lakh", "DBT in 3–4 geo-tagged construction stages"],
+            ["Telangana State Convergence (Indiramma Indlu)", "Up to ₹5.00 Lakh total state housing support", "Phased DBT across basement, walls, roof & finish"],
+            ["MGNREGS Unskilled Labour Convergence", "90–95 person-days of wage employment", "Credited to beneficiary/worker MGNREGS Job Card"],
+            ["SBM-G Toilet Convergence (IHHL)", "₹12,000 additional sanitation grant", "Mandatory household toilet construction with home"]
+          ],
+          "te": [
+            ["PMAY-G యూనిట్ గ్రాంట్ (మైదాన / కొండ-IAP)", "₹1.20 లక్షలు / ₹1.30 లక్షలు", "3–4 జియో-ట్యాగ్ దశల్లో DBT చెల్లింపు"],
+            ["తెలంగాణ రాష్ట్ర సమన్వయం (ఇందిరమ్మ ఇళ్లు)", "మొత్తం ₹5.00 లక్షల వరకు రాష్ట్ర సహాయం", "పునాది, గోడలు, శ్లాబ్ & తుది దశల్లో DBT"],
+            ["MGNREGS ఉపాధి శ్రమ సమన్వయం", "90–95 రోజుల ఉపాధి హామీ వేతనం", "లబ్ధిదారుని MGNREGS జాబ్ కార్డుకు జమ"],
+            ["SBM-G మరుగుదొడ్డి సమన్వయం (IHHL)", "₹12,000 అదనపు పారిశుద్ధ్య గ్రాంట్", "ఇంటితో పాటు మరుగుదొడ్డి నిర్మాణం తప్పనిసరి"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Always attend the Gram Sabha when housing priority lists are read out, and never pay any middleman for Awaas+ survey inclusion or geo-tagging—every stage photo and FTO (Fund Transfer Order) can be tracked publicly by your registration ID on pmayg.nic.in.",
+        "te": "గ్రామ సభలో ఇళ్ల జాబితాలు చదివినప్పుడు తప్పక హాజరవ్వండి; ఆవాస్+ జాబితాలో పేరు లేదా జియో-ట్యాగింగ్ కోసం ఎవరికీ లంచం ఇవ్వకండి—ప్రతి దశ ఫోటో & FTO చెల్లింపును pmayg.nic.in లో మీ ఐడీతో నేరుగా చూసుకోవచ్చు."
+      },
+      "sources": [
+        {
+          "type": "national",
+          "title": {
+            "en": "Pradhan Mantri Awaas Yojana - Gramin (PMAY-G) National Portal",
+            "te": "ప్రధానమంత్రి ఆవాస్ యోజన - గ్రామీణ (PMAY-G) జాతీయ పోర్టల్"
+          },
+          "url": "https://pmayg.nic.in",
+          "goRef": "MoRD PMAY-G Framework for Implementation & Permanent Waitlist Guidelines",
+          "verify": {
+            "en": "Check Awaas+ beneficiary list, FTO installment tracking, and sanctioned house details.",
+            "te": "ఆవాస్+ లబ్ధిదారుల జాబితా, FTO విడతల చెల్లింపులు & మంజూరు వివరాలు తనిఖీ చేయండి."
+          }
+        },
+        {
+          "type": "portal",
+          "title": {
+            "en": "Telangana Panchayat Raj & Rural Development (PR&RD)",
+            "te": "తెలంగాణ పంచాయతీ రాజ్ & గ్రామీణాభివృద్ధి శాఖ (PR&RD)"
+          },
+          "url": "https://pr.telangana.gov.in",
+          "goRef": "Telangana Indiramma Indlu & PMAY-G Convergence Implementation Guidelines",
+          "verify": {
+            "en": "Verify Gram Sabha housing selection norms and MGNREGS/SBM-G convergence circulars.",
+            "te": "గ్రామ సభ ఎంపిక నిబంధనలు & MGNREGS/SBM-G సమన్వయ ఉత్తర్వులను చూడండి."
+          }
+        },
+        {
+          "type": "national",
+          "title": {
+            "en": "Swachh Bharat Mission (Grameen) — IHHL Toilet Convergence",
+            "te": "స్వచ్ఛ భారత్ మిషన్ (గ్రామీణ) — మరుగుదొడ్డి సమన్వయం"
+          },
+          "url": "https://sbm.gov.in",
+          "goRef": "SBM-G Phase II Housing Convergence Norm (₹12,000 IHHL)",
+          "verify": {
+            "en": "Verify household toilet grant mapping for newly constructed rural homes.",
+            "te": "కొత్త గ్రామీణ ఇళ్లకు ₹12,000 మరుగుదొడ్డి గ్రాంట్ మ్యాపింగ్ వివరాలను చూడండి."
+          }
+        }
+      ],
+      "related": [
+        "indiramma-indlu",
+        "swachh-bharat-gramin-ihhl",
+        "mgnregs-100-day-work"
+      ]
+    },
+    {
+      "id": "gram-panchayat-building-layout-permission",
+      "deptId": "prrd",
+      "kind": "service",
+      "opportunitySector": null,
+      "category": "housing-property",
+      "subcategoryId": "rural-panchayat",
+      "officeType": "meeseva",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "Gram Panchayat Building & Layout Permissions (e-Panchayat / TG-bPASS)",
+        "te": "గ్రామ పంచాయతీ భవన & లేఅవుట్ అనుమతులు (ఇ-పంచాయతీ / TG-bPASS)"
+      },
+      "summary": {
+        "en": "Under Section 114 of the Telangana Panchayat Raj Act, 2018, Gram Panchayats directly approve residential buildings up to 300 sq. m. and Ground+2 floors (≤10m height) within 15 days. Larger buildings, commercial complexes, and land layouts require technical sanction from DTCP or the jurisdictional Urban Development Authority (HMDA/KUDA/etc.) via TG-bPASS.",
+        "te": "తెలంగాణ పంచాయతీ రాజ్ చట్టం 2018 సెక్షన్ 114 ప్రకారం, 300 చ.మీ వరకు స్థలంలో గ్రౌండ్+2 అంతస్తుల (≤10 మీటర్ల ఎత్తు) నివాస భవనాలకు గ్రామ పంచాయతీ 15 రోజుల్లో అనుమతి ఇస్తుంది. అంతకంటే పెద్ద భవనాలు, కమర్షియల్ కట్టడాలు & లేఅవుట్లకు TG-bPASS ద్వారా DTCP లేదా UDA (HMDA/KUDA) సాంకేతిక ఆమోదం తప్పనిసరి."
+      },
+      "facts": {
+        "en": [
+          { "label": "GP Direct Limit", "value": "Plot ≤300 sq. m. & Height ≤10m (G+2) — 15-day SLA" },
+          { "label": "Above-Limit / Layouts", "value": "Mandatory DTCP / UDA (HMDA/KUDA) Technical Approval" },
+          { "label": "Governing Law", "value": "Telangana Panchayat Raj Act, 2018 (Section 114)" },
+          { "label": "Online Portals", "value": "tgbpass.telangana.gov.in · epanchayat.telangana.gov.in" }
+        ],
+        "te": [
+          { "label": "పంచాయతీ నేరుగా అనుమతి", "value": "స్థలం ≤300 చ.మీ & ఎత్తు ≤10 మీ (G+2) — 15 రోజుల గడువు" },
+          { "label": "పెద్ద భవనాలు / లేఅవుట్లు", "value": "DTCP / UDA (HMDA/KUDA) సాంకేతిక అనుమతి తప్పనిసరి" },
+          { "label": "చట్టబద్ధ నిబంధన", "value": "తెలంగాణ పంచాయతీ రాజ్ చట్టం, 2018 (సెక్షన్ 114)" },
+          { "label": "ఆన్‌లైన్ పోర్టల్స్", "value": "tgbpass.telangana.gov.in · epanchayat.telangana.gov.in" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Clear Title & Non-Agricultural Land: Plot owner must hold a registered Sale Deed / Gift Deed / Gram Kantam possession proof; agricultural land outside Gram Kantam must have NALA conversion before layout or building approval.",
+          "GP Direct Permission Scope (Section 114(3)): Only residential buildings with site area ≤300 sq. m. and height ≤10m (Ground + 2 Floors) inside approved layouts or Gram Kantam can be approved directly by the Gram Panchayat.",
+          "DTCP / UDA Mandatory Scope: Any building above 300 sq. m. or G+2, commercial/industrial buildings, and ALL land sub-divisions/layouts require DTCP or HMDA/UDA technical sanction before Gram Panchayat final release.",
+          "Required Documents: Registered Sale Deed, Link Documents, Encumbrance Certificate (EC), LRS/DTCP layout approval copy (if outside Gram Kantam), NALA proceedings (if applicable), site & building plan by licensed architect/engineer, and Aadhaar."
+        ],
+        "te": [
+          "స్పష్టమైన యాజమాన్యం & NALA: దరఖాస్తుదారునికి రిజిస్టర్డ్ సేల్ డీడ్ / గిఫ్ట్ డీడ్ / గ్రామ కంఠం హక్కు పత్రాలు ఉండాలి; గ్రామ కంఠం వెలుపల వ్యవసాయ భూమి అయితే NALA మార్పిడి ఉత్తర్వులు తప్పనిసరి.",
+          "పంచాయతీ నేరుగా అనుమతి పరిధి (సెక్షన్ 114(3)): ఆమోదిత లేఅవుట్ లేదా గ్రామ కంఠంలో ≤300 చ.మీ స్థలం & ≤10 మీటర్ల ఎత్తు (G+2) ఉన్న నివాస భవనాలకు మాత్రమే పంచాయతీ నేరుగా అనుమతి ఇవ్వగలదు.",
+          "DTCP / UDA తప్పనిసరి పరిధి: 300 చ.మీ లేదా G+2 దాటిన భవనాలు, వాణిజ్య కట్టడాలు మరియు అన్ని భూమి లేఅవుట్లకు DTCP లేదా HMDA/UDA సాంకేతిక ఆమోదం తప్పనిసరి.",
+          "అవసరమైన పత్రాలు: సేల్ డీడ్, లింక్ డాక్యుమెంట్లు, EC, DTCP/LRS లేఅవుట్ కాపీ, NALA ఉత్తర్వు, లైసెన్స్ పొందిన ఇంజనీర్ భవన ప్లాన్ మరియు ఆధార్."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Verify whether your village plot lies inside Gram Kantam, an approved DTCP/UDA layout, or an Urban Development Authority (HMDA/KUDA/etc.) master-plan zone.",
+          "Submit the online building or layout permission application on TG-bPASS (tgbpass.telangana.gov.in) or ePanchayat / Gram Panchayat office with ownership deed, EC, and licensed engineer's building plan.",
+          "Pay the system-calculated building permit fee, development charges, betterment charges (if UDA zone), and labour cess online via TG-bPASS or MeeSeva Panchayat Raj payment services.",
+          "Panchayat Secretary verifies site setbacks (and forwards larger/layout proposals to DTCP/UDA for technical sanction); receive your digitally signed Building Permission within 15 days for compliant ≤300 sq. m. residential applications."
+        ],
+        "te": [
+          "మీ ప్లాట్ గ్రామ కంఠంలో ఉందా, ఆమోదిత DTCP/UDA లేఅవుట్‌లో ఉందా లేదా పట్టణాభివృద్ధి సంస్థ (HMDA/KUDA) పరిధిలో ఉందా ముందుగా నిర్ధారించుకోండి.",
+          "TG-bPASS (tgbpass.telangana.gov.in) లేదా ఇ-పంచాయతీ / గ్రామ పంచాయతీలో సేల్ డీడ్, EC మరియు లైసెన్స్‌డ్ ఇంజనీర్ ప్లాన్‌తో దరఖాస్తు సమర్పించండి.",
+          "సిస్టమ్ లెక్కించిన బిల్డింగ్ పర్మిట్ ఫీజు, డెవలప్‌మెంట్ ఛార్జీలు, బెటర్‌మెంట్ ఛార్జీలు (UDA అయితే) మరియు లేబర్ సెస్‌ను TG-bPASS లేదా మీసేవ ద్వారా చెల్లించండి.",
+          "పంచాయతీ సెక్రటరీ స్థల కొలతలు పరిశీలించి (పెద్ద భవనాలు/లేఅవుట్లను DTCP/UDA కు పంపి) నిబంధనలకు అనుగుణంగా ఉన్న ≤300 చ.మీ ఇళ్లకు 15 రోజుల్లో డిజిటల్ అనుమతి జారీ చేస్తారు."
+        ]
+      },
+      "fees": {
+        "en": "Calculated dynamically by plot area, built-up area (per sq. m.), market value, and zone: comprises Building Permit/Licence Fee, Development Charges, Betterment Charges (in UDA zones), Open Space Contribution (for layouts), and Labour Cess (1% of estimated construction cost), plus MeeSeva user charge if paid at a counter.",
+        "te": "ప్లాట్ విస్తీర్ణం, నిర్మాణ వైశాల్యం (చ.మీ), మార్కెట్ విలువ & జోన్ ఆధారంగా లెక్కించబడుతుంది: బిల్డింగ్ పర్మిట్ ఫీజు, డెవలప్‌మెంట్ ఛార్జీలు, బెటర్‌మెంట్ ఛార్జీలు (UDA పరిధిలో), ఓపెన్ స్పేస్ ఛార్జీ (లేఅవుట్లకు) మరియు లేబర్ సెస్ (నిర్మాణ వ్యయంలో 1%) + మీసేవ యూజర్ ఛార్జీ వర్తిస్తాయి."
+      },
+      "howToPay": {
+        "en": "Pay online directly on TG-bPASS (tgbpass.telangana.gov.in) or ePanchayat (epanchayat.telangana.gov.in) via UPI, Netbanking, or Debit/Credit Card; or pay under Panchayat Raj Layout/Building Fee Payment at MeeSeva Centres (Cash/UPI/Card) and retain the official receipt.",
+        "te": "TG-bPASS (tgbpass.telangana.gov.in) లేదా ఇ-పంచాయతీ పోర్టల్‌లో UPI, నెట్‌బ్యాంకింగ్, డెబిట్/క్రెడిట్ కార్డు ద్వారా నేరుగా చెల్లించండి; లేదా మీసేవ కేంద్రాల్లో పంచాయతీ రాజ్ లేఅవుట్/బిల్డింగ్ ఫీజు చెల్లింపు సేవ (నగదు/UPI/కార్డు) ద్వారా చెల్లించి అధికారిక రసీదు తీసుకోండి."
+      },
+      "whereToAvail": {
+        "en": "Online at tgbpass.telangana.gov.in, epanchayat.telangana.gov.in, and ts.meeseva.telangana.gov.in; physically at your Gram Panchayat Office (Panchayat Secretary), District Town & Country Planning (DTCP) Office, jurisdictional UDA office (HMDA/KUDA), or MeeSeva Centre.",
+        "te": "ఆన్‌లైన్‌లో tgbpass.telangana.gov.in, epanchayat.telangana.gov.in & ts.meeseva.telangana.gov.in లో; నేరుగా గ్రామ పంచాయతీ కార్యాలయం (సెక్రటరీ), జిల్లా DTCP కార్యాలయం, సంబంధిత UDA (HMDA/KUDA) కార్యాలయం లేదా మీసేవ కేంద్రంలో పొందవచ్చు."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Construction / Layout Category", "Sanctioning Authority", "Fee & Statutory Rule"],
+          "te": ["నిర్మాణం / లేఅవుట్ విభాగం", "అనుమతి అధికారి", "ఫీజు & చట్టబద్ధ నియమం"]
+        },
+        "rows": {
+          "en": [
+            ["Residential House ≤300 sq. m. & ≤10m (G+2)", "Gram Panchayat (Sec 114(3))", "15-day SLA; GP permit fee + labour cess"],
+            ["Residential >300 sq. m. or >G+2 / Commercial", "DTCP / UDA Technical Sanction + GP", "Permit, development, betterment & labour cess"],
+            ["New Land Layout / Plot Sub-Division", "DTCP / HMDA / UDA via TG-bPASS", "10% open space + layout & betterment fees"],
+            ["Backdated / Unapproved GP Plots", "LRS / Regularization rules only", "Manual offline GP permissions post-2018 are invalid"]
+          ],
+          "te": [
+            ["నివాస ఇల్లు ≤300 చ.మీ & ≤10 మీ (G+2)", "గ్రామ పంచాయతీ (సెక్షన్ 114(3))", "15 రోజుల గడువు; GP పర్మిట్ ఫీజు + లేబర్ సెస్"],
+            ["నివాస >300 చ.మీ లేదా >G+2 / కమర్షియల్", "DTCP / UDA సాంకేతిక ఆమోదం + GP", "పర్మిట్, డెవలప్‌మెంట్, బెటర్‌మెంట్ & లేబర్ సెస్"],
+            ["కొత్త భూమి లేఅవుట్ / ప్లాట్ విభజన", "TG-bPASS ద్వారా DTCP / HMDA / UDA", "10% ఓపెన్ స్పేస్ + లేఅవుట్ & బెటర్‌మెంట్ ఫీజు"],
+            ["అనుమతి లేని పాత GP ప్లాట్లు", "LRS / క్రమబద్ధీకరణ నిబంధనలు మాత్రమే", "2018 తర్వాత ఆఫ్‌లైన్ పంచాయతీ అనుమతులు చెల్లవు"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Never start construction or buy a Gram Panchayat plot based solely on a manual paper 'Sarpanch/GP permission' or an unapproved layout—only online TG-bPASS / DTCP / UDA-sanctioned layouts and building permits are legally valid for electricity connections, home loans, and property mutation.",
+        "te": "కేవలం చేతిరాత 'సర్పంచ్/GP అనుమతి' లేదా అనుమతి లేని లేఅవుట్ చూసి ప్లాట్ కొనకండి లేదా ఇల్లు కట్టకండి—2018 చట్టం ప్రకారం ఆన్‌లైన్ TG-bPASS / DTCP / UDA ఆమోదిత అనుమతులకు మాత్రమే కరెంటు కనెక్షన్, బ్యాంకు లోన్ & మ్యుటేషన్ లభిస్తాయి."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": {
+            "en": "TG-bPASS — Telangana Building Permission & Layout Portal",
+            "te": "TG-bPASS — తెలంగాణ భవన & లేఅవుట్ అనుమతుల పోర్టల్"
+          },
+          "url": "https://tgbpass.telangana.gov.in",
+          "goRef": "Telangana Panchayat Raj Act, 2018 (Section 114) & TG-bPASS Single-Window Rules",
+          "verify": {
+            "en": "Apply online for rural/peri-urban building and layout permissions and calculate exact fees.",
+            "te": "ఆన్‌లైన్‌లో భవన & లేఅవుట్ అనుమతులకు దరఖాస్తు చేసి ఖచ్చితమైన ఫీజును లెక్కించండి."
+          }
+        },
+        {
+          "type": "act",
+          "title": {
+            "en": "Telangana Panchayat Raj Act, 2018 (India Code Official Text)",
+            "te": "తెలంగాణ పంచాయతీ రాజ్ చట్టం, 2018 (ఇండియా కోడ్)"
+          },
+          "url": "https://www.indiacode.nic.in/handle/123456789/21798",
+          "goRef": "Telangana Act No. 5 of 2018 (Section 114 — Building & Layout Permissions)",
+          "verify": {
+            "en": "Read Section 114 statutory powers, 15-day GP approval timeline, and DTCP referral limits.",
+            "te": "సెక్షన్ 114 చట్టబద్ధ అధికారాలు, 15 రోజుల గడువు & DTCP నిబంధనలను చదవండి."
+          }
+        },
+        {
+          "type": "portal",
+          "title": {
+            "en": "Telangana ePanchayat Portal",
+            "te": "తెలంగాణ ఇ-పంచాయతీ పోర్టల్"
+          },
+          "url": "https://epanchayat.telangana.gov.in",
+          "goRef": "PR&RD Telangana e-Panchayat Citizen Services & Property Tax Workflow",
+          "verify": {
+            "en": "Access Gram Panchayat building fee payments, house tax assessment, and rural civic records.",
+            "te": "గ్రామ పంచాయతీ ఫీజు చెల్లింపులు, ఇంటి పన్ను మదింపు & రికార్డులను పరిశీలించండి."
+          }
+        },
+        {
+          "type": "meeseva",
+          "title": {
+            "en": "Telangana MeeSeva Portal — Panchayat Raj Fee Payments",
+            "te": "తెలంగాణ మీసేవ పోర్టల్ — పంచాయతీ రాజ్ ఫీజు చెల్లింపులు"
+          },
+          "url": "https://ts.meeseva.telangana.gov.in",
+          "goRef": "MeeSeva Panchayat Raj Layout Fee, Building Permission & Property Tax Services",
+          "verify": {
+            "en": "Check MeeSeva service codes and counter payment options for Panchayat Raj fees.",
+            "te": "పంచాయతీ రాజ్ ఫీజుల మీసేవ సేవా కోడ్లు & చెల్లింపు వివరాలను చూడండి."
+          }
+        }
+      ],
+      "related": [
+        "rural-gram-panchayat",
+        "pmay-gramin-rural-housing",
+        "mission-bhagiratha-rural-water"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1436 @@
+{
+  "deptId": "revenue",
+  "deptNum": "03",
+  "deptName": {
+    "en": "Revenue Department (CCLA, IGRS, Survey, Endowments & Excise)",
+    "te": "రెవెన్యూ శాఖ (భూ భారతి, IGRS, సర్వే, దేవాదాయ & ఎక్సైజ్)"
+  },
+  "portal": "https://bhubharati.telangana.gov.in",
+  "helpline": "1800-599-4788 (Bhu Bharati / IGRS) · 14500 (Excise)",
+  "officialOverview": {
+    "en": "The Telangana Revenue Department oversees agricultural land records and mutations via Bhu Bharati (CCLA), property and marriage registrations, stamp vendors, chit funds, and societies under IGRS, cadastral boundary surveys and Tippon/village maps under Survey & Land Records, temple administration and Archaka welfare under Endowments, and liquor/toddy/Neera licensing plus ₹5 Lakh Geetha Karmikula Bima under Prohibition & Excise. Citizens can avail MeeSeva certificates, property deeds, disaster relief ex-gratia, and commercial licensing or livelihood permits through integrated online portals and Mandal/District offices.",
+    "te": "తెలంగాణ రెవెన్యూ శాఖ భూ భారతి (CCLA) ద్వారా వ్యవసాయ భూ రికార్డులు & మ్యుటేషన్లు, IGRS ద్వారా ఆస్తి/వివాహ రిజిస్ట్రేషన్లు, స్టాంప్ వెండర్లు, చిట్ ఫండ్స్ & సొసైటీలు, సర్వే & ల్యాండ్ రికార్డ్స్ ద్వారా భూ సర్వే & టిప్పన్/గ్రామ పటాలు, దేవాదాయ శాఖ ద్వారా ఆలయ సేవలు & అర్చక సంక్షేమం, మరియు ఎక్సైజ్ శాఖ ద్వారా నీరా కేఫ్‌లు, మద్యం లైసెన్సులు & ₹5 లక్షల గీత కార్మికుల బీమాను అందిస్తుంది. పౌరులు మీసేవ సర్టిఫికెట్లు, విపత్తు పరిహారం మరియు జీవనోపాధి లైసెన్సులను ఆన్‌లైన్ పోర్టళ్లు & తహసీల్దార్/జిల్లా కార్యాలయాల ద్వారా పొందవచ్చు."
+  },
+  "existingUpgrades": {
+    "bhu-bharati-land-records": {
+      "kind": "service",
+      "fees": {
+        "en": "₹0 (Free) for online ROR-1B, Pahani, and Bhudhar status lookup; ₹62–₹80 at MeeSeva for certified printouts; ₹2,500/acre (or proportionate) for online mutation.",
+        "te": "ఆన్‌లైన్ ROR-1B, పహాణీ & భూధార్ తనిఖీ ₹0 (ఉచితం); మీసేవలో సర్టిఫైడ్ ప్రింట్లకు ₹62–₹80; ఆన్‌లైన్ మ్యుటేషన్‌కు ఎకరానికి ₹2,500 (గుంటల దామాషా)."
+      },
+      "howToPay": {
+        "en": "Online e-Challan / UPI / Netbanking / Debit Card via IFMIS Cyber Treasury on the Bhu Bharati portal, or Cash/UPI at MeeSeva counters.",
+        "te": "భూ భారతి పోర్టల్‌లో IFMIS సైబర్ ట్రెజరీ e-చలాన్ / UPI / నెట్‌బ్యాంకింగ్ ద్వారా లేదా మీసేవ కేంద్రంలో నగదు/UPI ద్వారా చెల్లించండి."
+      },
+      "whereToAvail": {
+        "en": "Online at https://bhubharati.telangana.gov.in and in person at MeeSeva Centres, Tahsildar (MRO) Offices, RDO Offices (First Appeal), and District Collectorates (Second Appeal).",
+        "te": "ఆన్‌లైన్‌లో https://bhubharati.telangana.gov.in లో మరియు నేరుగా మీసేవ కేంద్రాలు, తహసీల్దార్ (MRO) కార్యాలయం, RDO కార్యాలయం (మొదటి అప్పీల్) & కలెక్టరేట్ (రెండవ అప్పీల్) లో పొందవచ్చు."
+      },
+      "goRef": "Telangana Bhu Bharati (Record of Rights in Land) Act, 2025 (Act No. 1 of 2025); G.O.Ms.No.36 & G.O.Ms.No.39, Revenue Dept (2025)"
+    },
+    "rwa-resident-welfare": {
+      "kind": "service",
+      "fees": {
+        "en": "₹2,000 statutory Society Registration fee + ₹45 MeeSeva charge; ₹1,000 for annual list/amendments + ₹45 MeeSeva charge (MACS fees vary by District Co-op office).",
+        "te": "కొత్త సొసైటీ రిజిస్ట్రేషన్ ఫీజు ₹2,000 + ₹45 మీసేవ ఛార్జీ; వార్షిక జాబితా/సవరణలకు ₹1,000 + ₹45 మీసేవ ఛార్జీ (MACS ఫీజులు జిల్లా సహకార కార్యాలయం ప్రకారం ఉంటాయి)."
+      },
+      "howToPay": {
+        "en": "IFMIS Cyber Treasury e-Challan / Portal UPI / Netbanking / Card via MeeSeva or IGRS portal; Co-operative challan for MACS registration.",
+        "te": "మీసేవ లేదా IGRS పోర్టల్ ద్వారా IFMIS సైబర్ ట్రెజరీ e-చలాన్ / UPI / నెట్‌బ్యాంకింగ్ ద్వారా చెల్లించండి; MACS నమోదుకు సహకార చలాన్ ఉపయోగించండి."
+      },
+      "whereToAvail": {
+        "en": "Online via https://ts.meeseva.telangana.gov.in and https://registration.telangana.gov.in; physical document submission at the District Registrar Office (IGRS) or District Co-operative Officer (MACS).",
+        "te": "ఆన్‌లైన్‌లో https://ts.meeseva.telangana.gov.in మరియు https://registration.telangana.gov.in ద్వారా; భౌతిక పత్రాలు జిల్లా రిజిస్ట్రార్ కార్యాలయం (IGRS) లేదా జిల్లా సహకార అధికారి (MACS) వద్ద సమర్పించాలి."
+      },
+      "goRef": "Telangana Societies Registration Act, 2001; Telangana Apartments (Promotion of Construction and Ownership) Act, 1987; Telangana MACS Act, 1995"
+    },
+    "marriage-registration": {
+      "kind": "service",
+      "fees": {
+        "en": "₹200 statutory fee under Hindu Marriage Act, 1955; ₹150 under Special Marriage Act, 1954 (+ ₹50–₹100 certified copy/user charges; higher Tatkal/outside-office solemnization fees if opted).",
+        "te": "హిందూ వివాహ చట్టం 1955 కింద ₹200; ప్రత్యేక వివాహ చట్టం 1954 కింద ₹150 (+ ₹50–₹100 సర్టిఫైడ్ కాపీ/యూజర్ ఛార్జీలు)."
+      },
+      "howToPay": {
+        "en": "IFMIS Cyber Treasury e-Challan / UPI / Netbanking / Card on the IGRS portal before slot booking, or Cash/UPI at MeeSeva for certified copies.",
+        "te": "స్లాట్ బుకింగ్ సమయంలో IGRS పోర్టల్‌లో IFMIS సైబర్ ట్రెజరీ e-చలాన్ / UPI / నెట్‌బ్యాంకింగ్ ద్వారా లేదా మీసేవలో నగదు/UPI ద్వారా చెల్లించండి."
+      },
+      "whereToAvail": {
+        "en": "Online slot booking at https://registration.telangana.gov.in and in person with 3 witnesses at the jurisdictional Sub-Registrar Office (SRO); Muslim marriages via State Waqf Board Qazi (https://waqf.telangana.gov.in).",
+        "te": "https://registration.telangana.gov.in లో ఆన్‌లైన్ స్లాట్ బుక్ చేసి, 3 సాక్షులతో సంబంధిత సబ్-రిజిస్ట్రార్ కార్యాలయం (SRO) కు హాజరుకావాలి; ముస్లిం వివాహాలు వక్ఫ్ బోర్డు ఖాజీ ద్వారా నమోదవుతాయి."
+      },
+      "goRef": "Telangana Compulsory Registration of Marriages Act, 2002; Hindu Marriage Act, 1955; Special Marriage Act, 1954"
+    },
+    "rental-agreements-stamp-duty": {
+      "kind": "service",
+      "fees": {
+        "en": "Leases < 12 months: 0.4% stamp duty on total rent + deposit; 1–5 years: 0.5% Stamp Duty + 0.2% Registration Fee (mandatory SRO registration for 12+ months); longer terms scale per Article 31.",
+        "te": "12 నెలల లోపు లీజుకు మొత్తం అద్దె + డిపాజిట్‌పై 0.4% స్టాంప్ డ్యూటీ; 1–5 ఏళ్ల లీజుకు 0.5% స్టాంప్ డ్యూటీ + 0.2% రిజిస్ట్రేషన్ ఫీజు (12+ నెలలకు SRO నమోదు తప్పనిసరి)."
+      },
+      "howToPay": {
+        "en": "Non-judicial e-Stamp / physical Stamp Paper from licensed Stamp Vendors for < 12-month agreements; IFMIS Cyber Treasury e-Challan / SHCIL e-Stamping for registered SRO leases.",
+        "te": "12 నెలల లోపు ఒప్పందాలకు లైసెన్స్ పొందిన స్టాంప్ వెండర్ వద్ద నాన్-జుడీషియల్ స్టాంప్ పేపర్ / e-స్టాంప్; SRO రిజిస్ట్రేషన్ లీజులకు IFMIS సైబర్ ట్రెజరీ e-చలాన్."
+      },
+      "whereToAvail": {
+        "en": "Online deed entry and slot booking at https://registration.telangana.gov.in; execution and biometric registration at the local Sub-Registrar Office (SRO).",
+        "te": "https://registration.telangana.gov.in లో ఆన్‌లైన్ డేటా ఎంట్రీ & స్లాట్ బుకింగ్; స్థానిక సబ్-రిజిస్ట్రార్ కార్యాలయం (SRO) లో రిజిస్ట్రేషన్."
+      },
+      "goRef": "Indian Stamp Act, 1899 (Telangana Amendment, Article 31); Registration Act, 1908 (Section 17)"
+    },
+    "chit-funds-safety-tchits": {
+      "kind": "service",
+      "fees": {
+        "en": "₹0 (Free) to verify registered chit companies and groups on T-Chits; statutory arbitration filing fee applies for Registrar of Chits disputes (foreman commission capped at 7%).",
+        "te": "T-Chits పోర్టల్‌లో చిట్ ఫండ్ సంస్థ & గ్రూప్ తనిఖీ ₹0 (ఉచితం); వివాదాల ఆర్బిట్రేషన్‌కు నామమాత్రపు చట్టబద్ధ ఫీజు వర్తిస్తుంది (ఫోర్‌మాన్ కమిషన్ గరిష్టంగా 7%)."
+      },
+      "howToPay": {
+        "en": "No payment for online verification; statutory arbitration/registration fees paid via IFMIS e-Challan / MeeSeva where applicable.",
+        "te": "ఆన్‌లైన్ తనిఖీకి రుసుము లేదు; ఆర్బిట్రేషన్/నమోదు ఫీజులు IFMIS e-చలాన్ / మీసేవ ద్వారా చెల్లించాలి."
+      },
+      "whereToAvail": {
+        "en": "Online verification at https://chitfunds.telangana.gov.in (T-Chits); physical complaints and arbitration filings at the District Registrar of Chits Office (IGRS) or Police EOW / Cybercrime (1930) for unregistered scams.",
+        "te": "ఆన్‌లైన్ తనిఖీ https://chitfunds.telangana.gov.in (T-Chits) లో; భౌతిక ఫిర్యాదులు జిల్లా చిట్స్ రిజిస్ట్రార్ కార్యాలయం (IGRS) లేదా మోసాలకు పోలీస్ EOW / 1930 లో చేయవచ్చు."
+      },
+      "goRef": "Chit Funds Act, 1982 (Central Act 40 of 1982) & Telangana Chit Funds Rules"
+    },
+    "endowments-temple-sevas": {
+      "kind": "service",
+      "fees": {
+        "en": "₹0 (Free) for Dharma Darshan; Special Entry Darshan typically ₹100–₹300; Arjitha Sevas & cottages vary by temple tariff (₹100 to ₹5,000+).",
+        "te": "ధర్మ దర్శనం ₹0 (ఉచితం); ప్రత్యేక దర్శనం సాధారణంగా ₹100–₹300; ఆర్జిత సేవలు & కాటేజీల ధరలు ఆలయాన్ని బట్టి ₹100 నుండి ₹5,000+ వరకు ఉంటాయి."
+      },
+      "howToPay": {
+        "en": "Official portal UPI / Netbanking / Debit or Credit Card / T-App Folio wallet, or Cash/UPI at temple ticket counters and MeeSeva.",
+        "te": "అధికారిక ఆలయ పోర్టళ్లు / T-App ఫోలియోలో UPI / నెట్‌బ్యాంకింగ్ / కార్డు ద్వారా లేదా ఆలయ కౌంటర్లు & మీసేవలో నగదు/UPI ద్వారా చెల్లించండి."
+      },
+      "whereToAvail": {
+        "en": "Online at https://endowments.telangana.gov.in, https://yadadritemple.telangana.gov.in, https://bhadradritemple.telangana.gov.in, T-App Folio, and MeeSeva Temples; physically at respective temple Devasthanam counters.",
+        "te": "ఆన్‌లైన్‌లో https://endowments.telangana.gov.in, https://yadadritemple.telangana.gov.in, https://bhadradritemple.telangana.gov.in, T-App ఫోలియో & మీసేవలో; నేరుగా ఆయా ఆలయ దేవస్థానం కౌంటర్లలో పొందవచ్చు."
+      },
+      "goRef": "Telangana Charitable and Hindu Religious Institutions and Endowments Act, 1987 (G.O.Ms.No.37, Revenue Endowments-I, 2014)"
+    },
+    "disaster-relief-sdrf-exgratia": {
+      "kind": "welfare",
+      "fees": {
+        "en": "₹0 (Free) — Zero application fee; ₹5,00,000 ex-gratia for notified human loss and ₹10,000/acre crop damage input subsidy.",
+        "te": "₹0 (పూర్తిగా ఉచితం) — దరఖాస్తు ఫీజు లేదు; ప్రాణనష్టానికి ₹5,00,000 పరిహారం మరియు పంట నష్టానికి ఎకరానికి ₹10,000 ఇన్‌పుట్ సబ్సిడీ."
+      },
+      "howToPay": {
+        "en": "No payment required — relief funds are credited directly to the claimant/legal heir bank account via Direct Benefit Transfer (DBT).",
+        "te": "ఎలాంటి ఫీజు చెల్లించాల్సిన అవసరం లేదు — సహాయ మొత్తం డైరెక్ట్ బెనిఫిట్ ట్రాన్స్‌ఫర్ (DBT) ద్వారా నేరుగా బ్యాంకు ఖాతాలో జమ అవుతుంది."
+      },
+      "whereToAvail": {
+        "en": "Emergency reporting via 1070 (State) / 1077 (District Control Room); physical claim & joint panchnama through Mandal Tahsildar (MRO) Office and District Collectorate.",
+        "te": "అత్యవసర సమాచారం 1070 (రాష్ట్రం) / 1077 (జిల్లా కంట్రోల్ రూమ్) కు తెలపండి; భౌతిక క్లెయిమ్ & పంచనామా మండల తహసీల్దార్ (MRO) కార్యాలయం & జిల్లా కలెక్టరేట్‌లో జరుగుతాయి."
+      },
+      "goRef": "State Disaster Response Fund (SDRF) Norms & Telangana State Enhanced Ex-Gratia Orders, Revenue (Disaster Management) Dept"
+    },
+    "community-caste-certificate": {
+      "kind": "service",
+      "fees": {
+        "en": "₹80 total official cap for New Integrated Certificate (MeeSeva Category-B); ₹62 for duplicate/reprint (Category-A); ₹0 to download digitally after approval.",
+        "te": "కొత్త కమ్యూనిటీ/కుల ధృవపత్రానికి ₹80 అధికారిక గరిష్ట ఫీజు (మీసేవ కేటగిరీ-B); రీప్రింట్‌కు ₹62 (కేటగిరీ-A); ఆమోదం తర్వాత డిజిటల్ డౌన్‌లోడ్ ₹0."
+      },
+      "howToPay": {
+        "en": "Cash, UPI, or Debit/Credit Card at MeeSeva counter, or online via T-Wallet / Netbanking / UPI on the Telangana MeeSeva portal.",
+        "te": "మీసేవ కేంద్రంలో నగదు, UPI లేదా కార్డు ద్వారా లేదా ఆన్‌లైన్ మీసేవ పోర్టల్‌లో T-Wallet / UPI / నెట్‌బ్యాంకింగ్ ద్వారా చెల్లించండి."
+      },
+      "whereToAvail": {
+        "en": "Online via https://ts.meeseva.telangana.gov.in and in person at any authorized MeeSeva Centre; field enquiry and digital signing by Mandal Tahsildar (MRO).",
+        "te": "ఆన్‌లైన్‌లో https://ts.meeseva.telangana.gov.in ద్వారా లేదా సమీప మీసేవ కేంద్రంలో దరఖాస్తు చేయండి; విచారణ & డిజిటల్ సంతకం మండల తహసీల్దార్ (MRO) చేస్తారు."
+      },
+      "goRef": "Telangana (SCs, STs and BCs) Regulation of Issue of Community Certificates Act, 1993; MeeSeva Revised User Charges G.O."
+    },
+    "income-certificate-meeseva": {
+      "kind": "service",
+      "fees": {
+        "en": "₹80 total statutory cap (MeeSeva Category-B service, inclusive of user and scanning charges up to 4 pages).",
+        "te": "మొత్తం ₹80 అధికారిక ఫీజు (మీసేవ కేటగిరీ-B సేవ, 4 పేజీల వరకు స్కానింగ్ ఛార్జీలతో సహా)."
+      },
+      "howToPay": {
+        "en": "Cash, UPI, or Card at MeeSeva counter, or online via T-Wallet / UPI / Netbanking on MeeSeva Citizen Portal.",
+        "te": "మీసేవ కౌంటర్‌లో నగదు, UPI లేదా కార్డు ద్వారా లేదా మీసేవ సిటిజన్ పోర్టల్‌లో T-Wallet / UPI / నెట్‌బ్యాంకింగ్ ద్వారా చెల్లించండి."
+      },
+      "whereToAvail": {
+        "en": "Online at https://ts.meeseva.telangana.gov.in and in person at any MeeSeva Centre; verified and signed by the Mandal Tahsildar (MRO).",
+        "te": "https://ts.meeseva.telangana.gov.in లో ఆన్‌లైన్‌లో లేదా ఏదైనా మీసేవ కేంద్రంలో దరఖాస్తు చేయండి; మండల తహసీల్దార్ (MRO) డిజిటల్ సంతకంతో జారీ చేస్తారు."
+      },
+      "goRef": "Telangana Revenue Department MeeSeva Service Guidelines & Revised Category-B User Charge Orders"
+    },
+    "ews-10-percent-certificate": {
+      "kind": "service",
+      "fees": {
+        "en": "₹80 official MeeSeva Category-B fee (valid for 1 financial year; Telangana State EWS uses < ₹8 Lakh/year income criterion without asset caps).",
+        "te": "₹80 అధికారిక మీసేవ కేటగిరీ-B ఫీజు (1 ఆర్థిక సంవత్సరం చెల్లుబాటు; తెలంగాణ రాష్ట్ర EWS కు ఆస్తి పరిమితులు లేకుండా < ₹8 లక్షల ఆదాయ నిబంధన వర్తిస్తుంది)."
+      },
+      "howToPay": {
+        "en": "Cash, UPI, or Card at MeeSeva counter, or online via T-Wallet / UPI / Netbanking on MeeSeva Citizen Portal.",
+        "te": "మీసేవ కేంద్రంలో నగదు, UPI లేదా కార్డు ద్వారా లేదా మీసేవ పోర్టల్‌లో T-Wallet / UPI / నెట్‌బ్యాంకింగ్ ద్వారా చెల్లించండి."
+      },
+      "whereToAvail": {
+        "en": "Online at https://ts.meeseva.telangana.gov.in and in person at MeeSeva Centres; processed and issued by Mandal Tahsildar (MRO) Office.",
+        "te": "https://ts.meeseva.telangana.gov.in లేదా మీసేవ కేంద్రాలలో దరఖాస్తు చేయండి; మండల తహసీల్దార్ (MRO) కార్యాలయం ద్వారా జారీ చేయబడుతుంది."
+      },
+      "goRef": "G.O.Ms.No.244, Backward Classes Welfare / General Administration (Telangana State 10% EWS Rules) & DoPT Central EWS O.M."
+    },
+    "obc-non-creamy-layer-certificate": {
+      "kind": "service",
+      "fees": {
+        "en": "₹80 official MeeSeva Category-B fee (covers both Central OBC-NCL format and verification).",
+        "te": "₹80 అధికారిక మీసేవ కేటగిరీ-B ఫీజు (సెంట్రల్ OBC-NCL ఫార్మాట్ & విచారణతో సహా)."
+      },
+      "howToPay": {
+        "en": "Cash, UPI, or Card at MeeSeva counter, or online via T-Wallet / UPI / Netbanking on MeeSeva Citizen Portal.",
+        "te": "మీసేవ కౌంటర్‌లో నగదు, UPI లేదా కార్డు ద్వారా లేదా మీసేవ పోర్టల్‌లో T-Wallet / UPI / నెట్‌బ్యాంకింగ్ ద్వారా చెల్లించండి."
+      },
+      "whereToAvail": {
+        "en": "Online at https://ts.meeseva.telangana.gov.in and in person at MeeSeva Centres; issued by Mandal Tahsildar (MRO) Office after RI/VRO verification.",
+        "te": "https://ts.meeseva.telangana.gov.in లేదా మీసేవ కేంద్రాలలో దరఖాస్తు చేయండి; RI/VRO విచారణ తర్వాత తహసీల్దార్ (MRO) జారీ చేస్తారు."
+      },
+      "goRef": "DoPT O.M. No. 36033/1/2013-Estt.(Res.) (₹8 Lakh Creamy Layer Ceiling) & Telangana Revenue Dept MeeSeva Guidelines"
+    },
+    "residence-local-candidate-certificate": {
+      "kind": "service",
+      "fees": {
+        "en": "₹80 official MeeSeva Category-B fee (for 4-year, 7-year study, or general domicile Residence Certificate).",
+        "te": "₹80 అధికారిక మీసేవ కేటగిరీ-B ఫీజు (4 ఏళ్ల, 7 ఏళ్ల స్థానికత లేదా సాధారణ నివాస ధృవపత్రానికి)."
+      },
+      "howToPay": {
+        "en": "Cash, UPI, or Card at MeeSeva counter, or online via T-Wallet / UPI / Netbanking on MeeSeva Citizen Portal.",
+        "te": "మీసేవ కౌంటర్‌లో నగదు, UPI లేదా కార్డు ద్వారా లేదా మీసేవ పోర్టల్‌లో T-Wallet / UPI / నెట్‌బ్యాంకింగ్ ద్వారా చెల్లించండి."
+      },
+      "whereToAvail": {
+        "en": "Online at https://ts.meeseva.telangana.gov.in and at MeeSeva Centres; verified and signed by the Mandal Tahsildar (MRO).",
+        "te": "https://ts.meeseva.telangana.gov.in మరియు మీసేవ కేంద్రాలలో దరఖాస్తు చేయండి; మండల తహసీల్దార్ (MRO) జారీ చేస్తారు."
+      },
+      "goRef": "Telangana Public Employment (Organisation of Local Cadres and Regulation of Direct Recruitment) Order, 2018 (Presidential Order) & MeeSeva Rules"
+    },
+    "no-earning-member-certificate": {
+      "kind": "service",
+      "fees": {
+        "en": "₹80 official MeeSeva Category-B fee (+ ₹20–₹50 non-judicial stamp paper for mandatory notarized affidavit).",
+        "te": "₹80 అధికారిక మీసేవ కేటగిరీ-B ఫీజు (+ నోటరీ అఫిడవిట్ కోసం ₹20–₹50 స్టాంప్ పేపర్)."
+      },
+      "howToPay": {
+        "en": "Cash, UPI, or Card at MeeSeva counter, or online via T-Wallet / UPI / Netbanking; stamp paper purchased from licensed Stamp Vendor.",
+        "te": "మీసేవ కేంద్రంలో నగదు, UPI లేదా కార్డు ద్వారా లేదా ఆన్‌లైన్ పోర్టల్ ద్వారా; స్టాంప్ పేపర్ లైసెన్స్ పొందిన స్టాంప్ వెండర్ వద్ద కొనుగోలు చేయాలి."
+      },
+      "whereToAvail": {
+        "en": "Online at https://ts.meeseva.telangana.gov.in and at MeeSeva Centres; field verification and approval by Mandal Tahsildar (MRO).",
+        "te": "https://ts.meeseva.telangana.gov.in మరియు మీసేవ కేంద్రాలలో దరఖాస్తు చేయండి; తహసీల్దార్ (MRO) విచారణ తర్వాత జారీ చేస్తారు."
+      },
+      "goRef": "Telangana Compassionate Appointment Scheme G.O.s (GAD) & Revenue Department MeeSeva Service Charter"
+    },
+    "gap-certificate-meeseva": {
+      "kind": "service",
+      "fees": {
+        "en": "₹80 official MeeSeva Category-B fee (+ ₹20 or ₹50 stamp paper and notary fee for the gap affidavit).",
+        "te": "₹80 అధికారిక మీసేవ కేటగిరీ-B ఫీజు (+ గ్యాప్ అఫిడవిట్ కోసం ₹20 లేదా ₹50 స్టాంప్ పేపర్ & నోటరీ ఛార్జీలు)."
+      },
+      "howToPay": {
+        "en": "Cash, UPI, or Card at MeeSeva counter, or online via T-Wallet / UPI / Netbanking.",
+        "te": "మీసేవ కౌంటర్‌లో నగదు, UPI లేదా కార్డు ద్వారా లేదా ఆన్‌లైన్‌లో T-Wallet / UPI / నెట్‌బ్యాంకింగ్ ద్వారా చెల్లించండి."
+      },
+      "whereToAvail": {
+        "en": "Online at https://ts.meeseva.telangana.gov.in and at MeeSeva Centres; issued by Mandal Tahsildar (MRO) Office.",
+        "te": "https://ts.meeseva.telangana.gov.in మరియు మీసేవ కేంద్రాలలో దరఖాస్తు చేయండి; మండల తహసీల్దార్ (MRO) కార్యాలయం జారీ చేస్తుంది."
+      },
+      "goRef": "Telangana Revenue Department MeeSeva Service Rules & ePASS Scholarship Verification Guidelines"
+    },
+    "agricultural-income-certificate": {
+      "kind": "service",
+      "fees": {
+        "en": "₹80 official MeeSeva Category-B fee (valid for 1 financial year; based on Bhu Bharati Pattadar Passbook and Pahani).",
+        "te": "₹80 అధికారిక మీసేవ కేటగిరీ-B ఫీజు (1 ఆర్థిక సంవత్సరం చెల్లుబాటు; భూ భారతి పాస్‌బుక్ & పహాణీ ఆధారంగా)."
+      },
+      "howToPay": {
+        "en": "Cash, UPI, or Card at MeeSeva counter, or online via T-Wallet / UPI / Netbanking.",
+        "te": "మీసేవ కేంద్రంలో నగదు, UPI లేదా కార్డు ద్వారా లేదా ఆన్‌లైన్ పోర్టల్‌లో T-Wallet / UPI / నెట్‌బ్యాంకింగ్ ద్వారా చెల్లించండి."
+      },
+      "whereToAvail": {
+        "en": "Online at https://ts.meeseva.telangana.gov.in and at MeeSeva Centres; verified and signed by Mandal Tahsildar (MRO).",
+        "te": "https://ts.meeseva.telangana.gov.in మరియు మీసేవ కేంద్రాలలో దరఖాస్తు చేయండి; మండల తహసీల్దార్ (MRO) జారీ చేస్తారు."
+      },
+      "goRef": "Telangana Revenue Department MeeSeva Charter & Bhu Bharati Act, 2025 Record Verification Rules"
+    },
+    "family-member-certificate": {
+      "kind": "service",
+      "fees": {
+        "en": "₹80 official MeeSeva Category-B fee (+ ₹20–₹50 non-judicial stamp paper for joint family affidavit).",
+        "te": "₹80 అధికారిక మీసేవ కేటగిరీ-B ఫీజు (+ కుటుంబ అఫిడవిట్ కోసం ₹20–₹50 స్టాంప్ పేపర్)."
+      },
+      "howToPay": {
+        "en": "Cash, UPI, or Card at MeeSeva counter, or online via T-Wallet / UPI / Netbanking.",
+        "te": "మీసేవ కేంద్రంలో నగదు, UPI లేదా కార్డు ద్వారా లేదా ఆన్‌లైన్ పోర్టల్‌లో T-Wallet / UPI / నెట్‌బ్యాంకింగ్ ద్వారా చెల్లించండి."
+      },
+      "whereToAvail": {
+        "en": "Online at https://ts.meeseva.telangana.gov.in and at MeeSeva Centres; enquiry and digital issuance by Mandal Tahsildar (MRO).",
+        "te": "https://ts.meeseva.telangana.gov.in మరియు మీసేవ కేంద్రాలలో దరఖాస్తు చేయండి; మండల తహసీల్దార్ (MRO) విచారణ తర్వాత జారీ చేస్తారు."
+      },
+      "goRef": "G.O.Ms.No.145, Revenue (Services-II) Department & MeeSeva Category-B Service Guidelines"
+    },
+    "land-virasath-succession": {
+      "kind": "service",
+      "fees": {
+        "en": "₹2,500 per acre mutation fee (proportionate for guntas) + ₹300 per new e-Pattadar Passbook issued (plus nominal MeeSeva/user charge if routed via centre).",
+        "te": "మ్యుటేషన్ ఛార్జీ ఎకరానికి ₹2,500 (గుంటల ప్రకారం దామాషా) + ప్రతి కొత్త e-పట్టాదార్ పాస్‌బుక్‌కు ₹300."
+      },
+      "howToPay": {
+        "en": "Online e-Challan / UPI / Netbanking / Card via IFMIS Cyber Treasury directly on the Bhu Bharati portal or at authorized MeeSeva Centres.",
+        "te": "భూ భారతి పోర్టల్‌లో IFMIS సైబర్ ట్రెజరీ e-చలాన్ / UPI / నెట్‌బ్యాంకింగ్ ద్వారా లేదా మీసేవ కేంద్రంలో చెల్లించండి."
+      },
+      "whereToAvail": {
+        "en": "Online at https://bhubharati.telangana.gov.in or via MeeSeva Centres; biometric verification and order issuance at the Mandal Tahsildar (MRO) Office.",
+        "te": "https://bhubharati.telangana.gov.in లేదా మీసేవ కేంద్రంలో దరఖాస్తు చేసి, మండల తహసీల్దార్ (MRO) కార్యాలయంలో బయోమెట్రిక్ నిర్ధారణ పూర్తి చేయాలి."
+      },
+      "goRef": "Telangana Bhu Bharati (Record of Rights in Land) Act, 2025 (Section 5/7 Succession) & G.O.Ms.No.39, Revenue Dept (2025)"
+    },
+    "igrs-sale-deed-registration": {
+      "kind": "service",
+      "fees": {
+        "en": "Total 7.5% on sale consideration or market value (whichever is higher): Urban = 5.5% Stamp + 1.5% Transfer + 0.5% Reg Fee; Rural = 5.5% Stamp + 2.0% Reg Fee (+ ₹500–₹1,000 scanning/user charges).",
+        "te": "మొత్తం 7.5% (అమ్మకం లేదా మార్కెట్ విలువలో ఏది ఎక్కువైతే దానిపై): పట్టణ = 5.5% స్టాంప్ + 1.5% ట్రాన్స్‌ఫర్ + 0.5% రిజిస్ట్రేషన్; గ్రామీణ = 5.5% స్టాంప్ + 2.0% రిజిస్ట్రేషన్ (+ స్కానింగ్ ఛార్జీలు)."
+      },
+      "howToPay": {
+        "en": "IFMIS Cyber Treasury e-Challan (Netbanking, UPI, RTGS/NEFT, or designated State Bank branch challan) generated on the IGRS portal prior to SRO slot booking.",
+        "te": "SRO స్లాట్ బుకింగ్‌కు ముందు IGRS పోర్టల్‌లో జారీ అయిన IFMIS సైబర్ ట్రెజరీ e-చలాన్ (నెట్‌బ్యాంకింగ్, UPI, RTGS/NEFT లేదా బ్యాంక్ చలాన్) ద్వారా చెల్లించండి."
+      },
+      "whereToAvail": {
+        "en": "Online market value check, data entry, and slot booking at https://registration.telangana.gov.in; biometric execution at the jurisdictional Sub-Registrar Office (SRO).",
+        "te": "మార్కెట్ విలువ తనిఖీ, డేటా ఎంట్రీ & స్లాట్ బుకింగ్ https://registration.telangana.gov.in లో; బయోమెట్రిక్ రిజిస్ట్రేషన్ సంబంధిత సబ్-రిజిస్ట్రార్ కార్యాలయం (SRO) లో జరుగుతుంది."
+      },
+      "goRef": "Registration Act, 1908; Indian Stamp Act, 1899 (Telangana Amendments & G.O.Ms.No.70, Revenue Regn-I Dept)"
+    },
+    "igrs-gift-deed-registration": {
+      "kind": "service",
+      "fees": {
+        "en": "Concessional 2.0% Stamp Duty + 0.5% Registration Fee (subject to IGRS minimum/cap slabs) for eligible family members; 7.5% total duty for non-family gifts.",
+        "te": "అర్హులైన కుటుంబ సభ్యుల మధ్య గిఫ్ట్ డీడ్‌కు రాయితీ 2.0% స్టాంప్ డ్యూటీ + 0.5% రిజిస్ట్రేషన్ ఫీజు; కుటుంబేతరులకు పూర్తి 7.5% వర్తిస్తుంది."
+      },
+      "howToPay": {
+        "en": "IFMIS Cyber Treasury e-Challan via Netbanking, UPI, RTGS/NEFT, or bank challan linked to the IGRS deed pre-registration.",
+        "te": "IGRS పోర్టల్‌కు అనుసంధానించబడిన IFMIS సైబర్ ట్రెజరీ e-చలాన్ ద్వారా నెట్‌బ్యాంకింగ్, UPI లేదా RTGS/NEFT తో చెల్లించండి."
+      },
+      "whereToAvail": {
+        "en": "Online preparation and slot booking at https://registration.telangana.gov.in; registration in person at the jurisdictional Sub-Registrar Office (SRO).",
+        "te": "https://registration.telangana.gov.in లో డేటా ఎంట్రీ & స్లాట్ బుకింగ్; సంబంధిత సబ్-రిజిస్ట్రార్ కార్యాలయం (SRO) లో భౌతిక రిజిస్ట్రేషన్."
+      },
+      "goRef": "Indian Stamp Act, 1899 (Article 29 / Telangana Family Settlement & Gift Duty Concession G.O.s)"
+    },
+    "igrs-partition-deed-registration": {
+      "kind": "service",
+      "fees": {
+        "en": "0.5% Stamp Duty + 0.5% Registration Fee calculated only on separated shares (largest single share excluded from duty base per Indian Stamp Act).",
+        "te": "విభజించిన వాటాలపై మాత్రమే 0.5% స్టాంప్ డ్యూటీ + 0.5% రిజిస్ట్రేషన్ ఫీజు (అతిపెద్ద ఒక వాటాకు స్టాంప్ డ్యూటీ నుండి మినహాయింపు ఉంటుంది)."
+      },
+      "howToPay": {
+        "en": "IFMIS Cyber Treasury e-Challan (Netbanking / UPI / RTGS / Bank Challan) generated through the IGRS portal.",
+        "te": "IGRS పోర్టల్‌లో రూపొందించిన IFMIS సైబర్ ట్రెజరీ e-చలాన్ (నెట్‌బ్యాంకింగ్ / UPI / RTGS / బ్యాంక్ చలాన్) ద్వారా చెల్లించండి."
+      },
+      "whereToAvail": {
+        "en": "Online slot booking at https://registration.telangana.gov.in and execution by all coparceners at the jurisdictional Sub-Registrar Office (SRO).",
+        "te": "https://registration.telangana.gov.in లో స్లాట్ బుక్ చేసి, భాగస్వాములందరూ సంబంధిత సబ్-రిజిస్ట్రార్ కార్యాలయం (SRO) కు హాజరవ్వాలి."
+      },
+      "goRef": "Indian Stamp Act, 1899 (Article 40 — Partition among Family Members); Registration Act, 1908"
+    },
+    "igrs-will-registration": {
+      "kind": "service",
+      "fees": {
+        "en": "₹0 Stamp Duty; ₹1,000 statutory Registration Fee (+ nominal user/scanning charges around ₹200–₹500; optional sealed-cover deposit fee).",
+        "te": "స్టాంప్ డ్యూటీ ₹0; రిజిస్ట్రేషన్ ఫీజు ₹1,000 (+ నామమాత్రపు యూజర్/స్కానింగ్ ఛార్జీలు సుమారు ₹200–₹500)."
+      },
+      "howToPay": {
+        "en": "IFMIS Cyber Treasury e-Challan via UPI, Netbanking, or Debit Card on the IGRS portal, or authorized counter challan.",
+        "te": "IGRS పోర్టల్‌లో UPI, నెట్‌బ్యాంకింగ్ లేదా డెబిట్ కార్డుతో IFMIS సైబర్ ట్రెజరీ e-చలాన్ ద్వారా చెల్లించండి."
+      },
+      "whereToAvail": {
+        "en": "Online slot booking at https://registration.telangana.gov.in; testator and 2 witnesses must appear in person at any Sub-Registrar Office (SRO) in Telangana.",
+        "te": "https://registration.telangana.gov.in లో స్లాట్ బుక్ చేసి, వీలునామా రాసే వ్యక్తి & ఇద్దరు సాక్షులు తెలంగాణలోని ఏదైనా సబ్-రిజిస్ట్రార్ కార్యాలయం (SRO) కు హాజరుకావాలి."
+      },
+      "goRef": "Registration Act, 1908 (Sections 18, 40–46) & Telangana Registration Fee Table"
+    },
+    "igrs-encumbrance-certified-copy": {
+      "kind": "service",
+      "fees": {
+        "en": "₹0 (Free) for instant online EC search and Section 22A Prohibited Property check; ₹200 (≤30 yrs) / ₹500 (>30 yrs) + ₹62 MeeSeva charge for signed EC; ₹200+ for Certified Copy (CC).",
+        "te": "ఆన్‌లైన్ EC శోధన & సెక్షన్ 22A నిషేధిత ఆస్తుల తనిఖీ ₹0 (ఉచితం); సంతకం చేసిన EC కు ₹200 (≤30 ఏళ్లు) / ₹500 (>30 ఏళ్లు) + ₹62 మీసేవ ఫీజు; సర్టిఫైడ్ కాపీ (CC) కు ₹200+."
+      },
+      "howToPay": {
+        "en": "Online via IFMIS e-Challan / UPI / Netbanking on IGRS Citizen Login, or Cash/UPI/Card at MeeSeva Centres.",
+        "te": "IGRS సిటిజన్ లాగిన్‌లో IFMIS e-చలాన్ / UPI / నెట్‌బ్యాంకింగ్ ద్వారా లేదా మీసేవ కేంద్రంలో నగదు/UPI/కార్డు ద్వారా చెల్లించండి."
+      },
+      "whereToAvail": {
+        "en": "Online at https://registration.telangana.gov.in (Encumbrance Search, Prohibited Properties, Citizen Login) and https://ts.meeseva.telangana.gov.in; physically at MeeSeva Centres and SROs.",
+        "te": "ఆన్‌లైన్‌లో https://registration.telangana.gov.in మరియు https://ts.meeseva.telangana.gov.in లో; భౌతికంగా మీసేవ కేంద్రాలు & SRO లలో పొందవచ్చు."
+      },
+      "goRef": "Registration Act, 1908 (Sections 22A & 57) & Telangana IGRS Fee Schedule"
+    },
+    "f-line-land-boundary-survey": {
+      "kind": "service",
+      "fees": {
+        "en": "₹295–₹350 official F-Line Demarcation fee via MeeSeva (additional charges if Licensed Surveyor services are availed under Bhu Bharati rules).",
+        "te": "మీసేవ ద్వారా F-లైన్ సర్వే దరఖాస్తు ఫీజు ₹295–₹350 (భూ భారతి లైసెన్స్‌డ్ సర్వేయర్ సేవలకు అదనపు నియమిత రుసుము వర్తిస్తుంది)."
+      },
+      "howToPay": {
+        "en": "Cash, UPI, or Card at MeeSeva Centre, or online via T-Wallet / UPI / IFMIS e-Challan on MeeSeva / Bhu Bharati portals.",
+        "te": "మీసేవ కేంద్రంలో నగదు, UPI లేదా కార్డు ద్వారా లేదా మీసేవ / భూ భారతి పోర్టళ్లలో T-Wallet / UPI / e-చలాన్ ద్వారా చెల్లించండి."
+      },
+      "whereToAvail": {
+        "en": "Apply at https://ts.meeseva.telangana.gov.in, https://bhubharati.telangana.gov.in, or MeeSeva Centres; survey executed on-site by Mandal Surveyor under Tahsildar (MRO) / AD Survey & Land Records.",
+        "te": "https://ts.meeseva.telangana.gov.in, https://bhubharati.telangana.gov.in లేదా మీసేవలో దరఖాస్తు చేయండి; మండల సర్వేయర్ (MRO / AD సర్వే) క్షేత్రస్థాయిలో సర్వే నిర్వహిస్తారు."
+      },
+      "goRef": "Telangana Survey and Boundaries Act, 1923; Telangana Bhu Bharati Act, 2025 (Licensed Surveyor Rules)"
+    },
+    "nala-land-conversion": {
+      "kind": "service",
+      "fees": {
+        "en": "2% of Basic Market Value in HMDA/Urban areas and 3% in Rural/other areas (one-time levy); 50% penalty added on unauthorised prior conversions.",
+        "te": "HMDA/పట్టణ ప్రాంతాల్లో భూమి మార్కెట్ విలువపై 2% మరియు గ్రామీణ/ఇతర ప్రాంతాల్లో 3% (ఒకేసారి ఫీజు); అనుమతి లేని నిర్మాణాలకు 50% అదనపు జరిమానా."
+      },
+      "howToPay": {
+        "en": "IFMIS Cyber Treasury e-Challan / UPI / Netbanking / RTGS generated directly during NALA application on the Bhu Bharati portal.",
+        "te": "భూ భారతి పోర్టల్‌లో NALA దరఖాస్తు సమయంలో రూపొందించిన IFMIS సైబర్ ట్రెజరీ e-చలాన్ / UPI / నెట్‌బ్యాంకింగ్ / RTGS ద్వారా చెల్లించండి."
+      },
+      "whereToAvail": {
+        "en": "Online at https://bhubharati.telangana.gov.in and via MeeSeva Centres; inspection by Tahsildar (MRO) and conversion proceedings issued by RDO / Competent Revenue Authority.",
+        "te": "https://bhubharati.telangana.gov.in మరియు మీసేవ కేంద్రాల ద్వారా దరఖాస్తు చేయండి; తహసీల్దార్ విచారణ తర్వాత RDO / సమర్థ అధికారి నాలా ఉత్తర్వులు జారీ చేస్తారు."
+      },
+      "goRef": "Telangana Agricultural Land (Conversion for Non-Agricultural Purposes) Act, 2006 (Act 3 of 2006 & Amendments)"
+    },
+    "state-archives-sethwar-khasra": {
+      "kind": "service",
+      "fees": {
+        "en": "Nominal statutory search and certified copy fee (₹50–₹250 depending on record year, search period, and number of pages; ₹80 MeeSeva charge if requested via MeeSeva).",
+        "te": "నామమాత్రపు శోధన & సర్టిఫైడ్ కాపీ ఫీజు (రికార్డు సంవత్సరం & పేజీల సంఖ్యను బట్టి ₹50–₹250; మీసేవ ద్వారా దరఖాస్తు చేస్తే ₹80 మీసేవ ఛార్జీ)."
+      },
+      "howToPay": {
+        "en": "Treasury e-Challan / Cash at Telangana State Archives counter (Tarnaka) or Collectorate Record Room, or Cash/UPI at MeeSeva where integrated.",
+        "te": "తెలంగాణ స్టేట్ ఆర్కైవ్స్ కౌంటర్ (తార్నాక) లేదా కలెక్టరేట్ రికార్డు రూమ్ వద్ద ట్రెజరీ చలాన్ / నగదు ద్వారా లేదా మీసేవలో చెల్లించండి."
+      },
+      "whereToAvail": {
+        "en": "In person at Telangana State Archives and Research Institute (TSARI), Tarnaka, Hyderabad, and District Collectorate Record Rooms; online info via https://tgarchives.telangana.gov.in / MeeSeva.",
+        "te": "తెలంగాణ స్టేట్ ఆర్కైవ్స్ & రీసెర్చ్ ఇన్‌స్టిట్యూట్ (TSARI), తార్నాక, హైదరాబాద్ మరియు జిల్లా కలెక్టరేట్ రికార్డు రూమ్‌లలో నేరుగా పొందవచ్చు."
+      },
+      "goRef": "Telangana Land Revenue Act, 1317 Fasli; Public Records Rules & TSARI Archival Certified Copy Tariff"
+    },
+    "partnership-firm-igrs": {
+      "kind": "service",
+      "fees": {
+        "en": "Partnership Deed Stamp Duty: ₹500 (capital ≤ ₹5,000) or ₹1,000 (capital > ₹5,000) per Article 41; Form-1 Firm Registration statutory fee + ₹45–₹80 MeeSeva service charge.",
+        "te": "పార్టనర్‌షిప్ డీడ్ స్టాంప్ డ్యూటీ: ₹500 (మూలధనం ≤ ₹5,000) లేదా ₹1,000 (> ₹5,000); ఫారమ్-1 సంస్థ నమోదు చట్టబద్ధ ఫీజు + ₹45–₹80 మీసేవ ఛార్జీ."
+      },
+      "howToPay": {
+        "en": "IFMIS Cyber Treasury e-Challan / T-Wallet / UPI / Netbanking via MeeSeva or IGRS portal; Non-judicial stamp paper from licensed Stamp Vendor for deed execution.",
+        "te": "మీసేవ లేదా IGRS పోర్టల్‌లో IFMIS సైబర్ ట్రెజరీ e-చలాన్ / T-Wallet / UPI ద్వారా; డీడ్ కోసం స్టాంప్ వెండర్ వద్ద నాన్-జుడీషియల్ స్టాంప్ పేపర్."
+      },
+      "whereToAvail": {
+        "en": "Online filing at https://ts.meeseva.telangana.gov.in and https://registration.telangana.gov.in; physical original Form-1 & deed verification at the District Registrar of Firms Office (IGRS).",
+        "te": "ఆన్‌లైన్ దరఖాస్తు https://ts.meeseva.telangana.gov.in మరియు https://registration.telangana.gov.in లో; అసలు ఫారమ్-1 & డీడ్ జిల్లా రిజిస్ట్రార్ ఆఫ్ ఫర్మ్స్ (IGRS) కార్యాలయంలో సమర్పించాలి."
+      },
+      "goRef": "Indian Partnership Act, 1932 (Section 58); Indian Stamp Act, 1899 (Telangana Article 41)"
+    },
+    "excise-one-day-liquor-permit": {
+      "kind": "service",
+      "fees": {
+        "en": "₹9,000 to ₹11,000+ per day depending on municipality/corporation slab and guest count (Form EP-1 Event Permit); ₹0 (Free) to file MRP overcharging or spurious liquor complaints.",
+        "te": "మున్సిపాలిటీ/కార్పొరేషన్ శ్లాబ్ & అతిథుల సంఖ్యను బట్టి రోజుకు ₹9,000 నుండి ₹11,000+ వరకు (ఫారమ్ EP-1 ఈవెంట్ పర్మిట్); MRP అధిక ధర లేదా కల్తీ మద్యం ఫిర్యాదులు ₹0 (ఉచితం)."
+      },
+      "howToPay": {
+        "en": "IFMIS Cyber Treasury e-Challan / Demand Draft in favour of District Prohibition & Excise Officer (DPEO), or online excise challan portal.",
+        "te": "జిల్లా ప్రొహిబిషన్ & ఎక్సైజ్ అధికారి (DPEO) పేరిట IFMIS సైబర్ ట్రెజరీ e-చలాన్ లేదా డిమాండ్ డ్రాఫ్ట్ (DD) ద్వారా చెల్లించండి."
+      },
+      "whereToAvail": {
+        "en": "Excise portal https://excise.telangana.gov.in and in person at the District Prohibition & Excise Officer (DPEO) Office / Excise Station; complaints via Toll-Free 14500.",
+        "te": "https://excise.telangana.gov.in పోర్టల్ లేదా జిల్లా ఎక్సైజ్ అధికారి (DPEO) కార్యాలయం / ఎక్సైజ్ స్టేషన్‌లో దరఖాస్తు చేయండి; ఫిర్యాదులకు టోల్-ఫ్రీ 14500."
+      },
+      "goRef": "Telangana Excise Act, 1968 & Telangana Excise (Grant of Licence of Selling by Shop and Conditions of Licence) / Event Permit Rules"
+    }
+  },
+  "items": [
+    {
+      "id": "geetha-karmikula-bima-insurance",
+      "deptId": "revenue",
+      "kind": "welfare",
+      "opportunitySector": null,
+      "category": "social-welfare",
+      "subcategoryId": "toddy-tapper-welfare",
+      "officeType": "praja-palana",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "Geetha Karmikula Bima (₹5 Lakh Toddy Tapper Life & Accident Insurance)",
+        "te": "గీత కార్మికుల బీమా (కల్లు గీత కార్మికులకు ₹5 లక్షల జీవిత & ప్రమాద బీమా)"
+      },
+      "summary": {
+        "en": "State-funded ₹5,00,000 group life insurance scheme for registered toddy tappers (Goud / Geetha Karmikulu) in Telangana, covering both accidental deaths (such as palm tree falls) and natural deaths with zero premium cost to the worker.",
+        "te": "తెలంగాణలో నమోదైన కల్లు గీత కార్మికులకు రాష్ట్ర ప్రభుత్వమే పూర్తి ప్రీమియం చెల్లించే ₹5,00,000 గ్రూప్ జీవిత బీమా పథకం. తాటిచెట్టు పైనుండి పడిపోవడం వంటి ప్రమాద మరణాలతో పాటు సహజ మరణాలకు కూడా నామినీకి నేరుగా బీమా పరిహారం అందుతుంది."
+      },
+      "facts": {
+        "en": [
+          { "label": "Insurance Cover", "value": "₹5,00,000 (Natural & Accidental Death)" },
+          { "label": "Worker Premium", "value": "₹0 (100% Paid by State Govt via LIC)" },
+          { "label": "Age & Eligibility", "value": "18–59 years (TFT / TCS Registered Tappers)" },
+          { "label": "Implementing Dept", "value": "Prohibition & Excise + BC Welfare (14500)" }
+        ],
+        "te": [
+          { "label": "బీమా పరిహారం", "value": "₹5,00,000 (సహజ & ప్రమాద మరణం)" },
+          { "label": "కార్మికుని ప్రీమియం", "value": "₹0 (100% రాష్ట్ర ప్రభుత్వమే LIC కి చెల్లిస్తుంది)" },
+          { "label": "వయస్సు & అర్హత", "value": "18–59 ఏళ్లు (TFT / TCS నమోదిత కార్మికులు)" },
+          { "label": "నిర్వహణ శాఖ", "value": "ప్రొహిబిషన్ & ఎక్సైజ్ + BC సంక్షేమం (14500)" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Must be a permanent resident of Telangana belonging to the traditional toddy tapping community (Geetha Karmikulu) aged between 18 and 59 years.",
+          "Must hold a valid Tree for Tapper (TFT) individual permit or be an active enrolled member of a Toddy Tappers Co-operative Society (TCS) registered with the Prohibition & Excise Department.",
+          "Must have nominated a family beneficiary and linked Aadhaar and bank account details in the Excise/BC Welfare beneficiary database.",
+          "Required documents for claim: Deceased tapper's Aadhaar, TFT/TCS Membership ID card, official Death Certificate, Nominee Aadhaar & Bank Passbook, and FIR/Post-Mortem/Panchnama report (for accidental/tree-fall death)."
+        ],
+        "te": [
+          "తెలంగాణ శాశ్వత నివాసి అయి ఉండి, 18 నుండి 59 సంవత్సరాల వయస్సు గల సాంప్రదాయ కల్లు గీత కార్మికులు అయి ఉండాలి.",
+          "ప్రొహిబిషన్ & ఎక్సైజ్ శాఖ వద్ద చెల్లుబాటు అయ్యే ట్రీ ఫర్ ట్యాపర్ (TFT) లైసెన్స్ లేదా కల్లు గీత సహకార సంఘం (TCS) సభ్యత్వ కార్డు కలిగి ఉండాలి.",
+          "ఎక్సైజ్ / BC సంక్షేమ డేటాబేస్‌లో నామినీ వివరాలు, ఆధార్ మరియు బ్యాంకు ఖాతా అనుసంధానమై ఉండాలి.",
+          "క్లెయిమ్ కోసం అవసరమైన పత్రాలు: మరణించిన కార్మికుని ఆధార్, TFT/TCS గుర్తింపు కార్డు, మరణ ధృవపత్రం, నామినీ ఆధార్ & బ్యాంకు పాస్‌బుక్, ప్రమాద మరణమైతే FIR/పోస్ట్‌మార్టం/పంచనామా నివేదిక."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Enrolment Verification: Ensure your active TFT or TCS membership, age (18–59), and nominee details are updated with your local Excise Station / Society President during annual renewal.",
+          "Immediate Intimation on Death: In case of death of an enrolled tapper, the family or TCS President must immediately notify the local Prohibition & Excise Station / Mandal Revenue Office and obtain the Death Certificate (plus Police Panchnama/PME for accidents).",
+          "Claim Submission: Submit the signed claim form along with nominee bank passbook, Aadhaar, TFT/TCS ID, and death records to the District Prohibition & Excise Officer (DPEO) or designated BC Welfare Nodal Officer.",
+          "LIC Verification & DBT Settlement: The Excise/BC Welfare department forwards the verified claim to LIC of India, which credits ₹5,00,000 directly into the nominee's bank account."
+        ],
+        "te": [
+          "నమోదు నిర్ధారణ: వార్షిక లైసెన్స్ పునరుద్ధరణ సమయంలో మీ TFT లేదా TCS సభ్యత్వం, వయస్సు (18–59) మరియు నామినీ వివరాలు స్థానిక ఎక్సైజ్ స్టేషన్ / సొసైటీ రికార్డులలో ఉన్నాయని నిర్ధారించుకోండి.",
+          "మరణ సమాచారం: నమోదైన కార్మికుడు మరణిస్తే, కుటుంబ సభ్యులు లేదా TCS అధ్యక్షులు వెంటనే స్థానిక ఎక్సైజ్ స్టేషన్ / తహసీల్దార్ కార్యాలయానికి తెలియజేసి మరణ ధృవపత్రం (ప్రమాదమైతే పోలీస్ పంచనామా/PME) పొందాలి.",
+          "క్లెయిమ్ సమర్పణ: నామినీ బ్యాంకు పాస్‌బుక్, ఆధార్, TFT/TCS కార్డు మరియు మరణ పత్రాలతో క్లెయిమ్ ఫారమ్‌ను జిల్లా ప్రొహిబిషన్ & ఎక్సైజ్ అధికారి (DPEO) లేదా BC సంక్షేమ అధికారికి సమర్పించాలి.",
+          "LIC పరిశీలన & DBT చెల్లింపు: శాఖ ధృవీకరించిన తర్వాత LIC ఆఫ్ ఇండియా ₹5,00,000 బీమా మొత్తాన్ని నేరుగా నామినీ బ్యాంకు ఖాతాలో జమ చేస్తుంది."
+        ]
+      },
+      "fees": {
+        "en": "₹0 (Completely Free) — 100% of the annual group insurance premium is paid by the Government of Telangana. Workers and nominees pay zero enrolment or claim processing fees.",
+        "te": "₹0 (పూర్తిగా ఉచితం) — వార్షిక బీమా ప్రీమియాన్ని 100% తెలంగాణ ప్రభుత్వమే చెల్లిస్తుంది. కార్మికులు లేదా నామినీలు ఎలాంటి నమోదు లేదా క్లెయిమ్ ఫీజు చెల్లించాల్సిన అవసరం లేదు."
+      },
+      "howToPay": {
+        "en": "No payment required from citizens — insurance premium is funded by the State Government, and the ₹5,00,000 claim benefit is credited directly to the nominee's bank account via Direct Benefit Transfer (DBT).",
+        "te": "పౌరులు ఎలాంటి డబ్బు చెల్లించాల్సిన అవసరం లేదు — ప్రీమియం రాష్ట్ర ప్రభుత్వమే భరిస్తుంది మరియు ₹5,00,000 పరిహారం DBT ద్వారా నేరుగా నామినీ ఖాతాలోకి వస్తుంది."
+      },
+      "whereToAvail": {
+        "en": "Enrolment verification and claim filing through local Prohibition & Excise Stations, District Prohibition & Excise Officer (DPEO) Offices, and District BC Welfare Offices; portal details at https://excise.telangana.gov.in.",
+        "te": "స్థానిక ప్రొహిబిషన్ & ఎక్సైజ్ స్టేషన్లు, జిల్లా ఎక్సైజ్ అధికారి (DPEO) కార్యాలయాలు మరియు జిల్లా BC సంక్షేమ కార్యాలయాల ద్వారా నమోదు & క్లెయిమ్ పొందవచ్చు; పోర్టల్: https://excise.telangana.gov.in."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Benefit / Parameter", "Coverage / Rule", "Payment / Mode"],
+          "te": ["ప్రయోజనం / అంశం", "పరిహారం / నియమం", "చెల్లింపు విధానం"]
+        },
+        "rows": {
+          "en": [
+            ["Natural or Accidental Death Benefit", "₹5,00,000 lump sum", "DBT directly to registered Nominee bank account via LIC"],
+            ["Annual Insurance Premium", "₹0 for Toddy Tapper", "100% borne by Government of Telangana"],
+            ["Separate Ex-Gratia (Tree Fall Permanent Disability / Death)", "Additional state welfare relief (subject to medical board/G.O. norms)", "Processed via Excise & BC Welfare Commissionerate"]
+          ],
+          "te": [
+            ["సహజ లేదా ప్రమాద మరణ పరిహారం", "₹5,00,000 ఏకమొత్తం", "LIC ద్వారా నేరుగా నామినీ బ్యాంకు ఖాతాకు DBT"],
+            ["వార్షిక బీమా ప్రీమియం", "కార్మికునికి ₹0", "100% తెలంగాణ ప్రభుత్వమే చెల్లిస్తుంది"],
+            ["చెట్టు పైనుండి పడిన అదనపు ఎక్స్-గ్రేషియా", "వైద్య బోర్డు / G.O. నిబంధనల ప్రకారం అదనపు సహాయం", "ఎక్సైజ్ & BC సంక్షేమ కమిషనరేట్ ద్వారా"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Always keep your TFT/TCS renewal receipts up to date and verify that your nominee's Aadhaar-seeded bank account matches your Excise card—mismatched names or expired TFT cards are the #1 cause of claim delays. Also never pay middlemen; claims are 100% free.",
+        "te": "మీ TFT/TCS రెన్యువల్ రశీదులను ఎప్పటికప్పుడు అప్‌డేట్‌గా ఉంచుకోండి మరియు నామినీ ఆధార్-లింక్డ్ బ్యాంకు ఖాతా వివరాలు కార్డుతో సరిపోలుతున్నాయో తనిఖీ చేసుకోండి. దళారులకు ఎట్టి పరిస్థితుల్లోనూ డబ్బు ఇవ్వకండి — క్లెయిమ్ పూర్తిగా ఉచితం."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": {
+            "en": "Prohibition & Excise Department, Telangana — Official Portal",
+            "te": "ప్రొహిబిషన్ & ఎక్సైజ్ శాఖ, తెలంగాణ — అధికారిక పోర్టల్"
+          },
+          "url": "https://excise.telangana.gov.in",
+          "goRef": "Telangana Geetha Karmikula Bima Scheme Guidelines (Revenue - Excise & BC Welfare Dept)",
+          "verify": {
+            "en": "Official departmental portal for Excise welfare schemes, TFT/TCS guidelines, and helpline 14500.",
+            "te": "గీత కార్మికుల సంక్షేమ పథకాలు, TFT/TCS మార్గదర్శకాలు & 14500 హెల్ప్‌లైన్ కోసం అధికారిక పోర్టల్."
+          }
+        },
+        {
+          "type": "portal",
+          "title": {
+            "en": "Telangana Government Orders (GOIR) — Revenue (Excise) Dept",
+            "te": "తెలంగాణ ప్రభుత్వ ఉత్తర్వులు (GOIR) — రెవెన్యూ (ఎక్సైజ్) శాఖ"
+          },
+          "url": "https://goir.telangana.gov.in",
+          "goRef": "Revenue (Excise) Department Government Orders on Toddy Tapper Insurance & Ex-Gratia",
+          "verify": {
+            "en": "Search published Telangana Government Orders for Geetha Karmikula Bima and tapper ex-gratia notifications.",
+            "te": "గీత కార్మికుల బీమా మరియు ఎక్స్-గ్రేషియాకు సంబంధించిన ప్రభుత్వ G.O.లను ఇక్కడ తనిఖీ చేయండి."
+          }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "neera-cafe-tapping-licence",
+      "deptId": "revenue",
+      "kind": "opportunity",
+      "opportunitySector": "msme-industry",
+      "category": "opportunities-schemes",
+      "subcategoryId": "neera-tapping-enterprise",
+      "officeType": "labour-business",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "Neera Cafe / Retail Stalls & Tree-for-Tapper (TFT / TCS) Tapping Licences",
+        "te": "నీరా కేఫ్ / రిటైల్ స్టాల్స్ & ట్రీ-ఫర్-ట్యాపర్ (TFT / TCS) కల్లు గీత లైసెన్సులు"
+      },
+      "summary": {
+        "en": "Exclusive livelihood and commercial enterprise opportunity for traditional toddy tappers (Goud community & TCS cooperatives) under the Telangana Neera Policy to extract, chill-process, and sell non-alcoholic Neera sap and palm jaggery/honey products via licensed Neera Parlours, ORR stalls, and Neera Cafes, plus regular TFT/TCS tapping permits.",
+        "te": "తెలంగాణ నీరా పాలసీ కింద సాంప్రదాయ గీత కార్మికులు (గౌడ్ సామాజిక వర్గం & TCS సంఘాలు) ఆల్కహాల్ రహిత నీరా రసం, తాటి బెల్లం & ఉత్పత్తులను లైసెన్స్ పొందిన నీరా పార్లర్లు, ORR స్టాల్స్ మరియు నీరా కేఫ్‌ల ద్వారా విక్రయించే ప్రత్యేక జీవనోపాధి & వ్యాపార అవకాశం."
+      },
+      "facts": {
+        "en": [
+          { "label": "Enterprise / Licence", "value": "Neera Production & Retail / TFT & TCS Permits" },
+          { "label": "Reserved For", "value": "Traditional Toddy Tappers (Goud / TCS)" },
+          { "label": "Licensing Authority", "value": "Commissioner of Prohibition & Excise / DPEO" },
+          { "label": "Helpline", "value": "14500 (Excise) · excise.telangana.gov.in" }
+        ],
+        "te": [
+          { "label": "వ్యాపారం / లైసెన్స్", "value": "నీరా ఉత్పత్తి & విక్రయ స్టాల్ / TFT & TCS పర్మిట్లు" },
+          { "label": "రిజర్వేషన్", "value": "సాంప్రదాయ గీత కార్మికులు (గౌడ్ / TCS)" },
+          { "label": "లైసెన్స్ అధికారి", "value": "ఎక్సైజ్ కమిషనర్ / జిల్లా DPEO" },
+          { "label": "హెల్ప్‌లైన్", "value": "14500 (ఎక్సైజ్) · excise.telangana.gov.in" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Neera Extraction & Retail Licence: Reserved exclusively for members of the traditional toddy tapping (Goud) community, registered Toddy Tappers Co-operative Societies (TCS), or state-empanelled Neera producer collectives.",
+          "Tree for Tapper (TFT) Permit: Individual tappers aged 18+ belonging to the tapping community living in villages without an active TCS, certified by local Excise/Revenue verification.",
+          "Cold-Chain & Hygiene Compliance (for Neera): Neera must be collected in chilled/ice-box containers so it stays unfermented (0% alcohol) and sold only in hygienic FSSAI-compliant packaging/dispensers.",
+          "Required documents: Community/Caste Certificate (BC-B Goud), Aadhaar, TCS Society Registration/Membership or TFT village resolution, palm tree enumeration list, FSSAI registration (for Neera Cafe/Stall), and shop/stall lease NOC."
+        ],
+        "te": [
+          "నీరా ఉత్పత్తి & విక్రయ లైసెన్స్: సాంప్రదాయ గీత కార్మిక (గౌడ్) సామాజిక వర్గానికి చెందిన వ్యక్తులు లేదా నమోదిత కల్లు గీత సహకార సంఘాలకు (TCS) మాత్రమే ప్రత్యేకంగా కేటాయించబడుతుంది.",
+          "ట్రీ ఫర్ ట్యాపర్ (TFT) పర్మిట్: క్రియాశీల TCS లేని గ్రామాల్లోని 18+ ఏళ్ల గీత కార్మికులకు వ్యక్తిగత చెట్ల గీత పర్మిట్ లభిస్తుంది.",
+          "శీతలీకరణ & పరిశుభ్రత నిబంధన: నీరా పులియకుండా (0% ఆల్కహాల్) ఐస్-బాక్స్/చల్లని పరిస్థితుల్లో సేకరించి FSSAI ప్రమాణాలతో విక్రయించాలి.",
+          "అవసరమైన పత్రాలు: కుల ధృవపత్రం, ఆధార్, TCS సొసైటీ సభ్యత్వం లేదా TFT తీర్మానం, తాటి/ఈత చెట్ల సంఖ్య వివరాలు, FSSAI నమోదు & స్టాల్/షాప్ NOC."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Tree & Society Application: Apply for a TFT permit or TCS society tapping licence at the local Prohibition & Excise Station / DPEO office with the list of palm/date trees to be tapped.",
+          "Neera Policy Stall / Cafe Proposal: Submit an application under the Telangana Neera Policy to the District Prohibition & Excise Officer (DPEO) or Commissionerate for Neera collection, chilling unit, and retail parlour/kiosk allotment.",
+          "Inspection & Tree Marking: Excise officials inspect the palm grove/chilling facility and mark allotted trees; for Neera stalls along highways/urban zones, municipal/HMDA/TSTDC space permissions are verified.",
+          "Fee Payment & Licence Grant: Pay the prescribed statutory tree-tax/licence fee via Treasury challan and receive the annual TFT/TCS tapping permit or Neera Retail/Production Licence."
+        ],
+        "te": [
+          "చెట్ల & సొసైటీ దరఖాస్తు: స్థానిక ప్రొహిబిషన్ & ఎక్సైజ్ స్టేషన్ / DPEO కార్యాలయంలో తాటి/ఈత చెట్ల జాబితాతో TFT లేదా TCS లైసెన్స్ కోసం దరఖాస్తు చేయండి.",
+          "నీరా స్టాల్ / కేఫ్ ప్రతిపాదన: నీరా సేకరణ, చిల్లింగ్ యూనిట్ & రిటైల్ పార్లర్/కియోస్క్ అనుమతి కోసం తెలంగాణ నీరా పాలసీ కింద DPEO లేదా ఎక్సైజ్ కమిషనర్‌కు దరఖాస్తు సమర్పించాలి.",
+          "పరిశీలన & చెట్ల మార్కింగ్: ఎక్సైజ్ అధికారులు చెట్లను & శీతలీకరణ వసతిని తనిఖీ చేస్తారు; హైవే/పట్టణ స్టాల్స్‌కు మున్సిపల్/HMDA స్థల అనుమతులు పరిశీలిస్తారు.",
+          "చలాన్ చెల్లింపు & లైసెన్స్ జారీ: ట్రెజరీ చలాన్ ద్వారా నియమిత ఫీజు చెల్లించి వార్షిక TFT/TCS లేదా నీరా విక్రయ లైసెన్స్ పొందండి."
+        ]
+      },
+      "fees": {
+        "en": "Nominal statutory annual Tree Tax & licence fee per allotted palm/date tree (varies by municipal vs rural area under Telangana Excise Tree Tax schedule) plus prescribed Neera Parlour/Retail Licence fee notified by the Excise Commissioner.",
+        "te": "కేటాయించిన తాటి/ఈత చెట్ల సంఖ్యపై నామమాత్రపు వార్షిక ట్రీ-టాక్స్ & లైసెన్స్ ఫీజు (పట్టణ/గ్రామీణ ప్రాంతాన్ని బట్టి) మరియు ఎక్సైజ్ కమిషనర్ నిర్ణయించిన నీరా పార్లర్ లైసెన్స్ రుసుము వర్తిస్తుంది."
+      },
+      "howToPay": {
+        "en": "IFMIS Cyber Treasury e-Challan or Demand Draft (DD) in favour of the District Prohibition & Excise Officer (DPEO) under the relevant Excise Head of Account.",
+        "te": "జిల్లా ప్రొహిబిషన్ & ఎక్సైజ్ అధికారి (DPEO) పేరిట సంబంధిత ఎక్సైజ్ ఖాతా కింద IFMIS సైబర్ ట్రెజరీ e-చలాన్ లేదా డిమాండ్ డ్రాఫ్ట్ (DD) ద్వారా చెల్లించాలి."
+      },
+      "whereToAvail": {
+        "en": "Physical applications and inspections at the local Prohibition & Excise Station and District Prohibition & Excise Officer (DPEO) Office; policy notifications and orders at https://excise.telangana.gov.in.",
+        "te": "స్థానిక ప్రొహిబిషన్ & ఎక్సైజ్ స్టేషన్ మరియు జిల్లా ఎక్సైజ్ అధికారి (DPEO) కార్యాలయంలో దరఖాస్తు చేయండి; పాలసీ వివరాలు https://excise.telangana.gov.in లో ఉంటాయి."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Permit / Opportunity Type", "Who Can Apply", "Key Regulation / Benefit"],
+          "te": ["లైసెన్స్ / అవకాశం రకం", "ఎవరు దరఖాస్తు చేయవచ్చు", "ముఖ్య నియమం / ప్రయోజనం"]
+        },
+        "rows": {
+          "en": [
+            ["Neera Production & Retail Parlour / Cafe Licence", "Goud community tappers & TCS Societies", "Exclusive right to sell chilled 0%-alcohol Neera & palm products"],
+            ["Tree for Tapper (TFT) Individual Licence", "Individual tapper in non-TCS villages", "Direct tapping rights on allotted palm/date trees + Geetha Karmikula Bima eligibility"],
+            ["Toddy Tappers Co-op Society (TCS) Licence", "Registered tapper cooperative societies", "Collective tree allotment, depot operation & member welfare coverage"]
+          ],
+          "te": [
+            ["నీరా ఉత్పత్తి & రిటైల్ పార్లర్ / కేఫ్ లైసెన్స్", "గౌడ్ సామాజిక వర్గం & TCS సంఘాలు", "0% ఆల్కహాల్ శీతల నీరా & తాటి ఉత్పత్తుల విక్రయానికి ప్రత్యేక హక్కు"],
+            ["ట్రీ ఫర్ ట్యాపర్ (TFT) వ్యక్తిగత లైసెన్స్", "TCS లేని గ్రామాల్లోని గీత కార్మికులు", "చెట్లపై నేరుగా గీత హక్కు + గీత కార్మికుల బీమా అర్హత"],
+            ["కల్లు గీత సహకార సంఘం (TCS) లైసెన్స్", "నమోదిత గీత కార్మిక సహకార సంఘాలు", "సమిష్టి చెట్ల కేటాయింపు, డిపో నిర్వహణ & సభ్యుల సంక్షేమ కవరేజీ"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Neera ferments into alcoholic toddy within hours at warm temperatures—always maintain strict 2°C–4°C chilling right from the tree-top collection pot, as fermented sap sold at a Neera stall attracts immediate Excise licence cancellation.",
+        "te": "సాధారణ ఉష్ణోగ్రత వద్ద నీరా కొన్ని గంటల్లోనే కల్లుగా మారుతుంది—కాబట్టి చెట్టు పైనుండి సేకరించేటప్పుడే 2°C–4°C చల్లదనాన్ని పాటించాలి. పులిసిన నీరా విక్రయిస్తే లైసెన్స్ రద్దవుతుంది."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": {
+            "en": "Prohibition & Excise Department, Telangana — Toddy & Neera Policy",
+            "te": "ప్రొహిబిషన్ & ఎక్సైజ్ శాఖ — కల్లు & నీరా పాలసీ"
+          },
+          "url": "https://excise.telangana.gov.in",
+          "goRef": "Telangana Excise Act, 1968 & Telangana Neera Policy / TFT-TCS Licensing Rules",
+          "verify": {
+            "en": "Official portal for Excise tapping regulations, Neera Café guidelines, and DPEO district contacts.",
+            "te": "ఎక్సైజ్ గీత నిబంధనలు, నీరా కేఫ్ మార్గదర్శకాలు & జిల్లా DPEO వివరాల కోసం అధికారిక పోర్టల్."
+          }
+        },
+        {
+          "type": "portal",
+          "title": {
+            "en": "Government of Telangana Portal — Neera & Tapper Initiatives",
+            "te": "తెలంగాణ ప్రభుత్వ పోర్టల్ — నీరా & గీత కార్మికుల కార్యక్రమాలు"
+          },
+          "url": "https://www.telangana.gov.in",
+          "goRef": "Revenue (Excise) Dept Policy Notifications on Neera Cafes & Palm Product Value Addition",
+          "verify": {
+            "en": "Official state portal updates on Neera Cafe outlets and tapper welfare announcements.",
+            "te": "నీరా కేఫ్ అవుట్‌లెట్లు మరియు గీత కార్మిక సంక్షేమ ప్రకటనల అధికారిక సమాచారం."
+          }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "survey-tippon-village-map-copies",
+      "deptId": "revenue",
+      "kind": "service",
+      "opportunitySector": null,
+      "category": "land-agriculture",
+      "subcategoryId": "land-records-deeds",
+      "officeType": "meeseva",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "Survey & Land Records: Certified Tippon (FMB), Village Map & Tonch Map Copies",
+        "te": "సర్వే & భూ రికార్డులు: సర్టిఫైడ్ టిప్పన్ (FMB), గ్రామ పటం & టోంచ్ మ్యాప్ కాపీలు"
+      },
+      "summary": {
+        "en": "Obtain official certified copies of original cadastral survey sketches—Tippon (Field Measurement Book sketch), Revenue Village Map, and Tonch Map—from the Survey & Land Records Department via MeeSeva to verify exact survey number dimensions before buying land or filing an F-Line survey.",
+        "te": "భూమి కొనుగోలుకు ముందు లేదా F-లైన్ సర్వేకు ముందు సర్వే నంబర్ యొక్క ఖచ్చితమైన కొలతలు & హద్దులు తెలుసుకోవడానికి మీసేవ ద్వారా సర్వే & ల్యాండ్ రికార్డ్స్ శాఖ నుండి సర్టిఫైడ్ టిప్పన్ (FMB), గ్రామ పటం మరియు టోంచ్ మ్యాప్ కాపీలను పొందండి."
+      },
+      "facts": {
+        "en": [
+          { "label": "Village Map Fee", "value": "₹200/sheet challan + ₹35–₹45 MeeSeva charge" },
+          { "label": "Tippon / FMB Copy", "value": "₹62–₹100 approx. (MeeSeva Cat-B)" },
+          { "label": "Processing SLA", "value": "7 – 15 Working Days" },
+          { "label": "Issuing Office", "value": "AD Survey & Land Records / MeeSeva" }
+        ],
+        "te": [
+          { "label": "గ్రామ పటం ఫీజు", "value": "షీట్‌కు ₹200 చలాన్ + ₹35–₹45 మీసేవ ఛార్జీ" },
+          { "label": "టిప్పన్ / FMB కాపీ", "value": "సుమారు ₹62–₹100 (మీసేవ కేటగిరీ-B)" },
+          { "label": "గడువు (SLA)", "value": "7 – 15 పని దినాలు" },
+          { "label": "జారీ అధికారి", "value": "AD సర్వే & ల్యాండ్ రికార్డ్స్ / మీసేవ" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Any citizen, landowner, prospective land buyer, or legal representative can apply for a certified Village Map or Tippon copy—you do not need to be the current pattadar to request public survey maps.",
+          "Must know the exact Revenue District, Mandal, Revenue Village name, and Survey Number (plus sub-division number if applicable).",
+          "Required details/documents: Applicant Aadhaar & mobile number, filled MeeSeva Survey & Land Records request form, and copy of Pahani/ROR-1B or Sale Deed (helpful to locate sub-divided Tippon/Wasool Baqi)."
+        ],
+        "te": [
+          "భూ యజమాని, కొనుగోలుదారు లేదా ఏ పౌరుడైనా సర్టిఫైడ్ గ్రామ పటం లేదా టిప్పన్ కాపీ కోసం దరఖాస్తు చేయవచ్చు—ప్రస్తుత పట్టాదారు అయి ఉండాల్సిన అవసరం లేదు.",
+          "ఖచ్చితమైన రెవెన్యూ జిల్లా, మండలం, రెవెన్యూ గ్రామం పేరు మరియు సర్వే నంబర్ (సబ్-డివిజన్ ఉంటే దానితో సహా) తెలిసి ఉండాలి.",
+          "అవసరమైన వివరాలు/పత్రాలు: దరఖాస్తుదారు ఆధార్ & మొబైల్ నంబర్, మీసేవ సర్వే & ల్యాండ్ రికార్డ్స్ దరఖాస్తు ఫారమ్, వీలైతే పహాణీ/ROR-1B లేదా సేల్ డీడ్ కాపీ."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Visit MeeSeva or Citizen Portal: Go to the nearest authorized MeeSeva Centre or log into ts.meeseva.telangana.gov.in and select 'Survey and Land Records' → 'Issue of Certified Copy of Tippon / Village Map / Tonch Map'.",
+          "Enter Land Particulars: Provide the District, Mandal, Village, and Survey Number (for Tippon) or full Village sheet request (for Village Map).",
+          "Pay Statutory & Service Fee: Pay the applicable department challan and MeeSeva user charge (receipt with Application Number is generated immediately).",
+          "Record Search & Collection: The Mandal Surveyor / Assistant Director (AD) of Survey & Land Records extracts, certifies, and signs the map/Tippon copy within 7–15 working days; collect the certified copy from MeeSeva or Collectorate Survey wing."
+        ],
+        "te": [
+          "మీసేవలో దరఖాస్తు: సమీప మీసేవ కేంద్రానికి వెళ్లండి లేదా ts.meeseva.telangana.gov.in లో 'Survey and Land Records' కింద 'Certified Copy of Tippon / Village Map' ఎంచుకోండి.",
+          "భూమి వివరాలు నమోదు: జిల్లా, మండలం, రెవెన్యూ గ్రామం మరియు సర్వే నంబర్ (టిప్పన్ కోసం) లేదా పూర్తి గ్రామ పటం వివరాలు నమోదు చేయండి.",
+          "ఫీజు చెల్లింపు: నియమిత శాఖ చలాన్ & మీసేవ యూజర్ ఛార్జీ చెల్లించి అప్లికేషన్ నంబర్ గల రశీదు పొందండి.",
+          "రికార్డు తయారీ & స్వీకరణ: మండల సర్వేయర్ / అసిస్టెంట్ డైరెక్టర్ (AD) సర్వే & ల్యాండ్ రికార్డ్స్ 7–15 పని దినాలలో స్కెచ్‌ను ధృవీకరించి జారీ చేస్తారు; మీసేవ లేదా కలెక్టరేట్ సర్వే విభాగం నుండి కాపీ తీసుకోండి."
+        ]
+      },
+      "fees": {
+        "en": "Village Map: ₹200 statutory department fee per sheet + ₹35–₹45 MeeSeva user charge (plus ₹2.50/page scanning beyond 4 pages). Tippon / FMB Copy: ₹62–₹80 MeeSeva Category-A/B charge plus nominal archival map copying fee (~₹20–₹50 per sketch).",
+        "te": "గ్రామ పటం: షీట్‌కు ₹200 ప్రభుత్వ చలాన్ + ₹35–₹45 మీసేవ ఛార్జీ (4 పేజీల దాటితే పేజీకి ₹2.50). టిప్పన్ / FMB కాపీ: ₹62–₹80 మీసేవ ఛార్జీ + నామమాత్రపు రికార్డు కాపీ ఫీజు."
+      },
+      "howToPay": {
+        "en": "Cash, UPI, or Debit/Credit Card at any authorized MeeSeva Centre, or online via T-Wallet / Netbanking / UPI on the Telangana MeeSeva portal.",
+        "te": "ఏదైనా మీసేవ కేంద్రంలో నగదు, UPI లేదా కార్డు ద్వారా లేదా తెలంగాణ మీసేవ పోర్టల్‌లో T-Wallet / నెట్‌బ్యాంకింగ్ / UPI ద్వారా చెల్లించండి."
+      },
+      "whereToAvail": {
+        "en": "Online via https://ts.meeseva.telangana.gov.in and in person at MeeSeva Centres; archival record retrieval and certification handled at the Mandal Tahsildar (Survey Wing) and District Assistant Director (AD) of Survey & Land Records Office (Collectorate).",
+        "te": "ఆన్‌లైన్‌లో https://ts.meeseva.telangana.gov.in లో లేదా మీసేవ కేంద్రాలలో దరఖాస్తు చేయండి; రికార్డుల జారీ మండల సర్వే విభాగం & కలెక్టరేట్‌లోని AD సర్వే & ల్యాండ్ రికార్డ్స్ కార్యాలయం ద్వారా జరుగుతుంది."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Survey Document", "Official Fee / Charge", "SLA & Purpose"],
+          "te": ["సర్వే పత్రం", "అధికారిక ఫీజు / ఛార్జీ", "గడువు & అవసరం"]
+        },
+        "rows": {
+          "en": [
+            ["Certified Village Map Copy", "₹200/sheet + ₹35–₹45 MeeSeva charge", "15 working days · Shows all survey numbers, roads & water bodies"],
+            ["Certified Tippon / FMB Sketch", "₹62–₹80 MeeSeva fee (+ nominal search fee)", "7–15 working days · Exact chain-measurement sketch of a survey number"],
+            ["Tonch Map / Sub-Division Sketch", "₹80 MeeSeva Cat-B fee (+ copy charges)", "15 working days · Proves internal sub-division boundaries (by-numbers)"]
+          ],
+          "te": [
+            ["సర్టిఫైడ్ గ్రామ పటం కాపీ", "షీట్‌కు ₹200 + ₹35–₹45 మీసేవ ఛార్జీ", "15 పని దినాలు · గ్రామంలోని అన్ని సర్వే నంబర్లు, రోడ్లు, వాగులు చూపుతుంది"],
+            ["సర్టిఫైడ్ టిప్పన్ / FMB స్కెచ్", "₹62–₹80 మీసేవ ఫీజు (+ నామమాత్రపు రుసుము)", "7–15 పని దినాలు · ఒక సర్వే నంబర్ ఖచ్చితమైన గొలుసు కొలతల చిత్రం"],
+            ["టోంచ్ మ్యాప్ / సబ్-డివిజన్ స్కెచ్", "₹80 మీసేవ కేటగిరీ-B ఫీజు", "15 పని దినాలు · సబ్-డివిజన్ (బై-నంబర్) హద్దుల నిర్ధారణకు"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Always pull the Certified Tippon AND Village Map BEFORE paying an advance for agricultural land or applying for an F-Line boundary survey—if your survey number was sub-divided without a Podi/sub-division Tippon, you will know in advance whether a joint survey of the parent survey number is needed.",
+        "te": "వ్యవసాయ భూమి కొనుగోలుకు అడ్వాన్స్ ఇచ్చే ముందు లేదా F-లైన్ సర్వేకు దరఖాస్తు చేసే ముందు తప్పనిసరిగా సర్టిఫైడ్ టిప్పన్ & గ్రామ పటం తీసుకోండి. మీది బై-నంబర్ అయితే మాతృ సర్వే నంబర్ సర్వే అవసరమా లేదా అనేది ముందే తెలుస్తుంది."
+      },
+      "sources": [
+        {
+          "type": "meeseva",
+          "title": {
+            "en": "Telangana MeeSeva Citizen Portal — Survey & Land Records Services",
+            "te": "తెలంగాణ మీసేవ సిటిజన్ పోర్టల్ — సర్వే & ల్యాండ్ రికార్డ్స్ సేవలు"
+          },
+          "url": "https://ts.meeseva.telangana.gov.in",
+          "goRef": "Telangana Survey and Boundaries Act, 1923 & MeeSeva Category-A/B Service Schedule",
+          "verify": {
+            "en": "Official portal to apply for and track Tippon, Village Map, and Survey record certified copies.",
+            "te": "టిప్పన్, గ్రామ పటం మరియు సర్వే రికార్డు కాపీల దరఖాస్తు & స్థితి తనిఖీ కోసం అధికారిక పోర్టల్."
+          }
+        },
+        {
+          "type": "portal",
+          "title": {
+            "en": "Bhu Bharati — Telangana Land Records & Survey Integration",
+            "te": "భూ భారతి — తెలంగాణ భూ రికార్డులు & సర్వే సమగ్ర పోర్టల్"
+          },
+          "url": "https://bhubharati.telangana.gov.in",
+          "goRef": "Telangana Bhu Bharati Act, 2025 (Cadastral Map & Licensed Surveyor Rules)",
+          "verify": {
+            "en": "Official land portal linking survey numbers, cadastral boundaries, and licensed surveyor services.",
+            "te": "సర్వే నంబర్లు, భూ పటాలు & లైసెన్స్‌డ్ సర్వేయర్ సేవలను అనుసంధానించే అధికారిక పోర్టల్."
+          }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "igrs-stamp-vendor-document-writer-licence",
+      "deptId": "revenue",
+      "kind": "opportunity",
+      "opportunitySector": "msme-industry",
+      "category": "opportunities-schemes",
+      "subcategoryId": "igrs-licensed-professions",
+      "officeType": "sub-registrar",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "Stamp Vendor & Licensed Document Writer Permits (IGRS Telangana)",
+        "te": "స్టాంప్ వెండర్ & డాక్యుమెంట్ రైటర్ లైసెన్స్ పర్మిట్లు (IGRS తెలంగాణ)"
+      },
+      "summary": {
+        "en": "Self-employment professional licensing opportunity regulated by the Inspector General of Registration & Stamps (IGRS) Telangana. Eligible citizens can apply to the District Registrar for a Stamp Vendor Licence (to sell non-judicial stamps on commission) or a Document Writer Licence (to legally draft deeds presented at Sub-Registrar Offices).",
+        "te": "IGRS తెలంగాణ నియంత్రణలో స్వయం ఉపాధి వృత్తిపరమైన లైసెన్స్ అవకాశం. అర్హులైన పౌరులు జిల్లా రిజిస్ట్రార్ కార్యాలయం ద్వారా నాన్-జుడీషియల్ స్టాంప్ పేపర్ల విక్రయానికి 'స్టాంప్ వెండర్ లైసెన్స్' లేదా సబ్-రిజిస్ట్రార్ కార్యాలయాల్లో దస్తావేజులు రాసేందుకు 'డాక్యుమెంట్ రైటర్ లైసెన్స్' పొందవచ్చు."
+      },
+      "facts": {
+        "en": [
+          { "label": "Licensing Authority", "value": "District Registrar (IGRS Registration District)" },
+          { "label": "Security / Solvency", "value": "₹10,000 Security Deposit + Solvency Proof" },
+          { "label": "Income Model", "value": "Approved Stamp Commission / Deed Drafting Fee" },
+          { "label": "Official Portal", "value": "registration.telangana.gov.in" }
+        ],
+        "te": [
+          { "label": "లైసెన్స్ అధికారి", "value": "జిల్లా రిజిస్ట్రార్ (IGRS రిజిస్ట్రేషన్ జిల్లా)" },
+          { "label": "భద్రతా డిపాజిట్", "value": "₹10,000 సెక్యూరిటీ డిపాజిట్ + సాల్వెన్సీ సర్టిఫికెట్" },
+          { "label": "ఆదాయ విధానం", "value": "అధికారిక స్టాంప్ కమిషన్ / దస్తావేజు రచన రుసుము" },
+          { "label": "అధికారిక పోర్టల్", "value": "registration.telangana.gov.in" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Age & Residency: Citizen of India, minimum 18–21 years of age, residing within the jurisdiction of the concerned Registration District/Sub-District.",
+          "Education & Competence: Minimum SSC / Intermediate qualification (plus basic computer literacy); Document Writer applicants must demonstrate proficiency in Telugu/English drafting and knowledge of the Registration Act and Indian Stamp Act.",
+          "Clean Conduct & Premises: No criminal conviction or departmental blacklisting, Character & Conduct Certificate from a Gazetted Officer, and owned or leased commercial kiosk/office space near the Sub-Registrar Office or notified locality.",
+          "Required documents: Application form, SSC/educational certificates, Aadhaar & PAN, Solvency Certificate, ₹10,000 Security Deposit/Surety bond, stamped Affidavit of good conduct, premises lease/NOC, and Police/Gazetted character verification."
+        ],
+        "te": [
+          "వయస్సు & నివాసం: కనీసం 18–21 సంవత్సరాలు నిండి, సంబంధిత రిజిస్ట్రేషన్ జిల్లా/సబ్-డిస్ట్రిక్ట్ పరిధిలో నివసిస్తున్న భారతీయ పౌరులై ఉండాలి.",
+          "విద్యార్హత & నైపుణ్యం: కనీసం SSC/ఇంటర్మీడియట్ ఉత్తీర్ణత (కంప్యూటర్ పరిజ్ఞానంతో సహా); డాక్యుమెంట్ రైటర్లకు తెలుగు/ఇంగ్లీష్ దస్తావేజుల రచన, స్టాంప్ & రిజిస్ట్రేషన్ చట్టాల అవగాహన ఉండాలి.",
+          "సత్ప్రవర్తన & దుకాణం: నేర చరిత్ర లేని గెజిటెడ్ అధికారి సత్ప్రవర్తన ధృవపత్రం మరియు SRO/అనుమతించిన ప్రాంతంలో దుకాణం/కార్యాలయ స్థల పత్రం ఉండాలి.",
+          "అవసరమైన పత్రాలు: దరఖాస్తు, విద్యా పత్రాలు, ఆధార్ & PAN, సాల్వెన్సీ సర్టిఫికెట్, ₹10,000 సెక్యూరిటీ డిపాజిట్, స్టాంప్ అఫిడవిట్, అద్దె ఒప్పందం/NOC."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Check District Vacancy Notification: Enquire at the jurisdictional District Registrar (DR) Office or IGRS portal for open Stamp Vendor or Document Writer licence slots in your sub-district.",
+          "Assemble Financial & Legal Proofs: Obtain a Solvency Certificate from the Tahsildar, Police/Gazetted Character Certificate, and prepare the ₹10,000 security deposit/surety and affidavit.",
+          "Submit Application to District Registrar: File the formal application with all enclosures, premises details, and application fee challan before the District Registrar (IGRS).",
+          "Verification, Register Allotment & Renewal: After SRO locality need verification (and drafting test/interview where prescribed for Document Writers), the District Registrar issues the numbered licence; maintain daily Stamp Sale / Document Writer registers and renew periodically."
+        ],
+        "te": [
+          "జిల్లా ఖాళీల తనిఖీ: మీ సబ్-డిస్ట్రిక్ట్‌లో స్టాంప్ వెండర్ లేదా డాక్యుమెంట్ రైటర్ లైసెన్స్ ఖాళీలు/నోటిఫికేషన్ ఉన్నాయో జిల్లా రిజిస్ట్రార్ (DR) కార్యాలయంలో తెలుసుకోండి.",
+          "పత్రాల సేకరణ: తహసీల్దార్ నుండి సాల్వెన్సీ సర్టిఫికెట్, సత్ప్రవర్తన ధృవపత్రం, ₹10,000 సెక్యూరిటీ డిపాజిట్/ష్యూరిటీ మరియు అఫిడవిట్ సిద్ధం చేసుకోండి.",
+          "జిల్లా రిజిస్ట్రార్‌కు దరఖాస్తు: అన్ని పత్రాలు, దుకాణ వివరాలతో పాటు నియమిత ఫీజు చలాన్ జతచేసి జిల్లా రిజిస్ట్రార్ (IGRS) కు సమర్పించండి.",
+          "పరిశీలన & లైసెన్స్ జారీ: స్థానిక అవసరాన్ని SRO పరిశీలించిన తర్వాత (రైటర్లకు డ్రాఫ్టింగ్ పరీక్ష/ఇంటర్వ్యూ తర్వాత) జిల్లా రిజిస్ట్రార్ లైసెన్స్ నంబర్ జారీ చేస్తారు; తప్పనిసరిగా రోజువారీ రిజిస్టర్లు నిర్వహించి సమయానికి పునరుద్ధరించాలి."
+        ]
+      },
+      "fees": {
+        "en": "Nominal statutory licence application & renewal fee notified under Telangana Stamp/Document Writer Rules plus refundable/pledged Security Deposit (typically ₹10,000) and Solvency guarantee. Licensed stamp vendors earn government-approved commission discounts on non-judicial stamp stock.",
+        "te": "తెలంగాణ స్టాంప్/డాక్యుమెంట్ రైటర్ నిబంధనల ప్రకారం నామమాత్రపు లైసెన్స్ & రెన్యువల్ ఫీజుతో పాటు ₹10,000 సెక్యూరిటీ డిపాజిట్ మరియు సాల్వెన్సీ హామీ అవసరం. స్టాంప్ వెండర్లకు ప్రభుత్వ నియమిత కమిషన్ లభిస్తుంది."
+      },
+      "howToPay": {
+        "en": "IFMIS Cyber Treasury e-Challan / Demand Draft (DD) in favour of the District Registrar (IGRS) for licence fee, security deposit, and stamp stock indent.",
+        "te": "లైసెన్స్ ఫీజు, సెక్యూరిటీ డిపాజిట్ & స్టాంప్ స్టాక్ కోసం జిల్లా రిజిస్ట్రార్ (IGRS) పేరిట IFMIS సైబర్ ట్రెజరీ e-చలాన్ లేదా డిమాండ్ డ్రాఫ్ట్ (DD) ద్వారా చెల్లించాలి."
+      },
+      "whereToAvail": {
+        "en": "Applications, register inspections, and renewals are handled physically at the District Registrar (DR) Office and local Sub-Registrar Office (SRO); Citizen Charter & rules at https://registration.telangana.gov.in.",
+        "te": "దరఖాస్తులు, రిజిస్టర్ తనిఖీలు & రెన్యువల్స్ సంబంధిత జిల్లా రిజిస్ట్రార్ (DR) కార్యాలయం మరియు సబ్-రిజిస్ట్రార్ కార్యాలయం (SRO) లో జరుగుతాయి; నిబంధనలు https://registration.telangana.gov.in లో చూడవచ్చు."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Licence Type", "Issuing Authority", "Key Obligations & Limits"],
+          "te": ["లైసెన్స్ రకం", "జారీ అధికారి", "ముఖ్య బాధ్యతలు & పరిమితులు"]
+        },
+        "rows": {
+          "en": [
+            ["Licensed Stamp Vendor", "District Registrar (IGRS)", "Sell stamps strictly at face value (no overcharging); maintain buyer-wise Sale Register"],
+            ["Licensed Document Writer", "District Registrar (IGRS)", "Draft valid deeds at scheduled writing charges; strictly barred from touting inside SROs"],
+            ["Licence Renewal & Security", "District Registrar (IGRS)", "Annual/periodic renewal before expiry; ₹10,000 security & clean inspection record"]
+          ],
+          "te": [
+            ["లైసెన్స్‌డ్ స్టాంప్ వెండర్", "జిల్లా రిజిస్ట్రార్ (IGRS)", "స్టాంప్ పేపర్లను ముఖ విలువకే విక్రయించాలి; కొనుగోలుదారుల సేల్ రిజిస్టర్ నిర్వహించాలి"],
+            ["లైసెన్స్‌డ్ డాక్యుమెంట్ రైటర్", "జిల్లా రిజిస్ట్రార్ (IGRS)", "నియమిత రుసుముతో దస్తావేజులు రాయాలి; SRO లోపల మధ్యవర్తిత్వం పూర్తిగా నిషేధం"],
+            ["లైసెన్స్ పునరుద్ధరణ & భద్రత", "జిల్లా రిజిస్ట్రార్ (IGRS)", "గడువు లోపు రెన్యువల్ చేయించాలి; ₹10,000 సెక్యూరిటీ & సత్ప్రవర్తన తప్పనిసరి"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Never overcharge above printed stamp paper face value or act as an unauthorized broker inside an SRO—both are strict grounds for permanent licence cancellation by the District Registrar. With e-Stamping growing, combining computer/DTP drafting skills with a Document Writer licence boosts viability.",
+        "te": "స్టాంప్ పేపర్ ముఖ విలువ కంటే ఒక్క రూపాయి కూడా ఎక్కువ వసూలు చేయవద్దు మరియు SRO ఆవరణలో అనధికార మధ్యవర్తిగా వ్యవహరించవద్దు—రెండూ లైసెన్స్ శాశ్వత రద్దుకు దారితీస్తాయి."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": {
+            "en": "Registration & Stamps Department (IGRS), Telangana — Official Portal",
+            "te": "రిజిస్ట్రేషన్ & స్టాంప్స్ శాఖ (IGRS), తెలంగాణ — అధికారిక పోర్టల్"
+          },
+          "url": "https://registration.telangana.gov.in",
+          "goRef": "Indian Stamp Act, 1899 (Stamp Supply & Sale Rules) & Registration Act, 1908 (Telangana Document Writers Licensing Rules)",
+          "verify": {
+            "en": "Official IGRS portal for District Registrar directory, Citizen Charter, and stamp/registration rules.",
+            "te": "జిల్లా రిజిస్ట్రార్ కార్యాలయాల వివరాలు, సిటిజన్ చార్టర్ మరియు స్టాంప్/రిజిస్ట్రేషన్ నిబంధనల కోసం అధికారిక పోర్టల్."
+          }
+        },
+        {
+          "type": "act",
+          "title": {
+            "en": "India Code — Registration Act, 1908 & Indian Stamp Act, 1899",
+            "te": "ఇండియా కోడ్ — రిజిస్ట్రేషన్ చట్టం, 1908 & భారతీయ స్టాంప్ చట్టం, 1899"
+          },
+          "url": "https://www.indiacode.nic.in",
+          "goRef": "Central Acts 16 of 1908 and 2 of 1899 as adapted to Telangana",
+          "verify": {
+            "en": "Verify statutory sections governing deed execution, stamp duty, and licensed vendor rules.",
+            "te": "దస్తావేజుల నమోదు, స్టాంప్ డ్యూటీ మరియు లైసెన్స్‌డ్ వెండర్ నిబంధనల చట్టబద్ధ విభాగాలను చూడండి."
+          }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "bhu-bharati-sada-bainama-mutation",
+      "deptId": "revenue",
+      "kind": "service",
+      "opportunitySector": null,
+      "category": "land-agriculture",
+      "subcategoryId": "land-records-deeds",
+      "officeType": "meeseva",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "Bhu Bharati: Sada Bainama Regularisation, Agricultural Sale Mutation & Appeals",
+        "te": "భూ భారతి: సాదా బైనామా క్రమబద్ధీకరణ, వ్యవసాయ భూమి మ్యుటేషన్ & రెవెన్యూ అప్పీళ్లు"
+      },
+      "summary": {
+        "en": "Step-by-step guide to regularising unregistered plain-paper agricultural land purchases (Sada Bainama) under Section 6 of the Telangana Bhu Bharati Act 2025, completing agricultural sale mutations, and filing three-tier administrative appeals before the RDO, District Collector, and Land Tribunal.",
+        "te": "తెలంగాణ భూ భారతి చట్టం 2025 లోని సెక్షన్ 6 కింద తెల్ల కాగితాలపై జరిగిన వ్యవసాయ భూమి కొనుగోళ్ల (సాదా బైనామా) క్రమబద్ధీకరణ, రిజిస్టర్డ్ సేల్ మ్యుటేషన్ పూర్తి చేయడం మరియు RDO, జిల్లా కలెక్టర్ & ల్యాండ్ ట్రిబ్యునల్ ముందు మూడు అంచెల అప్పీళ్లు దాఖలు చేసే విధానం."
+      },
+      "facts": {
+        "en": [
+          { "label": "Governing Law", "value": "Telangana Bhu Bharati Act, 2025 (Sec 6 & Appeals)" },
+          { "label": "Standard Mutation", "value": "₹2,500/acre (proportionate for guntas)" },
+          { "label": "Passbook Issuance", "value": "₹300 per new e-Pattadar Passbook" },
+          { "label": "Appeal Tiers", "value": "RDO → District Collector → Land Tribunal" }
+        ],
+        "te": [
+          { "label": "చట్టం", "value": "తెలంగాణ భూ భారతి చట్టం, 2025 (సెక్షన్ 6 & అప్పీళ్లు)" },
+          { "label": "మ్యుటేషన్ ఫీజు", "value": "ఎకరానికి ₹2,500 (గుంటల దామాషా)" },
+          { "label": "పాస్‌బుక్ ఫీజు", "value": "కొత్త e-పట్టాదార్ పాస్‌బుక్‌కు ₹300" },
+          { "label": "అప్పీల్ అంచెలు", "value": "RDO → జిల్లా కలెక్టర్ → ల్యాండ్ ట్రిబ్యునల్" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Sada Bainama Regularisation (Section 6): Applicable to eligible small and marginal farmers holding unregistered plain-paper agricultural sale agreements executed prior to the notified cutoff date (typically applications filed under G.O.Ms.No.112 / Bhu Bharati Section 6 rules) with undisputed physical possession.",
+          "Agricultural Sale / Gift Mutation: Both buyer and seller (or registered deed holder) with valid Aadhaar, original registered deed or slot challan, and non-prohibited clear survey number.",
+          "Statutory Appeals: Any person aggrieved by a Tahsildar/RDO mutation or ROR correction order may file an appeal within the statutory appeal period before the RDO (1st Appeal) and District Collector (2nd Appeal).",
+          "Required documents: Original Sada Bainama agreement (or registered sale deed), 12-year/historic Pahani possession proof, buyer & seller Aadhaar, Bhu Bharati Passbook/Khata details, and legal heir/NOC statements if applicable."
+        ],
+        "te": [
+          "సాదా బైనామా క్రమబద్ధీకరణ (సెక్షన్ 6): నిర్ణీత గడువుకు ముందు తెల్ల కాగితాలపై వ్యవసాయ భూమి కొనుగోలు చేసి, వివాదం లేని వాస్తవ సాగు/స్వాధీనంలో ఉన్న చిన్న మరియు సన్నకారు రైతులకు (G.O.Ms.No.112 / భూ భారతి నిబంధనల ప్రకారం) వర్తిస్తుంది.",
+          "వ్యవసాయ భూమి మ్యుటేషన్: చెల్లుబాటు అయ్యే రిజిస్టర్డ్ సేల్/గిఫ్ట్ డీడ్, ఆధార్ మరియు నిషేధిత జాబితాలో లేని స్పష్టమైన సర్వే నంబర్ ఉండాలి.",
+          "చట్టబద్ధ అప్పీళ్లు: తహసీల్దార్/RDO మ్యుటేషన్ లేదా ROR సవరణ ఉత్తర్వులపై అభ్యంతరం ఉన్నవారు నిర్ణీత గడువులోగా RDO (మొదటి అప్పీల్) & కలెక్టర్ (రెండవ అప్పీల్) వద్ద దరఖాస్తు చేయవచ్చు.",
+          "అవసరమైన పత్రాలు: అసలు సాదా బైనామా పత్రం (లేదా రిజిస్టర్డ్ డీడ్), సాగు పహాణీలు, ఆధార్ కార్డులు, ఖాతా/పాస్‌బుక్ వివరాలు."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Verify Land & Application Status on Bhu Bharati: Log into bhubharati.telangana.gov.in to check Survey Number status, Prohibited (Sec 22A/Part-B) flags, or pending Sada Bainama/ROR application status.",
+          "File Sada Bainama / Mutation / Appeal Module: Submit the respective online application (Sada Bainama clearance, Pending Mutation, or ROR Appeal) via Bhu Bharati or MeeSeva with scanned title/possession proofs and pay the e-Challan.",
+          "Field Enquiry & Notice to Seller/Objectors: The Tahsildar (or RDO for Sada Bainama/Appeals) issues Form notices to the recorded pattadar/executants and conducts physical possession and boundary enquiry.",
+          "Validation Certificate & Passbook Update: Upon clearance, Form 13-B/regularisation certificate or mutation order is issued, ROR-1B is updated online, and the new e-Pattadar Passbook is dispatched."
+        ],
+        "te": [
+          "భూ భారతిలో స్థితి తనిఖీ: bhubharati.telangana.gov.in లో లాగిన్ అయి సర్వే నంబర్ స్థితి, నిషేధిత జాబితా లేదా పెండింగ్ సాదా బైనామా/ROR దరఖాస్తు స్థితిని తనిఖీ చేయండి.",
+          "ఆన్‌లైన్ దరఖాస్తు: భూ భారతి లేదా మీసేవ ద్వారా సాదా బైనామా క్లియరెన్స్, పెండింగ్ మ్యుటేషన్ లేదా ROR అప్పీల్ దరఖాస్తును పత్రాలతో అప్‌లోడ్ చేసి e-చలాన్ చెల్లించండి.",
+          "నోటీసు & క్షేత్ర విచారణ: తహసీల్దార్ లేదా RDO పట్టాదారు/విక్రేతకు నోటీసులు జారీ చేసి, గ్రామంలో వాస్తవ స్వాధీనం & హద్దులపై విచారణ నిర్వహిస్తారు.",
+          "క్రమబద్ధీకరణ & పాస్‌బుక్ జారీ: విచారణ ఆమోదం పొందితే రెగ్యులరైజేషన్/మ్యుటేషన్ ఉత్తర్వు జారీ అయి ROR-1B లో పేరు మారి కొత్త e-పట్టాదార్ పాస్‌బుక్ వస్తుంది."
+        ]
+      },
+      "fees": {
+        "en": "Standard Agricultural Mutation: ₹2,500 per acre (proportionate for guntas) + ₹300 per new e-Pattadar Passbook; Sada Bainama regularisation follows statutory stamp/mutation fee exemptions or reduced rates notified for small/marginal farmers; Appeal/MeeSeva filing carries nominal statutory court-fee/user charges (₹62–₹200).",
+        "te": "సాధారణ వ్యవసాయ మ్యుటేషన్: ఎకరానికి ₹2,500 (గుంటల దామాషా) + కొత్త e-పాస్‌బుక్‌కు ₹300; చిన్న/సన్నకారు రైతుల సాదా బైనామాకు ప్రభుత్వ నోటిఫైడ్ మినహాయింపులు/తక్కువ ఫీజులు వర్తిస్తాయి; అప్పీళ్లకు నామమాత్రపు ఫీజు (₹62–₹200) ఉంటుంది."
+      },
+      "howToPay": {
+        "en": "IFMIS Cyber Treasury e-Challan via UPI, Netbanking, or Debit/Credit Card directly on the Bhu Bharati portal, or Cash/UPI at authorized MeeSeva Centres.",
+        "te": "భూ భారతి పోర్టల్‌లో UPI, నెట్‌బ్యాంకింగ్ లేదా కార్డు ద్వారా IFMIS సైబర్ ట్రెజరీ e-చలాన్ ద్వారా లేదా మీసేవ కేంద్రంలో నగదు/UPI ద్వారా చెల్లించండి."
+      },
+      "whereToAvail": {
+        "en": "Online at https://bhubharati.telangana.gov.in and MeeSeva Centres; in-person verification and hearings at Mandal Tahsildar (MRO) Office, Revenue Divisional Officer (RDO) Office (First Appeal), District Collectorate (Second Appeal), and notified Land Tribunal.",
+        "te": "ఆన్‌లైన్‌లో https://bhubharati.telangana.gov.in & మీసేవ కేంద్రాలలో; విచారణ & వినతుల కోసం తహసీల్దార్ (MRO), RDO (మొదటి అప్పీల్), జిల్లా కలెక్టరేట్ (రెండవ అప్పీల్) & ల్యాండ్ ట్రిబ్యునల్‌లో పొందవచ్చు."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Bhu Bharati Action", "Competent Authority", "Statutory Fee & Remedy"],
+          "te": ["భూ భారతి సేవ", "బాధ్యత గల అధికారి", "ఫీజు & పరిష్కార మార్గం"]
+        },
+        "rows": {
+          "en": [
+            ["Sada Bainama Clearance (Sec 6)", "RDO / Tahsildar", "As per small/marginal farmer G.O. schedule · Leads to mutation & PPB"],
+            ["Registered Agricultural Sale Mutation", "Tahsildar / Portal", "₹2,500/acre (proportionate) + ₹300 PPB"],
+            ["First Appeal against ROR / Mutation Order", "Revenue Divisional Officer (RDO)", "Nominal appeal fee · Statutory hearing under Bhu Bharati Act 2025"],
+            ["Second Appeal / Revision", "District Collector → Land Tribunal", "Final administrative/tribunal review before High Court"]
+          ],
+          "te": [
+            ["సాదా బైనామా క్లియరెన్స్ (సెక్షన్ 6)", "RDO / తహసీల్దార్", "చిన్న/సన్నకారు రైతుల G.O. ప్రకారం · మ్యుటేషన్ & పాస్‌బుక్ జారీ"],
+            ["రిజిస్టర్డ్ వ్యవసాయ భూమి మ్యుటేషన్", "తహసీల్దార్ / పోర్టల్", "ఎకరానికి ₹2,500 (దామాషా) + ₹300 పాస్‌బుక్"],
+            ["ROR / మ్యుటేషన్‌పై మొదటి అప్పీల్", "రెవెన్యూ డివిజనల్ అధికారి (RDO)", "నామమాత్రపు ఫీజు · భూ భారతి చట్టం 2025 కింద విచారణ"],
+            ["రెండవ అప్పీల్ / రివిజన్", "జిల్లా కలెక్టర్ → ల్యాండ్ ట్రిబ్యునల్", "హైకోర్టుకు ముందు తుది పరిపాలన/ట్రిబ్యునల్ సమీక్ష"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Unlike the older Dharani portal where rejected records had no administrative remedy except the High Court, the Bhu Bharati Act 2025 restores full RDO and Collector appeal stages—always attach certified 1954–55 Khasra/Sethwar or continuous Pahani extracts when appealing a Part-B or Sada Bainama rejection.",
+        "te": "గత ధరణి పోర్టల్‌లో తిరస్కరణలకు హైకోర్టు తప్ప మరో మార్గం ఉండేది కాదు, కానీ భూ భారతి చట్టం 2025 లో RDO & కలెక్టర్ అప్పీల్ వ్యవస్థలు తిరిగి వచ్చాయి. అప్పీల్ సమయంలో తప్పనిసరిగా 1954–55 ఖాస్రా/సేత్వార్ లేదా వరుస పహాణీ నకళ్లు జత చేయండి."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": {
+            "en": "Telangana Bhu Bharati Portal — CCLA Official Land Records & Appeals",
+            "te": "తెలంగాణ భూ భారతి పోర్టల్ — CCLA అధికారిక భూ రికార్డులు & అప్పీళ్లు"
+          },
+          "url": "https://bhubharati.telangana.gov.in",
+          "goRef": "Telangana Bhu Bharati (Record of Rights in Land) Act, 2025 (Act No. 1 of 2025, Sec 6 & Appeals); G.O.Ms.No.36 & 39 (2025)",
+          "verify": {
+            "en": "Official portal for agricultural mutations, Sada Bainama updates, Schedule-B fees, and ROR appeal tracking.",
+            "te": "వ్యవసాయ మ్యుటేషన్లు, సాదా బైనామా అప్‌డేట్లు, ఫీజులు & అప్పీళ్ల ట్రాకింగ్ కోసం అధికారిక పోర్టల్."
+          }
+        },
+        {
+          "type": "portal",
+          "title": {
+            "en": "Telangana Government Orders (GOIR) — Revenue (CCLA) Notifications",
+            "te": "తెలంగాణ ప్రభుత్వ ఉత్తర్వులు (GOIR) — రెవెన్యూ (CCLA) నోటిఫికేషన్లు"
+          },
+          "url": "https://goir.telangana.gov.in",
+          "goRef": "G.O.Ms.No.112 (Sada Bainama) & Revenue (CCLA) Bhu Bharati Implementation Rules",
+          "verify": {
+            "en": "Verify official Revenue Department G.O.s governing Sada Bainama regularisation and ROR rules.",
+            "te": "సాదా బైనామా క్రమబద్ధీకరణ & ROR నిబంధనల అధికారిక G.O.లను ఇక్కడ పరిశీలించండి."
+          }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "endowments-ddn-archaka-welfare",
+      "deptId": "revenue",
+      "kind": "welfare",
+      "opportunitySector": null,
+      "category": "social-welfare",
+      "subcategoryId": "archaka-temple-welfare",
+      "officeType": "praja-palana",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "Endowments: Dhoopa Deepa Naivedyam (DDN) Grant & Archaka Welfare Fund",
+        "te": "దేవాదాయ శాఖ: ధూప దీప నైవేద్యం (DDN) పథకం & అర్చక సంక్షేమ నిధి"
+      },
+      "summary": {
+        "en": "Monthly financial assistance for rural and low-income temples under Telangana's Dhoopa Deepa Naivedyam (DDN) scheme (covering daily pooja expenses plus Archaka honorarium) alongside medical, educational, marriage, gratuity, and death ex-gratia benefits under the Archaka & Temple Employees Welfare Fund.",
+        "te": "ఆదాయం లేని గ్రామీణ & ప్రాచీన దేవాలయాలలో నిత్య పూజలు (ధూప దీప నైవేద్యం) జరిపేందుకు అర్చకుల గౌరవ వేతనం + పూజా సామాగ్రికి నెలవారీ ఆర్థిక సహాయం మరియు అర్చక & ఆలయ ఉద్యోగుల సంక్షేమ నిధి ద్వారా వైద్య, విద్యా, వివాహ, గ్రాట్యుటీ & ఎక్స్-గ్రేషియా ప్రయోజనాలు."
+      },
+      "facts": {
+        "en": [
+          { "label": "DDN Monthly Grant", "value": "₹6,000 – ₹10,000/month (Pooja + Honorarium)" },
+          { "label": "Archaka Welfare", "value": "Gratuity, Medical, Marriage & Death Ex-Gratia" },
+          { "label": "Application Fee", "value": "₹0 (Free — DBT to Temple/Archaka)" },
+          { "label": "Helpdesk", "value": "040-24757320 · endowments.telangana.gov.in" }
+        ],
+        "te": [
+          { "label": "DDN నెలవారీ సహాయం", "value": "నెలకు ₹6,000 – ₹10,000 (పూజ + వేతనం)" },
+          { "label": "అర్చక సంక్షేమం", "value": "గ్రాట్యుటీ, వైద్యం, వివాహం & మరణ పరిహారం" },
+          { "label": "దరఖాస్తు ఫీజు", "value": "₹0 (ఉచితం — DBT ద్వారా నేరుగా జమ)" },
+          { "label": "సంప్రదింపు", "value": "040-24757320 · endowments.telangana.gov.in" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Dhoopa Deepa Naivedyam (DDN) Scheme: Ancient or needy Hindu temples in rural and semi-urban areas registered under Section 6(c) or verified under the Telangana Endowments Act 1987, having negligible annual hundi/land income and an active daily Archaka.",
+          "Archaka & Temple Employees Welfare Fund: Registered Archakas (including DDN Archakas) and regular/consolidated temple employees up to Assistant Commissioner cadre under the Endowments Department.",
+          "Required documents for DDN: Temple registration/Section 43 details, Village/Gram Panchayat resolution & temple photographs, Endowments Inspector field verification report, and Archaka Aadhaar, Agamashastra/priesthood proof & Bank Passbook.",
+          "Required documents for Welfare claims: Endowments Employee/Archaka ID, service certificate from Executive Officer/Assistant Commissioner, medical bills/marriage card/death certificate as applicable."
+        ],
+        "te": [
+          "ధూప దీప నైవేద్యం (DDN) పథకం: తెలంగాణ దేవాదాయ చట్టం 1987 కింద నమోదై, ఆదాయం & భూములు లేని గ్రామీణ/సెమీ-అర్బన్ ప్రాంతాలలోని ప్రాచీన/పేద దేవాలయాలు మరియు నిత్యం పూజ చేసే అర్చకులు అర్హులు.",
+          "అర్చక & ఆలయ ఉద్యోగుల సంక్షేమ నిధి: దేవాదాయ శాఖ పరిధిలోని నమోదిత అర్చకులు (DDN అర్చకులతో సహా) మరియు సహాయ కమిషనర్ స్థాయి వరకు గల ఆలయ ఉద్యోగులు.",
+          "DDN కోసం పత్రాలు: ఆలయ నమోదు వివరాలు, గ్రామ పంచాయతీ తీర్మానం & ఫోటోలు, ఎండోమెంట్స్ ఇన్‌స్పెక్టర్ తనిఖీ నివేదిక, అర్చకుని ఆధార్ & బ్యాంకు పాస్‌బుక్.",
+          "సంక్షేమ క్లెయిమ్ పత్రాలు: అర్చక/ఉద్యోగి ID, EO/AC సేవా ధృవపత్రం, సంబంధిత వైద్య బిల్లులు/వివాహ పత్రిక/మరణ ధృవపత్రం."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Apply to Assistant Commissioner (Endowments): Submit the DDN inclusion application (or Archaka Welfare claim) along with temple photos, income status, and Archaka Aadhaar/bank details to the District Assistant Commissioner of Endowments.",
+          "Inspector Field Inspection: The Mandal/Division Endowments Inspector visits the temple to verify daily worship, age/history of the temple, and absence of independent temple income.",
+          "Committee & Commissioner Sanction: The District Committee recommends eligible temples to the Commissioner of Endowments (Hyderabad) for sanction under the Common Good Fund (CGF) / State DDN allotment.",
+          "Monthly DBT Disbursement: Once sanctioned and mapped to the IFMIS/treasury portal, monthly DDN honorarium and ritual expenses are credited directly to the Archaka/temple joint account."
+        ],
+        "te": [
+          "సహాయ కమిషనర్‌కు దరఖాస్తు: ఆలయ ఫోటోలు, ఆదాయ స్థితి & అర్చకుని ఆధార్/బ్యాంకు వివరాలతో జిల్లా దేవాదాయ సహాయ కమిషనర్ (AC) కు DDN లేదా అర్చక సంక్షేమ దరఖాస్తు సమర్పించాలి.",
+          "ఇన్‌స్పెక్టర్ క్షేత్ర పరిశీలన: దేవాదాయ శాఖ ఇన్‌స్పెక్టర్ ఆలయాన్ని సందర్శించి నిత్య పూజలు, ఆలయ చరిత్ర & ఆదాయ వనరులు లేవని నిర్ధారిస్తారు.",
+          "కమిటీ & కమిషనర్ మంజూరు: జిల్లా కమిటీ సిఫార్సులను దేవాదాయ కమిషనర్ (హైదరాబాద్) కామన్ గుడ్ ఫండ్ / ప్రభుత్వ DDN కోటా కింద మంజూరు చేస్తారు.",
+          "నెలవారీ DBT చెల్లింపు: మంజూరు తర్వాత IFMIS ద్వారా నెలవారీ అర్చక వేతనం & పూజా ఖర్చులు నేరుగా బ్యాంకు ఖాతాలో జమ అవుతాయి."
+        ]
+      },
+      "fees": {
+        "en": "₹0 (Completely Free) — Zero application or processing fee for temples or Archakas under both the Dhoopa Deepa Naivedyam scheme and the Archaka Welfare Fund.",
+        "te": "₹0 (పూర్తిగా ఉచితం) — DDN పథకం మరియు అర్చక సంక్షేమ నిధి దరఖాస్తులకు ఆలయాలు లేదా అర్చకులు ఎలాంటి ఫీజు చెల్లించాల్సిన అవసరం లేదు."
+      },
+      "howToPay": {
+        "en": "No payment required from citizens/Archakas — grants, monthly honorarium, gratuity, and medical/ex-gratia assistance are transferred via Direct Benefit Transfer (DBT) / IFMIS from the Common Good Fund (CGF) and Archaka Welfare Fund.",
+        "te": "ఎలాంటి ఫీజు చెల్లించాల్సిన అవసరం లేదు — నెలవారీ సహాయం, గ్రాట్యుటీ & వైద్య సహాయం CGF / అర్చక సంక్షేమ నిధి నుండి DBT ద్వారా నేరుగా బ్యాంకు ఖాతాలోకి వస్తాయి."
+      },
+      "whereToAvail": {
+        "en": "Physical submission and verification at the District Assistant Commissioner (AC) of Endowments Office and Office of the Commissioner of Endowments, Boggulakunta, Hyderabad; scheme orders and info at https://endowments.telangana.gov.in.",
+        "te": "జిల్లా దేవాదాయ సహాయ కమిషనర్ (AC) కార్యాలయం మరియు దేవాదాయ కమిషనర్ కార్యాలయం, బొగ్గులకుంట, హైదరాబాద్‌లో దరఖాస్తు చేయండి; వివరాలు https://endowments.telangana.gov.in లో ఉంటాయి."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Scheme / Welfare Component", "Benefit / Amount", "Funding & Eligibility"],
+          "te": ["పథకం / సంక్షేమ విభాగం", "సహాయ మొత్తం", "నిధులు & అర్హత"]
+        },
+        "rows": {
+          "en": [
+            ["Dhoopa Deepa Naivedyam (DDN) Monthly Support", "₹6,000/month (G.O.Ms.No.77) enhanced up to ₹10,000/month under state revisions", "Split between daily ritual samagri & Archaka honorarium via CGF/State Grant"],
+            ["Retirement / Posthumous Gratuity (Archakas)", "Lump-sum terminal benefit (extended to DDN & regular Archakas)", "Endowments Archaka & Employees Welfare Trust"],
+            ["Medical, Marriage & Death Ex-Gratia Aid", "Reimbursement & ex-gratia support per Welfare Board slabs", "Registered Endowments priests & staff up to AC cadre"]
+          ],
+          "te": [
+            ["ధూప దీప నైవేద్యం (DDN) నెలవారీ సహాయం", "నెలకు ₹6,000 (G.O.Ms.No.77) నుండి రాష్ట్ర పెంపుతో ₹10,000 వరకు", "పూజా సామాగ్రి & అర్చక గౌరవ వేతనంగా CGF/ప్రభుత్వ గ్రాంట్ ద్వారా"],
+            ["పదవీ విరమణ / మరణానంతర గ్రాట్యుటీ", "ఏకమొత్తం టెర్మినల్ సహాయం (DDN & సాధారణ అర్చకులకు)", "దేవాదాయ అర్చక & ఉద్యోగుల సంక్షేమ ట్రస్ట్"],
+            ["వైద్య, వివాహ & మరణ ఎక్స్-గ్రేషియా", "సంక్షేమ బోర్డు శ్లాబుల ప్రకారం ఆర్థిక సహాయం", "నమోదిత అర్చకులు & సహాయ కమిషనర్ స్థాయి వరకు సిబ్బంది"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Rural temples not yet covered must first ensure Section 6(c) / Endowments registration and have the Archaka's Aadhaar-linked bank account verified by the District Assistant Commissioner; keep monthly worship photos/records ready during Endowments Inspector audits.",
+        "te": "ఇప్పటికీ DDN లో చేరని గ్రామీణ ఆలయాలు ముందుగా దేవాదాయ శాఖ వద్ద నమోదు చేయించుకుని, అర్చకుని ఆధార్-లింక్డ్ బ్యాంకు ఖాతాను AC కార్యాలయంలో ధృవీకరించుకోవాలి."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": {
+            "en": "Endowments Department, Government of Telangana — Official Portal",
+            "te": "దేవాదాయ శాఖ, తెలంగాణ ప్రభుత్వం — అధికారిక పోర్టల్"
+          },
+          "url": "https://endowments.telangana.gov.in",
+          "goRef": "G.O.Ms.No.77, Revenue (Endowments) Dept (09-06-2015) & Telangana Endowments Act, 1987 (G.O.Ms.No.37, 2014)",
+          "verify": {
+            "en": "Official portal for Telangana Endowments temple listings, DDN orders, and district Assistant Commissioner contacts.",
+            "te": "తెలంగాణ దేవాదాయ ఆలయాల జాబితా, DDN ఉత్తర్వులు & జిల్లా సహాయ కమిషనర్ వివరాల కోసం అధికారిక పోర్టల్."
+          }
+        },
+        {
+          "type": "portal",
+          "title": {
+            "en": "Telangana GOIR — Revenue (Endowments) Government Orders",
+            "te": "తెలంగాణ GOIR — రెవెన్యూ (దేవాదాయ) ప్రభుత్వ ఉత్తర్వులు"
+          },
+          "url": "https://goir.telangana.gov.in",
+          "goRef": "Revenue (Endowments-I) Department Orders on DDN Expansion & Archaka Welfare Fund",
+          "verify": {
+            "en": "Verify official G.O.s on DDN monthly aid enhancements and Archaka Welfare Board benefits.",
+            "te": "DDN నెలవారీ సహాయం పెంపు మరియు అర్చక సంక్షేమ బోర్డు ప్రయోజనాల G.O.లను ఇక్కడ తనిఖీ చేయండి."
+          }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "excise-a4-shop-bar-licence",
+      "deptId": "revenue",
+      "kind": "opportunity",
+      "opportunitySector": "msme-industry",
+      "category": "opportunities-schemes",
+      "subcategoryId": "excise-commercial-licences",
+      "officeType": "labour-business",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "Excise Retail Liquor Shop (A4) Allotment & Bar (2B) Licensing",
+        "te": "ఎక్సైజ్ రిటైల్ మద్యం షాపు (A4) కేటాయింపు & బార్ (2B) లైసెన్సింగ్"
+      },
+      "summary": {
+        "en": "Regulated commercial business licensing under the Telangana Prohibition & Excise Department for 2-year Retail IMFL/FL Liquor Shops (Form A4 — allotted transparently via District Collector lottery draw, with Goud, SC & ST community reservations) and hospitality Bar licences (Form 2B).",
+        "te": "తెలంగాణ ప్రొహిబిషన్ & ఎక్సైజ్ శాఖ కింద రెండేళ్ల కాలపరిమితి గల రిటైల్ మద్యం షాపుల (ఫారమ్ A4 — జిల్లా కలెక్టర్ పర్యవేక్షణలో లాటరీ డ్రా ద్వారా కేటాయింపు, గౌడ్, SC & ST రిజర్వేషన్లతో) మరియు బార్ (ఫారమ్ 2B) వ్యాపార లైసెన్సుల వివరాలు."
+      },
+      "facts": {
+        "en": [
+          { "label": "A4 Application Fee", "value": "₹3,00,000 non-refundable (2025–27 Policy)" },
+          { "label": "Annual Shop Tax (RSET)", "value": "₹50 Lakh – ₹1.10 Crore (by population slab)" },
+          { "label": "Reserved Shops", "value": "Goud (15%), SC (10%), ST (5%)" },
+          { "label": "Allotment Mode", "value": "District Collector Draw of Lots · 14500" }
+        ],
+        "te": [
+          { "label": "A4 దరఖాస్తు ఫీజు", "value": "₹3,00,000 నాన్-రిఫండబుల్ (2025–27 పాలసీ)" },
+          { "label": "వార్షిక RSET పన్ను", "value": "₹50 లక్షలు – ₹1.10 కోట్లు (జనాభా శ్లాబ్ బట్టి)" },
+          { "label": "రిజర్వేషన్ కోటా", "value": "గౌడ్ (15%), SC (10%), ST (5%)" },
+          { "label": "కేటాయింపు విధానం", "value": "జిల్లా కలెక్టర్ లాటరీ డ్రా · హెల్ప్‌లైన్ 14500" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Indian citizen aged 21 years or above (or registered partnership firm/company where permitted under the Telangana Excise Policy notification).",
+          "Community Reservation (for earmarked A4 shops): Valid Caste/Community Certificate required for shops reserved for Goud (15%), SC (10%), and ST (5%) categories.",
+          "Premises Distance & Zoning Rules: Selected A4 shop or 2B Bar premises must be at least 100 metres away from educational institutions, places of worship, and hospitals, and comply with highway distance rules.",
+          "Required documents: Application form with non-refundable fee DD/challan, Aadhaar, PAN, Income Tax Returns/net-worth proof, Caste Certificate (if applying for reserved shop), and later (post-selection) shop lease deed, local body trade licence/NOC, and Bank Guarantee."
+        ],
+        "te": [
+          "21 సంవత్సరాలు నిండిన భారతీయ పౌరులు (లేదా ఎక్సైజ్ పాలసీ నోటిఫికేషన్ ప్రకారం అర్హత గల పార్టనర్‌షిప్ సంస్థ/కంపెనీలు) దరఖాస్తు చేయవచ్చు.",
+          "రిజర్వ్ చేసిన A4 షాపులకు (గౌడ్ 15%, SC 10%, ST 5%) తప్పనిసరిగా చెల్లుబాటు అయ్యే కుల ధృవపత్రం సమర్పించాలి.",
+          "స్థల నిబంధనలు: ఎంపికైన షాపు లేదా బార్ విద్యాసంస్థలు, ప్రార్థనా మందిరాలు & ఆసుపత్రులకు కనీసం 100 మీటర్ల దూరంలో మరియు హైవే నిబంధనలకు అనుగుణంగా ఉండాలి.",
+          "అవసరమైన పత్రాలు: దరఖాస్తు & నాన్-రిఫండబుల్ ఫీజు DD/చలాన్, ఆధార్, PAN, IT రిటర్న్లు, కుల ధృవపత్రం (రిజర్వ్ కోటాకు), ఎంపిక తర్వాత షాపు అద్దె ఒప్పందం & బ్యాంకు గ్యారెంటీ."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Track Gazette Notification: Watch official Excise notifications (issued every 2-year Excise Policy cycle, e.g., 2025–2027) listing Gazette Serial Numbers (GSNs) of A4 shops, population slabs, and reserved categories.",
+          "Submit Applications & Pay Fee: An applicant may file multiple applications per shop or across districts by paying the ₹3,00,000 non-refundable application fee per application via DD/e-Challan before the deadline.",
+          "Participate in District Lottery Draw: The District Collector conducts a transparent public draw of lots for each GSN; selected H1 applicants receive provisional allotment.",
+          "Deposit RSET Instalment & Bank Guarantee: Pay the first instalment of Retail Shop Excise Tax (RSET), Special Retail Excise Tax (₹5 Lakh/year), furnish Bank Guarantee, get premises distance verified by Excise officials, and collect the A4/2B licence to procure stock from TGBCL depots."
+        ],
+        "te": [
+          "గెజిట్ నోటిఫికేషన్ పరిశీలన: ప్రతి రెండేళ్ల ఎక్సైజ్ పాలసీ కాలంలో విడుదలయ్యే A4 షాపుల గెజిట్ సీరియల్ నంబర్లు (GSN), జనాభా శ్లాబ్ & రిజర్వేషన్ వివరాలను చూడండి.",
+          "దరఖాస్తు & ఫీజు చెల్లింపు: ఒక షాపుకు ఒకటి లేదా అంతకంటే ఎక్కువ దరఖాస్తులు వేయవచ్చు; ప్రతి దరఖాస్తుకు ₹3,00,000 నాన్-రిఫండబుల్ ఫీజును DD/e-చలాన్ ద్వారా గడువు లోపు సమర్పించాలి.",
+          "జిల్లా కలెక్టర్ లాటరీ డ్రా: జిల్లా కలెక్టర్ పర్యవేక్షణలో పారదర్శక లాటరీ డ్రా ద్వారా విజేతను ఎంపిక చేసి తాత్కాలిక కేటాయింపు పత్రం ఇస్తారు.",
+          "RSET చెల్లింపు & లైసెన్స్ జారీ: మొదటి వాయిదా RSET, స్పెషల్ ఎక్సైజ్ టాక్స్ (సంవత్సరానికి ₹5 లక్షలు) & బ్యాంకు గ్యారెంటీ సమర్పించి, స్థల దూర నిబంధనల తనిఖీ తర్వాత TGBCL డిపోల నుండి స్టాక్ పొందే లైసెన్స్ తీసుకోవాలి."
+        ]
+      },
+      "fees": {
+        "en": "A4 Shop Non-Refundable Application Fee: ₹3,00,000 per application (revised under 2025–27 Policy via G.O.Ms.No.93; previously ₹2,00,000). Annual Retail Shop Excise Tax (RSET): ₹50 Lakh to ₹1.10 Crore based on population slab, plus ₹5,00,000/year Special Retail Excise Tax (and ₹5,00,000 optional walk-in store fee).",
+        "te": "A4 షాపు నాన్-రిఫండబుల్ దరఖాస్తు ఫీజు: ప్రతి దరఖాస్తుకు ₹3,00,000 (2025–27 పాలసీ G.O.Ms.No.93 ప్రకారం; గతంలో ₹2,00,000). వార్షిక RSET: జనాభా శ్లాబ్ బట్టి ₹50 లక్షల నుండి ₹1.10 కోట్లు + సంవత్సరానికి ₹5,00,000 స్పెషల్ రిటైల్ ఎక్సైజ్ టాక్స్."
+      },
+      "howToPay": {
+        "en": "IFMIS Cyber Treasury e-Challan or Nationalized/Scheduled Bank Demand Draft (DD) drawn in favour of the District Prohibition & Excise Officer (DPEO) / Commissioner of Prohibition & Excise; stock payments via TGBCL online RTGS/NEFT.",
+        "te": "జిల్లా ప్రొహిబిషన్ & ఎక్సైజ్ అధికారి (DPEO) / కమిషనర్ పేరిట IFMIS సైబర్ ట్రెజరీ e-చలాన్ లేదా బ్యాంక్ డిమాండ్ డ్రాఫ్ట్ (DD) ద్వారా చెల్లించాలి; స్టాక్ చెల్లింపులు TGBCL ఆన్‌లైన్ RTGS/NEFT ద్వారా జరుగుతాయి."
+      },
+      "whereToAvail": {
+        "en": "Physical application drop-boxes and lottery draws at the respective District Prohibition & Excise Officer (DPEO) Office / District Collectorate; notifications, stock ordering, and Bar (2B) portals via https://excise.telangana.gov.in and https://tgbcl.telangana.gov.in.",
+        "te": "భౌతిక దరఖాస్తుల సమర్పణ & లాటరీ డ్రా సంబంధిత జిల్లా ఎక్సైజ్ అధికారి (DPEO) కార్యాలయం / కలెక్టరేట్‌లో జరుగుతాయి; నోటిఫికేషన్లు & స్టాక్ వివరాలకు https://excise.telangana.gov.in మరియు https://tgbcl.telangana.gov.in చూడండి."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Fee / Tax Component (A4 Shop)", "Amount / Rate", "Basis / Frequency"],
+          "te": ["ఫీజు / పన్ను అంశం (A4 షాపు)", "మొత్తం / రేటు", "నిబంధన / కాలపరిమితి"]
+        },
+        "rows": {
+          "en": [
+            ["Application Fee (G.O.Ms.No.93, 2025–27)", "₹3,00,000 per application", "Non-refundable · Paid per application submitted"],
+            ["Retail Shop Excise Tax (RSET)", "₹50 Lakh – ₹1.10 Crore / year", "6 population slabs · Paid in quarterly/scheduled instalments"],
+            ["Special Retail Excise Tax", "₹5,00,000 / year", "Mandatory annual levy per A4 licensee"],
+            ["Walk-in Store Permission (Optional)", "₹5,00,000 / year", "Optional upgrade for self-service walk-in retail layout"]
+          ],
+          "te": [
+            ["దరఖాస్తు ఫీజు (G.O.Ms.No.93, 2025–27)", "ప్రతి దరఖాస్తుకు ₹3,00,000", "నాన్-రిఫండబుల్ · ప్రతి దరఖాస్తుకు విడిగా చెల్లించాలి"],
+            ["రిటైల్ షాపు ఎక్సైజ్ పన్ను (RSET)", "సంవత్సరానికి ₹50 లక్షలు – ₹1.10 కోట్లు", "6 జనాభా శ్లాబులు · వాయిదాలలో చెల్లింపు"],
+            ["స్పెషల్ రిటైల్ ఎక్సైజ్ టాక్స్", "సంవత్సరానికి ₹5,00,000", "ప్రతి A4 లైసెన్సీకి తప్పనిసరి వార్షిక పన్ను"],
+            ["వాక్-ఇన్ స్టోర్ అనుమతి (ఐచ్ఛికం)", "సంవత్సరానికి ₹5,00,000", "సెల్ఫ్-సర్వీస్ వాక్-ఇన్ స్టోర్ ఏర్పాటుకు అదనపు ఫీజు"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Before submitting multiple ₹3 Lakh applications for a specific GSN, verify the local commercial rent market and 100-metre educational/religious distance compliance in that municipal ward—failing to secure a compliant shop within the post-allotment window forfeits your initial tax deposit.",
+        "te": "ఒక గెజిట్ సీరియల్ నంబర్ (GSN) కు ₹3 లక్షల దరఖాస్తు వేసే ముందే ఆ వార్డులో 100 మీటర్ల దూర నిబంధనలకు సరిపోయే అద్దె షాపులు ఉన్నాయో లేదో నిర్ధారించుకోండి—నిర్ణీత గడువులోపు స్థలం చూపకపోతే డిపాజిట్ కోల్పోయే ప్రమాదం ఉంటుంది."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": {
+            "en": "Prohibition & Excise Department, Telangana — Notifications & Licensing",
+            "te": "ప్రొహిబిషన్ & ఎక్సైజ్ శాఖ, తెలంగాణ — నోటిఫికేషన్లు & లైసెన్సులు"
+          },
+          "url": "https://excise.telangana.gov.in",
+          "goRef": "Telangana Excise Act, 1968; G.O.Ms.No.93, Revenue (Excise-II) Dept (2025–27 Retail Shop Policy)",
+          "verify": {
+            "en": "Verify official A4 shop lottery schedules, Bar (2B) rules, and district DPEO notifications.",
+            "te": "అధికారిక A4 షాపు లాటరీ షెడ్యూల్, బార్ (2B) నిబంధనలు & జిల్లా DPEO నోటిఫికేషన్లను ఇక్కడ తనిఖీ చేయండి."
+          }
+        },
+        {
+          "type": "portal",
+          "title": {
+            "en": "Telangana Beverages Corporation Ltd (TGBCL) — Official Portal",
+            "te": "తెలంగాణ బెవరేజెస్ కార్పొరేషన్ లిమిటెడ్ (TGBCL) — అధికారిక పోర్టల్"
+          },
+          "url": "https://tgbcl.telangana.gov.in",
+          "goRef": "Telangana Excise (Grant of Licence of Selling by Shop & Bar) Rules",
+          "verify": {
+            "en": "Official wholesale depot supply, MRP price lists, and licensee indent portal.",
+            "te": "అధికారిక హోల్‌సేల్ డిపో సరఫరా, MRP ధరల పట్టిక మరియు లైసెన్సీ ఇండెంట్ పోర్టల్."
+          }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "endowments-temple-shop-land-lease",
+      "deptId": "revenue",
+      "kind": "opportunity",
+      "opportunitySector": "msme-industry",
+      "category": "opportunities-schemes",
+      "subcategoryId": "temple-commercial-leases",
+      "officeType": "meeseva",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "Endowments Temple Commercial Shop, Kalyana Mandapam & Land Lease e-Auctions",
+        "te": "దేవాదాయ ఆలయ వాణిజ్య దుకాణాలు, కల్యాణ మండపాలు & భూముల లీజు ఇ-వేలం"
+      },
+      "summary": {
+        "en": "Transparent public tender-cum-e-auction opportunity under the Telangana Endowments Department allowing small traders, caterers, pooja-item vendors, and farmers to bid for 3-year leases of temple-owned commercial shops, pilgrim stalls, parking/coconut rights, and endowment agricultural lands.",
+        "te": "తెలంగాణ దేవాదాయ శాఖ పరిధిలోని ఆలయాలకు చెందిన వాణిజ్య దుకాణాలు, పూజా సామాగ్రి స్టాల్స్, కల్యాణ మండపాలు, కొబ్బరికాయలు/పార్కింగ్ హక్కులు మరియు దేవాదాయ వ్యవసాయ భూములను పారదర్శక ఇ-వేలం ద్వారా 3 ఏళ్ల లీజుకు పొందే వ్యాపార అవకాశం."
+      },
+      "facts": {
+        "en": [
+          { "label": "Lease Tenure", "value": "Typically up to 3 years (Public Auction)" },
+          { "label": "Bidding Mode", "value": "Open Tender / State e-Procurement Portal" },
+          { "label": "Governing Rules", "value": "Endowments Leases Rules, 2003 (G.O.Ms.866)" },
+          { "label": "Portal", "value": "tender.telangana.gov.in · endowments.telangana.gov.in" }
+        ],
+        "te": [
+          { "label": "లీజు కాలపరిమితి", "value": "సాధారణంగా 3 ఏళ్ల వరకు (బహిరంగ వేలం)" },
+          { "label": "వేలం విధానం", "value": "ఓపెన్ టెండర్ / రాష్ట్ర ఇ-ప్రొక్యూర్‌మెంట్ పోర్టల్" },
+          { "label": "నిబంధనలు", "value": "దేవాదాయ లీజు నియమాలు, 2003 (G.O.Ms.866)" },
+          { "label": "పోర్టల్", "value": "tender.telangana.gov.in · endowments.telangana.gov.in" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Any adult Indian citizen, registered sole proprietor, partnership firm, or SHG/company not blacklisted or in rental arrears to any Endowments institution.",
+          "Must deposit the prescribed pre-bid Earnest Money Deposit (EMD) and meet any specific experience/turnover clause mentioned in the temple's auction notice (for major pilgrim stalls/canteens).",
+          "Strict prohibition on sub-leasing or unauthorized structural alterations; sub-letting immediately cancels the temple lease and forfeits the security deposit.",
+          "Required documents: Aadhaar, PAN, GST/Food Licence (for prasadam/canteen tenders), Solvency/Bank statement (if specified), No-Dues Affidavit, and EMD payment proof."
+        ],
+        "te": [
+          "దేవాదాయ శాఖకు పాత బకాయిలు లేని మరియు బ్లాక్‌లిస్ట్ కాని ఏ భారతీయ పౌరుడైనా, వ్యాపార సంస్థ లేదా SHG వేలంలో పాల్గొనవచ్చు.",
+          "ఆలయ వేలం నోటిఫికేషన్‌లో పేర్కొన్న ప్రీ-బిడ్ Earnest Money Deposit (EMD) చెల్లించాలి (పెద్ద క్యాంటీన్/షాపులకు అనుభవ నిబంధనలు ఉండవచ్చు).",
+          "సబ్-లీజుకు ఇవ్వడం లేదా అనుమతి లేని నిర్మాణాలు చేయడం నిషేధం; ఉల్లంఘిస్తే లీజు రద్దయి సెక్యూరిటీ డిపాజిట్ జప్తు అవుతుంది.",
+          "అవసరమైన పత్రాలు: ఆధార్, PAN, GST/FSSAI (క్యాంటీన్ టెండర్లకు), నో-డ్యూస్ అఫిడవిట్ మరియు EMD చెల్లింపు రశీదు."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Monitor Official Tenders & Notices: Check tender.telangana.gov.in, endowments.telangana.gov.in, or local temple notice boards/newspapers for upcoming commercial shop, license, or land lease auctions.",
+          "Inspect Premises & Upset Price: Visit the temple shop or agricultural plot on an 'as-is-where-is' basis and review the notified minimum Upset Price, annual escalation, and EMD amount.",
+          "Register & Pay EMD: Register on the e-Procurement/e-Auction portal (or submit sealed tender + DD at the Executive Officer's office for smaller temples) and pay the refundable EMD before the cutoff.",
+          "Bid & Execute Lease Deed: Participate in the e-auction/open auction; if declared H1 highest bidder and confirmed by the Commissioner/Deputy Commissioner of Endowments, pay the security deposit and execute a registered/stamped Lease Agreement."
+        ],
+        "te": [
+          "టెండర్ నోటీసుల పరిశీలన: రాబోయే ఆలయ దుకాణాలు, లైసెన్సులు లేదా భూముల వేలం కోసం tender.telangana.gov.in, endowments.telangana.gov.in మరియు ఆలయ నోటీసు బోర్డులను చూడండి.",
+          "స్థల తనిఖీ & కనీస ధర: దుకాణం లేదా భూమిని స్వయంగా పరిశీలించి, నిర్ణీత అప్‌సెట్ ధర (కనీస అద్దె), వార్షిక పెంపు & EMD వివరాలను సరిచూసుకోండి.",
+          "నమోదు & EMD చెల్లింపు: ఇ-ప్రొక్యూర్‌మెంట్ పోర్టల్‌లో నమోదు చేసుకుని (లేదా చిన్న ఆలయాలైతే EO కార్యాలయంలో) గడువు లోపు EMD చెల్లించండి.",
+          "వేలం & లీజు ఒప్పందం: వేలంలో గరిష్ట బిడ్డర్ (H1) గా నిలిచి కమిషనర్/డిప్యూటీ కమిషనర్ ఆమోదం పొందిన తర్వాత సెక్యూరిటీ డిపాజిట్ చెల్లించి లీజు ఒప్పందం చేసుకోవాలి."
+        ]
+      },
+      "fees": {
+        "en": "Nominal non-refundable tender document fee (typically ₹500–₹2,000 on e-Procurement) + refundable pre-bid EMD (usually 10%–25% of annual upset price); winning H1 bidder pays advance rent, security deposit, and applicable lease stamp duty.",
+        "te": "నామమాత్రపు నాన్-రిఫండబుల్ టెండర్ డాక్యుమెంట్ ఫీజు (సుమారు ₹500–₹2,000) + రిఫండబుల్ EMD (సాధారణంగా వార్షిక అప్‌సెట్ ధరలో 10%–25%); H1 విజేత అడ్వాన్స్ అద్దె, సెక్యూరిటీ డిపాజిట్ & లీజు స్టాంప్ డ్యూటీ చెల్లించాలి."
+      },
+      "howToPay": {
+        "en": "Online Netbanking / RTGS / e-Payment on the Telangana e-Procurement portal (for e-auctions), or Demand Draft (DD) drawn in favour of the respective Temple Executive Officer (EO) / Assistant Commissioner.",
+        "te": "ఇ-వేలం కోసం తెలంగాణ ఇ-ప్రొక్యూర్‌మెంట్ పోర్టల్‌లో నెట్‌బ్యాంకింగ్ / RTGS ద్వారా లేదా సంబంధిత ఆలయ ఎగ్జిక్యూటివ్ ఆఫీసర్ (EO) / సహాయ కమిషనర్ పేరిట డిమాండ్ డ్రాఫ్ట్ (DD) ద్వారా చెల్లించాలి."
+      },
+      "whereToAvail": {
+        "en": "Online bidding at https://tender.telangana.gov.in and departmental notices at https://endowments.telangana.gov.in; physical inspections and lease execution at the respective Temple Devasthanam Executive Officer (EO) Office and District Endowments Office.",
+        "te": "ఆన్‌లైన్ బిడ్డింగ్ https://tender.telangana.gov.in లో మరియు శాఖ నోటీసులు https://endowments.telangana.gov.in లో; భౌతిక తనిఖీ & ఒప్పందం సంబంధిత ఆలయ EO కార్యాలయం & జిల్లా దేవాదాయ కార్యాలయంలో జరుగుతాయి."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Lease Category", "Standard Tenure", "Governing Rule / Condition"],
+          "te": ["లీజు విభాగం", "సాధారణ కాలపరిమితి", "నిబంధన / షరతు"]
+        },
+        "rows": {
+          "en": [
+            ["Temple Commercial Shops & Stalls", "Up to 3 years", "Mandatory public/e-auction; annual rent escalation clause applies"],
+            ["Coconut, Footwear, Parking & Tonsure Rights", "1 to 3 years", "Upset price + EMD; strict MRP & devotee receipt compliance"],
+            ["Endowment Agricultural Land Leases", "Up to 3 years (crop-year cycle)", "Open auction under Endowments Agricultural Land Lease Rules"]
+          ],
+          "te": [
+            ["ఆలయ వాణిజ్య దుకాణాలు & స్టాల్స్", "3 ఏళ్ల వరకు", "బహిరంగ/ఇ-వేలం తప్పనిసరి; వార్షిక అద్దె పెంపు నిబంధన వర్తిస్తుంది"],
+            ["కొబ్బరి, చెప్పులు, పార్కింగ్ & తలనీలాల హక్కులు", "1 నుండి 3 ఏళ్లు", "అప్‌సెట్ ధర + EMD; భక్తులకు నిర్ణీత ధరకే రశీదు ఇవ్వాలి"],
+            ["దేవాదాయ వ్యవసాయ భూముల కౌలు", "3 ఏళ్ల వరకు (పంట సంవత్సరం)", "దేవాదాయ వ్యవసాయ భూముల లీజు నియమాల ప్రకారం బహిరంగ వేలం"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Check whether the specific temple shop notice carries reserved quotas or strict product restrictions (e.g., vegetarian/pooja items only inside temple precincts), and factor in the mandatory annual rent escalation and GST before bidding aggressively.",
+        "te": "ఆలయ ప్రాంగణంలో దుకాణానికి వేలం వేసే ముందు అందులో అమ్మదగిన వస్తువులపై ఉన్న పరిమితులు (శాకాహారం/పూజా సామాగ్రి మాత్రమే), వార్షిక అద్దె పెంపు మరియు GST భారాన్ని ముందే లెక్కవేసుకోండి."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": {
+            "en": "Telangana State e-Procurement Portal — Temple & Govt Auctions",
+            "te": "తెలంగాణ రాష్ట్ర ఇ-ప్రొక్యూర్‌మెంట్ పోర్టల్ — ఆలయ & ప్రభుత్వ వేలాలు"
+          },
+          "url": "https://tender.telangana.gov.in",
+          "goRef": "G.O.Ms.No.866, Revenue (Endowments-I) Dept — Immovable Properties Leases & Licenses Rules, 2003",
+          "verify": {
+            "en": "Official portal for active Endowments commercial shop, canteen, and property e-tenders.",
+            "te": "దేవాదాయ శాఖ దుకాణాలు, క్యాంటీన్లు & ఆస్తుల ప్రస్తుత ఇ-టెండర్ల కోసం అధికారిక పోర్టల్."
+          }
+        },
+        {
+          "type": "portal",
+          "title": {
+            "en": "Endowments Department, Government of Telangana",
+            "te": "దేవాదాయ శాఖ, తెలంగాణ ప్రభుత్వం"
+          },
+          "url": "https://endowments.telangana.gov.in",
+          "goRef": "Telangana Charitable and Hindu Religious Institutions and Endowments Act, 1987 (Act 30 of 1987)",
+          "verify": {
+            "en": "Official departmental acts, rules, and Executive Officer directory.",
+            "te": "దేవాదాయ శాఖ చట్టాలు, నియమాలు మరియు EO కార్యాలయాల వివరాల కోసం అధికారిక పోర్టల్."
+          }
+        }
+      ],
+      "related": []
+    }
+  ]
+}

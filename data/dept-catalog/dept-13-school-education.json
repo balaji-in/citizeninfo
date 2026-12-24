@@ -1,0 +1,1011 @@
+{
+  "deptId": "school-education",
+  "deptNum": "13",
+  "deptName": {
+    "en": "School Education Department",
+    "te": "పాఠశాల విద్యా శాఖ"
+  },
+  "portal": "https://schooledu.telangana.gov.in",
+  "helpline": "1800-425-7462 (School Edu) · 040-23237343 (BSE)",
+  "officialOverview": {
+    "en": "The Telangana School Education Department governs primary, upper primary, and secondary education (Classes 1–10) across government, local body, Telangana Model, KGBV, and private recognised schools across all 33 districts. It delivers zero-fee schooling with free textbooks, uniforms, PM POSHAN mid-day meals, and CWSN inclusive support, regulates private school fees and recognition, conducts SSC board exams, and provides major opportunities through TOSS open schooling, NMMS ₹12,000/yr scholarships, TG-TET/DSC teacher recruitment, and Amma Adarsha Patashala Women SHG school grants.",
+    "te": "తెలంగాణ పాఠశాల విద్యా శాఖ రాష్ట్రంలోని 33 జిల్లాలలో ప్రభుత్వ, స్థానిక సంస్థల, తెలంగాణ మోడల్, KGBV మరియు ప్రైవేట్ గుర్తింపు పొందిన పాఠశాలల (1–10 తరగతులు) విద్యా పరిపాలనను నిర్వహిస్తుంది. ఉచిత పాఠ్యపుస్తకాలు, యూనిఫారాలు, PM POSHAN మధ్యాహ్న భోజనం & CWSN సహాయంతో పాటు ప్రైవేట్ ఫీజుల నియంత్రణ, SSC బోర్డు పరీక్షలు, TOSS ఓపెన్ స్కూలింగ్, NMMS ₹12,000/సంవత్సరం ఉపకారవేతనం, TG-TET/DSC ఉపాధ్యాయ నియామకాలు మరియు అమ్మ ఆదర్శ పాఠశాల మహిళా SHG గ్రాంట్లను అందిస్తుంది."
+  },
+  "existingUpgrades": {
+    "private-school-fee-complaints-pscms": {
+      "kind": "service",
+      "fees": {
+        "en": "₹0 (Free) — Zero complaint filing fee on PSCMS or before MEO/DEO/Prajavani for reporting undisclosed fees, mid-year hikes, or vendor-monopoly book/uniform coercion.",
+        "te": "₹0 (ఉచితం) — ప్రకటించని ఫీజులు, విద్యా సంవత్సరం మధ్యలో ఫీజు పెంపు లేదా పుస్తకాలు/యూనిఫారాల బలవంతపు అమ్మకాలపై PSCMS లేదా MEO/DEO/ప్రజావాణిలో ఫిర్యాదు చేయడానికి ఎలాంటి ఫీజు లేదు."
+      },
+      "howToPay": {
+        "en": "No payment required — parent grievance submission on PSCMS and DEO enquiry are 100% free; parents should pay school fees via UPI/NEFT/cheque into the school's official account and insist on stamped receipts.",
+        "te": "చెల్లింపు అవసరం లేదు — PSCMS పోర్టల్‌లో ఫిర్యాదు & DEO విచారణ పూర్తిగా ఉచితం; తల్లిదండ్రులు స్కూల్ ఫీజులను UPI/NEFT/చెక్కు ద్వారా పాఠశాల అధికారిక ఖాతాలో చెల్లించి స్టాంప్ ఉన్న రసీదు తీసుకోవాలి."
+      },
+      "whereToAvail": {
+        "en": "Online via Telangana School Education ISMS & PSCMS portal (https://schooledu.telangana.gov.in/ISMS/), toll-free helpline 1800-425-7462, or physically at your Mandal Educational Officer (MEO), District Educational Officer (DEO), and Monday Collectorate Prajavani.",
+        "te": "ఆన్‌లైన్‌లో https://schooledu.telangana.gov.in/ISMS/ (ISMS & PSCMS పోర్టల్), టోల్-ఫ్రీ హెల్ప్‌లైన్ 1800-425-7462 లేదా నేరుగా స్థానిక MEO, జిల్లా విద్యాశాఖ అధికారి (DEO) కార్యాలయం & సోమవారం కలెక్టరేట్ ప్రజావాణిలో పొందవచ్చు."
+      },
+      "goRef": "Telangana Education Act, 1982; G.O.Ms.No.1 Edn (P.S.2) dated 01.01.1994; G.O.Ms.No.46 Edn dated 21.04.2020"
+    },
+    "rte-25-free-seats-no-capitation": {
+      "kind": "service",
+      "fees": {
+        "en": "₹0 (Free) — Zero fee to assert RTE rights or file TC/capitation complaints; statutory penalties on erring schools reach 10× the capitation fee collected and ₹25,000–₹50,000 for screening tests under Section 13 of the RTE Act, 2009.",
+        "te": "₹0 (ఉచితం) — RTE హక్కులు పొందడానికి లేదా TC/డొనేషన్ ఫిర్యాదు దాఖలు చేయడానికి ఎలాంటి ఫీజు లేదు; ఉల్లంఘించిన పాఠశాలలపై RTE చట్టం సెక్షన్ 13 కింద వసూలు చేసిన డొనేషన్‌కు 10 రెట్లు మరియు ప్రవేశ పరీక్షలకు ₹25,000–₹50,000 జరిమానా ఉంటుంది."
+      },
+      "howToPay": {
+        "en": "No payment required — complaints for Transfer Certificate (TC) refusal, capitation demands, or corporal punishment are completely free at DEO, TSCPCR, and Childline 1098.",
+        "te": "చెల్లింపు అవసరం లేదు — TC నిరాకరణ, క్యాపిటేషన్ ఫీజు లేదా శారీరక దండనపై DEO, TSCPCR మరియు చైల్డ్‌లైన్ 1098 వద్ద ఫిర్యాదులు పూర్తిగా ఉచితం."
+      },
+      "whereToAvail": {
+        "en": "Online via https://schooledu.telangana.gov.in/ISMS/, Childline 1098, School Education Helpline 1800-425-7462, or physically at your jurisdictional MEO / DEO office and Telangana State Commission for Protection of Child Rights (TSCPCR).",
+        "te": "ఆన్‌లైన్‌లో https://schooledu.telangana.gov.in/ISMS/, చైల్డ్‌లైన్ 1098, హెల్ప్‌లైన్ 1800-425-7462 లేదా స్థానిక MEO / DEO కార్యాలయం & రాష్ట్ర బాలల హక్కుల కమిషన్ (TSCPCR) వద్ద పొందవచ్చు."
+      },
+      "goRef": "Right of Children to Free and Compulsory Education (RTE) Act, 2009 (Secs 5, 12, 13, 16, 17); Telangana RTE Rules (G.O.Ms.No.20 Edn dated 03.03.2011); Anti-Capitation Fee Act, 1983"
+    },
+    "govt-model-kgbv-schools": {
+      "kind": "welfare",
+      "fees": {
+        "en": "₹0 (100% Free) — Zero tuition, admission, or hostel fee across Government/ZPHS/Amma Adarsha schools, 194 Telangana Model Schools (Classes 6–12), and 475+ KGBV girls residential schools; includes free textbooks, 2 stitched uniform sets, and daily mid-day/hostel meals.",
+        "te": "₹0 (100% ఉచితం) — ప్రభుత్వ/ZPHS/అమ్మ ఆదర్శ పాఠశాలలు, 194 తెలంగాణ మోడల్ స్కూళ్లు (6–12 తరగతులు) మరియు 475+ KGBV బాలికల రెసిడెన్షియల్ పాఠశాలల్లో ప్రవేశం, ట్యూషన్ & హాస్టల్ పూర్తిగా ఉచితం; ఉచిత పుస్తకాలు, 2 జతల కుట్టిన యూనిఫారాలు & భోజనం లభిస్తాయి."
+      },
+      "howToPay": {
+        "en": "No payment required — public schooling, boarding at KGBVs/Model School girls hostels, books, uniforms, and meals are 100% state- and Samagra Shiksha-funded.",
+        "te": "చెల్లింపు అవసరం లేదు — ప్రభుత్వ విద్య, KGBV/మోడల్ స్కూల్ హాస్టల్ వసతి, పుస్తకాలు, యూనిఫారాలు మరియు భోజనం 100% ప్రభుత్వం & సమగ్ర శిక్ష నిధులతో ఉచితంగా అందుతాయి."
+      },
+      "whereToAvail": {
+        "en": "Walk-in admission at any neighbourhood Government Primary/ZPHS school during Badi Baata or any working day; online Model School applications at https://schooledu.telangana.gov.in; KGBV admissions via https://www.kgbv.telangana.gov.in or your Mandal KGBV Special Officer / MEO.",
+        "te": "సమీప ప్రభుత్వ ప్రాథమిక/ఉన్నత పాఠశాలలో బడి బాట లేదా ఏ పనిదినమైనా నేరుగా చేరవచ్చు; మోడల్ స్కూళ్ల కోసం https://schooledu.telangana.gov.in లో, KGBV ప్రవేశాల కోసం https://www.kgbv.telangana.gov.in లేదా మండల KGBV స్పెషల్ ఆఫీసర్ / MEO వద్ద దరఖాస్తు చేయవచ్చు."
+      },
+      "goRef": "Samagra Shiksha Framework; G.O.Ms.No.5 Edn (Amma Adarsha Patashala) dated 12.03.2024; RTE Act, 2009"
+    },
+    "ssc-10th-duplicate-correction": {
+      "kind": "service",
+      "fees": {
+        "en": "Statutory BSE Telangana fees: Duplicate SSC Pass Certificate ₹250; Marks Memo / Migration / Age Certificate copy ₹80; plus MeeSeva Category-B service user charge (₹45–₹80) and Speed Post dispatch fee where applicable.",
+        "te": "BSE తెలంగాణ ప్రభుత్వ ఫీజులు: డూప్లికేట్ SSC పాస్ సర్టిఫికెట్ ₹250; మార్క్స్ మెమో / మైగ్రేషన్ / వయస్సు ధృవీకరణ నకలు ₹80; అదనంగా మీసేవ Category-B సేవా రుసుము (₹45–₹80) & స్పీడ్ పోస్ట్ చార్జీలు."
+      },
+      "howToPay": {
+        "en": "Paid online at Telangana MeeSeva Centres (Cash/UPI/Card) or via IFMIS Cyber Treasury e-Challan under Head of Account 0202-01-102-006-800 (DDO Code: 25000303001) when routed through the School Headmaster.",
+        "te": "తెలంగాణ మీసేవ కేంద్రాలలో (నగదు/UPI/కార్డ్) లేదా స్కూల్ హెడ్‌మాస్టర్ ద్వారా దరఖాస్తు చేసేటప్పుడు IFMIS సైబర్ ట్రెజరీ ఇ-చలాన్ (హెడ్ ఆఫ్ అకౌంట్: 0202-01-102-006-800, DDO కోడ్: 25000303001) ద్వారా చెల్లించాలి."
+      },
+      "whereToAvail": {
+        "en": "Online tracking & BSE notifications at https://bse.telangana.gov.in; apply digitally at any Telangana MeeSeva Centre (https://ts.meeseva.telangana.gov.in) for automated routing via School HM → MEO → DEO → Director of Government Examinations, Chapel Road, Nampally, Hyderabad.",
+        "te": "ఆన్‌లైన్ వివరాలు & ట్రాకింగ్ కోసం https://bse.telangana.gov.in చూడండి; మీసేవ కేంద్రం (https://ts.meeseva.telangana.gov.in) లో దరఖాస్తు చేస్తే స్కూల్ HM → MEO → DEO → డైరెక్టర్ ఆఫ్ గవర్నమెంట్ ఎగ్జామినేషన్స్ (నాంపల్లి, హైదరాబాద్) కు డిజిటల్‌గా వెళ్తుంది."
+      },
+      "goRef": "Directorate of Government Examinations (BSE Telangana) Citizen Charter; MeeSeva Category-B SSC Correction & Duplicate Memo Guidelines"
+    }
+  },
+  "items": [
+    {
+      "id": "toss-open-school-ssc-inter",
+      "deptId": "school-education",
+      "kind": "opportunity",
+      "opportunitySector": "youth-skills",
+      "category": "education-schools",
+      "subcategoryId": "open-schooling-second-chance",
+      "officeType": "school-deo",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "Telangana Open School Society (TOSS) — Flexible SSC (10th) & Intermediate",
+        "te": "తెలంగాణ ఓపెన్ స్కూల్ సొసైటీ (TOSS) — సరళమైన SSC (10వ) & ఇంటర్మీడియట్"
+      },
+      "summary": {
+        "en": "Complete SSC (Class 10) or Intermediate (Class 12) flexibly through open and distance learning without regular daily school attendance. Designed for school dropouts, working adults, homemakers, and failed regular students, with MHRD/COBSE equivalency for government jobs and higher education.",
+        "te": "రోజూ పాఠశాలకు వెళ్లాల్సిన అవసరం లేకుండానే చదువు మధ్యలో ఆపేసినవారు, ఉద్యోగులు, గృహిణులు మరియు ఫెయిలైన విద్యార్థులు TOSS ఓపెన్ స్కూల్ ద్వారా SSC (10వ) లేదా ఇంటర్మీడియట్ పూర్తి చేయవచ్చు. ప్రభుత్వ ఉద్యోగాలు & ఉన్నత చదువులకు ఇది పూర్తిగా సమాన అర్హత కలిగి ఉంటుంది."
+      },
+      "facts": {
+        "en": [
+          { "label": "Admission Fee (SSC)", "value": "₹1,400 (Gen Male) · ₹1,000 (SC/ST/BC/Women) + ₹150 Reg" },
+          { "label": "Admission Fee (Inter)", "value": "₹1,500 (Gen Male) · ₹1,200 (SC/ST/BC/Women)" },
+          { "label": "Exam Fee / Paper", "value": "₹100/paper (SSC) · ₹150/paper (Inter Theory/Practical)" },
+          { "label": "Apply Mode", "value": "Online at telanganaopenschool.org / MeeSeva" }
+        ],
+        "te": [
+          { "label": "అడ్మిషన్ ఫీజు (SSC)", "value": "₹1,400 (జనరల్ పురుషులు) · ₹1,000 (SC/ST/BC/మహిళలు) + ₹150 రిజి" },
+          { "label": "అడ్మిషన్ ఫీజు (ఇంటర్)", "value": "₹1,500 (జనరల్ పురుషులు) · ₹1,200 (SC/ST/BC/మహిళలు)" },
+          { "label": "పరీక్ష ఫీజు / పేపర్", "value": "₹100/పేపర్ (SSC) · ₹150/పేపర్ (ఇంటర్ థియరీ/ప్రాక్టికల్)" },
+          { "label": "దరఖాస్తు విధానం", "value": "ఆన్‌లైన్‌లో telanganaopenschool.org / మీసేవ" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "TOSS SSC (Open 10th): Minimum age 14 years as of August 31 of the admission year (no upper age limit); applicants must know how to read and write and need not have passed Class 8/9 formally.",
+          "TOSS Intermediate (Open 12th): Minimum age 15 years as of August 31 of the admission year and must have passed SSC (Class 10) from BSE Telangana, TOSS, CBSE, NIOS, or any recognised board.",
+          "Concession Fee Category: All Women (regardless of caste), SC, ST, BC, Minorities, Ex-Servicemen, and Differently Abled (PwD) learners qualify for the subsidised concession admission fee.",
+          "Required Documents: Aadhaar card, latest passport photo, Birth Certificate or school TC/Study Certificate (for SSC age proof), SSC Pass Memo (for Intermediate), and Caste/PwD certificate if claiming concession."
+        ],
+        "te": [
+          "TOSS SSC (ఓపెన్ 10వ తరగతి): ప్రవేశ సంవత్సరం ఆగస్టు 31 నాటికి కనీసం 14 ఏళ్లు నిండి ఉండాలి (గరిష్ట వయోపరిమితి లేదు); చదవడం, రాయడం వస్తే సరిపోతుంది.",
+          "TOSS ఇంటర్మీడియట్ (ఓపెన్ 12వ తరగతి): ఆగస్టు 31 నాటికి కనీసం 15 ఏళ్లు నిండి ఉండాలి మరియు BSE తెలంగాణ, TOSS, CBSE, NIOS లేదా గుర్తింపు పొందిన బోర్డు నుండి SSC పాస్ అయి ఉండాలి.",
+          "రాయితీ ఫీజు వర్గం: కులంతో సంబంధం లేకుండా మహిళలందరూ, SC, ST, BC, మైనారిటీలు, మాజీ సైనికులు & దివ్యాంగులకు రాయితీ అడ్మిషన్ ఫీజు వర్తిస్తుంది.",
+          "అవసరమైన పత్రాలు: ఆధార్ కార్డు, పాస్‌పోర్ట్ ఫోటో, పుట్టిన తేదీ ధృవపత్రం / పాత స్కూల్ TC (SSC కోసం), SSC పాస్ మెమో (ఇంటర్ కోసం), రాయితీ కోసం కుల/దివ్యాంగ సర్టిఫికెట్."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Visit https://www.telanganaopenschool.org during the admission window (usually July–September) or visit a nearby Accredited Institution (AI) study centre in a Government High School/Junior College.",
+          "Complete One-Time Registration (OTR), select SSC or Intermediate stream (minimum 5 subjects including languages and electives; optional 6th subject or Transfer of Credit up to 2 passed subjects from another board).",
+          "Pay the admission fee strictly online via the TOSS payment gateway, TG Online, or MeeSeva Centre; download the printed application and verify documents at your chosen AI Study Centre.",
+          "Collect free printed study material, attend weekend Personal Contact Programme (PCP) classes, submit Tutor Marked Assignments (TMAs), and pay per-paper exam fees before the April/May or September/October public exams."
+        ],
+        "te": [
+          "అడ్మిషన్ సమయంలో (సాధారణంగా జూలై–సెప్టెంబర్) https://www.telanganaopenschool.org లో లేదా సమీప ప్రభుత్వ హైస్కూల్/జూనియర్ కాలేజీలోని TOSS స్టడీ సెంటర్ (AI) వద్ద నమోదు చేసుకోండి.",
+          "వన్-టైమ్ రిజిస్ట్రేషన్ (OTR) పూర్తి చేసి SSC లేదా ఇంటర్ గ్రూప్ (కనీసం 5 సబ్జెక్టులు; కావాలంటే 6వ సబ్జెక్ట్ లేదా ఇతర బోర్డులో పాస్ అయిన 2 సబ్జెక్టుల Transfer of Credit) ఎంచుకోండి.",
+          "అడ్మిషన్ ఫీజును కేవలం ఆన్‌లైన్ గేట్‌వే, TG ఆన్‌లైన్ లేదా మీసేవ కేంద్రంలో మాత్రమే చెల్లించండి; ప్రింటెడ్ ఫారమ్ & పత్రాలను మీ స్టడీ సెంటర్‌లో ధృవీకరించుకోండి.",
+          "ఉచిత పాఠ్యపుస్తకాలు పొంది వారాంతపు PCP తరగతులకు హాజరై, అసైన్‌మెంట్లు (TMA) సమర్పించి ఏప్రిల్/మే లేదా సెప్టెంబర్/అక్టోబర్ పరీక్షలకు పేపర్ వారీ పరీక్ష ఫీజు చెల్లించండి."
+        ]
+      },
+      "fees": {
+        "en": "SSC Admission (up to 5 subjects): ₹1,400 (General Male) / ₹1,000 (Women, SC, ST, BC, Minorities, PwD) + ₹150 registration; Additional subject ₹200; Change of subject ₹250. Intermediate Admission (up to 5 subjects): ₹1,500 (General Male) / ₹1,200 (Women & Reserved) + ₹300 registration if billed separately; Additional 6th subject ₹300. Public Exam Fees: ₹100/paper (SSC), ₹150/paper (Inter theory or practical); TOC ₹200 (SSC) / ₹300 (Inter); Improvement ₹200 (SSC) / ₹350 (Inter). Late/Tatkal fines apply after regular deadlines.",
+        "te": "SSC ప్రవేశం (5 సబ్జెక్టుల వరకు): ₹1,400 (జనరల్ పురుషులు) / ₹1,000 (మహిళలు, SC, ST, BC, మైనారిటీలు, దివ్యాంగులు) + ₹150 రిజిస్ట్రేషన్; అదనపు సబ్జెక్ట్ ₹200; సబ్జెక్ట్ మార్పు ₹250. ఇంటర్ ప్రవేశం: ₹1,500 (జనరల్ పురుషులు) / ₹1,200 (మహిళలు & రిజర్వ్డ్); అదనపు 6వ సబ్జెక్ట్ ₹300. పరీక్ష ఫీజులు: ₹100/పేపర్ (SSC), ₹150/పేపర్ (ఇంటర్ థియరీ/ప్రాక్టికల్); TOC ₹200 (SSC) / ₹300 (ఇంటర్); ఇంప్రూవ్‌మెంట్ ₹200 (SSC) / ₹350 (ఇంటర్)."
+      },
+      "howToPay": {
+        "en": "Paid strictly digitally via the TOSS online portal payment gateway (UPI/Netbanking/Debit or Credit Card), MeeSeva Centre, or TG Online counters; manual Demand Drafts (DD) and offline treasury challans are strictly NOT accepted.",
+        "te": "ఫీజును కేవలం TOSS ఆన్‌లైన్ పోర్టల్ గేట్‌వే (UPI/నెట్‌బ్యాంకింగ్/కార్డ్), మీసేవ కేంద్రం లేదా TG ఆన్‌లైన్ ద్వారా మాత్రమే చెల్లించాలి; మాన్యువల్ డీడీలు (DD) లేదా ఆఫ్‌లైన్ చలాన్లు స్వీకరించబడవు."
+      },
+      "whereToAvail": {
+        "en": "Online at https://www.telanganaopenschool.org, any Telangana MeeSeva / TG Online Centre, or physically at designated Government High School / Junior College TOSS Accredited Institutions (AIs) and the TOSS Head Office, SCERT Campus, Basheerbagh, Hyderabad.",
+        "te": "ఆన్‌లైన్‌లో https://www.telanganaopenschool.org లో, ఏదైనా మీసేవ / TG ఆన్‌లైన్ కేంద్రంలో, లేదా ప్రభుత్వ పాఠశాల/జూనియర్ కాలేజీ TOSS స్టడీ సెంటర్లలో మరియు TOSS ప్రధాన కార్యాలయం (SCERT క్యాంపస్, బషీర్‌బాగ్, హైదరాబాద్) లో పొందవచ్చు."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["TOSS Fee Component", "SSC (Class 10)", "Intermediate (Class 12)"],
+          "te": ["TOSS ఫీజు విభాగం", "SSC (10వ తరగతి)", "ఇంటర్మీడియట్ (12వ తరగతి)"]
+        },
+        "rows": {
+          "en": [
+            ["Admission Fee (General Male · 5 Subjects)", "₹1,400 (+ ₹150 Registration)", "₹1,500 (incl. Registration)"],
+            ["Admission Fee (Women / SC / ST / BC / PwD)", "₹1,000 (+ ₹150 Registration)", "₹1,200 (Concession Slab)"],
+            ["Additional 6th Subject / TOC per paper", "₹200 (Addl) · ₹200 (TOC)", "₹300 (Addl) · ₹300 (TOC)"],
+            ["Public Exam Fee (Theory / Practical)", "₹100 per paper", "₹150 per theory / ₹150 per practical"]
+          ],
+          "te": [
+            ["అడ్మిషన్ ఫీజు (జనరల్ పురుషులు · 5 సబ్జెక్టులు)", "₹1,400 (+ ₹150 రిజిస్ట్రేషన్)", "₹1,500 (రిజిస్ట్రేషన్‌తో సహా)"],
+            ["అడ్మిషన్ ఫీజు (మహిళలు / SC / ST / BC / దివ్యాంగులు)", "₹1,000 (+ ₹150 రిజిస్ట్రేషన్)", "₹1,200 (రాయితీ స్లాబ్)"],
+            ["అదనపు 6వ సబ్జెక్ట్ / TOC ఫీజు", "₹200 (అదనం) · ₹200 (TOC)", "₹300 (అదనం) · ₹300 (TOC)"],
+            ["పబ్లిక్ పరీక్ష ఫీజు (థియరీ / ప్రాక్టికల్)", "పేపర్‌కు ₹100", "థియరీ ₹150 / ప్రాక్టికల్ ₹150"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Do not pay unapproved coaching centres huge 'agent fees'—TOSS fees are low and fixed, and study materials are included in your admission fee. If you passed 1 or 2 subjects in regular SSC/Inter earlier, use Transfer of Credit (TOC) so you don't have to rewrite those papers.",
+        "te": "ప్రైవేట్ కోచింగ్ సెంటర్లకు వేల రూపాయల ఏజెంట్ ఫీజులు కట్టకండి—TOSS ప్రభుత్వ ఫీజు చాలా తక్కువ మరియు పుస్తకాలు ఉచితంగా వస్తాయి. గతంలో రెగ్యులర్ బోర్డులో 1 లేదా 2 సబ్జెక్టులు పాస్ అయి ఉంటే వాటిని మళ్లీ రాయకుండా Transfer of Credit (TOC) ఉపయోగించుకోండి."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": {
+            "en": "Telangana Open School Society (TOSS) — Official Portal",
+            "te": "తెలంగాణ ఓపెన్ స్కూల్ సొసైటీ (TOSS) — అధికారిక పోర్టల్"
+          },
+          "url": "https://www.telanganaopenschool.org",
+          "goRef": "G.O.Ms.No.170 Edn (TOSS Intermediate) & TOSS Admission/Exam Notifications",
+          "verify": {
+            "en": "Apply online for SSC/Inter admissions, verify fee schedules, download hall tickets, TMAs, and equivalency G.O.s.",
+            "te": "SSC/ఇంటర్ ప్రవేశాలకు ఆన్‌లైన్ దరఖాస్తు, ఫీజు వివరాలు, హాల్ టికెట్లు, అసైన్‌మెంట్లు మరియు ఈక్వివలెన్సీ G.O.లను ఇక్కడ చూడవచ్చు."
+          }
+        },
+        {
+          "type": "portal",
+          "title": {
+            "en": "Commissioner & Director of School Education, Telangana",
+            "te": "పాఠశాల విద్యా కమిషనర్ & డైరెక్టరేట్, తెలంగాణ"
+          },
+          "url": "https://schooledu.telangana.gov.in",
+          "goRef": "School Education Dept Open Schooling & Equivalency Rules",
+          "verify": {
+            "en": "Verify state-level school education notifications and official links.",
+            "te": "రాష్ట్ర పాఠశాల విద్యా శాఖ నోటిఫికేషన్లు మరియు అధికారిక లింక్‌లను పరిశీలించండి."
+          }
+        }
+      ],
+      "related": [
+        "ssc-10th-duplicate-correction",
+        "govt-model-kgbv-schools",
+        "nmms-scholarship-telangana"
+      ]
+    },
+    {
+      "id": "nmms-scholarship-telangana",
+      "deptId": "school-education",
+      "kind": "opportunity",
+      "opportunitySector": "youth-skills",
+      "category": "education-schools",
+      "subcategoryId": "school-scholarships-merit",
+      "officeType": "school-deo",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "NMMS Scholarship Telangana — ₹12,000/Year (Class 9 to 12) & Merit Exams",
+        "te": "NMMS ఉపకారవేతనం తెలంగాణ — ఏటా ₹12,000 (9 నుండి 12వ తరగతి వరకు) & ప్రతిభా పరీక్షలు"
+      },
+      "summary": {
+        "en": "Meritorious Class 8 students in Telangana Government, ZPHS, Local Body, Aided, and non-residential Model Schools whose parental income is up to ₹3.50 lakh/year can win ₹12,000/year (₹48,000 over 4 years) via the NMMS exam conducted by BSE Telangana and paid via NSP DBT.",
+        "te": "తెలంగాణ ప్రభుత్వ, ZPHS, స్థానిక సంస్థల, ఎయిడెడ్ & నాన్-రెసిడెన్షియల్ మోడల్ స్కూళ్లలో 8వ తరగతి చదువుతున్న పేద ప్రతిభావంతులైన విద్యార్థులకు (కుటుంబ ఆదాయం ₹3.50 లక్షల లోపు) 9 నుండి 12వ తరగతి వరకు ఏటా ₹12,000 (4 ఏళ్లకు ₹48,000) NMMS స్కాలర్‌షిప్ DBT ద్వారా అందుతుంది."
+      },
+      "facts": {
+        "en": [
+          { "label": "Scholarship Grant", "value": "₹12,000/year (₹1,000/month · Class 9–12)" },
+          { "label": "Income Ceiling", "value": "₹3,50,000 per annum (All Sources)" },
+          { "label": "Exam Fee", "value": "₹100 (OC/BC) · ₹50 (SC/ST/PH)" },
+          { "label": "Apply & Claim", "value": "BSE Telangana (Exam) → NSP (DBT Renewal)" }
+        ],
+        "te": [
+          { "label": "స్కాలర్‌షిప్ మొత్తం", "value": "ఏటా ₹12,000 (నెలకు ₹1,000 · 9–12 తరగతులు)" },
+          { "label": "ఆదాయ పరిమితి", "value": "సంవత్సరానికి ₹3,50,000 లోపు" },
+          { "label": "పరీక్ష ఫీజు", "value": "₹100 (OC/BC) · ₹50 (SC/ST/PH)" },
+          { "label": "దరఖాస్తు & క్లెయిమ్", "value": "BSE తెలంగాణ (పరీక్ష) → NSP పోర్టల్ (DBT)" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Current Class & School Type: Must be studying as a regular student in Class 8 in a Telangana Government, Zilla Parishad (ZPHS), Municipal/Local Body, Government-Aided, or State non-residential Model School. (Students in private unaided, residential, KGBV, Ashram, KVS, JNV, and Sainik schools are NOT eligible).",
+          "Minimum Class 7 Marks: At least 55% marks (or equivalent grade) in Class 7 annual exam for General/BC/EWS students, and 50% for SC/ST/PH students.",
+          "Parental Income Limit: Total parental income from all sources must not exceed ₹3,50,000 per annum (supported by valid MeeSeva Income Certificate).",
+          "Continuation Condition (Class 9–12): Selected scholars must study Classes 9–12 in Govt/Local Body/Aided schools, clear Class 9 & 11 in first attempt with 55% (50% SC/ST), and score at least 60% in Class 10 (55% SC/ST) to renew on NSP."
+        ],
+        "te": [
+          "తరగతి & పాఠశాల అర్హత: ప్రభుత్వ, ZPHS, మున్సిపల్/స్థానిక సంస్థల, ఎయిడెడ్ లేదా నాన్-రెసిడెన్షియల్ మోడల్ స్కూళ్లలో 8వ తరగతి రెగ్యులర్ విద్యార్థి అయి ఉండాలి. (ప్రైవేట్ అన్‌ఎయిడెడ్, KGBV, గురుకుల/రెసిడెన్షియల్, KVS, నవోదయ విద్యార్థులు అర్హులు కారు).",
+          "7వ తరగతి కనీస మార్కులు: జనరల్/BC/EWS విద్యార్థులకు కనీసం 55%, SC/ST/PH విద్యార్థులకు కనీసం 50% మార్కులు ఉండాలి.",
+          "కుటుంబ ఆదాయ పరిమితి: తల్లిదండ్రుల వార్షిక ఆదాయం అన్ని వనరుల నుండి ₹3,50,000 లోపు ఉండాలి (మీసేవ ఆదాయ ధృవపత్రం తప్పనిసరి).",
+          "కొనసాగింపు నిబంధన (9–12 తరగతులు): ప్రభుత్వ/ఎయిడెడ్ పాఠశాలల్లో చదువుతూ 9 & 11వ తరగతుల్లో 55% (SC/ST 50%), 10వ తరగతిలో 60% (SC/ST 55%) మార్కులు సాధిస్తే NSP లో ప్రతి ఏటా రెన్యూవల్ అవుతుంది."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Obtain a fresh MeeSeva Income Certificate (≤ ₹3.50 lakh), Caste/PH certificate (if applicable), Class 7 pass memo, and Aadhaar-seeded student bank passbook.",
+          "Submit details to your School Headmaster (HM) during the Aug–Oct BSE Telangana NMMS notification window; the HM logs into https://bse.telangana.gov.in, uploads student details, and remits the ₹100 / ₹50 fee via SBI Collect.",
+          "Write the two-part NMMS district exam (MAT – Mental Ability Test, 90 Qs; SAT – Scholastic Aptitude Test, 90 Qs; no negative marking; minimum qualifying 40% aggregate or 32% for SC/ST).",
+          "Once selected in the Telangana district-quota merit list, register immediately on the National Scholarship Portal (https://scholarships.gov.in) with OTR and Aadhaar eKYC, and get the school Principal to verify your claim every year from Class 9 to 12 for ₹12,000/yr DBT."
+        ],
+        "te": [
+          "మీసేవ నుండి కొత్త ఆదాయ ధృవపత్రం (₹3.50 లక్షల లోపు), కుల/దివ్యాంగ సర్టిఫికెట్, 7వ తరగతి మార్కుల మెమో & విద్యార్థి ఆధార్-సీడెడ్ బ్యాంకు ఖాతా సిద్ధం చేసుకోండి.",
+          "ఆగస్టు–అక్టోబర్ BSE తెలంగాణ NMMS నోటిఫికేషన్ సమయంలో మీ స్కూల్ హెడ్‌మాస్టర్ (HM) కు పత్రాలు ఇవ్వండి; HM https://bse.telangana.gov.in లాగిన్ ద్వారా వివరాలు అప్‌లోడ్ చేసి SBI కలెక్ట్ ద్వారా ₹100 / ₹50 ఫీజు చెల్లిస్తారు.",
+          "జిల్లా స్థాయిలో జరిగే MAT (90 ప్రశ్నలు) & SAT (90 ప్రశ్నలు) పరీక్ష రాయండి (నెగెటివ్ మార్కులు లేవు; కనీస అర్హత 40%, SC/ST లకు 32%).",
+          "మెరిట్ జాబితాలో ఎంపికైన తర్వాత నేషనల్ స్కాలర్‌షిప్ పోర్టల్ (https://scholarships.gov.in) లో OTR & ఆధార్ eKYC పూర్తి చేసి 9 నుండి 12వ తరగతి వరకు ప్రతి ఏటా ప్రిన్సిపాల్ వెరిఫికేషన్ ద్వారా ₹12,000 DBT పొందండి."
+        ]
+      },
+      "fees": {
+        "en": "NMMS Exam Fee: ₹100 for OC/BC candidates; ₹50 for SC/ST/PH candidates. National Scholarship Portal (NSP) registration and annual renewal for receiving ₹12,000/year DBT is ₹0 (100% Free).",
+        "te": "NMMS పరీక్ష ఫీజు: OC/BC విద్యార్థులకు ₹100; SC/ST/PH విద్యార్థులకు ₹50. ₹12,000/సంవత్సరం DBT పొందడానికి NSP పోర్టల్‌లో రిజిస్ట్రేషన్ & రెన్యూవల్ పూర్తిగా ఉచితం (₹0)."
+      },
+      "howToPay": {
+        "en": "The ₹100 / ₹50 NMMS exam fee is paid online by the School Headmaster via SBI Collect integrated in the BSE Telangana school login; selected students receive ₹12,000/year directly via DBT into their Aadhaar-seeded bank account with zero fee.",
+        "te": "₹100 / ₹50 పరీక్ష ఫీజును స్కూల్ హెడ్‌మాస్టర్ BSE తెలంగాణ పోర్టల్ లోని SBI కలెక్ట్ ద్వారా ఆన్‌లైన్‌లో చెల్లిస్తారు; ఎంపికైన విద్యార్థులకు ఏటా ₹12,000 నేరుగా ఆధార్-సీడెడ్ బ్యాంకు ఖాతాలో DBT ద్వారా జమ అవుతుంది."
+      },
+      "whereToAvail": {
+        "en": "Exam application via your Government/ZPHS/Aided/Model School Headmaster on https://bse.telangana.gov.in; scholarship claim & annual renewal on the National Scholarship Portal (https://scholarships.gov.in) and through your Mandal/District Educational Officer (MEO/DEO).",
+        "te": "మీ ప్రభుత్వ/ZPHS/ఎయిడెడ్/మోడల్ స్కూల్ హెడ్‌మాస్టర్ ద్వారా https://bse.telangana.gov.in లో పరీక్ష దరఖాస్తు; స్కాలర్‌షిప్ క్లెయిమ్ & రెన్యూవల్ https://scholarships.gov.in పోర్టల్ మరియు స్థానిక MEO/DEO ద్వారా పొందవచ్చు."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Scholarship / Stage", "Amount / Fee", "Key Rule / Portal"],
+          "te": ["ఉపకారవేతనం / దశ", "మొత్తం / ఫీజు", "ప్రధాన నిబంధన / పోర్టల్"]
+        },
+        "rows": {
+          "en": [
+            ["NMMS Annual Scholarship (Class 9–12)", "₹12,000 / year (₹48,000 total)", "₹1,000/month DBT via scholarships.gov.in"],
+            ["BSE Telangana NMMS Exam Fee", "₹100 (OC/BC) · ₹50 (SC/ST/PH)", "Consolidated payment via HM on SBI Collect"],
+            ["NTSE (National Talent Search, Class 10)", "Central Scheme (Currently Suspended)", "Check ncert.nic.in / bse.telangana.gov.in for resumption"],
+            ["Minimum Renewal Marks (Class 10 Board)", "60% Gen/BC · 55% SC/ST", "Must continue in Govt/Local Body/Aided schools"]
+          ],
+          "te": [
+            ["NMMS వార్షిక స్కాలర్‌షిప్ (9–12 తరగతులు)", "ఏటా ₹12,000 (4 ఏళ్లకు ₹48,000)", "scholarships.gov.in ద్వారా నెలసరి ₹1,000 DBT"],
+            ["BSE తెలంగాణ NMMS పరీక్ష ఫీజు", "₹100 (OC/BC) · ₹50 (SC/ST/PH)", "హెడ్‌మాస్టర్ ద్వారా SBI కలెక్ట్‌లో చెల్లింపు"],
+            ["NTSE (జాతీయ ప్రతిభా అన్వేషణ, 10వ తరగతి)", "కేంద్ర పథకం (ప్రస్తుతం నిలిపివేయబడింది)", "పునరుద్ధరణ వివరాలకు ncert.nic.in / BSE చూడండి"],
+            ["రెన్యూవల్ కనీస మార్కులు (10వ తరగతి)", "జనరల్/BC 60% · SC/ST 55%", "ప్రభుత్వ/స్థానిక/ఎయిడెడ్ పాఠశాలల్లోనే కొనసాగాలి"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Passing the NMMS exam is NOT enough—many Telangana winners lose ₹48,000 because they forget to register on scholarships.gov.in (NSP) after results or fail to link Aadhaar NPCI seeding to their student bank account.",
+        "te": "NMMS పరీక్షలో పాస్ అవ్వడం మాత్రమే సరిపోదు—చాలా మంది విద్యార్థులు ఫలితాల తర్వాత scholarships.gov.in (NSP) లో నమోదు చేయడం లేదా బ్యాంకు ఖాతాకు ఆధార్ NPCI సీడింగ్ చేయకపోవడం వల్ల ₹48,000 కోల్పోతున్నారు."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": {
+            "en": "Directorate of Government Examinations (BSE Telangana) — NMMS Portal",
+            "te": "ప్రభుత్వ పరీక్షల సంచాలకులు (BSE తెలంగాణ) — NMMS పోర్టల్"
+          },
+          "url": "https://bse.telangana.gov.in",
+          "goRef": "BSE Telangana NMMS Notification & District Merit List",
+          "verify": {
+            "en": "Check annual NMMS notification, school HM login dates, hall tickets, and district selection results.",
+            "te": "వార్షిక NMMS నోటిఫికేషన్, HM లాగిన్ తేదీలు, హాల్ టికెట్లు మరియు జిల్లా ఎంపిక ఫలితాలు ఇక్కడ చూడవచ్చు."
+          }
+        },
+        {
+          "type": "national",
+          "title": {
+            "en": "National Scholarship Portal (NSP) — Ministry of Education NMMS DBT",
+            "te": "నేషనల్ స్కాలర్‌షిప్ పోర్టల్ (NSP) — NMMS DBT"
+          },
+          "url": "https://scholarships.gov.in",
+          "goRef": "Dept of School Education & Literacy (MoE) — Central Sector NMMS Guidelines",
+          "verify": {
+            "en": "Complete OTR, Aadhaar face/biometric authentication, fresh claim, and Class 10–12 renewals.",
+            "te": "OTR రిజిస్ట్రేషన్, ఆధార్ eKYC, కొత్త దరఖాస్తు మరియు 10–12 తరగతుల రెన్యూవల్స్ ఇక్కడ చేయాలి."
+          }
+        },
+        {
+          "type": "national",
+          "title": {
+            "en": "Ministry of Education — Department of School Education & Literacy",
+            "te": "కేంద్ర విద్యా మంత్రిత్వ శాఖ — పాఠశాల విద్యా విభాగం"
+          },
+          "url": "https://dsel.education.gov.in",
+          "goRef": "Central NMMS Scheme Revised Income Ceiling (₹3.50 Lakh)",
+          "verify": {
+            "en": "Verify national NMMS eligibility rules and scholarship disbursal norms.",
+            "te": "జాతీయ NMMS అర్హత నియమాలు మరియు స్కాలర్‌షిప్ నిబంధనలను నిర్ధారించుకోండి."
+          }
+        }
+      ],
+      "related": [
+        "govt-model-kgbv-schools",
+        "toss-open-school-ssc-inter",
+        "samagra-shiksha-cwsn-free-books-uniforms"
+      ]
+    },
+    {
+      "id": "tg-tet-dsc-teacher-recruitment",
+      "deptId": "school-education",
+      "kind": "opportunity",
+      "opportunitySector": "youth-skills",
+      "category": "employment-labour",
+      "subcategoryId": "teacher-eligibility-recruitment",
+      "officeType": "school-deo",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "TG-TET (Teacher Eligibility Test) & TG-DSC Government Teacher Recruitment",
+        "te": "TG-TET (ఉపాధ్యాయ అర్హత పరీక్ష) & TG-DSC ప్రభుత్వ ఉపాధ్యాయ నియామకాలు"
+      },
+      "summary": {
+        "en": "Qualify in TG-TET (lifetime certificate validity) to teach Classes 1–8 in any Telangana government or private school, and compete in TG-DSC direct recruitment for Secondary Grade Teachers (SGT), School Assistants (SA), Language Pandits, and PETs in ZPHS and Government schools.",
+        "te": "తెలంగాణలోని ప్రభుత్వ లేదా ప్రైవేట్ పాఠశాలల్లో 1–8 తరగతులకు బోధించడానికి జీవితకాల చెల్లుబాటు ఉన్న TG-TET అర్హత సాధించండి, అలాగే ప్రభుత్వ & ZPHS పాఠశాలల్లో SGT, స్కూల్ అసిస్టెంట్, లాంగ్వేజ్ పండిట్ & PET ఉద్యోగాల కోసం TG-DSC పరీక్షకు దరఖాస్తు చేసుకోండి."
+      },
+      "facts": {
+        "en": [
+          { "label": "TG-TET Exam Fee", "value": "₹750 Single Paper · ₹1,000 Both Papers (₹700/₹950 SC/ST/PwD)" },
+          { "label": "TG-DSC Exam Fee", "value": "₹1,000 per Teacher Post Applied" },
+          { "label": "TET Validity & Weightage", "value": "Lifetime Validity · 20% Weightage in DSC" },
+          { "label": "Official Portal", "value": "schooledu.telangana.gov.in (Online CBT)" }
+        ],
+        "te": [
+          { "label": "TG-TET పరీక్ష ఫీజు", "value": "ఒక పేపర్ ₹750 · రెండు పేపర్లు ₹1,000 (SC/ST/PwD ₹700/₹950)" },
+          { "label": "TG-DSC దరఖాస్తు ఫీజు", "value": "ప్రతి ఉపాధ్యాయ పోస్టుకు ₹1,000" },
+          { "label": "TET చెల్లుబాటు & వెయిటేజీ", "value": "జీవితకాల చెల్లుబాటు · DSC లో 20% వెయిటేజీ" },
+          { "label": "అధికారిక పోర్టల్", "value": "schooledu.telangana.gov.in (ఆన్‌లైన్ CBT)" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "TG-TET Paper I (Classes 1–5 / SGT): Intermediate (10+2) with at least 50% marks (45% for SC/ST/BC/PwD) + 2-year D.El.Ed / D.Ed / 4-year B.El.Ed (or final-year appearing candidates per NCTE/state norms).",
+          "TG-TET Paper II (Classes 6–8 / School Assistant): Graduation with at least 50% marks (45% for SC/ST/BC/PwD) + B.Ed / B.A.Ed / B.Sc.Ed / Language Pandit training; Paper II is split into Mathematics & Science or Social Studies.",
+          "TG-TET Qualifying Marks: 60% (90/150) for General, 50% (75/150) for BC, and 40% (60/150) for SC/ST/Differently Abled. Certificates carry lifetime validity; candidates may also reappear to improve scores for higher 20% DSC weightage.",
+          "TG-DSC Teacher Recruitment: Telangana local/multi-zonal & district cadre candidates aged 18–46 years (with statutory age relaxations for SC/ST/BC/EWS/PwD/Ex-Servicemen) holding valid TET pass (for SGT/SA) or B.P.Ed/UGD.P.Ed (for PET)."
+        ],
+        "te": [
+          "TG-TET పేపర్-I (1–5 తరగతులు / SGT): కనీసం 50% మార్కులతో ఇంటర్మీడియట్ (SC/ST/BC/దివ్యాంగులకు 45%) + 2 ఏళ్ల D.El.Ed / D.Ed (లేదా చివరి సంవత్సరం విద్యార్థులు).",
+          "TG-TET పేపర్-II (6–8 తరగతులు / స్కూల్ అసిస్టెంట్): కనీసం 50% మార్కులతో డిగ్రీ (SC/ST/BC/దివ్యాంగులకు 45%) + B.Ed / లాంగ్వేజ్ పండిట్ శిక్షణ (మ్యాథ్స్ & సైన్స్ లేదా సోషల్ స్టడీస్).",
+          "TG-TET అర్హత మార్కులు: జనరల్ 60% (90/150), BC 50% (75/150), SC/ST/దివ్యాంగులు 40% (60/150). TET సర్టిఫికెట్ జీవితకాలం చెల్లుతుంది; DSC 20% వెయిటేజీ కోసం స్కోర్ పెంచుకోవడానికి మళ్లీ రాయవచ్చు.",
+          "TG-DSC ఉపాధ్యాయ నియామకం: 18–46 ఏళ్ల వయసు (SC/ST/BC/EWS/దివ్యాంగులకు వయో సడలింపు) కలిగి చెల్లుబాటు అయ్యే TET అర్హత (PET పోస్టులకు B.P.Ed) ఉన్న అభ్యర్థులు దరఖాస్తు చేసుకోవచ్చు."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Monitor https://schooledu.telangana.gov.in for official TG-TET (held biannually) or TG-DSC recruitment notifications and read the Information Bulletin for district-wise vacancy and local-cadre rules.",
+          "Pay the prescribed fee online first using basic details (Name, DOB, Mobile, Community) to generate a unique Payment Reference / Journal Number.",
+          "Log back into the portal with the Journal Number, upload scanned photo, signature, and academic/TET/community certificates, choose preferred CBT exam districts, and download the submitted application PDF.",
+          "Download the Hall Ticket, appear for the Computer-Based Test (CBT), check initial/final keys and normalisation results, and attend DEO district certificate verification (1:3 merit ratio for DSC) before receiving appointment orders."
+        ],
+        "te": [
+          "https://schooledu.telangana.gov.in పోర్టల్‌లో వెలువడే TG-TET (ఏటా రెండుసార్లు) లేదా TG-DSC నోటిఫికేషన్ మరియు జిల్లా వారీ ఖాళీల వివరాలను పరిశీలించండి.",
+          "ముందుగా పేరు, పుట్టిన తేదీ, మొబైల్ నంబర్ నమోదు చేసి ఆన్‌లైన్‌లో ఫీజు చెల్లించి 'జర్నల్ నంబర్' పొందండి.",
+          "జర్నల్ నంబర్‌తో లాగిన్ అయి ఫోటో, సంతకం, విద్యార్హత & TET వివరాలను అప్‌లోడ్ చేసి CBT పరీక్ష కేంద్రం ఎంచుకుని దరఖాస్తు ప్రింట్ తీసుకోండి.",
+          "హాల్ టికెట్ డౌన్‌లోడ్ చేసి CBT పరీక్ష రాయండి; ఫలితాల తర్వాత DSC కోసం 1:3 నిష్పత్తిలో DEO కార్యాలయంలో సర్టిఫికెట్ వెరిఫికేషన్‌కు హాజరై నియామక ఉత్తర్వులు పొందండి."
+        ]
+      },
+      "fees": {
+        "en": "TG-TET: ₹750 (General/BC) or ₹700 (SC/ST/PwD) for a Single Paper (Paper I or II); ₹1,000 (General/BC) or ₹950 (SC/ST/PwD) for Both Papers. TG-DSC: ₹1,000 per post applied (separate ₹1,000 fee if applying for multiple categories like SGT and School Assistant).",
+        "te": "TG-TET: ఒక పేపర్‌కు ₹750 (జనరల్/BC) లేదా ₹700 (SC/ST/PwD); రెండు పేపర్లకు ₹1,000 (జనరల్/BC) లేదా ₹950 (SC/ST/PwD). TG-DSC: దరఖాస్తు చేసే ప్రతి పోస్టుకు ₹1,000 (SGT & స్కూల్ అసిస్టెంట్ రెండింటికీ వేర్వేరుగా చెల్లించాలి)."
+      },
+      "howToPay": {
+        "en": "Paid 100% online via the official TG-TET / TG-DSC portal payment gateway using UPI, Debit/Credit Card, or Netbanking to generate the mandatory Journal Number before form submission.",
+        "te": "అధికారిక TG-TET / TG-DSC పోర్టల్ లోని పేమెంట్ గేట్‌వే ద్వారా UPI, డెబిట్/క్రెడిట్ కార్డ్ లేదా నెట్‌బ్యాంకింగ్‌తో ఆన్‌లైన్‌లో చెల్లించి జర్నల్ నంబర్ పొందాలి."
+      },
+      "whereToAvail": {
+        "en": "Online at https://schooledu.telangana.gov.in (and its linked TG-TET / TG-DSC application portals); physical certificate verification and posting counselling take place at your District Educational Officer (DEO) Office.",
+        "te": "ఆన్‌లైన్‌లో https://schooledu.telangana.gov.in పోర్టల్ (మరియు అనుబంధ TG-TET / TG-DSC లింక్‌లు) ద్వారా దరఖాస్తు చేయవచ్చు; సర్టిఫికెట్ వెరిఫికేషన్ & పోస్టింగ్ కౌన్సెలింగ్ మీ జిల్లా విద్యాశాఖ అధికారి (DEO) కార్యాలయంలో జరుగుతాయి."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Exam / Post Category", "Application Fee", "Selection Weightage & Validity"],
+          "te": ["పరీక్ష / పోస్టు విభాగం", "దరఖాస్తు ఫీజు", "ఎంపిక వెయిటేజీ & చెల్లుబాటు"]
+        },
+        "rows": {
+          "en": [
+            ["TG-TET Single Paper (Paper I or II)", "₹750 (Gen/BC) · ₹700 (SC/ST/PwD)", "150 Marks CBT · Lifetime Validity"],
+            ["TG-TET Both Papers (Paper I + II)", "₹1,000 (Gen/BC) · ₹950 (SC/ST/PwD)", "20% weightage carried into TG-DSC merit"],
+            ["TG-DSC (SGT / School Assistant / LP)", "₹1,000 per post applied", "80 Marks (160 Qs) DSC CBT + 20 Marks TET"],
+            ["TG-DSC Physical Education Teacher (PET)", "₹1,000 per post applied", "100 Marks (200 Qs) DSC CBT (No TET required)"]
+          ],
+          "te": [
+            ["TG-TET సింగిల్ పేపర్ (పేపర్ I లేదా II)", "₹750 (Gen/BC) · ₹700 (SC/ST/PwD)", "150 మార్కుల CBT · జీవితకాల చెల్లుబాటు"],
+            ["TG-TET రెండు పేపర్లు (పేపర్ I + II)", "₹1,000 (Gen/BC) · ₹950 (SC/ST/PwD)", "TG-DSC మెరిట్‌లో 20% వెయిటేజీ"],
+            ["TG-DSC (SGT / స్కూల్ అసిస్టెంట్ / LP)", "ప్రతి పోస్టుకు ₹1,000", "80 మార్కుల (160 ప్రశ్నలు) DSC CBT + 20 మార్కుల TET"],
+            ["TG-DSC ఫిజికల్ ఎడ్యుకేషన్ టీచర్ (PET)", "ప్రతి పోస్టుకు ₹1,000", "100 మార్కుల (200 ప్రశ్నలు) DSC CBT (TET అవసరం లేదు)"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Even if you already passed TET years ago, check your score—since TET carries 20% weightage (up to 20 marks out of 100) in TG-DSC selection, retaking TG-TET to boost your score by 15–20 marks can raise your final DSC rank significantly.",
+        "te": "మీరు గతంలోనే TET పాస్ అయి ఉన్నా సరే, TG-DSC ఎంపికలో TET స్కోరుకు 20% (20 మార్కులు) వెయిటేజీ ఉంటుంది కాబట్టి తక్కువ స్కోర్ ఉన్నవారు మళ్లీ TG-TET రాసి మార్కులు పెంచుకుంటే ఉద్యోగ అవకాశాలు గణనీయంగా పెరుగుతాయి."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": {
+            "en": "School Education Department, Telangana — TG-TET & TG-DSC Official Hub",
+            "te": "పాఠశాల విద్యా శాఖ, తెలంగాణ — TG-TET & TG-DSC అధికారిక పోర్టల్"
+          },
+          "url": "https://schooledu.telangana.gov.in",
+          "goRef": "G.O.Ms.No.36 Edn; G.O.Ms.No.8 Edn (TG-TET Lifetime Validity); TG-DSC Recruitment Rules",
+          "verify": {
+            "en": "Access active TG-TET and TG-DSC notifications, fee links, syllabi, hall tickets, and final merit lists.",
+            "te": "తాజా TG-TET మరియు TG-DSC నోటిఫికేషన్లు, ఫీజు లింక్‌లు, సిలబస్, హాల్ టికెట్లు మరియు మెరిట్ జాబితాలను ఇక్కడ చూడవచ్చు."
+          }
+        },
+        {
+          "type": "national",
+          "title": {
+            "en": "Ministry of Education / NCTE Teacher Eligibility Framework",
+            "te": "కేంద్ర విద్యా మంత్రిత్వ శాఖ / NCTE ఉపాధ్యాయ అర్హత నియమాలు"
+          },
+          "url": "https://dsel.education.gov.in",
+          "goRef": "NCTE TET Lifetime Validity Notification & RTE Act Sec 23 Qualifications",
+          "verify": {
+            "en": "Verify national TET validity norms and minimum teacher qualification mandates.",
+            "te": "జాతీయ TET చెల్లుబాటు నియమాలు మరియు కనీస ఉపాధ్యాయ అర్హతలను నిర్ధారించుకోండి."
+          }
+        }
+      ],
+      "related": [
+        "private-school-recognition-renewal-noc",
+        "govt-model-kgbv-schools",
+        "amma-adarsha-patashala-shg-grants"
+      ]
+    },
+    {
+      "id": "amma-adarsha-patashala-shg-grants",
+      "deptId": "school-education",
+      "kind": "opportunity",
+      "opportunitySector": "women-shg",
+      "category": "government-rural",
+      "subcategoryId": "school-shg-works-uniforms",
+      "officeType": "school-deo",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "Amma Adarsha Patashala Committees (AAPC) — Women SHG School Works & Uniform Stitching Grants",
+        "te": "అమ్మ ఆదర్శ పాఠశాల కమిటీలు (AAPC) — మహిళా SHG పాఠశాల పనులు & యూనిఫాం కుట్టుపని గ్రాంట్లు"
+      },
+      "summary": {
+        "en": "Under G.O.Ms.No.5 (2024), Telangana replaced old school committees with Women SHG-led Amma Adarsha Patashala Committees (AAPCs) to execute school repairs, sanitation, drinking water, and electrification works, manage annual facility maintenance grants, and earn ₹75/pair stitching free student uniforms.",
+        "te": "G.O.Ms.No.5 (2024) ప్రకారం పాఠశాల మరమ్మతులు, తాగునీరు, టాయిలెట్లు, విద్యుదీకరణ & శుభ్రత పనులను స్థానిక మహిళా స్వయం సహాయక సంఘాల (SHG/VO/ALF) ఆధ్వర్యంలోని అమ్మ ఆదర్శ పాఠశాల కమిటీలకు అప్పగించారు; అలాగే విద్యార్థుల యూనిఫారాలు కుట్టడానికి జతకు ₹75 ఆదాయం అందిస్తున్నారు."
+      },
+      "facts": {
+        "en": [
+          { "label": "Uniform Stitching Rate", "value": "₹75 per pair (Hiked from ₹50 · 2 pairs/student)" },
+          { "label": "Committee Fee / EMD", "value": "₹0 (Direct Entrustment to Local Women VO/ALF)" },
+          { "label": "Key G.O.s", "value": "G.O.Ms.No.5 (12.03.2024) & G.O.Ms.No.21 (30.07.2024)" },
+          { "label": "Implementing Agencies", "value": "School HM + Local Women SHG (SERP / MEPMA)" }
+        ],
+        "te": [
+          { "label": "యూనిఫాం కుట్టుపని రేటు", "value": "జతకు ₹75 (₹50 నుండి పెంపు · విద్యార్థికి 2 జతలు)" },
+          { "label": "కమిటీ ఫీజు / డిపాజిట్", "value": "₹0 (మహిళా VO/ALF లకు నేరుగా పనుల అప్పగింత)" },
+          { "label": "ప్రధాన ఉత్తర్వులు", "value": "G.O.Ms.No.5 (12.03.2024) & G.O.Ms.No.21 (30.07.2024)" },
+          { "label": "అమలు సంస్థలు", "value": "స్కూల్ HM + మహిళా SHG (SERP / MEPMA)" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "AAPC Formation: Every Government, ZPHS, and Local Body school constitutes an Amma Adarsha Patashala Committee chaired by the Village Organization (VO) President in rural areas (SERP) or Area Level Federation (ALF) President in urban areas (MEPMA), with the School Headmaster as Member-Convener.",
+          "Uniform Stitching Livelihood: Registered Women SHG tailoring units / Mahila Sanghams linked to the school's VO/ALF are allotted fabric supplied through TSCO to stitch 2 sets of uniforms per government school student.",
+          "Infrastructure & Maintenance Grants: AAPCs execute minor civil repairs, functional toilets, running water, minor electrification, and daily sanitation/cleaning under G.O.Ms.No.21 maintenance grants.",
+          "Transparency & Joint Signatory: Committee bank accounts are operated jointly by the VO/ALF Women Chairperson and the School Headmaster with measurement/work verification by Mandal/Engineering officials."
+        ],
+        "te": [
+          "AAPC కమిటీ ఏర్పాటు: ప్రతి ప్రభుత్వ & ZPHS పాఠశాలలో గ్రామీణ ప్రాంతాల్లో గ్రామ సంఘం (VO - SERP) అధ్యక్షురాలు లేదా పట్టణ ప్రాంతాల్లో ALF (MEPMA) అధ్యక్షురాలు చైర్‌పర్సన్‌గా, స్కూల్ హెడ్‌మాస్టర్ కన్వీనర్‌గా అమ్మ ఆదర్శ పాఠశాల కమిటీ ఏర్పడుతుంది.",
+          "యూనిఫాం కుట్టుపని ఉపాధి: పాఠశాలకు అనుసంధానమైన మహిళా SHG టైలరింగ్ సభ్యులకు TSCO సరఫరా చేసే వస్త్రంతో ప్రతి విద్యార్థికి 2 జతల యూనిఫారాలు కుట్టే పనిని ఇస్తారు.",
+          "మౌలిక సదుపాయాల & నిర్వహణ గ్రాంట్లు: G.O.Ms.No.21 ప్రకారం పాఠశాల మరమ్మతులు, మరుగుదొడ్లు, తాగునీరు, విద్యుత్ పనులు & రోజువారీ శుభ్రత పనులను AAPC నిధులతో నిర్వహిస్తారు.",
+          "పారదర్శక ఖాతా నిర్వహణ: కమిటీ బ్యాంకు ఖాతాను మహిళా చైర్‌పర్సన్ & హెడ్‌మాస్టర్ సంయుక్తంగా నిర్వహిస్తారు; ఇంజనీరింగ్/మండల అధికారుల తనిఖీ తర్వాత బిల్లులు విడుదలవుతాయి."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Contact your Mandal Samakhya / SERP APM (rural) or MEPMA Town Mission Manager (urban) and the local Government School Headmaster to confirm your SHG/VO mapping to the school's AAPC.",
+          "Open or verify the dedicated AAPC joint bank account (VO/ALF Chairperson + School HM) and record committee resolution for school infrastructure works or uniform stitching.",
+          "For uniforms: collect TSCO cloth rolls and student measurement lists from the Mandal Educational Officer (MEO)/HM, stitch 2 pairs per child within the pre-academic deadline, and submit delivery acknowledgement.",
+          "For infrastructure/maintenance works: complete approved repairs/sanitation tasks, submit bills with M-Book/photo geo-tagged verification to DEO/Samagra Shiksha, and receive grant/stitching payments directly into the AAPC/SHG bank account."
+        ],
+        "te": [
+          "మీ మండల సమాఖ్య / SERP APM (గ్రామీణ) లేదా MEPMA (పట్టణ) అధికారులను మరియు సమీప ప్రభుత్వ స్కూల్ హెడ్‌మాస్టర్‌ను సంప్రదించి మీ SHG/VO ను స్కూల్ AAPC కి అనుసంధానం చేయండి.",
+          "VO/ALF చైర్‌పర్సన్ + స్కూల్ హెడ్‌మాస్టర్ పేరుతో ప్రత్యేక AAPC జాయింట్ బ్యాంకు ఖాతా తెరిచి కమిటీ తీర్మానం నమోదు చేయండి.",
+          "యూనిఫారాల కోసం: MEO/HM నుండి TSCO వస్త్రం & విద్యార్థుల కొలతల జాబితా తీసుకుని విద్యా సంవత్సరం ఆరంభానికి ముందే విద్యార్థికి 2 జతల చొప్పున కుట్టి అప్పగించండి.",
+          "మరమ్మతులు/నిర్వహణ పనులకు: ఆమోదించిన పనులు పూర్తి చేసి జియో-ట్యాగ్ ఫోటోలు & బిల్లులు DEO/సమగ్ర శిక్షకు సమర్పిస్తే నిధులు & జతకు ₹75 కుట్టుపని చార్జీలు నేరుగా కమిటీ/SHG ఖాతాలో జమ అవుతాయి."
+        ]
+      },
+      "fees": {
+        "en": "₹0 — Zero tender fee or earnest money deposit (EMD) for Women SHG/VO/ALF committees. Stitching payment paid TO SHGs is ₹75 per pair of uniforms (up from ₹50); Facility Maintenance & Infrastructure Grants are released directly by the State/Samagra Shiksha.",
+        "te": "₹0 — మహిళా SHG/VO/ALF కమిటీలకు ఎలాంటి టెండర్ ఫీజు లేదా డిపాజిట్ (EMD) లేదు. యూనిఫాం కుట్టినందుకు మహిళా సంఘాలకు జతకు ₹75 చెల్లిస్తారు; పాఠశాల నిర్వహణ & మరమ్మతు నిధులను ప్రభుత్వం/సమగ్ర శిక్ష నేరుగా విడుదల చేస్తుంది."
+      },
+      "howToPay": {
+        "en": "No payment required from citizens or SHGs — infrastructure grants, monthly school cleaning/maintenance funds, and ₹75/pair uniform stitching payments are credited directly to AAPC/SHG bank accounts via Treasury/PFMS.",
+        "te": "మహిళా సంఘాలు ఎలాంటి ఫీజు చెల్లించాల్సిన అవసరం లేదు — మౌలిక సదుపాయాల గ్రాంట్లు, నెలవారీ శుభ్రత నిధులు & జతకు ₹75 కుట్టుపని బిల్లులు ట్రెజరీ/PFMS ద్వారా నేరుగా AAPC/SHG బ్యాంకు ఖాతాలోకి జమ అవుతాయి."
+      },
+      "whereToAvail": {
+        "en": "Physically at your local Government/ZPHS School (with Headmaster), Mandal Praja Parishad / Mandal Educational Office (MEO), SERP Mandal Samakhya / MEPMA office, and District Collectorate / Samagra Shiksha (DEO) office; policy circulars at https://schooledu.telangana.gov.in.",
+        "te": "మీ స్థానిక ప్రభుత్వ/ZPHS పాఠశాల (హెడ్‌మాస్టర్), MEO కార్యాలయం, మండల సమాఖ్య (SERP) / MEPMA కార్యాలయం మరియు జిల్లా DEO / సమగ్ర శిక్ష కార్యాలయంలో పొందవచ్చు; ఉత్తర్వుల కోసం https://schooledu.telangana.gov.in చూడండి."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["AAPC Work / Livelihood Component", "Rate / Funding Pattern", "Beneficiary / Executing Body"],
+          "te": ["AAPC పని / ఉపాధి విభాగం", "రేటు / నిధుల విధానం", "లబ్ధిదారు / అమలు కమిటీ"]
+        },
+        "rows": {
+          "en": [
+            ["School Uniform Stitching Charges", "₹75 per pair (2 pairs per student)", "Local Women SHG Tailors (via VO/ALF)"],
+            ["School Facility Maintenance Grant", "Annual/periodic grant per school strength", "Amma Adarsha Patashala Committee (AAPC)"],
+            ["School Civil, Water & Toilet Repairs", "Sanctioned estimate (Direct Entrustment)", "VO (Rural) / ALF (Urban) + School HM"],
+            ["Tender Fee / Security Deposit for SHG", "₹0 (Exempted under G.O.Ms.No.5)", "Women Federations mapped by SERP/MEPMA"]
+          ],
+          "te": [
+            ["పాఠశాల యూనిఫాం కుట్టుపని చార్జీలు", "జతకు ₹75 (విద్యార్థికి 2 జతలు)", "స్థానిక మహిళా SHG టైలర్లు (VO/ALF ద్వారా)"],
+            ["పాఠశాల నిర్వహణ & శుభ్రత గ్రాంట్", "విద్యార్థుల సంఖ్యను బట్టి నిధులు", "అమ్మ ఆదర్శ పాఠశాల కమిటీ (AAPC)"],
+            ["మరమ్మతులు, తాగునీరు & టాయిలెట్ పనులు", "మంజూరైన అంచనా ప్రకారం నిధులు", "VO (గ్రామీణ) / ALF (పట్టణ) + స్కూల్ HM"],
+            ["SHG లకు టెండర్ ఫీజు / డిపాజిట్", "₹0 (G.O.Ms.No.5 ప్రకారం మినహాయింపు)", "SERP/MEPMA ద్వారా అనుసంధానమైన మహిళా సంఘాలు"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Every government school parent and local SHG member has the right to inspect AAPC expenditure and work quality—all sanitation, drinking water, and repair works must match sanctioned estimates before final joint sign-off.",
+        "te": "ప్రతి ప్రభుత్వ పాఠశాల తల్లిదండ్రులు & స్థానిక SHG సభ్యులు AAPC పనుల నాణ్యత మరియు ఖర్చును పరిశీలించవచ్చు—పనులు నాణ్యతగా పూర్తయ్యాకే తుది బిల్లులపై సంతకం చేయాలి."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": {
+            "en": "School Education Department, Government of Telangana",
+            "te": "పాఠశాల విద్యా శాఖ, తెలంగాణ ప్రభుత్వం"
+          },
+          "url": "https://schooledu.telangana.gov.in",
+          "goRef": "G.O.Ms.No.5 Edn (12.03.2024) & G.O.Ms.No.21 Edn (30.07.2024) — Amma Adarsha Patashala",
+          "verify": {
+            "en": "Verify school committee guidelines, uniform stitching rate circulars, and maintenance grant orders.",
+            "te": "అమ్మ ఆదర్శ పాఠశాల కమిటీ నియమాలు, యూనిఫాం కుట్టుపని రేట్లు మరియు నిర్వహణ నిధుల ఉత్తర్వులను ఇక్కడ చూడవచ్చు."
+          }
+        },
+        {
+          "type": "portal",
+          "title": {
+            "en": "Government of Telangana — Official State Portal",
+            "te": "తెలంగాణ ప్రభుత్వం — అధికారిక రాష్ట్ర పోర్టల్"
+          },
+          "url": "https://www.telangana.gov.in",
+          "goRef": "Telangana Women SHG Empowerment & School Infrastructure Convergence",
+          "verify": {
+            "en": "Verify state policy announcements on Women SHG school works and uniform stitching.",
+            "te": "మహిళా SHG లకు పాఠశాల పనులు & యూనిఫాం కుట్టుపనిపై రాష్ట్ర ప్రభుత్వ ప్రకటనలను చూడండి."
+          }
+        }
+      ],
+      "related": [
+        "pm-poshan-mid-day-meal-cooking",
+        "samagra-shiksha-cwsn-free-books-uniforms",
+        "govt-model-kgbv-schools"
+      ]
+    },
+    {
+      "id": "pm-poshan-mid-day-meal-cooking",
+      "deptId": "school-education",
+      "kind": "welfare",
+      "opportunitySector": "women-shg",
+      "category": "social-welfare",
+      "subcategoryId": "school-nutrition-mid-day-meal",
+      "officeType": "school-deo",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "PM POSHAN Mid-Day Meal — Free Fine Rice Meals, Eggs, Ragi Java & SHG Cook Engagement",
+        "te": "PM POSHAN మధ్యాహ్న భోజనం — ఉచిత సన్నబియ్యం భోజనం, గుడ్లు, రాగి జావ & SHG వంట ఏజెన్సీలు"
+      },
+      "summary": {
+        "en": "Every student in Telangana Government, ZPHS, Local Body, Aided, and non-residential Model Schools receives free hot cooked mid-day meals made with fine rice, weekly boiled eggs, and Ragi Java breakfast, prepared locally by Women SHG / Cook-cum-Helper agencies funded under PM POSHAN.",
+        "te": "తెలంగాణ ప్రభుత్వ, ZPHS, స్థానిక సంస్థల & ఎయిడెడ్ పాఠశాలల్లోని ప్రతి విద్యార్థికీ ఉచితంగా వేడి సన్నబియ్యం భోజనం, గుడ్లు మరియు రాగి జావ అందుతాయి. స్థానిక మహిళా SHG / వంట కార్మికులు PM POSHAN నిధులతో దీనిని తయారు చేస్తారు."
+      },
+      "facts": {
+        "en": [
+          { "label": "Student Cost", "value": "₹0 (Free Daily Hot Meal + Eggs + Ragi Java)" },
+          { "label": "Cooking Cost Norm", "value": "₹6.78/day (Primary) · ₹10.17/day (Upper Primary)" },
+          { "label": "Rice & Add-ons", "value": "Free Fine Rice (100g/150g) + 3 Eggs/week" },
+          { "label": "Grievance Helpline", "value": "1800-425-7462 (School Education Toll-Free)" }
+        ],
+        "te": [
+          { "label": "విద్యార్థి రుసుము", "value": "₹0 (రోజూ ఉచిత వేడి భోజనం + గుడ్లు + రాగి జావ)" },
+          { "label": "వంట ఖర్చు నియమం", "value": "రోజుకు ₹6.78 (ప్రాథమిక) · ₹10.17 (ఉన్నత ప్రాథమిక)" },
+          { "label": "బియ్యం & అదనం", "value": "ఉచిత సన్నబియ్యం (100g/150g) + వారానికి 3 గుడ్లు" },
+          { "label": "ఫిర్యాదు హెల్ప్‌లైన్", "value": "1800-425-7462 (పాఠశాల విద్యా శాఖ టోల్-ఫ్రీ)" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Student Entitlement (Universal): Every child enrolled in Balvatika / Classes 1–8 (and state-extended Classes 9–10 in Telangana Govt/ZPHS/Local Body/Aided schools) is entitled to a free hot cooked meal on every school working day regardless of caste or income.",
+          "Nutritional Norms: 100g fine rice/child/day (Primary: 450 kcal, 12g protein) and 150g fine rice/child/day (Upper Primary: 700 kcal, 20g protein), supplemented by Telangana with weekly boiled eggs (or banana) and morning Ragi Java.",
+          "Cooking Agency / Cook-cum-Helper Eligibility: Local Women Self-Help Groups (SHGs), DWCRA groups, or village cooks selected via the School Management Committee (SMC) / Gram Panchayat and Mandal Parishad prepare meals at the school kitchen-shed (or centralized kitchens in select urban zones).",
+          "Mandatory Tasting & Hygiene: School Headmaster and an SMC parent/teacher member must taste the cooked meal daily before serving to children and record daily attendance/stock on the PM POSHAN automated monitoring system."
+        ],
+        "te": [
+          "విద్యార్థుల హక్కు: కుల, ఆదాయ భేదం లేకుండా ప్రభుత్వ, ZPHS, స్థానిక సంస్థల & ఎయిడెడ్ పాఠశాలల్లో 1–8 తరగతులు (తెలంగాణలో 9–10 తరగతులకు కూడా) చదివే ప్రతి చిన్నారికి ప్రతి పనిదినం ఉచిత మధ్యాహ్న భోజనం లభిస్తుంది.",
+          "పోషకాహార ప్రమాణాలు: ప్రాథమిక విద్యార్థులకు రోజుకు 100 గ్రా. సన్నబియ్యం (450 కేలరీలు), ఉన్నత ప్రాథమిక విద్యార్థులకు 150 గ్రా. సన్నబియ్యం (700 కేలరీలు)తో పాటు వారానికి 3 గుడ్లు & రాగి జావ అందిస్తారు.",
+          "వంట ఏజెన్సీ / SHG అర్హత: గ్రామ పంచాయతీ / పాఠశాల కమిటీ ద్వారా ఎంపికైన స్థానిక మహిళా SHG / డ్వాక్రా సంఘాలు లేదా వంట కార్మికులు పాఠశాల వంటగదిలో భోజనం వండి వడ్డిస్తారు.",
+          "నాణ్యత తనిఖీ: విద్యార్థులకు వడ్డించే ముందు రోజూ హెడ్‌మాస్టర్ & తల్లిదండ్రుల కమిటీ సభ్యులు భోజనాన్ని రుచి చూసి నాణ్యతను నమోదు చేయాలి."
+        ]
+      },
+      "steps": {
+        "en": [
+          "For Students / Parents: Enroll your child in any Government, ZPHS, Aided, or non-residential Model School—mid-day meal coverage is automatic from day one with zero separate application.",
+          "To Report Quality or Missing Eggs/Meals: Raise the issue immediately with the School Headmaster / Amma Adarsha Patashala Committee; if unresolved, call 1800-425-7462 or complain to the MEO / DEO.",
+          "For Women SHGs Applying as Cooking Agency: Watch for Mandal-level SMC/MEO selection notices when a school kitchen vacancy arises, submit SHG registration & hygiene undertaking to the School HM and MEO.",
+          "For Cooking Agencies Claiming Bills: Maintain daily student meal registers matching biometric/attendance counts and submit monthly cooking cost & egg vouchers through the HM/MEO for treasury payment."
+        ],
+        "te": [
+          "విద్యార్థులు / తల్లిదండ్రుల కోసం: ప్రభుత్వ, ZPHS లేదా ఎయిడెడ్ పాఠశాలలో చేరిన మొదటి రోజు నుండే మధ్యాహ్న భోజనం స్వయంచాలకంగా అందుతుంది—ప్రత్యేక దరఖాస్తు అవసరం లేదు.",
+          "భోజనం నాణ్యత / గుడ్లు రాకపోతే ఫిర్యాదు: ముందుగా స్కూల్ HM / అమ్మ ఆదర్శ కమిటీకి చెప్పండి; పరిష్కారం కాకపోతే 1800-425-7462 కు కాల్ చేయండి లేదా MEO / DEO కు ఫిర్యాదు చేయండి.",
+          "వంట ఏజెన్సీలుగా మహిళా SHG లు చేరడానికి: పాఠశాలలో ఖాళీ ఏర్పడినప్పుడు HM/MEO ప్రకటన మేరకు SHG రిజిస్ట్రేషన్ పత్రాలతో దరఖాస్తు చేయండి.",
+          "బిల్లుల క్లెయిమ్: రోజువారీ హాజరుకు అనుగుణంగా భోజన రిజిస్టర్ నిర్వహించి ప్రతినెలా వంట ఖర్చు & గుడ్ల బిల్లులను HM/MEO ద్వారా ట్రెజరీ చెల్లింపు కోసం సమర్పించండి."
+        ]
+      },
+      "fees": {
+        "en": "₹0 (100% Free for all eligible students). Cooking/material cost reimbursed by the government to cooking agencies is ₹6.78/child/day (Primary) and ₹10.17/child/day (Upper Primary), in addition to free fine rice and state egg/Ragi Java allocations plus monthly honorarium for Cook-cum-Helpers.",
+        "te": "₹0 (విద్యార్థులందరికీ 100% ఉచితం). వంట ఏజెన్సీలకు ప్రభుత్వం చెల్లించే వంట ఖర్చు ప్రాథమిక విద్యార్థికి రోజుకు ₹6.78, ఉన్నత ప్రాథమిక విద్యార్థికి ₹10.17; దీనితో పాటు ఉచిత సన్నబియ్యం, గుడ్లు/రాగి జావ నిధులు మరియు వంట కార్మికులకు నెలవారీ గౌరవ వేతనం అందుతాయి."
+      },
+      "howToPay": {
+        "en": "No payment required from students or parents; government cooking cost reimbursements and Cook-cum-Helper honoraria are credited directly to SHG/worker bank accounts via PFMS / IFMIS Treasury.",
+        "te": "విద్యార్థులు లేదా తల్లిదండ్రులు ఎలాంటి రుసుము చెల్లించాల్సిన అవసరం లేదు; వంట ఖర్చు బిల్లులు మరియు వంట కార్మికుల గౌరవ వేతనం PFMS / IFMIS ట్రెజరీ ద్వారా నేరుగా SHG/కార్మికుల బ్యాంకు ఖాతాల్లో జమ అవుతాయి."
+      },
+      "whereToAvail": {
+        "en": "Served daily at all Government, ZPHS, Local Body, Aided, and Model Schools across Telangana; oversight and cooking agency onboarding via Mandal Educational Officer (MEO), District Educational Officer (DEO), https://schooledu.telangana.gov.in, and https://dsel.education.gov.in.",
+        "te": "తెలంగాణలోని అన్ని ప్రభుత్వ, ZPHS, స్థానిక సంస్థల, ఎయిడెడ్ & మోడల్ పాఠశాలల్లో రోజూ అందుబాటులో ఉంటుంది; వంట ఏజెన్సీ అనుమతులు & పర్యవేక్షణ కోసం స్థానిక MEO, DEO కార్యాలయం, https://schooledu.telangana.gov.in మరియు https://dsel.education.gov.in చూడండి."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["PM POSHAN Component", "Primary (Classes 1–5)", "Upper Primary (Classes 6–8 / 9–10)"],
+          "te": ["PM POSHAN విభాగం", "ప్రాథమిక (1–5 తరగతులు)", "ఉన్నత ప్రాథమిక (6–8 / 9–10)"]
+        },
+        "rows": {
+          "en": [
+            ["Student Meal Charge", "₹0 (Free Daily Hot Meal)", "₹0 (Free Daily Hot Meal)"],
+            ["Cooking / Material Cost Norm", "₹6.78 per child per day", "₹10.17 per child per day"],
+            ["Fine Rice Entitlement", "100 grams per child per day", "150 grams per child per day"],
+            ["Telangana State Add-ons", "Weekly boiled eggs + Ragi Java", "Weekly boiled eggs + Ragi Java"]
+          ],
+          "te": [
+            ["విద్యార్థి భోజన ఫీజు", "₹0 (రోజూ ఉచిత వేడి భోజనం)", "₹0 (రోజూ ఉచిత వేడి భోజనం)"],
+            ["వంట / సామాగ్రి ఖర్చు నియమం", "రోజుకు విద్యార్థికి ₹6.78", "రోజుకు విద్యార్థికి ₹10.17"],
+            ["సన్నబియ్యం పరిమాణం", "రోజుకు 100 గ్రాములు", "రోజుకు 150 గ్రాములు"],
+            ["తెలంగాణ రాష్ట్ర అదనపు పోషణ", "వారానికి ఉడికించిన గుడ్లు + రాగి జావ", "వారానికి ఉడికించిన గుడ్లు + రాగి జావ"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Every school must display the daily PM POSHAN menu and helpline number on a painted board outside the kitchen/office—if eggs or fine rice are missing from your child's plate, report anonymously on 1800-425-7462.",
+        "te": "ప్రతి పాఠశాల వంటగది బయట రోజువారీ మెనూ బోర్డు & హెల్ప్‌లైన్ నంబర్ తప్పనిసరిగా ప్రదర్శించాలి—మీ పిల్లలకు మెనూ ప్రకారం గుడ్లు లేదా సన్నబియ్యం అందకపోతే 1800-425-7462 లో అజ్ఞాతంగా ఫిర్యాదు చేయవచ్చు."
+      },
+      "sources": [
+        {
+          "type": "national",
+          "title": {
+            "en": "Ministry of Education — PM POSHAN (Mid-Day Meal) Scheme Guidelines",
+            "te": "కేంద్ర విద్యా మంత్రిత్వ శాఖ — PM POSHAN మధ్యాహ్న భోజన మార్గదర్శకాలు"
+          },
+          "url": "https://dsel.education.gov.in",
+          "goRef": "National Food Security Act, 2013; MoE PM POSHAN Cooking Cost Revision Circulars",
+          "verify": {
+            "en": "Verify central cooking cost norms, foodgrain entitlements, and nutritional standards.",
+            "te": "కేంద్ర వంట ఖర్చు నియమాలు, ఆహార ధాన్యాల కోటా మరియు పోషకాహార ప్రమాణాలను నిర్ధారించుకోండి."
+          }
+        },
+        {
+          "type": "portal",
+          "title": {
+            "en": "Telangana School Education Department — Mid-Day Meal Cell",
+            "te": "తెలంగాణ పాఠశాల విద్యా శాఖ — మధ్యాహ్న భోజన విభాగం"
+          },
+          "url": "https://schooledu.telangana.gov.in",
+          "goRef": "Telangana School Education State Add-on Orders (Fine Rice, Eggs & Ragi Java)",
+          "verify": {
+            "en": "Check state MDM circulars, grievance numbers, and DEO/MEO contacts.",
+            "te": "రాష్ట్ర MDM సర్క్యులర్లు, ఫిర్యాదు నంబర్లు & DEO/MEO వివరాలను చూడండి."
+          }
+        }
+      ],
+      "related": [
+        "amma-adarsha-patashala-shg-grants",
+        "govt-model-kgbv-schools",
+        "samagra-shiksha-cwsn-free-books-uniforms"
+      ]
+    },
+    {
+      "id": "samagra-shiksha-cwsn-free-books-uniforms",
+      "deptId": "school-education",
+      "kind": "welfare",
+      "opportunitySector": "welfare-grant",
+      "category": "education-schools",
+      "subcategoryId": "inclusive-education-entitlements",
+      "officeType": "school-deo",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "Samagra Shiksha Inclusive Education (CWSN Allowances) & Free Textbooks / Uniforms",
+        "te": "సమగ్ర శిక్ష సమ్మిళిత విద్య (CWSN భత్యాలు) & ఉచిత పాఠ్యపుస్తకాలు / యూనిఫారాలు"
+      },
+      "summary": {
+        "en": "All Telangana Government and Local Body school students (Classes 1–10) receive free bilingual textbooks, notebooks, and 2 stitched uniforms at school reopening. Additionally, Children with Special Needs (CWSN) receive ₹3,500/yr learning/appliance support, ₹2,000/yr girls stipend, transport/escort allowances, Bhavita resource therapy, and SSC board concessions.",
+        "te": "తెలంగాణలోని ప్రభుత్వ & స్థానిక సంస్థల పాఠశాలల్లో 1–10 తరగతుల విద్యార్థులందరికీ విద్యా సంవత్సరం ఆరంభంలోనే ఉచిత పాఠ్యపుస్తకాలు, నోట్‌బుక్స్ & 2 జతల కుట్టిన యూనిఫారాలు అందుతాయి. ప్రత్యేక అవసరాలు గల పిల్లలకు (CWSN) ఏటా ₹3,500 సహాయం, బాలికలకు ₹2,000 స్టైపెండ్, రవాణా/ఎస్కార్ట్ భత్యం, భవిత కేంద్రాల్లో థెరపీ & SSC పరీక్ష మినహాయింపులు లభిస్తాయి."
+      },
+      "facts": {
+        "en": [
+          { "label": "Textbooks & Uniforms", "value": "Free Bilingual Books + 2 Stitched Uniforms (Class 1–10)" },
+          { "label": "CWSN Annual Support", "value": "₹3,500/child/yr (Aids, Appliances & Material)" },
+          { "label": "CWSN Girls Stipend", "value": "₹200/month × 10 months (₹2,000/yr · Class 1–12)" },
+          { "label": "Transport / Escort", "value": "~₹300/mo Transport · ~₹400/mo Escort (DBT)" }
+        ],
+        "te": [
+          { "label": "పుస్తకాలు & యూనిఫారాలు", "value": "ఉచిత పుస్తకాలు + 2 జతల కుట్టిన యూనిఫారాలు (1–10)" },
+          { "label": "CWSN వార్షిక సహాయం", "value": "విద్యార్థికి ఏటా ₹3,500 (ఉపకరణాలు & సామాగ్రి)" },
+          { "label": "CWSN బాలికల స్టైపెండ్", "value": "నెలకు ₹200 × 10 నెలలు (ఏటా ₹2,000 · 1–12 తరగతులు)" },
+          { "label": "రవాణా / ఎస్కార్ట్ భత్యం", "value": "రవాణా ~₹300/నెల · ఎస్కార్ట్ ~₹400/నెల (DBT)" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Free Textbooks, Notebooks & Uniforms: Every student enrolled in Government, ZPHS, Municipal, Aided, KGBV, or Model Schools in Classes 1–10 automatically receives bilingual textbooks, workbooks/notebooks, and 2 sets of uniforms at no cost.",
+          "CWSN Inclusive Education (Samagra Shiksha): Children aged 6–18 (Classes 1–12) with benchmark disability (≥40% certified via SADAREM / UDID) enrolled in regular government schools, Bhavita Inclusive Education Resource Centres (IERCs), or home-based education.",
+          "CWSN Girl Stipend & Allowances: CWSN girls in Classes 1–12 qualify for the ₹200/month (10 months) stipend; children with severe locomotor, visual, or intellectual disabilities requiring assistance qualify for transport (~₹300/mo) or escort (~₹400/mo) allowances.",
+          "SSC Board Exam Concessions (BSE Telangana): CWSN students (dyslexia, visual/hearing/locomotor impairment, autism) are entitled to extra time (20 min/hour), free scribe/reader, exemption from 2nd/3rd language, and reduced pass marks/assistive tools per School Education G.O.s."
+        ],
+        "te": [
+          "ఉచిత పుస్తకాలు & యూనిఫారాలు: ప్రభుత్వ, ZPHS, మున్సిపల్, ఎయిడెడ్, KGBV & మోడల్ స్కూళ్లలో 1–10 తరగతుల్లో చేరిన ప్రతి విద్యార్థికీ ఉచిత పుస్తకాలు, నోట్‌బుక్స్ & 2 జతల యూనిఫారాలు అందుతాయి.",
+          "CWSN సమ్మిళిత విద్య (సమగ్ర శిక్ష): SADAREM / UDID ద్వారా కనీసం 40% వైకల్యం ఉన్న 6–18 ఏళ్ల పిల్లలు (1–12 తరగతులు) ప్రభుత్వ పాఠశాలలు, మండల 'భవిత' కేంద్రాలు (IERC) లేదా హోమ్-బేస్డ్ విద్య ద్వారా ప్రయోజనం పొందవచ్చు.",
+          "CWSN బాలికల స్టైపెండ్ & భత్యాలు: 1–12 తరగతుల CWSN బాలికలకు 10 నెలల పాటు నెలకు ₹200 స్టైపెండ్; తీవ్ర వైకల్యం ఉన్నవారికి రవాణా (~₹300/నెల) లేదా ఎస్కార్ట్ (~₹400/నెల) భత్యం అందుతాయి.",
+          "SSC పరీక్షా మినహాయింపులు: దృష్టి/వినికిడి/మానసిక/డిస్లెక్సియా సమస్యలు ఉన్న CWSN విద్యార్థులకు అదనపు సమయం, ఉచిత స్క్రైబ్ (రాయడానికి సహాయకుడు) మరియు 2వ/3వ భాషా మినహాయింపు లభిస్తాయి."
+        ]
+      },
+      "steps": {
+        "en": [
+          "For Free Textbooks & Uniforms: Confirm your child's enrollment in the school's UDISE+ / ChildInfo register during June Badi Baata; textbooks and stitched uniforms are distributed directly by the School Headmaster.",
+          "For CWSN Benefits: Obtain a SADAREM / UDID Disability Certificate (≥40%) and submit it along with child's Aadhaar-linked bank passbook to the School HM and the Mandal Inclusive Education Resource Person (IERP) at your Mandal Bhavita Centre.",
+          "Get assessed at the Samagra Shiksha medical/assistive assessment camp (ALIMCO) for free wheelchairs, hearing aids, Braille kits, or speech/physiotherapy sessions at the Bhavita Centre.",
+          "For CWSN Girl Stipend / Transport / Escort Allowances: Ensure the HM/IERP tags the child's UDID in UDISE+ and uploads bank details for PFMS/SNA Direct Benefit Transfer; for SSC exam exemptions, submit medical proof through the HM 2 months before board exams."
+        ],
+        "te": [
+          "ఉచిత పుస్తకాలు & యూనిఫారాల కోసం: జూన్ బడి బాట సమయంలో స్కూల్ UDISE+ లో పేరు నమోదైన వెంటనే హెడ్‌మాస్టర్ నేరుగా పుస్తకాలు & కుట్టిన యూనిఫారాలు పంపిణీ చేస్తారు.",
+          "CWSN ప్రయోజనాల కోసం: SADAREM / UDID సర్టిఫికెట్ (≥40%) మరియు ఆధార్-లింక్డ్ బ్యాంకు ఖాతా వివరాలను స్కూల్ HM కు మరియు మండల 'భవిత' కేంద్రం (IERC) లోని రిసోర్స్ పర్సన్ (IERP) కు అందజేయండి.",
+          "సమగ్ర శిక్ష మెడికల్ అసెస్‌మెంట్ క్యాంపు ద్వారా ఉచిత వీల్‌చైర్, హియరింగ్ ఎయిడ్, బ్రెయిలీ కిట్ లేదా భవిత కేంద్రంలో ఫిజియోథెరపీ/స్పీచ్ థెరపీ పొందండి.",
+          "స్టైపెండ్ / రవాణా భత్యం కోసం: HM/IERP ద్వారా UDISE+ లో UDID వివరాలు అప్‌లోడ్ చేయించి PFMS/SNA DBT పొందండి; SSC పరీక్ష మినహాయింపుల కోసం పరీక్షలకు 2 నెలల ముందే HM ద్వారా మెడికల్ సర్టిఫికెట్ సమర్పించండి."
+        ]
+      },
+      "fees": {
+        "en": "₹0 (100% Free). All textbooks, notebooks, 2 uniform sets, assistive devices, Bhavita therapy, and CWSN DBT stipends (₹2,000/yr girls stipend, ₹3,500/yr general support norm, transport/escort allowances) are fully funded by Samagra Shiksha and the Telangana Government.",
+        "te": "₹0 (100% ఉచితం). పాఠ్యపుస్తకాలు, నోట్‌బుక్స్, 2 జతల యూనిఫారాలు, సహాయక ఉపకరణాలు, భవిత థెరపీ & CWSN DBT భత్యాలు (బాలికలకు ₹2,000/సంవత్సరం, ₹3,500 వార్షిక సహాయం, రవాణా/ఎస్కార్ట్ భత్యాలు) పూర్తిగా ఉచితం."
+      },
+      "howToPay": {
+        "en": "No payment required — books, uniforms, and aids are issued in kind free of cost; CWSN girl stipends and transport/escort allowances are credited via DBT (PFMS/SNA) to the student/parent Aadhaar-linked bank account.",
+        "te": "ఎలాంటి చెల్లింపు అవసరం లేదు — పుస్తకాలు, యూనిఫారాలు, ఉపకరణాలు ఉచితంగా ఇస్తారు; CWSN బాలికల స్టైపెండ్ & రవాణా/ఎస్కార్ట్ భత్యాలు DBT (PFMS/SNA) ద్వారా నేరుగా బ్యాంకు ఖాతాలోకి జమ అవుతాయి."
+      },
+      "whereToAvail": {
+        "en": "Physically at every Government/ZPHS School, Mandal Bhavita Inclusive Education Resource Centre (IERC), Mandal Educational Office (MEO), and District Samagra Shiksha / DEO Office; guidelines at https://schooledu.telangana.gov.in and https://dsel.education.gov.in.",
+        "te": "ప్రతి ప్రభుత్వ/ZPHS పాఠశాల, మండల 'భవిత' కేంద్రం (IERC), MEO కార్యాలయం మరియు జిల్లా సమగ్ర శిక్ష / DEO కార్యాలయంలో పొందవచ్చు; వివరాలకు https://schooledu.telangana.gov.in మరియు https://dsel.education.gov.in చూడండి."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Entitlement / CWSN Support", "Benefit Amount / Scope", "Eligibility & Mode"],
+          "te": ["హక్కు / CWSN సహాయ విభాగం", "ప్రయోజనం / మొత్తం", "అర్హత & విధానం"]
+        },
+        "rows": {
+          "en": [
+            ["Free Textbooks & Notebooks", "Full set for Classes 1–10", "All Govt/Local Body/Aided students (In-kind)"],
+            ["Free Stitched School Uniforms", "2 sets per student per year", "Stitched by Women SHGs (In-kind)"],
+            ["Samagra Shiksha CWSN Norm", "₹3,500 per child per annum", "≥40% Disability (Aids, Braille, Learning Kits)"],
+            ["CWSN Girl Student Stipend & Escort", "₹200/mo Girls (10 mos) · ₹300–₹400/mo Transport/Escort", "Classes 1–12 via PFMS/SNA DBT"]
+          ],
+          "te": [
+            ["ఉచిత పాఠ్యపుస్తకాలు & నోట్‌బుక్స్", "1–10 తరగతుల పూర్తి సెట్", "అన్ని ప్రభుత్వ/స్థానిక/ఎయిడెడ్ విద్యార్థులకు"],
+            ["ఉచిత కుట్టిన యూనిఫారాలు", "విద్యార్థికి ఏటా 2 జతలు", "మహిళా SHG ల ద్వారా కుట్టించి పంపిణీ"],
+            ["సమగ్ర శిక్ష CWSN వార్షిక సహాయం", "విద్యార్థికి ఏటా ₹3,500", "≥40% వైకల్యం (ఉపకరణాలు, బ్రెయిలీ, కిట్లు)"],
+            ["CWSN బాలికల స్టైపెండ్ & భత్యం", "బాలికలకు ₹200/నెల (10 నెలలు) · రవాణా/ఎస్కార్ట్ ₹300–₹400", "1–12 తరగతులకు PFMS/SNA DBT ద్వారా"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Every mandal in Telangana has a 'Bhavita' Inclusive Education Resource Centre staffed by Special Educators (IERPs)—even if a severely disabled child cannot attend daily school, register them for Home-Based Education and UDID-linked allowances.",
+        "te": "తెలంగాణలోని ప్రతి మండలంలో ప్రత్యేక ఉపాధ్యాయులతో (IERP) కూడిన 'భవిత' కేంద్రం ఉంటుంది—తీవ్ర వైకల్యం వల్ల పాఠశాలకు రాలేని పిల్లలను కూడా హోమ్-బేస్డ్ ఎడ్యుకేషన్ & UDID భత్యాల కోసం నమోదు చేయించండి."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": {
+            "en": "School Education Department, Telangana — Samagra Shiksha & Free Entitlements",
+            "te": "పాఠశాల విద్యా శాఖ, తెలంగాణ — సమగ్ర శిక్ష & ఉచిత హక్కులు"
+          },
+          "url": "https://schooledu.telangana.gov.in",
+          "goRef": "Samagra Shiksha Telangana Inclusive Education & BSE CWSN Exam Concession G.O.s",
+          "verify": {
+            "en": "Verify Bhavita IERC centres, free textbook/uniform circulars, and SSC CWSN exam concessions.",
+            "te": "భవిత కేంద్రాలు, ఉచిత పుస్తకాలు/యూనిఫారాలు మరియు SSC CWSN పరీక్ష మినహాయింపుల వివరాలను చూడండి."
+          }
+        },
+        {
+          "type": "national",
+          "title": {
+            "en": "Ministry of Education — Samagra Shiksha Inclusive Education Guidelines",
+            "te": "కేంద్ర విద్యా మంత్రిత్వ శాఖ — సమగ్ర శిక్ష సమ్మిళిత విద్యా మార్గదర్శకాలు"
+          },
+          "url": "https://dsel.education.gov.in",
+          "goRef": "Samagra Shiksha Framework (CWSN ₹3,500 Norm & ₹200/mo Girl Stipend)",
+          "verify": {
+            "en": "Verify national CWSN unit-cost norms, transport/escort allowances, and girl stipends.",
+            "te": "జాతీయ CWSN నిధుల ప్రమాణాలు, రవాణా/ఎస్కార్ట్ భత్యాలు మరియు బాలికల స్టైపెండ్ వివరాలను నిర్ధారించుకోండి."
+          }
+        }
+      ],
+      "related": [
+        "amma-adarsha-patashala-shg-grants",
+        "govt-model-kgbv-schools",
+        "rte-25-free-seats-no-capitation"
+      ]
+    },
+    {
+      "id": "private-school-recognition-renewal-noc",
+      "deptId": "school-education",
+      "kind": "service",
+      "opportunitySector": null,
+      "category": "business-commerce",
+      "subcategoryId": "school-establishment-recognition",
+      "officeType": "school-deo",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "Private School Establishment, Recognition Renewal & Board Affiliation NOC (G.O.Ms.No.1)",
+        "te": "ప్రైవేట్ పాఠశాల స్థాపన, గుర్తింపు పునరుద్ధరణ & బోర్డు అనుబంధ NOC (G.O.Ms.No.1)"
+      },
+      "summary": {
+        "en": "Mandatory online permissions for societies and trusts to open a new private unaided school, renew temporary recognition (Form-III), upgrade to High School, or obtain State NOC for CBSE/ICSE/IB affiliation under G.O.Ms.No.1 (1994) and Telangana RTE Rules via the School Education ISMS portal.",
+        "te": "తెలంగాణలో కొత్త ప్రైవేట్ పాఠశాల ప్రారంభించడానికి, తాత్కాలిక గుర్తింపు పునరుద్ధరణ (Form-III) చేయడానికి, హైస్కూల్ అప్‌గ్రేడ్ లేదా CBSE/ICSE/IB బోర్డు అనుబంధ NOC పొందడానికి G.O.Ms.No.1 (1994) & RTE నియమాల ప్రకారం ISMS పోర్టల్‌లో ఆన్‌లైన్ అనుమతి తప్పనిసరి."
+      },
+      "facts": {
+        "en": [
+          { "label": "Governing Statute", "value": "G.O.Ms.No.1 Edn (1994) & RTE Rules (G.O.20)" },
+          { "label": "Apply Mode", "value": "Online ISMS Portal + Physical DEO/MEO Portfolio" },
+          { "label": "Mandatory Safety NOCs", "value": "Fire NOC · Structural Soundness · Sanitary Cert" },
+          { "label": "Fee Payment", "value": "IFMIS Cyber Treasury e-Challan + Endowment FD" }
+        ],
+        "te": [
+          { "label": "ప్రధాన నియమాలు", "value": "G.O.Ms.No.1 (1994) & RTE నియమాలు (G.O.20)" },
+          { "label": "దరఖాస్తు విధానం", "value": "ఆన్‌లైన్ ISMS పోర్టల్ + DEO/MEO ఫైల్ సమర్పణ" },
+          { "label": "తప్పనిసరి భద్రతా NOCలు", "value": "ఫైర్ NOC · భవన పటిష్టత · శానిటరీ సర్టిఫికెట్" },
+          { "label": "ఫీజు చెల్లింపు", "value": "IFMIS సైబర్ ట్రెజరీ ఇ-చలాన్ + ఎండోమెంట్ FD" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Registered Educational Society / Trust: Only a registered non-profit Educational Society or Public Trust (not an individual proprietor) can establish and seek recognition for a private school in Telangana under G.O.Ms.No.1 Edn (P.S.2) dated 01.01.1994.",
+          "Joint Endowment / Corpus Fund FD: Management must maintain the prescribed Endowment/Corpus Fund as a Fixed Deposit in a nationalised bank pledged in the joint names of the Correspondent and the competent authority (DEO / RJDSE).",
+          "Mandatory Safety & Infrastructure Certificates: Valid Fire NOC (from Disaster Response & Fire Services Dept), Structural Soundness Certificate (Executive Engineer / R&B), Sanitary & Safe Drinking Water Certificate, building floor plan, playground/lease deed, and library/lab records.",
+          "Governance & UDISE+ Compliance: Constituted Governing Body & Parent-Teacher Association (PTA), qualified teachers on approved pay patterns, uploaded class-wise fee disclosure on ISMS, and valid UDISE+ school code."
+        ],
+        "te": [
+          "నమోదిత విద్యా సొసైటీ / ట్రస్ట్: G.O.Ms.No.1 (01.01.1994) ప్రకారం రిజిస్టర్ అయిన విద్యా సొసైటీ లేదా పబ్లిక్ ట్రస్ట్ మాత్రమే తెలంగాణలో ప్రైవేట్ పాఠశాల స్థాపన & గుర్తింపు కోసం దరఖాస్తు చేయగలదు.",
+          "జాయింట్ ఎండోమెంట్ / కార్పస్ ఫండ్ FD: ప్రాథమిక, అప్పర్ ప్రైమరీ లేదా హైస్కూల్ స్థాయిని బట్టి నిర్ణీత ఎండోమెంట్ ఫండ్‌ను జాతీయీకృత బ్యాంకులో కరస్పాండెంట్ & DEO/RJDSE సంయుక్త ఖాతాలో ఫిక్స్‌డ్ డిపాజిట్ చేయాలి.",
+          "భద్రతా & మౌలిక పత్రాలు: అగ్నిమాపక శాఖ Fire NOC, ఇంజనీర్ భవన పటిష్టత సర్టిఫికెట్, శానిటరీ & తాగునీటి సర్టిఫికెట్, భవన ప్లాన్, ఆటస్థలం/లీజు పత్రాలు & ల్యాబ్/లైబ్రరీ వివరాలు తప్పనిసరి.",
+          "పరిపాలన & UDISE+ నియమాలు: గవర్నింగ్ బాడీ & PTA ఏర్పాటు, అర్హులైన ఉపాధ్యాయుల జాబితా, ISMS పోర్టల్‌లో తరగతి వారీ ఫీజుల అప్‌లోడ్ & UDISE+ కోడ్ ఉండాలి."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Secure prerequisite statutory NOCs first: Society/Trust registration, registered lease/ownership deed, Fire NOC, Building Structural Soundness Certificate, and Municipal/Gram Panchayat Sanitary Certificate.",
+          "Remit the applicable permission/recognition processing fee via IFMIS Cyber Treasury e-Challan under the prescribed Education receipt head and create the joint-account Endowment Fund Fixed Deposit.",
+          "Log into the Private Schools Management module on https://schooledu.telangana.gov.in/ISMS/ (desktop browser), fill the Form-III application for Opening Permission / Recognition / Renewal / Upgradation / CBSE-ICSE NOC, and upload all scanned certificates & challan.",
+          "Submit the physical portfolio with original challan to the Mandal Educational Officer (MEO) / District Educational Officer (DEO); after MEO/DEO field inspection of classrooms, safety, and staff records, the DEO (Primary/UP) or RJDSE (High School/NOC) issues online recognition orders."
+        ],
+        "te": [
+          "ముందుగా సొసైటీ/ట్రస్ట్ రిజిస్ట్రేషన్, భవన లీజు/యాజమాన్య పత్రం, ఫైర్ NOC, భవన పటిష్టత సర్టిఫికెట్ మరియు శానిటరీ/తాగునీటి సర్టిఫికెట్ సిద్ధం చేసుకోండి.",
+          "నిర్ణీత విద్యాశాఖ రశీదు హెడ్‌పై IFMIS సైబర్ ట్రెజరీ ఇ-చలాన్ ద్వారా గుర్తింపు ప్రాసెసింగ్ ఫీజు చెల్లించి, జాయింట్ ఎండోమెంట్ FD చేయండి.",
+          "డెస్క్‌టాప్ బ్రౌజర్‌లో https://schooledu.telangana.gov.in/ISMS/ ప్రైవేట్ స్కూల్ లాగిన్‌లో Form-III దరఖాస్తు నింపి అన్ని సర్టిఫికెట్లు, ఫీజు వివరాలు & చలాన్ అప్‌లోడ్ చేయండి.",
+          "ఒరిజినల్ చలాన్ & ఫైలును MEO / DEO కార్యాలయంలో సమర్పించండి; అధికారుల క్షేత్ర స్థాయి తనిఖీ తర్వాత DEO (ప్రాథమిక/UP) లేదా RJDSE (హైస్కూల్/NOC) ఆన్‌లైన్ గుర్తింపు ఉత్తర్వులు జారీ చేస్తారు."
+        ]
+      },
+      "fees": {
+        "en": "Statutory permission, recognition, renewal, and upgradation processing fees (and delayed-renewal penalties, if applicable) are prescribed by school tier (Pre-Primary, Primary, Upper Primary, High School) under G.O.Ms.No.1 and periodic School Education circulars, plus a mandatory refundable joint-account Endowment/Corpus Fund Fixed Deposit.",
+        "te": "ప్రీ-ప్రైమరీ, ప్రాథమిక, అప్పర్ ప్రైమరీ & హైస్కూల్ స్థాయిలను బట్టి G.O.Ms.No.1 & విద్యాశాఖ ఉత్తర్వుల ప్రకారం నిర్ణీత అనుమతి/గుర్తింపు ప్రాసెసింగ్ ఫీజులు (ఆలస్యమైతే జరిమానా) చెల్లించాలి; అదనంగా కమిటీ & DEO/RJDSE సంయుక్త పేరుతో ఎండోమెంట్/కార్పస్ ఫండ్ FD ఉంచాలి."
+      },
+      "howToPay": {
+        "en": "Statutory processing and recognition fees are paid online via IFMIS Cyber Treasury e-Challan (https://ifmis.telangana.gov.in) using the Education receipt head specified by the DEO; Endowment/Corpus Funds are deposited as Fixed Deposits in a nationalised bank pledged jointly with the DEO / RJDSE.",
+        "te": "గుర్తింపు & పునరుద్ధరణ ఫీజులను DEO సూచించిన విద్యాశాఖ హెడ్ ఆఫ్ అకౌంట్‌పై IFMIS సైబర్ ట్రెజరీ ఇ-చలాన్ (https://ifmis.telangana.gov.in) ద్వారా ఆన్‌లైన్‌లో చెల్లించాలి; ఎండోమెంట్ ఫండ్‌ను జాతీయీకృత బ్యాంకులో DEO / RJDSE సంయుక్త ఖాతాలో FD చేయాలి."
+      },
+      "whereToAvail": {
+        "en": "Online via https://schooledu.telangana.gov.in/ISMS/ (Private Schools Management Corner); physical dossier submission & inspection coordination at your Mandal Educational Officer (MEO), District Educational Officer (DEO), and Regional Joint Director of School Education (RJDSE) / Commissioner of School Education (for State NOC).",
+        "te": "ఆన్‌లైన్‌లో https://schooledu.telangana.gov.in/ISMS/ పోర్టల్‌లో; భౌతిక ఫైల్ సమర్పణ & తనిఖీల కోసం స్థానిక MEO, జిల్లా విద్యాశాఖ అధికారి (DEO) మరియు ప్రాంతీయ సంయుక్త సంచాలకులు (RJDSE) / పాఠశాల విద్యా కమిషనర్ (NOC కోసం) కార్యాలయాల్లో పొందవచ్చు."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Permission / Compliance Stage", "Competent Authority", "Key Mandatory Requirement"],
+          "te": ["అనుమతి / నిబంధన దశ", "అధికార సంస్థ", "తప్పనిసరి ఆధారం"]
+        },
+        "rows": {
+          "en": [
+            ["Opening Permission & Primary/UP Recognition", "District Educational Officer (DEO)", "Form-III + Society Deed + Safety NOCs + Challan"],
+            ["High School Recognition & Upgradation", "Regional Joint Director (RJDSE) via DEO", "Lab/Library norms + Endowment FD + Staff Pattern"],
+            ["CBSE / ICSE / IB Affiliation State NOC", "Director / Commissioner of School Education", "State Recognition + ISMS Fee Upload + Fire/Structural NOC"],
+            ["Annual UDISE+ & Fee Disclosure", "School Education ISMS Portal", "Mandatory class-wise fee upload before admissions"]
+          ],
+          "te": [
+            ["ప్రారంభ అనుమతి & ప్రాథమిక/UP గుర్తింపు", "జిల్లా విద్యాశాఖ అధికారి (DEO)", "Form-III + సొసైటీ డీడ్ + భద్రతా NOCలు + చలాన్"],
+            ["హైస్కూల్ గుర్తింపు & అప్‌గ్రేడ్", "DEO ద్వారా ప్రాంతీయ సంయుక్త సంచాలకులు (RJDSE)", "ల్యాబ్/లైబ్రరీ + ఎండోమెంట్ FD + సిబ్బంది వివరాలు"],
+            ["CBSE / ICSE / IB అనుబంధ రాష్ట్ర NOC", "పాఠశాల విద్యా కమిషనర్ / డైరెక్టర్", "రాష్ట్ర గుర్తింపు + ISMS ఫీజు అప్‌లోడ్ + ఫైర్/భవన NOC"],
+            ["వార్షిక UDISE+ & ఫీజు ప్రకటన", "స్కూల్ ఎడ్యుకేషన్ ISMS పోర్టల్", "అడ్మిషన్లకు ముందే తరగతి వారీ ఫీజుల అప్‌లోడ్"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Parents should always verify a private school's active UDISE code and valid recognition renewal on ISMS before paying admission fees—students enrolled in unrecognised schools risk invalidation of SSC hall tickets and Transfer Certificates.",
+        "te": "తల్లిదండ్రులు ప్రైవేట్ పాఠశాలలో ఫీజు కట్టే ముందు ISMS పోర్టల్‌లో ఆ స్కూల్ UDISE కోడ్ & గుర్తింపు పునరుద్ధరణ ఉన్నాయో లేదో తప్పక చూసుకోండి—గుర్తింపు లేని స్కూళ్లలో చదివితే SSC హాల్ టికెట్లు & TC లకు ఇబ్బంది వస్తుంది."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": {
+            "en": "Telangana School Education ISMS — Private Schools Recognition & Management",
+            "te": "తెలంగాణ స్కూల్ ఎడ్యుకేషన్ ISMS — ప్రైవేట్ స్కూల్స్ గుర్తింపు పోర్టల్"
+          },
+          "url": "https://schooledu.telangana.gov.in/ISMS/",
+          "goRef": "G.O.Ms.No.1 Edn (P.S.2) dated 01.01.1994; Telangana RTE Rules (G.O.Ms.No.20 Edn, 2011)",
+          "verify": {
+            "en": "Apply for school recognition/renewal, upload fee disclosures, or verify whether a private school holds valid state recognition.",
+            "te": "స్కూల్ గుర్తింపు/పునరుద్ధరణ దరఖాస్తు, ఫీజుల అప్‌లోడ్ లేదా ప్రైవేట్ పాఠశాల గుర్తింపు స్థితిని తనిఖీ చేయండి."
+          }
+        },
+        {
+          "type": "portal",
+          "title": {
+            "en": "IFMIS Telangana — Cyber Treasury e-Challan Portal",
+            "te": "IFMIS తెలంగాణ — సైబర్ ట్రెజరీ ఇ-చలాన్ పోర్టల్"
+          },
+          "url": "https://ifmis.telangana.gov.in",
+          "goRef": "Telangana Treasury Online Fee Remittance Rules",
+          "verify": {
+            "en": "Generate and verify statutory Education Department fee challans.",
+            "te": "విద్యాశాఖ ప్రభుత్వ ఫీజుల ఇ-చలాన్‌లను రూపొందించి ధృవీకరించండి."
+          }
+        },
+        {
+          "type": "act",
+          "title": {
+            "en": "Right of Children to Free and Compulsory Education Act, 2009 (Sec 18–19 Recognition Norms)",
+            "te": "విద్యా హక్కు చట్టం, 2009 (సెక్షన్ 18–19 పాఠశాల గుర్తింపు నియమాలు)"
+          },
+          "url": "https://www.indiacode.nic.in/handle/123456789/13682",
+          "goRef": "RTE Act, 2009 Sections 18 & 19 (Prohibition of Unrecognised Schools)",
+          "verify": {
+            "en": "Verify statutory infrastructure, teacher-pupil ratio, and penalty provisions for running unrecognised schools.",
+            "te": "గుర్తింపు లేని పాఠశాలలపై జరిమానాలు, ఉపాధ్యాయ-విద్యార్థి నిష్పత్తి & మౌలిక నిబంధనలను పరిశీలించండి."
+          }
+        }
+      ],
+      "related": [
+        "private-school-fee-complaints-pscms",
+        "rte-25-free-seats-no-capitation",
+        "tg-tet-dsc-teacher-recruitment"
+      ]
+    }
+  ]
+}

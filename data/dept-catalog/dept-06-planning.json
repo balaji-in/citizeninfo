@@ -1,0 +1,984 @@
+{
+  "deptId": "planning",
+  "deptNum": "06",
+  "deptName": {
+    "en": "Planning Department (DES, TGDPS & Open Data)",
+    "te": "ప్రణాళికా శాఖ (ఓపెన్ డేటా & వాతావరణం)"
+  },
+  "portal": "https://planning.telangana.gov.in",
+  "helpline": "1070 (State Weather/Disaster Alert)",
+  "officialOverview": {
+    "en": "The Telangana Planning Department oversees state development strategy, economic statistics (DES), hyperlocal weather and disaster alerts (TGDPS), geospatial planning (TGRAC), and public data access via Open Data Telangana and TGDeX. Citizens, farmers, researchers, and startups can access free weather alerts, economic handbooks, open datasets/APIs, student GIS internships, and track constituency development works (CDP and MPLADS).",
+    "te": "తెలంగాణ ప్రణాళికా శాఖ రాష్ట్ర అభివృద్ధి ప్రణాళికలు, ఆర్థిక గణాంకాలు (DES), మండల స్థాయి వాతావరణ మరియు విపత్తు హెచ్చరికలు (TGDPS), రిమోట్ సెన్సింగ్/GIS సేవలు (TGRAC), మరియు ఓపెన్ డేటా తెలంగాణ / TGDeX ద్వారా ప్రజా డేటా సేవలను అందిస్తుంది. పౌరులు, రైతులు, పరిశోధకులు మరియు స్టార్టప్‌లు ఉచిత వాతావరణ అలర్ట్‌లు, గణాంక పుస్తకాలు, ఓపెన్ APIలు, GIS ఇంటర్న్‌షిప్‌లు మరియు నియోజకవర్గ అభివృద్ధి పనుల (CDP/MPLADS) వివరాలను పొందవచ్చు."
+  },
+  "existingUpgrades": {},
+  "items": [
+    {
+      "id": "open-data-telangana-public-apis",
+      "deptId": "planning",
+      "kind": "opportunity",
+      "opportunitySector": "msme-industry",
+      "category": "opportunities-schemes",
+      "subcategoryId": "open-data-startup-apis",
+      "officeType": "labour-business",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "Open Data Telangana Portal & Free Public APIs (Data & TGDeX Sandbox)",
+        "te": "ఓపెన్ డేటా తెలంగాణ పోర్టల్ & ఉచిత పబ్లిక్ APIలు (స్టార్టప్‌లు & పరిశోధన)"
+      },
+      "summary": {
+        "en": "Access thousands of machine-readable Telangana government datasets (CSV, JSON, APIs) and the Telangana Data Exchange (TGDeX) cloud sandbox for civic apps, AI models, startups, and academic research at zero cost.",
+        "te": "పౌర యాప్‌లు, AI మోడళ్లు, స్టార్టప్‌లు మరియు విద్యా పరిశోధనల కోసం తెలంగాణ ప్రభుత్వ విభాగాల డేటాసెట్లు (CSV, JSON, APIలు) మరియు తెలంగాణ డేటా ఎక్స్ఛేంజ్ (TGDeX) శాండ్‌బాక్స్‌ను ఉచితంగా పొందవచ్చు."
+      },
+      "facts": {
+        "en": [
+          { "label": "Fee / Cost", "value": "₹0 (100% Free Open Access)" },
+          { "label": "Formats & Tools", "value": "CSV, JSON, REST APIs, TGDeX AI Sandbox" },
+          { "label": "Apply Mode", "value": "Online Self-Service Portal" },
+          { "label": "Governing Policy", "value": "Telangana State Open Data Policy (2016)" }
+        ],
+        "te": [
+          { "label": "ఫీజు / ఖర్చు", "value": "₹0 (పూర్తిగా ఉచిత ప్రజా యాక్సెస్)" },
+          { "label": "ఫార్మాట్లు & టూల్స్", "value": "CSV, JSON, REST APIలు, TGDeX AI శాండ్‌బాక్స్" },
+          { "label": "దరఖాస్తు విధానం", "value": "ఆన్‌లైన్ సెల్ఫ్-సర్వీస్ పోర్టల్" },
+          { "label": "విధానం", "value": "తెలంగాణ రాష్ట్ర ఓపెన్ డేటా విధానం (2016)" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Open to all citizens, startups, MSMEs, software developers, journalists, NGOs, and researchers globally.",
+          "Datasets must be non-classified and used in compliance with the Open Data License and RTI Act 2005 / IT Act guidelines.",
+          "TGDeX curated data banks and sandbox access require online registration as a developer, startup, or researcher.",
+          "No physical ID documents required for browsing or downloading open datasets; valid email and organization/startup details are needed for TGDeX sandbox API keys."
+        ],
+        "te": [
+          "పౌరులు, స్టార్టప్‌లు, MSMEలు, సాఫ్ట్‌వేర్ డెవలపర్లు, జర్నలిస్టులు, NGOలు మరియు పరిశోధకులు అందరూ ఉపయోగించవచ్చు.",
+          "ప్రభుత్వ ఓపెన్ డేటా లైసెన్స్, RTI చట్టం 2005 మరియు IT చట్టం నిబంధనలకు అనుగుణంగా రహస్యేతర డేటాను వినియోగించాలి.",
+          "TGDeX క్యూరేటెడ్ డేటా బ్యాంకులు మరియు క్లౌడ్ శాండ్‌బాక్స్ కోసం డెవలపర్, స్టార్టప్ లేదా పరిశోధకుడిగా ఆన్‌లైన్ రిజిస్ట్రేషన్ అవసరం.",
+          "ఓపెన్ డేటాసెట్లను డౌన్‌లోడ్ చేయడానికి భౌతిక పత్రాలు అవసరం లేదు; TGDeX శాండ్‌బాక్స్ API కీల కోసం ఇమెయిల్ మరియు సంస్థ వివరాలు ఇవ్వాలి."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Step 1: Visit data.telangana.gov.in to browse datasets by department (Agriculture, Municipal, Health, Transport, Energy, Planning) or search by keyword.",
+          "Step 2: Preview metadata and download datasets directly in CSV/JSON formats or copy the dataset API endpoint.",
+          "Step 3: For AI datasets, open-source models, and cloud sandbox environments, register on tgdex.telangana.gov.in using your email and project/startup profile.",
+          "Step 4: Generate API credentials inside TGDeX, integrate endpoints into your civic app or research pipeline, and attribute the Government of Telangana Open Data source."
+        ],
+        "te": [
+          "దశ 1: data.telangana.gov.in పోర్టల్‌ను సందర్శించి శాఖల వారీగా (వ్యవసాయం, మున్సిపల్, ఆరోగ్యం, రవాణా, విద్యుత్, ప్రణాళిక) లేదా కీవర్డ్ ద్వారా డేటాసెట్లను వెతకండి.",
+          "దశ 2: మెటాడేటాను పరిశీలించి CSV/JSON ఫార్మాట్లలో నేరుగా డౌన్‌లోడ్ చేసుకోండి లేదా API ఎండ్‌పాయింట్‌ను కాపీ చేయండి.",
+          "దశ 3: AI డేటాసెట్లు, ఓపెన్ సోర్స్ మోడళ్లు మరియు క్లౌడ్ శాండ్‌బాక్స్ కోసం tgdex.telangana.gov.in లో ఇమెయిల్ మరియు స్టార్టప్/ప్రాజెక్ట్ వివరాలతో నమోదు చేసుకోండి.",
+          "దశ 4: TGDeX లో API వివరాలను పొంది మీ యాప్ లేదా పరిశోధనలో ఉపయోగించండి మరియు తెలంగాణ ప్రభుత్వ ఓపెన్ డేటా మూలాన్ని పేర్కొనండి."
+        ]
+      },
+      "fees": {
+        "en": "₹0 — Completely free public data and API access under the Telangana State Open Data Policy (no subscription, download, or MeeSeva fee).",
+        "te": "₹0 — తెలంగాణ రాష్ట్ర ఓపెన్ డేటా విధానం కింద డేటా మరియు API సేవలు పూర్తిగా ఉచితం (ఎలాంటి చందా లేదా మీసేవ ఫీజు లేదు)."
+      },
+      "howToPay": {
+        "en": "No payment required — datasets, APIs, and TGDeX open sandbox resources are offered free of cost by the Government of Telangana.",
+        "te": "ఎలాంటి చెల్లింపు అవసరం లేదు — డేటాసెట్లు, APIలు మరియు TGDeX ఓపెన్ శాండ్‌బాక్స్ వనరులు తెలంగాణ ప్రభుత్వంచే ఉచితంగా అందించబడతాయి."
+      },
+      "whereToAvail": {
+        "en": "Online portals: data.telangana.gov.in (Open Data Telangana) and tgdex.telangana.gov.in (Telangana Data Exchange). Institutional support is coordinated through Electronic Service Delivery (ESD) / ITE&C and Planning Department at Dr. B. R. Ambedkar Telangana Secretariat, Khairatabad, Hyderabad - 500022.",
+        "te": "ఆన్‌లైన్ పోర్టళ్లు: data.telangana.gov.in (ఓపెన్ డేటా తెలంగాణ) మరియు tgdex.telangana.gov.in (తెలంగాణ డేటా ఎక్స్ఛేంజ్). సంస్థాగత సహాయం కోసం డా. బి.ఆర్. అంబేద్కర్ తెలంగాణ సచివాలయం, ఖైరతాబాద్, హైదరాబాద్ - 500022 లోని ESD / ITE&C మరియు ప్రణాళికా శాఖను సంప్రదించవచ్చు."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Access Tier", "Fee / Charge", "Features & Limits"],
+          "te": ["యాక్సెస్ స్థాయి", "ఫీజు / రుసుము", "సౌకర్యాలు / పరిమితులు"]
+        },
+        "rows": {
+          "en": [
+            ["Open Data Portal Downloads (CSV/JSON)", "₹0 (Free)", "Instant download without login for public datasets"],
+            ["Open Data REST APIs", "₹0 (Free)", "Machine-readable endpoints for civic apps & dashboards"],
+            ["TGDeX Curated Data & AI Sandbox", "₹0 (Free Registration)", "Requires developer/startup sign-up and terms acceptance"]
+          ],
+          "te": [
+            ["ఓపెన్ డేటా పోర్టల్ డౌన్‌లోడ్లు (CSV/JSON)", "₹0 (ఉచితం)", "పబ్లిక్ డేటాసెట్లకు లాగిన్ లేకుండానే తక్షణ డౌన్‌లోడ్"],
+            ["ఓపెన్ డేటా REST APIలు", "₹0 (ఉచితం)", "పౌర యాప్‌లు & డ్యాష్‌బోర్డుల కోసం మెషిన్-రీడబుల్ ఎండ్‌పాయింట్లు"],
+            ["TGDeX క్యూరేటెడ్ డేటా & AI శాండ్‌బాక్స్", "₹0 (ఉచిత నమోదు)", "డెవలపర్/స్టార్టప్ రిజిస్ట్రేషన్ మరియు నిబంధనల ఆమోదం అవసరం"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Check each dataset's update frequency and metadata notes on data.telangana.gov.in before building production apps, and use TGDeX when you need standardized multi-department datasets or AI sandbox compute.",
+        "te": "లైవ్ యాప్‌లను రూపొందించే ముందు data.telangana.gov.in లో డేటాసెట్ అప్‌డేట్ తేదీ మరియు మెటాడేటాను తనిఖీ చేయండి. బహుళ-శాఖల డేటా లేదా AI శాండ్‌బాక్స్ కోసం TGDeX వినియోగించండి."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": {
+            "en": "Open Data Telangana Portal",
+            "te": "ఓపెన్ డేటా తెలంగాణ పోర్టల్"
+          },
+          "url": "https://data.telangana.gov.in",
+          "goRef": "Telangana State Open Data Policy (2016) / NDSAP & RTI Act 2005",
+          "verify": {
+            "en": "Browse, download, and connect to open datasets and APIs across Telangana departments.",
+            "te": "తెలంగాణ ప్రభుత్వ శాఖల ఓపెన్ డేటాసెట్లు మరియు APIలను పరిశీలించి డౌన్‌లోడ్ చేసుకోండి."
+          }
+        },
+        {
+          "type": "portal",
+          "title": {
+            "en": "Telangana Data Exchange (TGDeX)",
+            "te": "తెలంగాణ డేటా ఎక్స్ఛేంజ్ (TGDeX)"
+          },
+          "url": "https://tgdex.telangana.gov.in",
+          "goRef": "Telangana Data Exchange & AI Sandbox Initiative",
+          "verify": {
+            "en": "Access curated state data banks, open-source AI models, and sandbox environments for startups and researchers.",
+            "te": "స్టార్టప్‌లు మరియు పరిశోధకుల కోసం క్యూరేటెడ్ డేటా బ్యాంకులు, ఓపెన్ సోర్స్ AI మోడళ్లు మరియు శాండ్‌బాక్స్‌ను పొందండి."
+          }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "tgdps-hyperlocal-weather-alerts",
+      "deptId": "planning",
+      "kind": "service",
+      "opportunitySector": null,
+      "category": "environment-water",
+      "subcategoryId": "weather-disaster-alerts",
+      "officeType": "agriculture",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "TGDPS Hyperlocal Mandal Weather, Rainfall & Heatwave Alerts",
+        "te": "TGDPS మండల స్థాయి వాతావరణం, వర్షపాతం & వడగాల్పు హెచ్చరికలు"
+      },
+      "summary": {
+        "en": "Get free hourly hyperlocal weather readings (rainfall, temperature, humidity, wind speed) from Automatic Weather Stations (AWS) across Telangana mandals, along with heatwave, coldwave, and heavy rain alerts.",
+        "te": "తెలంగాణలోని అన్ని మండలాల్లో ఉన్న ఆటోమేటిక్ వెదర్ స్టేషన్ల (AWS) నుండి గంటగంటకు వర్షపాతం, ఉష్ణోగ్రత, తేమ, గాలి వేగం వివరాలు మరియు వడగాల్పులు, చలిగాలులు, భారీ వర్షాల హెచ్చరికలను ఉచితంగా పొందండి."
+      },
+      "facts": {
+        "en": [
+          { "label": "Fee / Cost", "value": "₹0 (Free Public Weather Service)" },
+          { "label": "Coverage", "value": "Hourly AWS readings across all Telangana mandals" },
+          { "label": "Apply Mode", "value": "Online Web Portal & TG Weather App" },
+          { "label": "Helpline / SLA", "value": "1070 (24x7 State Disaster Alert Control Room)" }
+        ],
+        "te": [
+          { "label": "ఫీజు / ఖర్చు", "value": "₹0 (ఉచిత ప్రజా వాతావరణ సేవ)" },
+          { "label": "పరిధి", "value": "తెలంగాణలోని అన్ని మండలాల్లో గంటగంటకు AWS డేటా" },
+          { "label": "దరఖాస్తు విధానం", "value": "వెబ్ పోర్టల్ & TG Weather మొబైల్ యాప్" },
+          { "label": "హెల్ప్‌లైన్ / గడువు", "value": "1070 (24x7 రాష్ట్ర విపత్తు హెచ్చరికల కంట్రోల్ రూమ్)" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Available to all farmers, residents, commuters, disaster volunteers, and local institutions in Telangana without restriction.",
+          "No login, Aadhaar, or registration is needed to view public forecasts, AWS maps, or daily weather bulletins.",
+          "Smartphone with internet access required only for the TG Weather mobile app; emergency alerts can also be sought via State Control Room 1070."
+        ],
+        "te": [
+          "తెలంగాణలోని రైతులు, పౌరులు, ప్రయాణికులు, విపత్తు వాలంటీర్లు మరియు స్థానిక సంస్థలందరికీ అందుబాటులో ఉంది.",
+          "వాతావరణ అంచనాలు, AWS మ్యాప్‌లు మరియు రోజువారీ బులెటిన్‌లను చూడటానికి ఎలాంటి లాగిన్ లేదా ఆధార్ అవసరం లేదు.",
+          "TG Weather యాప్ కోసం స్మార్ట్‌ఫోన్ మరియు ఇంటర్నెట్ అవసరం; అత్యవసర సమాచారం కోసం 1070 కంట్రోల్ రూమ్‌కు కాల్ చేయవచ్చు."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Step 1: Open tgdps.telangana.gov.in on any browser or install the official 'TG Weather' app from Google Play Store.",
+          "Step 2: Select your District, Mandal, or nearest Automatic Weather Station (AWS) to view live rainfall, maximum/minimum temperature, wind speed, and humidity.",
+          "Step 3: Check the Daily Weather Bulletin, Heatwave/Coldwave Warning maps, and 5-day mandal forecasts before farm spraying, harvesting, or travel.",
+          "Step 4: During severe storms, floods, or heat emergencies, call State Disaster Control Room 1070 (or 112) for immediate assistance."
+        ],
+        "te": [
+          "దశ 1: బ్రౌజర్‌లో tgdps.telangana.gov.in తెరవండి లేదా గూగుల్ ప్లే స్టోర్ నుండి అధికారిక 'TG Weather' యాప్‌ను ఇన్‌స్టాల్ చేయండి.",
+          "దశ 2: మీ జిల్లా, మండలం లేదా సమీప AWS కేంద్రాన్ని ఎంచుకుని ప్రస్తుత వర్షపాతం, గరిష్ట/కనిష్ట ఉష్ణోగ్రత, గాలి వేగం మరియు తేమ వివరాలను చూడండి.",
+          "దశ 3: పంటలపై పిచికారీ, కోతలు లేదా ప్రయాణాలకు ముందు రోజువారీ బులెటిన్, వడగాల్పులు/చలిగాలుల హెచ్చరిక మ్యాప్‌లు మరియు 5 రోజుల మండల అంచనాలను పరిశీలించండి.",
+          "దశ 4: భారీ వర్షాలు, వరదలు లేదా తీవ్రమైన వడగాల్పుల సమయంలో తక్షణ సహాయం కోసం రాష్ట్ర విపత్తు కంట్రోల్ రూమ్ 1070 (లేదా 112) కు కాల్ చేయండి."
+        ]
+      },
+      "fees": {
+        "en": "₹0 — Real-time public weather bulletins, mandal forecasts, AWS summary dashboards, and 1070 disaster alerts are 100% free.",
+        "te": "₹0 — రియల్-టైమ్ ప్రజా వాతావరణ బులెటిన్‌లు, మండల అంచనాలు, AWS డ్యాష్‌బోర్డులు మరియు 1070 విపత్తు హెచ్చరికలు 100% ఉచితం."
+      },
+      "howToPay": {
+        "en": "No payment required — public weather monitoring and alert services are funded by the Government of Telangana.",
+        "te": "ఎలాంటి చెల్లింపు అవసరం లేదు — ప్రజా వాతావరణ పర్యవేక్షణ మరియు హెచ్చరికల సేవలను తెలంగాణ ప్రభుత్వం ఉచితంగా అందిస్తుంది."
+      },
+      "whereToAvail": {
+        "en": "Online: https://tgdps.telangana.gov.in and the 'TG Weather' Android app. Physical/Emergency coordination: Telangana Development Planning Society (TGDPS), Gananka Bhavan Premises, Veer Nagar, Chintal Basti, Khairatabad, Hyderabad - 500004 (Phone: 040-23324633; Emergency Helpline: 1070 / 040-23450624).",
+        "te": "ఆన్‌లైన్: https://tgdps.telangana.gov.in మరియు 'TG Weather' ఆండ్రాయిడ్ యాప్. కార్యాలయం / అత్యవసర సహాయం: తెలంగాణ డెవలప్‌మెంట్ ప్లానింగ్ సొసైటీ (TGDPS), గణాంక భవన్ ప్రాంగణం, వీర్ నగర్, చింతల్ బస్తీ, ఖైరతాబాద్, హైదరాబాద్ - 500004 (ఫోన్: 040-23324633; అత్యవసర హెల్ప్‌లైన్: 1070 / 040-23450624)."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Service Component", "Fee", "Update Frequency & Use"],
+          "te": ["సేవా విభాగం", "ఫీజు", "అప్‌డేట్ సమయం & ఉపయోగం"]
+        },
+        "rows": {
+          "en": [
+            ["Live AWS Mandal Weather Dashboard", "₹0 (Free)", "Hourly updates (rainfall, temp, humidity, wind)"],
+            ["Heatwave / Coldwave / Heavy Rain Bulletins", "₹0 (Free)", "Daily & severe-weather alerts for farmers & public"],
+            ["TG Weather Mobile App & Helpline 1070", "₹0 (Free)", "24x7 mobile forecasts & emergency disaster response"]
+          ],
+          "te": [
+            ["లైవ్ AWS మండల వాతావరణ డ్యాష్‌బోర్డ్", "₹0 (ఉచితం)", "ప్రతి గంటకు అప్‌డేట్లు (వర్షం, ఉష్ణోగ్రత, తేమ, గాలి)"],
+            ["వడగాల్పు / చలిగాలి / భారీ వర్ష బులెటిన్‌లు", "₹0 (ఉచితం)", "రైతులు & ప్రజల కోసం రోజువారీ మరియు తీవ్ర వాతావరణ అలర్ట్‌లు"],
+            ["TG Weather యాప్ & హెల్ప్‌లైన్ 1070", "₹0 (ఉచితం)", "24x7 మొబైల్ అంచనాలు & అత్యవసర విపత్తు సహాయం"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Farmers should compare cumulative mandal rainfall on TGDPS with their crop sowing window before applying fertilizers or pesticides, and watch yellow/orange/red heatwave colour codes during April–May.",
+        "te": "రైతులు ఎరువులు లేదా పురుగుమందులు చల్లే ముందు TGDPS లో మండల వర్షపాత వివరాలను గమనించాలి. ఏప్రిల్–మే నెలల్లో పసుపు/నారింజ/ఎరుపు వడగాల్పు హెచ్చరికలను తప్పకుండా చూడండి."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": {
+            "en": "Telangana Development Planning Society (TGDPS) Portal",
+            "te": "తెలంగాణ డెవలప్‌మెంట్ ప్లానింగ్ సొసైటీ (TGDPS) పోర్టల్"
+          },
+          "url": "https://tgdps.telangana.gov.in",
+          "goRef": "Planning Department — TGDPS / AWS & Disaster Mitigation Network",
+          "verify": {
+            "en": "Check live mandal-wise AWS weather data, daily rainfall reports, and seasonal weather warnings.",
+            "te": "మండలాల వారీగా లైవ్ AWS వాతావరణ డేటా, రోజువారీ వర్షపాత నివేదికలు మరియు సీజనల్ హెచ్చరికలను చూడండి."
+          }
+        },
+        {
+          "type": "portal",
+          "title": {
+            "en": "Telangana Planning Department Portal",
+            "te": "తెలంగాణ ప్రణాళికా శాఖ పోర్టల్"
+          },
+          "url": "https://planning.telangana.gov.in",
+          "goRef": "Planning Department Nodal Oversight for TGDPS & DES",
+          "verify": {
+            "en": "Verify official department links to TGDPS, DES, and seasonal condition bulletins.",
+            "te": "TGDPS, DES మరియు సీజనల్ పరిస్థితుల బులెటిన్‌ల అధికారిక లింక్‌లను ధృవీకరించండి."
+          }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "tgdps-historical-weather-data-request",
+      "deptId": "planning",
+      "kind": "service",
+      "opportunitySector": null,
+      "category": "government-rural",
+      "subcategoryId": "weather-data-requests",
+      "officeType": "agriculture",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "TGDPS Historical AWS Weather & Rainfall Data Requests",
+        "te": "TGDPS చారిత్రక AWS వాతావరణ & వర్షపాత డేటా అభ్యర్థనలు"
+      },
+      "summary": {
+        "en": "Procedure and official fee schedule for researchers, crop-insurance claimants, engineers, and commercial firms requesting granular station-wise historical Automatic Weather Station (AWS) logs from TGDPS.",
+        "te": "పంట బీమా విశ్లేషణ, ఇంజనీరింగ్, విద్యా పరిశోధన లేదా వాణిజ్య అవసరాల కోసం TGDPS నుండి ఆటోమేటిక్ వెదర్ స్టేషన్ (AWS) చారిత్రక వర్షపాత మరియు ఉష్ణోగ్రత డేటాను పొందే విధానం మరియు అధికారిక రుసుము వివరాలు."
+      },
+      "facts": {
+        "en": [
+          { "label": "Commercial Rate", "value": "₹3,500 per station per month (raw AWS logs)" },
+          { "label": "Public Summaries", "value": "₹0 on TGDPS / Open Data / TGDeX portals" },
+          { "label": "Apply Mode", "value": "Written / Institutional Request to TGDPS" },
+          { "label": "Office Contact", "value": "040-23324633 (Gananka Bhavan, Khairatabad)" }
+        ],
+        "te": [
+          { "label": "వాణిజ్య రుసుము", "value": "నెలకు ఒక్కో స్టేషన్‌కు ₹3,500 (రా AWS డేటా)" },
+          { "label": "ప్రజా సారాంశాలు", "value": "TGDPS / ఓపెన్ డేటా / TGDeX లో ₹0" },
+          { "label": "దరఖాస్తు విధానం", "value": "TGDPS కు లిఖితపూర్వక / సంస్థాగత అభ్యర్థన" },
+          { "label": "కార్యాలయ ఫోన్", "value": "040-23324633 (గణాంక భవన్, ఖైరతాబాద్)" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Commercial entities, weather-index crop insurance firms, hydrology/infrastructure consultants, and private analysts seeking raw station-level archives.",
+          "Academic researchers, government departments, and students (check Open Data / TGDeX first or submit an institutional forwarding letter for educational exemptions/concessions if applicable).",
+          "Must specify exact AWS station IDs/mandals, weather parameters (hourly rainfall, temperature, wind, humidity), and exact date range.",
+          "Formal application letter on letterhead (or personal ID proof) stating end-use."
+        ],
+        "te": [
+          "రా స్టేషన్ స్థాయి డేటాను కోరే వాణిజ్య సంస్థలు, వాతావరణ ఆధారిత పంట బీమా కంపెనీలు, హైడ్రాలజీ/ఇంజనీరింగ్ కన్సల్టెంట్లు మరియు విశ్లేషకులు.",
+          "విద్యా పరిశోధకులు, ప్రభుత్వ శాఖలు మరియు విద్యార్థులు (ముందుగా ఓపెన్ డేటా/TGDeX ను పరిశీలించండి లేదా విద్యా సంస్థ సిఫార్సు లేఖతో దరఖాస్తు చేయండి).",
+          "అవసరమైన AWS స్టేషన్ IDలు/మండలాలు, పారామీటర్లు (గంటల వర్షపాతం, ఉష్ణోగ్రత, గాలి, తేమ) మరియు ఖచ్చితమైన తేదీల పరిధిని స్పష్టంగా పేర్కొనాలి.",
+          "డేటా వినియోగ ఉద్దేశ్యాన్ని తెలిపే అధికారిక అభ్యర్థన లేఖ మరియు గుర్తింపు పత్రాలు."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Step 1: First verify whether aggregated district/mandal rainfall or weather tables are already freely downloadable on tgdps.telangana.gov.in, data.telangana.gov.in, or tgdex.telangana.gov.in.",
+          "Step 2: If station-level raw hourly/daily archives are needed, submit a formal request letter to the Chief Executive Officer / Director, TGDPS at Gananka Bhavan, Khairatabad, specifying stations, parameters, and months.",
+          "Step 3: TGDPS scrutinizes availability and issues a formal quotation/demand note based on its institutional data-sharing rate (₹3,500 per station per month for third-party requests).",
+          "Step 4: Remit the prescribed fee as instructed in the TGDPS demand note (official electronic transfer / DD / treasury challan) and receive the certified weather dataset."
+        ],
+        "te": [
+          "దశ 1: ముందుగా మీకు కావాల్సిన జిల్లా/మండల వర్షపాత లేదా వాతావరణ డేటా tgdps.telangana.gov.in, data.telangana.gov.in లేదా tgdex.telangana.gov.in లో ఉచితంగా ఉందేమో చూడండి.",
+          "దశ 2: స్టేషన్ స్థాయి రా డేటా అవసరమైతే, స్టేషన్ల పేర్లు, పారామీటర్లు మరియు నెలల వివరాలతో TGDPS CEO/డైరెక్టర్ (గణాంక భవన్, ఖైరతాబాద్) కు లిఖితపూర్వక అభ్యర్థన సమర్పించండి.",
+          "దశ 3: TGDPS డేటా లభ్యతను పరిశీలించి సంస్థాగత ధరల ప్రకారం (మూడవ పక్ష వాణిజ్య అభ్యర్థనలకు నెలకు ఒక్కో స్టేషన్‌కు ₹3,500) కొటేషన్/డిమాండ్ నోట్ జారీ చేస్తుంది.",
+          "దశ 4: డిమాండ్ నోట్ లో సూచించిన విధంగా ఫీజు చెల్లించి ధృవీకరించిన వాతావరణ డేటాసెట్‌ను పొందండి."
+        ]
+      },
+      "fees": {
+        "en": "Standard third-party/commercial AWS data-sharing fee: ₹3,500 per station per month for raw station-level records. Public daily/monthly mandal summaries on TGDPS and standardized datasets on TGDeX / Open Data Telangana are ₹0 (Free). RTI requests for non-bulk official records follow statutory RTI fee rules.",
+        "te": "ప్రామాణిక వాణిజ్య/మూడవ పక్ష AWS డేటా రుసుము: రా స్టేషన్ స్థాయి రికార్డులకు నెలకు ఒక్కో స్టేషన్‌కు ₹3,500. TGDPS లోని ప్రజా సారాంశాలు మరియు TGDeX / ఓపెన్ డేటాలోని డేటాసెట్లు ₹0 (ఉచితం). సాధారణ RTI దరఖాస్తులకు చట్టబద్ధమైన RTI ఫీజు నిబంధనలు వర్తిస్తాయి."
+      },
+      "howToPay": {
+        "en": "Pay only against an official TGDPS quotation/demand note via authorized government channels (DD, official bank transfer / IFMIS Cyber Treasury e-Challan as specified in the demand letter). No payment is required for free datasets on TGDPS or TGDeX.",
+        "te": "TGDPS అధికారిక కొటేషన్/డిమాండ్ నోట్ ప్రకారం మాత్రమే సూచించిన ప్రభుత్వ చెల్లింపు విధానం (DD, అధికారిక బ్యాంక్ బదిలీ లేదా IFMIS సైబర్ ట్రెజరీ ఈ-చలాన్) ద్వారా చెల్లించండి. ఉచిత పోర్టల్ డేటాకు ఎలాంటి చెల్లింపు అవసరం లేదు."
+      },
+      "whereToAvail": {
+        "en": "Physical Office: Telangana Development Planning Society (TGDPS), Gananka Bhavan Premises, Veer Nagar, Chintal Basti, Khairatabad, Hyderabad - 500004 (Phone: 040-23324633). Free open summaries: https://tgdps.telangana.gov.in and https://tgdex.telangana.gov.in.",
+        "te": "కార్యాలయం: తెలంగాణ డెవలప్‌మెంట్ ప్లానింగ్ సొసైటీ (TGDPS), గణాంక భవన్ ప్రాంగణం, వీర్ నగర్, చింతల్ బస్తీ, ఖైరతాబాద్, హైదరాబాద్ - 500004 (ఫోన్: 040-23324633). ఉచిత సారాంశాలు: https://tgdps.telangana.gov.in మరియు https://tgdex.telangana.gov.in."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Dataset Category", "Official Charge", "Eligibility / Notes"],
+          "te": ["డేటాసెట్ రకం", "అధికారిక రుసుము", "అర్హత / వివరాలు"]
+        },
+        "rows": {
+          "en": [
+            ["Public Bulletins, Mandal Summaries & TGDeX Datasets", "₹0 (Free)", "Available online for all citizens & researchers"],
+            ["Raw Station-Level Historical AWS Logs (Commercial/Third-Party)", "₹3,500 / station / month", "Issued on formal application & demand note"],
+            ["Seasonal Crop & Mandal Rainfall Abstracts (DES/TGDPS)", "₹0 (Free)", "Accessible via ecostat.telangana.gov.in & tgdps.telangana.gov.in"]
+          ],
+          "te": [
+            ["ప్రజా బులెటిన్‌లు, మండల సారాంశాలు & TGDeX డేటా", "₹0 (ఉచితం)", "పౌరులు మరియు పరిశోధకులందరికీ ఆన్‌లైన్‌లో లభ్యం"],
+            ["రా స్టేషన్ స్థాయి చారిత్రక AWS లాగ్‌లు (వాణిజ్య/మూడవ పక్షం)", "₹3,500 / స్టేషన్ / నెల", "అధికారిక దరఖాస్తు మరియు డిమాండ్ నోట్ ద్వారా జారీ"],
+            ["సీజనల్ పంట & మండల వర్షపాత సారాంశాలు (DES/TGDPS)", "₹0 (ఉచితం)", "ecostat.telangana.gov.in & tgdps.telangana.gov.in లో లభ్యం"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Before paying per-station commercial fees, check if district/mandal cumulative data on TGDeX or DES Seasonal Conditions reports already satisfies your research or insurance verification requirement.",
+        "te": "స్టేషన్ వారీ వాణిజ్య రుసుము చెల్లించే ముందు, మీ పరిశోధన లేదా బీమా అవసరాలకు TGDeX లేదా DES సీజనల్ నివేదికలలోని ఉచిత మండల డేటా సరిపోతుందో లేదో తనిఖీ చేసుకోండి."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": {
+            "en": "Telangana Development Planning Society (TGDPS)",
+            "te": "తెలంగాణ డెవలప్‌మెంట్ ప్లానింగ్ సొసైటీ (TGDPS)"
+          },
+          "url": "https://tgdps.telangana.gov.in",
+          "goRef": "TGDPS Institutional Data-Sharing & AWS Network Policy",
+          "verify": {
+            "en": "Access public weather archives, AWS station locations, and institutional contact details.",
+            "te": "పబ్లిక్ వాతావరణ ఆర్కైవ్స్, AWS స్టేషన్ల స్థానాలు మరియు కార్యాలయ సంప్రదింపు వివరాలను చూడండి."
+          }
+        },
+        {
+          "type": "portal",
+          "title": {
+            "en": "Telangana Data Exchange (TGDeX)",
+            "te": "తెలంగాణ డేటా ఎక్స్ఛేంజ్ (TGDeX)"
+          },
+          "url": "https://tgdex.telangana.gov.in",
+          "goRef": "Telangana Open Data & Data Exchange Framework",
+          "verify": {
+            "en": "Search standardized regional weather, rainfall, and temperature datasets available for free download.",
+            "te": "ఉచిత డౌన్‌లోడ్ కోసం అందుబాటులో ఉన్న ప్రాంతీయ వాతావరణ మరియు వర్షపాత డేటాసెట్లను వెతకండి."
+          }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "des-statistical-handbooks-cpi-data",
+      "deptId": "planning",
+      "kind": "service",
+      "opportunitySector": null,
+      "category": "business-commerce",
+      "subcategoryId": "economic-statistics-reports",
+      "officeType": "labour-business",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "DES Statistical Handbooks, Price Bulletins & CPI Inflation Data",
+        "te": "DES జిల్లా గణాంక పుస్తకాలు, ధరల బులెటిన్లు & CPI ద్రవ్యోల్బణం డేటా"
+      },
+      "summary": {
+        "en": "Download official Telangana Statistical Year Books, District Statistical Handbooks, Consumer Price Index (CPI), retail/wholesale prices, agricultural crop area reports, and Telangana State at a Glance from the Directorate of Economics & Statistics (DES).",
+        "te": "డైరెక్టరేట్ ఆఫ్ ఎకనామిక్స్ అండ్ స్టాటిస్టిక్స్ (DES) నుండి అధికారిక తెలంగాణ స్టాటిస్టికల్ ఇయర్ బుక్, జిల్లా గణాంక పుస్తకాలు, వినియోగదారుల ధరల సూచీ (CPI), వ్యవసాయ సాగు విస్తీర్ణం మరియు రాష్ట్ర గణాంక నివేదికలను డౌన్‌లోడ్ చేసుకోండి."
+      },
+      "facts": {
+        "en": [
+          { "label": "Digital PDFs", "value": "₹0 (Free on DES / Ecostat Portal)" },
+          { "label": "Key Reports", "value": "District Handbooks, CPI, Crop Sowing, Year Book" },
+          { "label": "Apply Mode", "value": "Online Download / CPO District Office" },
+          { "label": "Office Contact", "value": "040-23454588 (DES / Planning Dept)" }
+        ],
+        "te": [
+          { "label": "డిజిటల్ PDFలు", "value": "₹0 (DES / ఈకోస్టాట్ పోర్టల్‌లో ఉచితం)" },
+          { "label": "ముఖ్య నివేదికలు", "value": "జిల్లా హ్యాండ్‌బుక్‌లు, CPI, పంటల సాగు, ఇయర్ బుక్" },
+          { "label": "దరఖాస్తు విధానం", "value": "ఆన్‌లైన్ డౌన్‌లోడ్ / జిల్లా CPO కార్యాలయం" },
+          { "label": "కార్యాలయ ఫోన్", "value": "040-23454588 (DES / ప్రణాళికా శాఖ)" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Open to all citizens, businesses, contractors (for price/wage escalation references), researchers, students, and competitive exam aspirants.",
+          "Digital publications and summary tables require no login or documents.",
+          "Printed physical copies or specialized district micro-data requests may require a formal written request to the Directorate of Economics & Statistics (DES) or District Chief Planning Officer (CPO)."
+        ],
+        "te": [
+          "పౌరులు, వ్యాపారులు, కాంట్రాక్టర్లు (ధరలు/వేతన సూచికల కోసం), పరిశోధకులు, విద్యార్థులు మరియు పోటీ పరీక్షల అభ్యర్థులు అందరూ ఉపయోగించవచ్చు.",
+          "డిజిటల్ నివేదికలు మరియు పట్టికల కోసం ఎలాంటి లాగిన్ లేదా పత్రాలు అవసరం లేదు.",
+          "ముద్రిత పుస్తకాలు లేదా ప్రత్యేక జిల్లా సూక్ష్మ-డేటా కోసం DES లేదా జిల్లా ముఖ్య ప్రణాళికా అధికారి (CPO) కి లిఖితపూర్వక అభ్యర్థన సమర్పించాలి."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Step 1: Visit ecostat.telangana.gov.in (or des.telangana.gov.in / planning.telangana.gov.in).",
+          "Step 2: Navigate to the 'Publications' or 'Statistical Reports' section to access Statistical Year Book, Telangana State at a Glance, and 33 District Statistical Handbooks.",
+          "Step 3: Open the 'Prices / CPI' or 'Seasonal Conditions & Crop Coverage' modules for monthly Rural/Urban CPI indices, market prices, and Vanakalam/Yasangi sowing reports updated by Mandal Planning & Statistical Officers (MPSOs).",
+          "Step 4: For certified physical copies or historical printed archives, submit a request to the DES office at Gananka Bhavan, Khairatabad or the concerned District Collectorate CPO wing."
+        ],
+        "te": [
+          "దశ 1: ecostat.telangana.gov.in (లేదా des.telangana.gov.in / planning.telangana.gov.in) పోర్టల్‌ను సందర్శించండి.",
+          "దశ 2: 'Publications' లేదా 'Statistical Reports' విభాగంలో స్టాటిస్టికల్ ఇయర్ బుక్, తెలంగాణ స్టేట్ ఎట్ ఎ గ్లాన్స్ మరియు 33 జిల్లాల గణాంక పుస్తకాలను తెరవండి.",
+          "దశ 3: నెలవారీ గ్రామీణ/పట్టణ CPI సూచికలు, మార్కెట్ ధరలు మరియు మండల ప్రణాళికా & గణాంక అధికారుల (MPSO) ద్వారా నమోదైన వానాకాలం/యాసంగి పంట సాగు నివేదికల కోసం 'Prices / CPI' లేదా 'Seasonal Conditions' విభాగాన్ని చూడండి.",
+          "దశ 4: ధృవీకరించిన ముద్రిత కాపీలు లేదా పాత ఆర్కైవ్స్ కోసం ఖైరతాబాద్ గణాంక భవన్‌లోని DES కార్యాలయాన్ని లేదా జిల్లా కలెక్టరేట్ CPO విభాగాన్ని సంప్రదించండి."
+        ]
+      },
+      "fees": {
+        "en": "₹0 for digital reports, PDFs, District Statistical Handbooks, and CPI/price bulletins downloaded from ecostat.telangana.gov.in. Printed hard-copy volumes, if available through government publications/book depots, carry nominal statutory printing charges.",
+        "te": "ecostat.telangana.gov.in నుండి డౌన్‌లోడ్ చేసుకునే డిజిటల్ నివేదికలు, PDFలు, జిల్లా గణాంక పుస్తకాలు మరియు CPI బులెటిన్‌లు ₹0 (పూర్తిగా ఉచితం). ముద్రిత పుస్తక కాపీలు అందుబాటులో ఉన్నప్పుడు నామమాత్రపు ప్రభుత్వ ముద్రణ ధర వర్తిస్తుంది."
+      },
+      "howToPay": {
+        "en": "No payment required for online PDFs and datasets. For any priced printed publications at DES / Government Book Depot, pay via official receipt / treasury challan / counter payment as notified.",
+        "te": "ఆన్‌లైన్ PDFలు మరియు డేటాసెట్లకు ఎలాంటి చెల్లింపు అవసరం లేదు. DES / ప్రభుత్వ బుక్ డిపో వద్ద ధర నిర్ణయించిన ముద్రిత పుస్తకాలకు అధికారిక రసీదు లేదా ట్రెజరీ చలాన్ ద్వారా చెల్లించండి."
+      },
+      "whereToAvail": {
+        "en": "Online: https://ecostat.telangana.gov.in and http://des.telangana.gov.in. Physical Offices: Directorate of Economics and Statistics (DES), Gananka Bhavan Premises, Veer Nagar, Chintal Basti, Khairatabad, Hyderabad - 500004 (Phone: 040-23454588) and Chief Planning Officer (CPO) offices at every District Collectorate (IDOC).",
+        "te": "ఆన్‌లైన్: https://ecostat.telangana.gov.in మరియు http://des.telangana.gov.in. భౌతిక కార్యాలయాలు: డైరెక్టరేట్ ఆఫ్ ఎకనామిక్స్ అండ్ స్టాటిస్టిక్స్ (DES), గణాంక భవన్ ప్రాంగణం, వీర్ నగర్, చింతల్ బస్తీ, ఖైరతాబాద్, హైదరాబాద్ - 500004 (ఫోన్: 040-23454588) మరియు ప్రతి జిల్లా కలెక్టరేట్ (IDOC) లోని ముఖ్య ప్రణాళికా అధికారి (CPO) కార్యాలయం."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Publication / Data Service", "Fee", "Content & Source"],
+          "te": ["ప్రచురణ / డేటా సేవ", "ఫీజు", "విషయం & మూలం"]
+        },
+        "rows": {
+          "en": [
+            ["District Statistical Handbooks (33 Districts)", "₹0 (Digital PDF)", "Mandal-wise demographics, agriculture, infra & welfare data"],
+            ["Telangana Statistical Year Book & State at a Glance", "₹0 (Digital PDF)", "State GSDP, sectoral output, education, health & industry tables"],
+            ["Monthly CPI & Essential Commodity Price Reports", "₹0 (Online)", "Rural/Urban Consumer Price Index & market price tracking"],
+            ["Printed Physical Handbooks (if requisitioned)", "Nominal Govt Printing Price", "Available via DES / Government Book Depot upon stock"]
+          ],
+          "te": [
+            ["జిల్లా గణాంక పుస్తకాలు (33 జిల్లాలు)", "₹0 (డిజిటల్ PDF)", "మండలాల వారీ జనాభా, వ్యవసాయం, మౌలిక సదుపాయాలు & సంక్షేమ డేటా"],
+            ["తెలంగాణ స్టాటిస్టికల్ ఇయర్ బుక్ & స్టేట్ ఎట్ ఎ గ్లాన్స్", "₹0 (డిజిటల్ PDF)", "రాష్ట్ర GSDP, రంగాల వారీ ఉత్పత్తి, విద్య, ఆరోగ్యం & పరిశ్రమ పట్టికలు"],
+            ["నెలవారీ CPI & నిత్యావసర ధరల నివేదికలు", "₹0 (ఆన్‌లైన్)", "గ్రామీణ/పట్టణ వినియోగదారుల ధరల సూచీ & మార్కెట్ ధరలు"],
+            ["ముద్రిత భౌతిక పుస్తకాలు (అభ్యర్థిస్తే)", "నామమాత్రపు ప్రభుత్వ ముద్రణ ధర", "స్టాక్ ఆధారంగా DES / ప్రభుత్వ బుక్ డిపోలో లభ్యం"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "For TGPSC Group exams, business feasibility studies, or land/market research, always cite the latest District Statistical Handbook on ecostat.telangana.gov.in rather than third-party blogs, as MPSO-verified official numbers are updated annually.",
+        "te": "TGPSC గ్రూప్ పరీక్షలు, వ్యాపార ప్రణాళికలు లేదా మార్కెట్ పరిశోధన కోసం మూడవ పక్ష వెబ్‌సైట్ల కంటే ecostat.telangana.gov.in లోని అధికారిక జిల్లా గణాంక పుస్తకాలను ఉపయోగించండి."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": {
+            "en": "Directorate of Economics and Statistics (Ecostat Telangana)",
+            "te": "డైరెక్టరేట్ ఆఫ్ ఎకనామిక్స్ అండ్ స్టాటిస్టిక్స్ (ఈకోస్టాట్ తెలంగాణ)"
+          },
+          "url": "https://ecostat.telangana.gov.in",
+          "goRef": "DES Statistical Compilation, CPI & Seasonal Crop Reporting Mandate",
+          "verify": {
+            "en": "Download Statistical Year Books, District Handbooks, CPI bulletins, and crop sowing reports.",
+            "te": "స్టాటిస్టికల్ ఇయర్ బుక్‌లు, జిల్లా హ్యాండ్‌బుక్‌లు, CPI బులెటిన్‌లు మరియు పంటల సాగు నివేదికలను డౌన్‌లోడ్ చేయండి."
+          }
+        },
+        {
+          "type": "portal",
+          "title": {
+            "en": "DES Official Portal",
+            "te": "DES అధికారిక పోర్టల్"
+          },
+          "url": "http://des.telangana.gov.in",
+          "goRef": "Directorate of Economics & Statistics, Planning Department",
+          "verify": {
+            "en": "Access official economic surveys, price statistics, and district CPO directory.",
+            "te": "అధికారిక ఆర్థిక సర్వేలు, ధరల గణాంకాలు మరియు జిల్లా CPO వివరాలను చూడండి."
+          }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "cdp-mlalads-public-works-tracking",
+      "deptId": "planning",
+      "kind": "opportunity",
+      "opportunitySector": "housing-urban",
+      "category": "government-rural",
+      "subcategoryId": "constituency-development-works",
+      "officeType": "praja-palana",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "Constituency Development Programme (CDP / MLALADS) Local Community Works Proposal & Tracking",
+        "te": "నియోజకవర్గ అభివృద్ధి కార్యక్రమం (CDP / MLALADS) స్థానిక ప్రజా పనుల ప్రతిపాదన & ట్రాకింగ్"
+      },
+      "summary": {
+        "en": "How resident welfare associations, Gram Sabhas, schools, and citizen groups can request durable local public infrastructure works (roads, drinking water, community halls, school upgrades, CCTV) under the ₹3 Crore/year MLA/MLC Constituency Development Programme.",
+        "te": "సంవత్సరానికి ₹3 కోట్ల ఎమ్మెల్యే/ఎమ్మెల్సీ నియోజకవర్గ అభివృద్ధి కార్యక్రమం (CDP) కింద రోడ్లు, తాగునీరు, కమ్యూనిటీ హాళ్లు, పాఠశాలల అభివృద్ధి, CCTV వంటి స్థానిక ప్రజా మౌలిక సదుపాయాల పనులను గ్రామ సభలు, RWAలు మరియు పౌర బృందాలు ఎలా ప్రతిపాదించాలి మరియు పర్యవేక్షించాలి."
+      },
+      "facts": {
+        "en": [
+          { "label": "Annual Allocation", "value": "₹3 Crore per MLA / MLC Constituency per year" },
+          { "label": "Citizen Cost", "value": "₹0 (100% State Grant for Public Assets)" },
+          { "label": "Apply Mode", "value": "Petition to MLA/MLC & District Collector (CPO)" },
+          { "label": "Governing Order", "value": "G.O.Ms.No. 19 (Planning), dt. 12-05-2016" }
+        ],
+        "te": [
+          { "label": "వార్షిక కేటాయింపు", "value": "ప్రతి ఎమ్మెల్యే / ఎమ్మెల్సీ నియోజకవర్గానికి ఏడాదికి ₹3 కోట్లు" },
+          { "label": "పౌరుల ఖర్చు", "value": "₹0 (ప్రజా ఆస్తుల కోసం 100% రాష్ట్ర నిధి)" },
+          { "label": "దరఖాస్తు విధానం", "value": "ఎమ్మెల్యే/ఎమ్మెల్సీ & జిల్లా కలెక్టర్ (CPO) కు వినతిపత్రం" },
+          { "label": "ప్రభుత్వ ఉత్తర్వు", "value": "G.O.Ms.No. 19 (ప్రణాళికా శాఖ), తేదీ 12-05-2016" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Only public, durable community assets benefiting residents broadly are eligible (no private/commercial assets or government employee residential quarters).",
+          "Permissible works include rural/urban CC roads, drainage, drinking water supply, government school/anganwadi infrastructure, public libraries, community halls, and public safety CCTVs.",
+          "Requests are typically routed by Gram Sabhas, School Management Committees (SMCs), Registered Resident Welfare Associations (RWAs), or local citizen representations.",
+          "Required: Formal written representation with site location, estimated public benefit, Gram Panchayat/Municipal NOC or resolution, and forwarding by the local MLA or MLC."
+        ],
+        "te": [
+          "ప్రజలందరికీ ఉపయోగపడే శాశ్వత ప్రజా ఆస్తుల నిర్మాణానికి మాత్రమే అనుమతి ఉంటుంది (ప్రైవేట్/వాణిజ్య ఆస్తులు లేదా ప్రభుత్వ ఉద్యోగుల నివాస గృహాలకు అనుమతి లేదు).",
+          "గ్రామీణ/పట్టణ CC రోడ్లు, డ్రైనేజీ, తాగునీటి సరఫరా, ప్రభుత్వ పాఠశాల/అంగన్‌వాడీ భవనాలు, పబ్లిక్ లైబ్రరీలు, కమ్యూనిటీ హాళ్లు మరియు ప్రజా భద్రత CCTVల ఏర్పాటుకు నిధులు మంజూరు చేయవచ్చు.",
+          "గ్రామ సభలు, పాఠశాల నిర్వహణ కమిటీలు (SMC), నమోదిత RWAలు లేదా స్థానిక పౌర బృందాలు ప్రతిపాదనలు సమర్పించవచ్చు.",
+          "కావాల్సినవి: పనుల స్థలం, ప్రజా ప్రయోజనం వివరించే వినతిపత్రం, గ్రామ పంచాయతీ/మున్సిపల్ తీర్మానం మరియు స్థానిక ఎమ్మెల్యే లేదా ఎమ్మెల్సీ సిఫార్సు."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Step 1: Prepare a detailed community work representation (exact ward/village location, scope, and public need) endorsed by the Gram Sabha, SMC, or RWA.",
+          "Step 2: Submit the representation to your Constituency MLA (or MLC) requesting recommendation under the Constituency Development Programme (CDP); citizens may also submit urgent local petitions during Praja Palana / Prajavani grievance sessions at the Collectorate.",
+          "Step 3: The MLA/MLC recommends eligible works to the District Collector and Chief Planning Officer (CPO), who verify non-duplication with MPLADS/SDF and accord administrative sanction to the executing agency (Panchayat Raj Engineering / Municipal / R&B).",
+          "Step 4: Track work sanction status, executing agency, and expenditure updates through the District CPO office or via RTI under the Planning Department guidelines."
+        ],
+        "te": [
+          "దశ 1: గ్రామ సభ, SMC లేదా RWA ఆమోదంతో ఖచ్చితమైన ప్రాంతం, పని వివరాలు మరియు ప్రజా అవసరాన్ని తెలిపే వినతిపత్రాన్ని సిద్ధం చేయండి.",
+          "దశ 2: నియోజకవర్గ అభివృద్ధి కార్యక్రమం (CDP) కింద సిఫార్సు చేయాలని కోరుతూ మీ నియోజకవర్గ ఎమ్మెల్యే (లేదా ఎమ్మెల్సీ) కు సమర్పించండి; కలెక్టరేట్‌లో జరిగే ప్రజావాణి / ప్రజా పాలనలో కూడా స్థానిక అవసరాలపై వినతులు ఇవ్వవచ్చు.",
+          "దశ 3: ఎమ్మెల్యే/ఎమ్మెల్సీ సిఫార్సు చేసిన అర్హమైన పనులను జిల్లా కలెక్టర్ మరియు ముఖ్య ప్రణాళికా అధికారి (CPO) పరిశీలించి, MPLADS/SDF లతో డూప్లికేషన్ లేకుండా తనిఖీ చేసి పంచాయతీ రాజ్/మున్సిపల్ ఇంజనీరింగ్ విభాగాలకు పాలనా అనుమతి ఇస్తారు.",
+          "దశ 4: మంజూరైన పనుల స్థితి, అమలు చేసే సంస్థ మరియు వ్యయ వివరాలను జిల్లా CPO కార్యాలయం లేదా RTI ద్వారా పర్యవేక్షించండి."
+        ]
+      },
+      "fees": {
+        "en": "₹0 — Proposing community works and receiving CDP infrastructure grants carries zero application fee; works are 100% funded by the State Planning Department.",
+        "te": "₹0 — ప్రజా పనులను ప్రతిపాదించడానికి లేదా CDP మౌలిక సదుపాయాల నిధుల మంజూరుకు ఎలాంటి ఫీజు లేదు; పనులకు 100% రాష్ట్ర ప్రణాళికా శాఖ నిధులు అందిస్తుంది."
+      },
+      "howToPay": {
+        "en": "No fee payable by citizens — funds are released directly by the Planning/Finance Department to the District Collector / executing government engineering departments.",
+        "te": "పౌరులు ఎలాంటి రుసుము చెల్లించాల్సిన అవసరం లేదు — ప్రణాళికా/ఆర్థిక శాఖ నిధులను నేరుగా జిల్లా కలెక్టర్ మరియు అమలు చేసే ప్రభుత్వ ఇంజనీరింగ్ శాఖలకు విడుదల చేస్తుంది."
+      },
+      "whereToAvail": {
+        "en": "Local Constituency MLA / MLC Office, District Collectorate (IDOC) — Chief Planning Officer (CPO) / District Planning Wing, and online overview at https://planning.telangana.gov.in.",
+        "te": "స్థానిక నియోజకవర్గ ఎమ్మెల్యే / ఎమ్మెల్సీ కార్యాలయం, జిల్లా కలెక్టరేట్ (IDOC) లోని ముఖ్య ప్రణాళికా అధికారి (CPO) / జిల్లా ప్రణాళికా విభాగం మరియు https://planning.telangana.gov.in."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Programme Parameter", "Official Limit / Provision", "Remarks"],
+          "te": ["కార్యక్రమ అంశం", "అధికారిక పరిమితి / నిబంధన", "వివరాలు"]
+        },
+        "rows": {
+          "en": [
+            ["Annual Allocation per MLA / MLC", "₹3.00 Crore / year", "Enhanced from ₹1.5 Cr via G.O.Ms.No. 19 (12-05-2016)"],
+            ["Permissible Works", "Community assets (roads, schools, halls, CCTVs, water)", "Must be public, durable, and non-duplicative"],
+            ["Prohibited Works", "₹0 permitted", "No residential quarters for govt staff or private/commercial buildings"],
+            ["Telangana Haritha Nidhi Contribution", "As per G.O.Ms.No. 17 (2022)", "Statutory green fund deduction provisions apply"]
+          ],
+          "te": [
+            ["ప్రతి ఎమ్మెల్యే / ఎమ్మెల్సీ వార్షిక కేటాయింపు", "సంవత్సరానికి ₹3.00 కోట్లు", "G.O.Ms.No. 19 (12-05-2016) ద్వారా ₹1.5 కోట్ల నుండి పెంపు"],
+            ["అనుమతించబడిన పనులు", "ప్రజా ఆస్తులు (రోడ్లు, పాఠశాలలు, హాళ్లు, CCTV, నీరు)", "శాశ్వత ప్రజా ప్రయోజన పనులు మాత్రమే"],
+            ["నిషేధిత పనులు", "₹0 అనుమతి లేదు", "ప్రభుత్వ ఉద్యోగుల క్వార్టర్స్ లేదా ప్రైవేట్/వాణిజ్య భవనాలకు నిషేధం"],
+            ["తెలంగాణ హరిత నిధి వాటా", "G.O.Ms.No. 17 (2022) ప్రకారం", "చట్టబద్ధమైన హరిత నిధి నిబంధనలు వర్తిస్తాయి"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Attach a Gram Panchayat / Municipal resolution and clear GPS coordinates or landmark photos when submitting a CDP work request to your MLA/MLC—this speeds up technical estimation by the District Collector's executing engineers.",
+        "te": "మీ ఎమ్మెల్యే/ఎమ్మెల్సీకి CDP పని వినతిపత్రం ఇచ్చేటప్పుడు గ్రామ పంచాయతీ/మున్సిపల్ తీర్మానం, ఖచ్చితమైన GPS లొకేషన్ లేదా స్థల ఫోటోలను జతచేస్తే జిల్లా ఇంజనీరింగ్ అధికారుల అంచనాలు త్వరగా పూర్తవుతాయి."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": {
+            "en": "Planning Department, Government of Telangana",
+            "te": "ప్రణాళికా శాఖ, తెలంగాణ ప్రభుత్వం"
+          },
+          "url": "https://planning.telangana.gov.in",
+          "goRef": "G.O.Ms.No. 19 (Planning Dept, 12-05-2016) & G.O.Ms.No. 17 (Finance, 18-02-2022)",
+          "verify": {
+            "en": "Official nodal department governing Constituency Development Programme (CDP) guidelines and releases.",
+            "te": "నియోజకవర్గ అభివృద్ధి కార్యక్రమం (CDP) మార్గదర్శకాలు మరియు నిధుల విడుదల వివరాలను చూసే అధికారిక శాఖ."
+          }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "mplads-esakshi-works-tracking",
+      "deptId": "planning",
+      "kind": "service",
+      "opportunitySector": null,
+      "category": "government-rural",
+      "subcategoryId": "mplads-esakshi-tracking",
+      "officeType": "praja-palana",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "MPLADS (e-SAKSHI) Public Works & MP Fund Utilization Tracking",
+        "te": "MPLADS (e-SAKSHI) ఎంపీ నిధుల పనులు & ప్రజా ఆస్తుల ట్రాకింగ్"
+      },
+      "summary": {
+        "en": "Track real-time proposals, sanctions, geo-tagged photos, and ₹5 Crore annual MP Local Area Development Scheme (MPLADS) spending across all Lok Sabha and Rajya Sabha constituencies in Telangana via the national e-SAKSHI portal.",
+        "te": "తెలంగాణలోని అన్ని లోక్‌సభ మరియు రాజ్యసభ నియోజకవర్గాల్లో ఏడాదికి ₹5 కోట్ల ఎంపీ నిధుల (MPLADS) కింద ప్రతిపాదించిన పనులు, మంజూరులు, జియో-ట్యాగ్ ఫోటోలు మరియు వ్యయ వివరాలను e-SAKSHI పోర్టల్ ద్వారా పర్యవేక్షించండి."
+      },
+      "facts": {
+        "en": [
+          { "label": "Fee / Cost", "value": "₹0 (Free Public Transparency Portal)" },
+          { "label": "MP Annual Limit", "value": "₹5 Crore per MP per year (Lok Sabha / Rajya Sabha)" },
+          { "label": "Apply Mode", "value": "Online Web Portal & e-SAKSHI App" },
+          { "label": "Nodal Offices", "value": "MoSPI (National) & District Collector / CPO" }
+        ],
+        "te": [
+          { "label": "ఫీజు / ఖర్చు", "value": "₹0 (ఉచిత పారదర్శకత పోర్టల్)" },
+          { "label": "ఎంపీ వార్షిక నిధి", "value": "ప్రతి ఎంపీకి ఏడాదికి ₹5 కోట్లు (లోక్‌సభ / రాజ్యసభ)" },
+          { "label": "దరఖాస్తు విధానం", "value": "ఆన్‌లైన్ పోర్టల్ & e-SAKSHI మొబైల్ యాప్" },
+          { "label": "నోడల్ కార్యాలయాలు", "value": "MoSPI (జాతీయ) & జిల్లా కలెక్టర్ / CPO" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Public tracking dashboard is open to all citizens, journalists, social audit volunteers, and local bodies without login.",
+          "Community organizations/Gram Panchayats seeking MPLADS-funded public works (drinking water, classrooms, libraries, solar lights) must route formal proposals through their Lok Sabha or Rajya Sabha MP.",
+          "Executing works must follow MoSPI MPLADS guidelines and create durable public assets."
+        ],
+        "te": [
+          "పబ్లిక్ ట్రాకింగ్ డ్యాష్‌బోర్డ్‌ను పౌరులు, జర్నలిస్టులు, సామాజిక తనిఖీ వాలంటీర్లు మరియు స్థానిక సంస్థలు లాగిన్ లేకుండానే చూడవచ్చు.",
+          "తాగునీరు, పాఠశాల గదులు, లైబ్రరీలు, సోలార్ లైట్లు వంటి పనుల కోసం MPLADS నిధులు కోరే సంఘాలు/గ్రామ పంచాయతీలు తమ లోక్‌సభ లేదా రాజ్యసభ ఎంపీకి ప్రతిపాదనలు సమర్పించాలి.",
+          "పనులు MoSPI MPLADS మార్గదర్శకాలకు అనుగుణంగా శాశ్వత ప్రజా ఆస్తులుగా ఉండాలి."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Step 1: Visit https://www.mplads.mospi.gov.in (e-SAKSHI portal) or download the e-SAKSHI mobile app.",
+          "Step 2: Open the Public Dashboard and filter by State = 'Telangana', then select your District or Lok Sabha / Rajya Sabha Member of Parliament.",
+          "Step 3: Inspect recommended works, District Authority sanction status, allocated amounts, implementing agency, and geo-tagged completion photographs.",
+          "Step 4: To report discrepancies or propose a community work, contact your MP's office or the District Collectorate's Chief Planning Officer (CPO)."
+        ],
+        "te": [
+          "దశ 1: https://www.mplads.mospi.gov.in (e-SAKSHI పోర్టల్) ను సందర్శించండి లేదా e-SAKSHI మొబైల్ యాప్‌ను డౌన్‌లోడ్ చేయండి.",
+          "దశ 2: పబ్లిక్ డ్యాష్‌బోర్డులో రాష్ట్రం = 'Telangana' ఎంచుకుని, మీ జిల్లా లేదా లోక్‌సభ / రాజ్యసభ ఎంపీ పేరును ఫిల్టర్ చేయండి.",
+          "దశ 3: సిఫార్సు చేసిన పనులు, జిల్లా అధికారి మంజూరు స్థితి, కేటాయించిన నిధులు, అమలు చేసే సంస్థ మరియు జియో-ట్యాగ్ చేసిన ఫోటోలను పరిశీలించండి.",
+          "దశ 4: పనులలో లోపాలుంటే ఫిర్యాదు చేయడానికి లేదా కొత్త ప్రజా పనిని ప్రతిపాదించడానికి మీ ఎంపీ కార్యాలయాన్ని లేదా జిల్లా కలెక్టరేట్ CPO ను సంప్రదించండి."
+        ]
+      },
+      "fees": {
+        "en": "₹0 — Viewing MPLADS dashboards, downloading utilization summaries, and submitting community work requests to MPs are completely free.",
+        "te": "₹0 — MPLADS డ్యాష్‌బోర్డులను చూడటం, నిధుల వినియోగ నివేదికలను డౌన్‌లోడ్ చేయడం మరియు ఎంపీలకు ప్రజా పనుల వినతులు ఇవ్వడం పూర్తిగా ఉచితం."
+      },
+      "howToPay": {
+        "en": "No payment required — e-SAKSHI is a free public transparency and fund-management platform operated by MoSPI in coordination with District Collectors / CPOs.",
+        "te": "ఎలాంటి చెల్లింపు అవసరం లేదు — e-SAKSHI అనేది జిల్లా కలెక్టర్లు / CPO ల సమన్వయంతో MoSPI నిర్వహించే ఉచిత ప్రజా పారదర్శకత వేదిక."
+      },
+      "whereToAvail": {
+        "en": "Online: https://www.mplads.mospi.gov.in and the e-SAKSHI Android app. District Nodal Office: Chief Planning Officer (CPO) wing at each Telangana District Collectorate (IDOC), coordinated at the state level with the Planning Department (planning.telangana.gov.in).",
+        "te": "ఆన్‌లైన్: https://www.mplads.mospi.gov.in మరియు e-SAKSHI ఆండ్రాయిడ్ యాప్. జిల్లా నోడల్ కార్యాలయం: ప్రతి తెలంగాణ జిల్లా కలెక్టరేట్ (IDOC) లోని ముఖ్య ప్రణాళికా అధికారి (CPO) విభాగం మరియు రాష్ట్ర స్థాయిలో ప్రణాళికా శాఖ (planning.telangana.gov.in)."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["MPLADS Feature", "Allocation / Cost", "Tracking Details"],
+          "te": ["MPLADS అంశం", "కేటాయింపు / ఖర్చు", "ట్రాకింగ్ వివరాలు"]
+        },
+        "rows": {
+          "en": [
+            ["Annual MP Constituency Entitlement", "₹5.00 Crore / year", "Released in instalments directly via e-SAKSHI"],
+            ["Citizen Dashboard & Geo-tagged Work Logs", "₹0 (Free)", "Filterable by MP, Telangana district, and sector"],
+            ["Community Work Proposal Submission", "₹0 (Free)", "Submitted to MP; sanctioned by District Collector / CPO"]
+          ],
+          "te": [
+            ["ఎంపీ నియోజకవర్గ వార్షిక నిధి", "సంవత్సరానికి ₹5.00 కోట్లు", "e-SAKSHI ద్వారా నేరుగా వాయిదాలలో విడుదల"],
+            ["పౌర డ్యాష్‌బోర్డ్ & జియో-ట్యాగ్ ఫోటోలు", "₹0 (ఉచితం)", "ఎంపీ, తెలంగాణ జిల్లా మరియు రంగాల వారీగా చూడవచ్చు"],
+            ["ప్రజా పనుల ప్రతిపాదన సమర్పణ", "₹0 (ఉచితం)", "ఎంపీకి సమర్పణ; జిల్లా కలెక్టర్ / CPO ద్వారా మంజూరు"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Use e-SAKSHI to verify whether a local road, classroom, or drinking water borewell in your village was sanctioned under MPLADS (₹5 Cr MP fund) or state CDP (₹3 Cr MLA fund) before filing an inquiry.",
+        "te": "మీ గ్రామంలో జరిగిన రోడ్డు, తరగతి గది లేదా తాగునీటి పని కేంద్ర MPLADS (₹5 కోట్ల ఎంపీ నిధి) కింద జరిగిందా లేదా రాష్ట్ర CDP (₹3 కోట్ల ఎమ్మెల్యే నిధి) కింద జరిగిందా అని విచారణకు ముందే e-SAKSHI లో సరిచూసుకోండి."
+      },
+      "sources": [
+        {
+          "type": "national",
+          "title": {
+            "en": "e-SAKSHI / MPLADS Official Portal (MoSPI, Govt of India)",
+            "te": "e-SAKSHI / MPLADS అధికారిక పోర్టల్ (MoSPI, భారత ప్రభుత్వం)"
+          },
+          "url": "https://www.mplads.mospi.gov.in",
+          "goRef": "MoSPI Revised MPLADS Guidelines & e-SAKSHI Portal",
+          "verify": {
+            "en": "Track Telangana MP-wise fund releases, sanctioned community works, and geo-tagged completion status.",
+            "te": "తెలంగాణ ఎంపీల వారీ నిధుల విడుదల, మంజూరైన ప్రజా పనులు మరియు జియో-ట్యాగ్ పూర్తయిన స్థితిని తనిఖీ చేయండి."
+          }
+        },
+        {
+          "type": "portal",
+          "title": {
+            "en": "Planning Department, Government of Telangana",
+            "te": "ప్రణాళికా శాఖ, తెలంగాణ ప్రభుత్వం"
+          },
+          "url": "https://planning.telangana.gov.in",
+          "goRef": "State Planning & District CPO Coordination",
+          "verify": {
+            "en": "Access state planning framework and district Chief Planning Officer references.",
+            "te": "రాష్ట్ర ప్రణాళికా విధానం మరియు జిల్లా CPO సమన్వయ వివరాలను చూడండి."
+          }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "sdg-socio-economic-outlook-dashboards",
+      "deptId": "planning",
+      "kind": "service",
+      "opportunitySector": null,
+      "category": "government-rural",
+      "subcategoryId": "sdg-economic-dashboards",
+      "officeType": "praja-palana",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "Telangana Socio-Economic Outlook & SDG 2030 Progress Dashboards",
+        "te": "తెలంగాణ సామాజిక-ఆర్థిక సర్వే (Outlook) & SDG 2030 పురోగతి డ్యాష్‌బోర్డులు"
+      },
+      "summary": {
+        "en": "Access the annual Telangana Socio-Economic Outlook (SEO), GSDP & per-capita income analyses, flagship welfare evaluations, and UN Sustainable Development Goals (SDG 2030) district monitoring reports published by the Planning Department.",
+        "te": "ప్రణాళికా శాఖ ప్రచురించే వార్షిక తెలంగాణ సోషియో-ఎకనామిక్ అవుట్‌లుక్ (SEO), GSDP మరియు తలసరి ఆదాయ విశ్లేషణలు, ప్రభుత్వ సంక్షేమ పథకాల పనితీరు మరియు ఐక్యరాజ్యసమితి సుస్థిర అభివృద్ధి లక్ష్యాల (SDG 2030) జిల్లా స్థాయి పురోగతి నివేదికలను పొందండి."
+      },
+      "facts": {
+        "en": [
+          { "label": "Fee / Cost", "value": "₹0 (Free Official Publication)" },
+          { "label": "Framework", "value": "UN 2030 Agenda (17 SDGs, 169 Targets) & SEO" },
+          { "label": "Apply Mode", "value": "Direct Online PDF / Portal Access" },
+          { "label": "Helpline / Contact", "value": "040-23454588 (Planning Dept, Secretariat)" }
+        ],
+        "te": [
+          { "label": "ఫీజు / ఖర్చు", "value": "₹0 (ఉచిత అధికారిక ప్రచురణ)" },
+          { "label": "విధానం", "value": "UN 2030 ఎజెండా (17 SDGలు, 169 లక్ష్యాలు) & SEO" },
+          { "label": "దరఖాస్తు విధానం", "value": "నేరుగా ఆన్‌లైన్ PDF / పోర్టల్ యాక్సెస్" },
+          { "label": "సంప్రదింపు", "value": "040-23454588 (ప్రణాళికా శాఖ, సచివాలయం)" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Open to all citizens, TGPSC/UPSC aspirants, economists, journalists, NGOs, investors, and university researchers.",
+          "No registration, fee, or identity document is needed to read or download reports.",
+          "Institutional SDG policy workshops or evaluation inputs can be coordinated through the Planning Department / SDG Cell."
+        ],
+        "te": [
+          "పౌరులు, TGPSC/UPSC అభ్యర్థులు, ఆర్థికవేత్తలు, జర్నలిస్టులు, NGOలు, పెట్టుబడిదారులు మరియు విశ్వవిద్యాలయ పరిశోధకులందరికీ అందుబాటులో ఉంది.",
+          "నివేదికలను చదవడానికి లేదా డౌన్‌లోడ్ చేయడానికి ఎలాంటి రిజిస్ట్రేషన్, ఫీజు లేదా గుర్తింపు పత్రాలు అవసరం లేదు.",
+          "సంస్థాగత SDG విధాన సలహాలు లేదా మూల్యాంకన సమాచారం కోసం ప్రణాళికా శాఖ / SDG సెల్‌ను సంప్రదించవచ్చు."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Step 1: Go to https://planning.telangana.gov.in (and cross-reference statistical appendices on https://ecostat.telangana.gov.in).",
+          "Step 2: Select 'Socio-Economic Outlook' to download the latest annual volume (released alongside the Telangana State Budget).",
+          "Step 3: Open the 'Sustainable Development Goals (SDG)' or 'Reports & Evaluation' tab to check Telangana's indicator scores across education (SDG 4), clean water (SDG 6), clean energy, climate action (SDG 13), and life on land (SDG 15).",
+          "Step 4: Cite the Planning Department report year and table number for academic research, grant applications, or competitive exam preparation."
+        ],
+        "te": [
+          "దశ 1: https://planning.telangana.gov.in వెబ్‌సైట్‌ను సందర్శించండి (అనుబంధ గణాంకాల కోసం https://ecostat.telangana.gov.in చూడండి).",
+          "దశ 2: తెలంగాణ రాష్ట్ర బడ్జెట్‌తో పాటు విడుదలయ్యే తాజా వార్షిక 'Socio-Economic Outlook' పుస్తకాన్ని డౌన్‌లోడ్ చేయండి.",
+          "దశ 3: విద్య (SDG 4), స్వచ్ఛమైన నీరు (SDG 6), పునరుత్పాదక ఇంధనం, వాతావరణ చర్య (SDG 13) మరియు భూమిపై జీవం (SDG 15) వంటి సూచికలలో జిల్లాల పనితీరును చూడటానికి 'SDG' లేదా 'Reports' విభాగాన్ని తెరవండి.",
+          "దశ 4: విద్యా పరిశోధనలు, గ్రాంట్ ప్రతిపాదనలు లేదా పోటీ పరీక్షల కోసం ప్రణాళికా శాఖ నివేదిక సంవత్సరం మరియు పట్టిక సంఖ్యను ఉదహరించండి."
+        ]
+      },
+      "fees": {
+        "en": "₹0 — All digital editions of the Telangana Socio-Economic Outlook, SDG Vision documents, and evaluation studies are free for public download.",
+        "te": "₹0 — తెలంగాణ సోషియో-ఎకనామిక్ అవుట్‌లుక్, SDG విజన్ పత్రాలు మరియు మూల్యాంకన అధ్యయనాల డిజిటల్ ప్రతులన్నీ ప్రజలకు ఉచితంగా అందుబాటులో ఉన్నాయి."
+      },
+      "howToPay": {
+        "en": "No payment required — published free of cost as public policy and transparency documents by the Planning Department.",
+        "te": "ఎలాంటి చెల్లింపు అవసరం లేదు — ప్రణాళికా శాఖ వీటిని ప్రజా విధాన మరియు పారదర్శకత పత్రాలుగా ఉచితంగా ప్రచురిస్తుంది."
+      },
+      "whereToAvail": {
+        "en": "Online: https://planning.telangana.gov.in and https://ecostat.telangana.gov.in. Physical Office: Planning Department, Dr. B. R. Ambedkar Telangana Secretariat, Khairatabad, Hyderabad - 500022 (Phone: 040-23454588).",
+        "te": "ఆన్‌లైన్: https://planning.telangana.gov.in మరియు https://ecostat.telangana.gov.in. భౌతిక కార్యాలయం: ప్రణాళికా శాఖ, డా. బి.ఆర్. అంబేద్కర్ తెలంగాణ సచివాలయం, ఖైరతాబాద్, హైదరాబాద్ - 500022 (ఫోన్: 040-23454588)."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Report / Dashboard", "Fee", "Key Indicators Covered"],
+          "te": ["నివేదిక / డ్యాష్‌బోర్డ్", "ఫీజు", "అందులోని ముఖ్య అంశాలు"]
+        },
+        "rows": {
+          "en": [
+            ["Telangana Socio-Economic Outlook (Annual)", "₹0 (Free PDF)", "GSDP growth, per capita income, agriculture, IT, manufacturing & welfare"],
+            ["Telangana SDG 2030 Monitoring Reports", "₹0 (Free)", "17 SDGs, 169 targets mapped to state & district schemes"],
+            ["Program Evaluation Studies", "₹0 (Free)", "Impact assessments of flagship state welfare initiatives"]
+          ],
+          "te": [
+            ["తెలంగాణ సోషియో-ఎకనామిక్ అవుట్‌లుక్ (వార్షికం)", "₹0 (ఉచిత PDF)", "GSDP వృద్ధి, తలసరి ఆదాయం, వ్యవసాయం, ఐటీ, పరిశ్రమలు & సంక్షేమం"],
+            ["తెలంగాణ SDG 2030 పర్యవేక్షణ నివేదికలు", "₹0 (ఉచితం)", "రాష్ట్ర మరియు జిల్లా పథకాలతో అనుసంధానించిన 17 SDGలు, 169 లక్ష్యాలు"],
+            ["పథకాల మూల్యాంకన అధ్యయనాలు", "₹0 (ఉచితం)", "ప్రభుత్వ ప్రధాన సంక్షేమ కార్యక్రమాల ప్రభావ అంచనాలు"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "The Socio-Economic Outlook is tabled during the annual Budget Session and is the single most authoritative source for current Telangana economic figures, replacing outdated estimates in exam guides.",
+        "te": "వార్షిక బడ్జెట్ సమావేశాల్లో ప్రవేశపెట్టే సోషియో-ఎకనామిక్ అవుట్‌లుక్ తెలంగాణ ఆర్థిక గణాంకాలకు అత్యంత ప్రామాణికమైన వనరు; పోటీ పరీక్షల అభ్యర్థులు పాత గణాంకాలకు బదులుగా దీనినే అనుసరించండి."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": {
+            "en": "Planning Department — Socio-Economic Outlook & SDG Portal",
+            "te": "ప్రణాళికా శాఖ — సోషియో-ఎకనామిక్ అవుట్‌లుక్ & SDG పోర్టల్"
+          },
+          "url": "https://planning.telangana.gov.in",
+          "goRef": "Annual Telangana Socio-Economic Outlook & SDG 2030 Framework",
+          "verify": {
+            "en": "Download the latest Socio-Economic Outlook chapters, SDG indicators, and departmental evaluation reports.",
+            "te": "తాజా సోషియో-ఎకనామిక్ అవుట్‌లుక్ అధ్యాయాలు, SDG సూచికలు మరియు శాఖల వారీ మూల్యాంకన నివేదికలను డౌన్‌లోడ్ చేయండి."
+          }
+        },
+        {
+          "type": "portal",
+          "title": {
+            "en": "Directorate of Economics and Statistics (Ecostat)",
+            "te": "డైరెక్టరేట్ ఆఫ్ ఎకనామిక్స్ అండ్ స్టాటిస్టిక్స్ (ఈకోస్టాట్)"
+          },
+          "url": "https://ecostat.telangana.gov.in",
+          "goRef": "DES Statistical Inputs for SEO & SDG Indicators",
+          "verify": {
+            "en": "Verify underlying district-level tables and macroeconomic datasets.",
+            "te": "జిల్లాల వారీ పట్టికలు మరియు స్థూల ఆర్థిక డేటాసెట్లను ధృవీకరించండి."
+          }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "tgrac-gis-internship-geospatial-services",
+      "deptId": "planning",
+      "kind": "opportunity",
+      "opportunitySector": "youth-skills",
+      "category": "education-schools",
+      "subcategoryId": "gis-remote-sensing-internships",
+      "officeType": "school-deo",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "TGRAC GIS & Remote Sensing Student Internships and Spatial Data Access",
+        "te": "TGRAC రిమోట్ సెన్సింగ్ & GIS విద్యార్థి ఇంటర్న్‌షిప్‌లు మరియు జియోస్పేషియల్ డేటా"
+      },
+      "summary": {
+        "en": "Postgraduate students (M.Sc. / M.Tech. in Geoinformatics, GIS, Geography, or Civil/Spatial Engineering) can undertake project dissertations and technical training at Telangana Remote Sensing Applications Centre (TGRAC), the state's nodal GIS agency under the Planning Department.",
+        "te": "జియోఇన్ఫర్మేటిక్స్, GIS, జాగ్రఫీ లేదా సివిల్/స్పేషియల్ ఇంజనీరింగ్ చదువుతున్న పోస్ట్‌గ్రాడ్యుయేట్ విద్యార్థులు (M.Sc./M.Tech.) ప్రణాళికా శాఖ ఆధ్వర్యంలోని తెలంగాణ రిమోట్ సెన్సింగ్ అప్లికేషన్స్ సెంటర్ (TGRAC) లో ప్రాజెక్ట్ ఇంటర్న్‌షిప్‌లు, డిజర్టేషన్ మరియు GIS సాంకేతిక శిక్షణ పొందవచ్చు."
+      },
+      "facts": {
+        "en": [
+          { "label": "Opportunity Type", "value": "GIS / Remote Sensing Project Internship & Training" },
+          { "label": "Governing Orders", "value": "G.O.Ms.No. 28 & 29 (Planning, TSGMIS / TSSDI)" },
+          { "label": "Apply Mode", "value": "Institutional Forwarding Letter to TGRAC" },
+          { "label": "Office Contact", "value": "040-23324633 (Gananka Bhavan, Khairatabad)" }
+        ],
+        "te": [
+          { "label": "అవకాశం రకం", "value": "GIS / రిమోట్ సెన్సింగ్ ప్రాజెక్ట్ ఇంటర్న్‌షిప్ & శిక్షణ" },
+          { "label": "ప్రభుత్వ ఉత్తర్వులు", "value": "G.O.Ms.No. 28 & 29 (ప్రణాళికా శాఖ, TSGMIS / TSSDI)" },
+          { "label": "దరఖాస్తు విధానం", "value": "విశ్వవిద్యాలయం/కళాశాల సిఫార్సు లేఖ ద్వారా TGRAC కు దరఖాస్తు" },
+          { "label": "కార్యాలయ ఫోన్", "value": "040-23324633 (గణాంక భవన్, ఖైరతాబాద్)" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Students pursuing M.Sc., M.Tech., or postgraduate diploma in Geoinformatics, Remote Sensing, GIS, Earth Sciences, Urban Planning, or Civil Engineering from recognized universities.",
+          "Researchers, town planners, and government agencies seeking Telangana State Spatial Data Infrastructure (TSSDI) / TSGMIS thematic maps.",
+          "Must submit an official bonafide / forwarding letter from the Head of Department (HoD) or Registrar of the university.",
+          "Required documents: University forwarding letter, academic marksheets/resume, brief project synopsis, and Aadhaar/College ID copy."
+        ],
+        "te": [
+          "గుర్తింపు పొందిన విశ్వవిద్యాలయాల నుండి జియోఇన్ఫర్మేటిక్స్, రిమోట్ సెన్సింగ్, GIS, ఎర్త్ సైన్సెస్, అర్బన్ ప్లానింగ్ లేదా సివిల్ ఇంజనీరింగ్‌లో M.Sc., M.Tech. లేదా PG డిప్లొమా చేస్తున్న విద్యార్థులు.",
+          "తెలంగాణ స్టేట్ స్పేషియల్ డేటా ఇన్‌ఫ్రాస్ట్రక్చర్ (TSSDI) / TSGMIS మ్యాప్‌లను కోరే పరిశోధకులు, పట్టణ ప్రణాళికా నిపుణులు మరియు ప్రభుత్వ సంస్థలు.",
+          "విశ్వవిద్యాలయ విభాగాధిపతి (HoD) లేదా రిజిస్ట్రార్ నుండి అధికారిక బోనాఫైడ్ / ఫార్వార్డింగ్ లేఖ సమర్పించాలి.",
+          "కావాల్సినవి: కళాశాల సిఫార్సు లేఖ, మార్కుల జాబితా/రెస్యూమ్, ప్రాజెక్ట్ సారాంశం మరియు ఆధార్/కళాశాల ID కాపీ."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Step 1: Check ongoing thematic domains and spatial infrastructure initiatives on https://tgrac.telangana.gov.in.",
+          "Step 2: Obtain a formal forwarding letter from your university/college HoD requesting an M.Sc./M.Tech. dissertation or technical GIS internship at TGRAC.",
+          "Step 3: Submit the application with your resume and proposed GIS/remote sensing topic to the Director General / Project Director office at TGRAC, Gananka Bhavan, Khairatabad, Hyderabad.",
+          "Step 4: Upon approval and seat availability under a TGRAC scientist/mentor, complete any applicable training/data-access formalities and execute your GIS project."
+        ],
+        "te": [
+          "దశ 1: https://tgrac.telangana.gov.in వెబ్‌సైట్‌లో TGRAC నిర్వహిస్తున్న GIS మరియు రిమోట్ సెన్సింగ్ విభాగాలను పరిశీలించండి.",
+          "దశ 2: TGRAC లో M.Sc./M.Tech. డిజర్టేషన్ లేదా సాంకేతిక GIS ఇంటర్న్‌షిప్ కోసం మీ కళాశాల/విశ్వవిద్యాలయ HoD నుండి అధికారిక సిఫార్సు లేఖను పొందండి.",
+          "దశ 3: సిఫార్సు లేఖ, రెస్యూమ్ మరియు ప్రాజెక్ట్ ప్రతిపాదనను హైదరాబాద్ ఖైరతాబాద్ గణాంక భవన్‌లోని TGRAC డైరెక్టర్ జనరల్ / ప్రాజెక్ట్ డైరెక్టర్ కార్యాలయంలో సమర్పించండి.",
+          "దశ 4: TGRAC సైంటిస్ట్/మెంటార్ వద్ద సీటు లభ్యత మరియు ఆమోదం పొందిన తర్వాత, నిబంధనల ప్రకారం నమోదు పూర్తి చేసి మీ GIS ప్రాజెక్ట్‌ను ప్రారంభించండి."
+        ]
+      },
+      "fees": {
+        "en": "Public thematic viewer maps on TSGMIS/TGRAC are ₹0 (Free). Student academic dissertation/training fees or custom geospatial map/satellite-data processing charges (if applicable) are fixed as per TGRAC governing rules and notified upon application approval.",
+        "te": "TSGMIS/TGRAC లోని పబ్లిక్ మ్యాప్‌లు ₹0 (ఉచితం). విద్యార్థుల అకడమిక్ డిజర్టేషన్/శిక్షణ ఫీజులు లేదా ప్రత్యేక జియోస్పేషియల్ డేటా ప్రాసెసింగ్ ఛార్జీలు (వర్తిస్తే) దరఖాస్తు ఆమోదం సమయంలో TGRAC నిబంధనల ప్రకారం తెలియజేయబడతాయి."
+      },
+      "howToPay": {
+        "en": "Pay only against an official TGRAC fee advice / receipt (via DD or official bank/treasury channel specified by TGRAC Accounts Wing). No fee for browsing public web GIS services.",
+        "te": "TGRAC అకౌంట్స్ విభాగం జారీ చేసే అధికారిక రసీదు/ఫీజు సూచన ప్రకారం మాత్రమే (DD లేదా సూచించిన బ్యాంక్/ట్రెజరీ విధానం ద్వారా) చెల్లించండి. పబ్లిక్ వెబ్ GIS మ్యాప్‌లకు ఫీజు లేదు."
+      },
+      "whereToAvail": {
+        "en": "Online: https://tgrac.telangana.gov.in. Physical Office: Telangana Remote Sensing Applications Centre (TGRAC), Gananka Bhavan Premises, Veer Nagar, Chintal Basti, Khairatabad, Hyderabad - 500004 (Phone: +91-40-23324633).",
+        "te": "ఆన్‌లైన్: https://tgrac.telangana.gov.in. భౌతిక కార్యాలయం: తెలంగాణ రిమోట్ సెన్సింగ్ అప్లికేషన్స్ సెంటర్ (TGRAC), గణాంక భవన్ ప్రాంగణం, వీర్ నగర్, చింతల్ బస్తీ, ఖైరతాబాద్, హైదరాబాద్ - 500004 (ఫోన్: +91-40-23324633)."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["TGRAC Service / Track", "Fee / Support", "Target Beneficiaries"],
+          "te": ["TGRAC సేవ / విభాగం", "ఫీజు / సహాయం", "లబ్ధిదారులు"]
+        },
+        "rows": {
+          "en": [
+            ["Public Spatial Maps & TSSDI Web Portals", "₹0 (Free)", "Citizens, planners, teachers, students"],
+            ["M.Sc. / M.Tech. GIS Project Dissertations & Internships", "As per TGRAC academic norms", "Geoinformatics, GIS, Geography & Civil Engg PG students"],
+            ["Custom Geospatial & Remote Sensing Mapping", "As per TGRAC project tariff", "Government departments, researchers & urban planners"]
+          ],
+          "te": [
+            ["పబ్లిక్ స్పేషియల్ మ్యాప్‌లు & TSSDI వెబ్ పోర్టల్స్", "₹0 (ఉచితం)", "పౌరులు, ప్రణాళికా నిపుణులు, ఉపాధ్యాయులు, విద్యార్థులు"],
+            ["M.Sc. / M.Tech. GIS ప్రాజెక్ట్ డిజర్టేషన్లు & ఇంటర్న్‌షిప్‌లు", "TGRAC విద్యా నిబంధనల ప్రకారం", "జియోఇన్ఫర్మేటిక్స్, GIS, జాగ్రఫీ & సివిల్ ఇంజనీరింగ్ PG విద్యార్థులు"],
+            ["ప్రత్యేక జియోస్పేషియల్ & రిమోట్ సెన్సింగ్ మ్యాపింగ్", "TGRAC ప్రాజెక్ట్ టారిఫ్ ప్రకారం", "ప్రభుత్వ శాఖలు, పరిశోధకులు & పట్టణ ప్రణాళికా సంస్థలు"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Apply at least 4–6 weeks before your university semester dissertation deadline with a clearly scoped Telangana spatial problem (e.g., watershed mapping, urban heat islands, or crop acreage analytics) to improve mentor allocation.",
+        "te": "మీ సెమిస్టర్ డిజర్టేషన్ గడువుకు కనీసం 4–6 వారాల ముందే తెలంగాణకు సంబంధించిన స్పష్టమైన అంశంతో (ఉదా: వాటర్‌షెడ్ మ్యాపింగ్, అర్బన్ హీట్ ఐలాండ్ లేదా పంట విస్తీర్ణ విశ్లేషణ) దరఖాస్తు చేస్తే మెంటార్ కేటాయింపు సులభమవుతుంది."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": {
+            "en": "Telangana Remote Sensing Applications Centre (TGRAC) Official Portal",
+            "te": "తెలంగాణ రిమోట్ సెన్సింగ్ అప్లికేషన్స్ సెంటర్ (TGRAC) అధికారిక పోర్టల్"
+          },
+          "url": "https://tgrac.telangana.gov.in",
+          "goRef": "G.O.Ms.No. 28 & 29 (Planning Dept, 05-08-2013, adapted 2014 — TSGMIS & TSSDI)",
+          "verify": {
+            "en": "Explore TGRAC geospatial applications, training/internship contacts, and spatial data infrastructure.",
+            "te": "TGRAC జియోస్పేషియల్ అప్లికేషన్లు, శిక్షణ/ఇంటర్న్‌షిప్ వివరాలు మరియు స్పేషియల్ డేటా సేవలను చూడండి."
+          }
+        },
+        {
+          "type": "portal",
+          "title": {
+            "en": "Planning Department, Government of Telangana",
+            "te": "ప్రణాళికా శాఖ, తెలంగాణ ప్రభుత్వం"
+          },
+          "url": "https://planning.telangana.gov.in",
+          "goRef": "Autonomous Scientific Body under Planning Department",
+          "verify": {
+            "en": "Confirm TGRAC institutional oversight under the Telangana Planning Department.",
+            "te": "తెలంగాణ ప్రణాళికా శాఖ ఆధ్వర్యంలో TGRAC సంస్థాగత వివరాలను ధృవీకరించండి."
+          }
+        }
+      ],
+      "related": []
+    }
+  ]
+}

@@ -1,0 +1,1226 @@
+{
+  "deptId": "maud",
+  "deptNum": "01",
+  "deptName": {
+    "en": "Municipal Administration & Urban Development (MA&UD)",
+    "te": "పురపాలక & పట్టణాభివృద్ధి శాఖ (MA&UD)"
+  },
+  "portal": "https://maud.telangana.gov.in",
+  "helpline": "040-2111 1111 (GHMC) · 155313 (Water)",
+  "officialOverview": {
+    "en": "The Municipal Administration & Urban Development (MA&UD) Department delivers urban civic services across GHMC, HMDA, HYDRAA, HMWSSB, and 140+ CDMA municipalities—covering property tax, building permits (TG-bPASS), water supply, birth/death certificates, trade licences, and urban planning. It also administers major urban welfare and livelihood opportunities through MEPMA and DAY-NULM, including PM SVANidhi street vendor loans, interest-free SHG bank linkages up to ₹10 lakh, and subsidized self-employment micro-enterprise credit.",
+    "te": "పురపాలక & పట్టణాభివృద్ధి శాఖ (MA&UD) GHMC, HMDA, HYDRAA, HMWSSB మరియు 140+ CDMA మున్సిపాలిటీలలో ఆస్తి పన్ను, TG-bPASS భవన అనుమతులు, తాగునీటి సరఫరా, జనన/మరణ ధృవపత్రాలు, ట్రేడ్ లైసెన్సులు మరియు పట్టణ ప్రణాళిక సేవలను అందిస్తుంది. అదనంగా MEPMA మరియు DAY-NULM ద్వారా పట్టణ వీధి వ్యాపారులకు PM SVANidhi రుణాలు, మహిళా SHGలకు ₹10 లక్షల వరకు వడ్డీ లేని బ్యాంకు రుణాలు మరియు స్వయం ఉపాధి రాయితీ రుణ అవకాశాలను కూడా కల్పిస్తుంది."
+  },
+  "existingUpgrades": {
+    "property-tax-ghmc": {
+      "kind": "service",
+      "fees": {
+        "en": "Tax calculated on Annual Rental Value (ARV) by zone, plinth area, and usage; 5% Early Bird rebate on full payment during April 1–30; 2% per month simple interest on arrears.",
+        "te": "జోన్, ప్లింత్ విస్తీర్ణం మరియు వినియోగం ఆధారంగా వార్షిక అద్దె విలువ (ARV) పై పన్ను లెక్కిస్తారు; ఏప్రిల్ 1–30 మధ్య చెల్లిస్తే 5% ఎర్లీ బర్డ్ రాయితీ; బకాయిలపై నెలకు 2% సాధారణ వడ్డీ."
+      },
+      "howToPay": {
+        "en": "Online via UPI, NetBanking, Debit/Credit Card, or T-Wallet on GHMC Property Tax Portal / MyGHMC App / CDMA eMunicipal Portal, or Cash/Card/UPI at MeeSeva & GHMC Citizen Service Centres.",
+        "te": "GHMC ఆస్తి పన్ను పోర్టల్ / MyGHMC యాప్ / CDMA ఇ-మున్సిపల్ పోర్టల్‌లో UPI, నెట్‌బ్యాంకింగ్, కార్డు లేదా T-Wallet ద్వారా ఆన్‌లైన్‌లో, లేదా మీసేవ & GHMC పౌర సేవా కేంద్రాలలో నగదు/కార్డు/UPI ద్వారా చెల్లించవచ్చు."
+      },
+      "whereToAvail": {
+        "en": "Online at onlinepayments.ghmc.gov.in (GHMC) and emunicipal.telangana.gov.in (all other municipalities), MyGHMC App, MeeSeva Centres, and GHMC Circle / Municipal Revenue Offices.",
+        "te": "onlinepayments.ghmc.gov.in (GHMC), emunicipal.telangana.gov.in (ఇతర మున్సిపాలిటీలు), MyGHMC యాప్, మీసేవ కేంద్రాలు మరియు GHMC సర్కిల్ / మున్సిపల్ రెవెన్యూ కార్యాలయాలలో పొందవచ్చు."
+      },
+      "goRef": "Greater Hyderabad Municipal Corporation Act, 1955 & Telangana Municipalities Act, 2019 (Act No. 11 of 2019)"
+    },
+    "tg-rera-builder-complaints": {
+      "kind": "service",
+      "fees": {
+        "en": "₹0 (Free) to search registered projects and quarterly progress; ₹1,000 statutory filing fee per online complaint (Form-M or Form-N).",
+        "te": "రిజిస్టర్డ్ ప్రాజెక్టులు & పురోగతి తనిఖీ ₹0 (ఉచితం); ఆన్‌లైన్ ఫిర్యాదు దాఖలుకు (Form-M లేదా Form-N) ₹1,000 చట్టబద్ధ ఫీజు."
+      },
+      "howToPay": {
+        "en": "Online payment gateway (UPI, NetBanking, Debit/Credit Card) integrated inside the TG RERA Complaints Portal during Form-M / Form-N submission.",
+        "te": "Form-M / Form-N సమర్పణ సమయంలో TG RERA ఫిర్యాదుల పోర్టల్‌లో అనుసంధానించిన ఆన్‌లైన్ పేమెంట్ గేట్‌వే (UPI, నెట్‌బ్యాంకింగ్, కార్డు) ద్వారా చెల్లించాలి."
+      },
+      "whereToAvail": {
+        "en": "Online at rerait.telangana.gov.in (project search) and complaints-rera.telangana.gov.in (filing); physical hearings at TG RERA Office, Masab Tank, Hyderabad.",
+        "te": "rerait.telangana.gov.in (ప్రాజెక్ట్ శోధన) మరియు complaints-rera.telangana.gov.in (ఫిర్యాదు) పోర్టళ్లలో ఆన్‌లైన్‌లో; విచారణలు TG RERA కార్యాలయం, మాసబ్ ట్యాంక్, హైదరాబాద్‌లో జరుగుతాయి."
+      },
+      "goRef": "Real Estate (Regulation and Development) Act, 2016 & Telangana RERA Rules, 2017 (G.O.Ms.No. 202 MA&UD, dt. 31-07-2017)"
+    },
+    "tgbpass-building-permits": {
+      "kind": "service",
+      "fees": {
+        "en": "₹1 flat registration fee for residential plots ≤75 sq. yds (G+1); for plots >75 sq. yds, permit, betterment, and development charges depend on built-up area, road width, and ULB/HMDA slab.",
+        "te": "≤75 చ.గజాల నివాస ప్లాట్లకు (G+1) ₹1 తక్షణ నమోదు ఫీజు; >75 చ.గజాల ప్లాట్లకు నిర్మాణ విస్తీర్ణం, రోడ్డు వెడల్పు & ULB/HMDA శ్లాబ్ ప్రకారం పర్మిట్ & డెవలప్‌మెంట్ ఛార్జీలు వర్తిస్తాయి."
+      },
+      "howToPay": {
+        "en": "Online via TG-bPASS integrated payment gateway using UPI, NetBanking, NEFT/RTGS Challan, or Debit/Credit Card.",
+        "te": "TG-bPASS పోర్టల్‌లో అనుసంధానించిన పేమెంట్ గేట్‌వే ద్వారా UPI, నెట్‌బ్యాంకింగ్, NEFT/RTGS చలాన్ లేదా డెబిట్/క్రెడిట్ కార్డుతో చెల్లించాలి."
+      },
+      "whereToAvail": {
+        "en": "Online at tgbpass.telangana.gov.in; post-verification and physical assistance at GHMC Zonal Town Planning Wings, HMDA Offices, and Municipal Town Planning Sections.",
+        "te": "tgbpass.telangana.gov.in లో ఆన్‌లైన్‌లో; తదుపరి తనిఖీ & సహాయం GHMC జోనల్ టౌన్ ప్లానింగ్ విభాగాలు, HMDA కార్యాలయాలు మరియు మున్సిపల్ టౌన్ ప్లానింగ్ విభాగాలలో లభిస్తాయి."
+      },
+      "goRef": "Telangana Municipalities Act, 2019 (TG-bPASS Rules) & G.O.Ms.No. 168 MA&UD (Building Rules)"
+    },
+    "lrs-layout-regularisation": {
+      "kind": "service",
+      "fees": {
+        "en": "LRS application fee ₹1,000 (individual plot) / ₹10,000 (layout), plus graded regularisation charges (20%–100% of basic slab based on Sub-Registrar market value) and 14% pro-rata open-space charges where applicable; 25% rebate windows notified periodically by Govt.",
+        "te": "LRS దరఖాస్తు ఫీజు ₹1,000 (వ్యక్తిగత ప్లాట్) / ₹10,000 (లేఅవుట్); అదనంగా SRO మార్కెట్ విలువ ఆధారంగా రెగ్యులరైజేషన్ ఛార్జీలు (20%–100%) మరియు 14% ఓపెన్ స్పేస్ ఛార్జీలు; ప్రభుత్వ ఉత్తర్వుల ప్రకారం 25% రాయితీ."
+      },
+      "howToPay": {
+        "en": "Online via LRS Portal payment gateway (UPI, NetBanking, Cards) or MeeSeva counter once fee intimation letter is generated after L1/L2 scrutiny.",
+        "te": "L1/L2 తనిఖీ తర్వాత ఫీజు నోటీసు జారీ అయ్యాక LRS పోర్టల్ పేమెంట్ గేట్‌వే (UPI, నెట్‌బ్యాంకింగ్, కార్డులు) లేదా మీసేవ కౌంటర్ ద్వారా చెల్లించాలి."
+      },
+      "whereToAvail": {
+        "en": "Online at lrs.telangana.gov.in; physical scrutiny handled by HMDA, GHMC Circles, DTCP Regional Offices, and District Municipal Commissioners.",
+        "te": "lrs.telangana.gov.in లో ఆన్‌లైన్‌లో; భౌతిక తనిఖీ HMDA, GHMC సర్కిళ్లు, DTCP ప్రాంతీయ కార్యాలయాలు & మున్సిపల్ కమిషనర్ల వద్ద జరుగుతుంది."
+      },
+      "goRef": "G.O.Ms.No. 131 MA&UD (Plg.III) Dept., dt. 31-08-2020 (Telangana Regularisation of Unapproved & Illegal Layout Rules, 2020)"
+    },
+    "municipal-trade-licence": {
+      "kind": "service",
+      "fees": {
+        "en": "Annual fee calculated by plinth area (sq. ft.), road width (single/double/multi-lane), and trade category, plus Telangana Green Fund surcharge (10% rounded to ₹50 up to ₹5,000 fee, or ₹1,000 flat above ₹5,000); 25%–50% penalty for late renewal.",
+        "te": "ప్లింత్ విస్తీర్ణం (చ.అడుగులు), రోడ్డు వెడల్పు మరియు వ్యాపార రకం ఆధారంగా వార్షిక ఫీజు + తెలంగాణ గ్రీన్ ఫండ్ సర్‌ఛార్జి (₹5,000 వరకు 10% లేదా ₹5,000 పైబడి ₹1,000); ఆలస్య రెన్యువల్‌కు 25%–50% జరిమానా."
+      },
+      "howToPay": {
+        "en": "Online via UPI, NetBanking, T-Wallet, or Debit/Credit Card on GHMC Trade Licence Portal / CDMA eMunicipal, or at MeeSeva & GHMC Citizen Service Centres.",
+        "te": "GHMC ట్రేడ్ లైసెన్స్ పోర్టల్ / CDMA ఇ-మున్సిపల్‌లో UPI, నెట్‌బ్యాంకింగ్, T-Wallet లేదా కార్డు ద్వారా ఆన్‌లైన్‌లో, లేదా మీసేవ & GHMC పౌర సేవా కేంద్రాలలో చెల్లించవచ్చు."
+      },
+      "whereToAvail": {
+        "en": "Online at onlinepayments.ghmc.gov.in/TLTax/TLPayment (GHMC) and emunicipal.telangana.gov.in (other towns); physical inspection/support at GHMC Circle AMOH Offices and Municipal Offices.",
+        "te": "onlinepayments.ghmc.gov.in/TLTax/TLPayment (GHMC) మరియు emunicipal.telangana.gov.in (ఇతర పట్టణాలు) పోర్టళ్లలో ఆన్‌లైన్‌లో; GHMC సర్కిల్ AMOH & మున్సిపల్ కార్యాలయాలలో సహాయం లభిస్తుంది."
+      },
+      "goRef": "GHMC Act, 1955 (Sec. 521/622) & Telangana Municipalities Trade Licenses Rules, 2020 (G.O.Ms.No. 19 MA&UD)"
+    },
+    "birth-certificate-registration": {
+      "kind": "service",
+      "fees": {
+        "en": "₹0 statutory registration within 21 days; nominal late fee + affidavit for 22 days–1 year; ₹62–₹80 MeeSeva service charge for certificate printouts, Child Name inclusion, or RDO Late Birth Order (>1 year).",
+        "te": "21 రోజుల్లోపు ₹0 ఉచిత నమోదు; 22 రోజుల–1 ఏడాదికి నామమాత్రపు ఆలస్య రుసుము; ప్రింట్‌అవుట్, బిడ్డ పేరు చేర్పు లేదా ఏడాది దాటిన RDO ఆలస్య నమోదుకు ₹62–₹80 మీసేవ ఛార్జి."
+      },
+      "howToPay": {
+        "en": "No fee for hospital auto-registration; MeeSeva user charges and statutory late fees paid via UPI, Cash, Card, or T-Wallet at MeeSeva Centres or online via GHMC/UBD portals.",
+        "te": "ఆసుపత్రి ఆటో-నమోదుకు రుసుము లేదు; మీసేవ ఛార్జీలు & ఆలస్య రుసుములను మీసేవ కేంద్రాలలో UPI/నగదు/కార్డు/T-Wallet ద్వారా లేదా GHMC/UBD పోర్టళ్లలో ఆన్‌లైన్‌లో చెల్లించాలి."
+      },
+      "whereToAvail": {
+        "en": "Online at bnd.ghmc.gov.in (GHMC) and ubd.telangana.gov.in (Municipalities); offline at MeeSeva Centres, GHMC Circle Birth & Death Wing, Municipal Offices, and RDO Offices (for >1 year delay).",
+        "te": "bnd.ghmc.gov.in (GHMC) మరియు ubd.telangana.gov.in (మున్సిపాలిటీలు) లో ఆన్‌లైన్‌లో; మీసేవ కేంద్రాలు, GHMC సర్కిల్ కార్యాలయాలు, మున్సిపాలిటీలు & RDO కార్యాలయాలలో (1 ఏడాది దాటితే) పొందవచ్చు."
+      },
+      "goRef": "Registration of Births and Deaths Act, 1969 & Telangana Registration of Births and Deaths Rules, 1999"
+    },
+    "death-certificate-registration": {
+      "kind": "service",
+      "fees": {
+        "en": "₹0 statutory registration within 21 days; nominal late fee for 22 days–1 year; ₹62–₹80 MeeSeva service charge for digital certificate printout, Non-Availability Certificate (NAC), or RDO Late Death Order (>1 year).",
+        "te": "21 రోజుల్లోపు ₹0 ఉచిత నమోదు; 22 రోజుల–1 ఏడాదికి నామమాత్రపు ఆలస్య రుసుము; డిజిటల్ పత్రం ప్రింట్, NAC లేదా ఏడాది దాటిన RDO ఆలస్య నమోదుకు ₹62–₹80 మీసేవ ఛార్జి."
+      },
+      "howToPay": {
+        "en": "No fee for timely 21-day hospital/local registrar entry; MeeSeva charges and late fees paid via UPI, Cash, Card, or T-Wallet at MeeSeva Centres or online portals.",
+        "te": "21 రోజుల్లోపు నమోదుకు రుసుము లేదు; మీసేవ ఛార్జీలు & ఆలస్య రుసుములను మీసేవ కేంద్రాలలో UPI/నగదు/కార్డు/T-Wallet ద్వారా లేదా ఆన్‌లైన్ పోర్టళ్లలో చెల్లించాలి."
+      },
+      "whereToAvail": {
+        "en": "Online at bnd.ghmc.gov.in (GHMC) and ubd.telangana.gov.in (Municipalities); offline at MeeSeva Centres, GHMC Circle / Municipal Registrar Offices, and RDO Offices (>1 year).",
+        "te": "bnd.ghmc.gov.in (GHMC) మరియు ubd.telangana.gov.in (మున్సిపాలిటీలు) లో ఆన్‌లైన్‌లో; మీసేవ కేంద్రాలు, GHMC సర్కిల్ / మున్సిపల్ రిజిస్ట్రార్ & RDO కార్యాలయాలలో పొందవచ్చు."
+      },
+      "goRef": "Registration of Births and Deaths Act, 1969 & Telangana Registration of Births and Deaths Rules, 1999"
+    },
+    "hydraa-lake-ftl-buffer-check": {
+      "kind": "service",
+      "fees": {
+        "en": "₹0 (100% Free) to inspect HMDA/HYDRAA Lake FTL maps, check IGRS Sec 22A Prohibited List, and file encroachment or disaster complaints with HYDRAA.",
+        "te": "HMDA/HYDRAA చెరువు FTL మ్యాప్లు, IGRS సెక్షన్ 22-A జాబితా తనిఖీ మరియు HYDRAA కు ఆక్రమణ ఫిర్యాదులు చేయడం ₹0 (100% ఉచితం)."
+      },
+      "howToPay": {
+        "en": "No payment required — all public lake FTL verification maps and HYDRAA citizen grievance/prajavani submissions are completely free.",
+        "te": "ఎలాంటి చెల్లింపు అవసరం లేదు — చెరువు FTL మ్యాప్ల పరిశీలన & HYDRAA ప్రజావాణి/ఫిర్యాదులు పూర్తిగా ఉచితం."
+      },
+      "whereToAvail": {
+        "en": "Online at hydraa.telangana.gov.in and registration.telangana.gov.in/openProhibitedProperties.htm; physical Praja Vani every Monday at HYDRAA Head Office, Buddha Bhavan, Secunderabad.",
+        "te": "hydraa.telangana.gov.in మరియు registration.telangana.gov.in/openProhibitedProperties.htm లో ఆన్‌లైన్‌లో; ప్రతి సోమవారం HYDRAA ప్రధాన కార్యాలయం, బుద్ధ భవన్, సికింద్రాబాద్‌లో ప్రజావాణి ద్వారా పొందవచ్చు."
+      },
+      "goRef": "G.O.Ms.No. 99 MA&UD Dept., dt. 19-07-2024 (Constitution of HYDRAA) & G.O.Ms.No. 168 MA&UD (Water-Body Buffer Rules)"
+    },
+    "hmwssb-20kl-free-water": {
+      "kind": "welfare",
+      "fees": {
+        "en": "₹0 — Free government welfare scheme granting 20,000 litres (20 KL) of drinking water per month at zero cost to eligible domestic CAN holders (normal tariff applies only above 20 KL).",
+        "te": "₹0 — అర్హులైన గృహ CAN వినియోగదారులకు నెలకు 20,000 లీటర్ల (20 KL) తాగునీరు ఉచితంగా అందించే ప్రభుత్వ పథకం (20 KL దాటిన వినియోగానికే సాధారణ బిల్లు)."
+      },
+      "howToPay": {
+        "en": "No fee payable for Aadhaar–CAN linking or monthly consumption up to 20 KL (zero bill generated); excess usage (>20 KL) or old arrears are paid via HMWSSB BillDesk / UPI / T-Wallet.",
+        "te": "ఆధార్–CAN లింకింగ్ & 20 KL వరకు నెలవారీ వినియోగానికి చెల్లింపు అవసరం లేదు (₹0 బిల్లు); అదనపు వినియోగం లేదా పాత బకాయిలు HMWSSB BillDesk / UPI / T-Wallet ద్వారా చెల్లించాలి."
+      },
+      "whereToAvail": {
+        "en": "Online at bms.hyderabadwater.gov.in/20kl/AadharVerification; biometric eKYC at any MeeSeva Centre or HMWSSB Customer Care / Division Office.",
+        "te": "bms.hyderabadwater.gov.in/20kl/AadharVerification లో ఆన్‌లైన్‌లో; బయోమెట్రిక్ eKYC కోసం ఏదైనా మీసేవ కేంద్రం లేదా HMWSSB డివిజన్ కార్యాలయంలో పొందవచ్చు."
+      },
+      "goRef": "G.O.Ms.No. 211 MA&UD Dept., dt. 02-12-2020 (Free 20,000 Litres Drinking Water Scheme in GHMC)"
+    },
+    "hmwssb-new-connection-tankers": {
+      "kind": "service",
+      "fees": {
+        "en": "Fixed domestic water tanker tariff: ₹500 (5,000 L) and ₹850 (10,000 L) within GHMC; new water & sewerage connection fees vary by pipe diameter (15 mm+), plinth area, and road-cutting charges; sewage complaints ₹0.",
+        "te": "అధికారిక గృహ వాటర్ ట్యాంకర్ ధర: ₹500 (5,000 L) మరియు ₹850 (10,000 L); కొత్త నల్లా & డ్రైనేజీ కనెక్షన్ ఫీజు పైపు సైజు, విస్తీర్ణం & రోడ్-కటింగ్ ఛార్జీలపై ఆధారపడి ఉంటుంది; డ్రైనేజీ ఫిర్యాదులు ₹0."
+      },
+      "howToPay": {
+        "en": "Online via HMWSSB Single-Window Cell / BillDesk / Citizen App (UPI, NetBanking, Debit/Credit Card, T-Wallet) or at HMWSSB E-Seva / Cash Counters.",
+        "te": "HMWSSB సింగిల్-విండో సెల్ / BillDesk / సిటిజన్ యాప్‌లో UPI, నెట్‌బ్యాంకింగ్, కార్డు లేదా T-Wallet ద్వారా, లేదా HMWSSB క్యాష్ కౌంటర్లలో చెల్లించవచ్చు."
+      },
+      "whereToAvail": {
+        "en": "Online at hyderabadwater.gov.in and HMWSSB Citizen App; 24×7 helpline 155313 for tankers and sewage; physical help at HMWSSB Section / Division Offices and Metro Customer Care Centre, Khairatabad.",
+        "te": "hyderabadwater.gov.in మరియు HMWSSB సిటిజన్ యాప్‌లో ఆన్‌లైన్‌లో; ట్యాంకర్ & డ్రైనేజీ కోసం 155313 (24×7); HMWSSB సెక్షన్ / డివిజన్ కార్యాలయాలు & మెట్రో కస్టమర్ కేర్ సెంటర్, ఖైరతాబాద్‌లో పొందవచ్చు."
+      },
+      "goRef": "Hyderabad Metropolitan Water Supply and Sewerage Act, 1989 & HMWSSB Single-Window Cell Citizen Charter"
+    },
+    "ghmc-civic-grievances": {
+      "kind": "service",
+      "fees": {
+        "en": "₹0 (100% Free) to register and track streetlight, sanitation, fogging, pothole, or tree-pruning grievances.",
+        "te": "వీధి దీపాలు, పారిశుధ్యం, ఫాగింగ్, గుంతలు లేదా చెట్ల కొమ్మల ఫిర్యాదుల నమోదు & ట్రాకింగ్ ₹0 (100% ఉచితం)."
+      },
+      "howToPay": {
+        "en": "No payment required — all GHMC civic grievance redressal services are completely free.",
+        "te": "ఎలాంటి చెల్లింపు అవసరం లేదు — GHMC పౌర ఫిర్యాదుల పరిష్కార సేవలు పూర్తిగా ఉచితం."
+      },
+      "whereToAvail": {
+        "en": "Via MyGHMC mobile app, 24×7 helpline 040-2111 1111, ghmc.gov.in, or Monday Prajavani at GHMC Circle / Zonal / Head Office (Tank Bund).",
+        "te": "MyGHMC మొబైల్ యాప్, 24×7 హెల్ప్‌లైన్ 040-2111 1111, ghmc.gov.in లేదా సోమవారం GHMC సర్కిల్ / జోనల్ / ప్రధాన కార్యాలయం (ట్యాంక్ బండ్) ప్రజావాణిలో పొందవచ్చు."
+      },
+      "goRef": "GHMC Act, 1955 & GHMC Citizen Charter (Swachh / EESL / Urban Biodiversity SLA)"
+    },
+    "ghmc-pet-dog-licence": {
+      "kind": "service",
+      "fees": {
+        "en": "₹50–₹100 annual pet dog licence fee per dog under GHMC Veterinary Wing (₹0 free for stray dog ABC sterilization & ARV vaccination).",
+        "te": "GHMC వెటర్నరీ విభాగం ద్వారా పెంపుడు కుక్కకు ఏటా ₹50–₹100 వార్షిక లైసెన్స్ ఫీజు (వీధి కుక్కల ABC శస్త్రచికిత్స & యాంటీ-రేబీస్ టీకాలు ₹0 ఉచితం)."
+      },
+      "howToPay": {
+        "en": "Online via UPI, NetBanking, or Card inside the MyGHMC mobile app / GHMC Pet Animal Portal (petanimal.ghmc.gov.in).",
+        "te": "MyGHMC మొబైల్ యాప్ లేదా GHMC పెట్ యానిమల్ పోర్టల్ (petanimal.ghmc.gov.in) లో UPI, నెట్‌బ్యాంకింగ్ లేదా కార్డు ద్వారా ఆన్‌లైన్‌లో చెల్లించాలి."
+      },
+      "whereToAvail": {
+        "en": "Online via MyGHMC App and petanimal.ghmc.gov.in; physical verification & stray ABC requests via GHMC Zonal Veterinary Offices and helpline 040-2111 1111.",
+        "te": "MyGHMC యాప్ మరియు petanimal.ghmc.gov.in లో ఆన్‌లైన్‌లో; భౌతిక ధృవీకరణ & వీధి కుక్కల ABC అభ్యర్థనలు GHMC జోనల్ వెటర్నరీ కార్యాలయాలు & 040-2111 1111 ద్వారా పొందవచ్చు."
+      },
+      "goRef": "GHMC Act, 1955 (Sec. 245/596 Pet Dog Licensing) & Animal Birth Control (ABC) Rules, 2023"
+    },
+    "cdma-municipal-water-tap": {
+      "kind": "service",
+      "fees": {
+        "en": "Tap donation & connection fee depends on ULB grade and pipe size (concessional ₹100–₹200 BPL slab for White Ration Card holders); monthly user charge ₹100–₹150; nominal mutation fee for name transfer.",
+        "te": "నల్లా డొనేషన్ & కనెక్షన్ ఫీజు మున్సిపాలిటీ గ్రేడ్ & పైపు సైజుపై ఆధారపడి ఉంటుంది (తెల్ల రేషన్ కార్డు BPL కుటుంబాలకు రాయితీ ₹100–₹200 శ్లాబ్); నెలవారీ ఛార్జీ ₹100–₹150; పేరు మార్పుకు నామమాత్రపు ఫీజు."
+      },
+      "howToPay": {
+        "en": "Online via UPI, NetBanking, T-Wallet, or Card on CDMA eMunicipal Portal (emunicipal.telangana.gov.in), or Cash/UPI at MeeSeva & Municipal Citizen Counters.",
+        "te": "CDMA ఇ-మున్సిపల్ పోర్టల్ (emunicipal.telangana.gov.in) లో UPI, నెట్‌బ్యాంకింగ్, T-Wallet లేదా కార్డు ద్వారా ఆన్‌లైన్‌లో, లేదా మీసేవ & మున్సిపల్ కౌంటర్లలో నగదు/UPI ద్వారా చెల్లించవచ్చు."
+      },
+      "whereToAvail": {
+        "en": "Online at emunicipal.telangana.gov.in (all 140+ non-GHMC ULBs); offline at MeeSeva Centres and respective Municipal Commissioner / Engineering Offices.",
+        "te": "emunicipal.telangana.gov.in (GHMC వెలుపలి అన్ని 140+ మున్సిపాలిటీలు) లో ఆన్‌లైన్‌లో; మీసేవ కేంద్రాలు మరియు సంబంధిత మున్సిపల్ కార్యాలయాలలో పొందవచ్చు."
+      },
+      "goRef": "Telangana Municipalities Act, 2019 & MA&UD Urban Drinking Water Tap Connection Guidelines"
+    }
+  },
+  "items": [
+    {
+      "id": "pm-svanidhi-street-vendor-loans",
+      "deptId": "maud",
+      "kind": "opportunity",
+      "opportunitySector": "msme-industry",
+      "category": "opportunities-schemes",
+      "subcategoryId": "urban-livelihoods-vendors",
+      "officeType": "praja-palana",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "PM SVANidhi: Collateral-Free Urban Street Vendor Loans (Up to ₹50,000 + 7% Subsidy)",
+        "te": "PM SVANidhi: పట్టణ వీధి వ్యాపారులకు పూచీకత్తు లేని రుణాలు (₹50,000 వరకు + 7% వడ్డీ రాయితీ)"
+      },
+      "summary": {
+        "en": "Collateral-free working capital micro-loans for urban street vendors across GHMC and all Telangana municipalities—starting at ₹10,000–₹15,000 (1st tranche), stepping up to ₹25,000 (2nd) and ₹50,000 (3rd), with a 7% annual interest subsidy and ₹1,200/year UPI cashback.",
+        "te": "GHMC మరియు తెలంగాణలోని అన్ని మున్సిపాలిటీలలోని వీధి వ్యాపారులకు పూచీకత్తు లేకుండా మొదటి విడత ₹10,000–₹15,000, రెండో విడత ₹25,000, మూడో విడత ₹50,000 వరకు వర్కింగ్ క్యాపిటల్ రుణాలు, 7% వార్షిక వడ్డీ రాయితీ మరియు ఏటా ₹1,200 వరకు UPI క్యాష్‌బ్యాక్."
+      },
+      "facts": {
+        "en": [
+          { "label": "Fee / Subsidy", "value": "₹0 Fee · 7% p.a. Interest Subsidy (DBT)" },
+          { "label": "Benefit / Scope", "value": "3 Tranches up to ₹50,000 + ₹1,200/yr Cashback" },
+          { "label": "Apply Mode", "value": "Online (pmsvanidhi.mohua.gov.in) / MEPMA / Bank" },
+          { "label": "Helpline / SLA", "value": "1800-11-1979 · 15–30 Days Bank Sanction" }
+        ],
+        "te": [
+          { "label": "ఫీజు / రాయితీ", "value": "₹0 ఫీజు · 7% వార్షిక వడ్డీ రాయితీ (DBT)" },
+          { "label": "ప్రయోజనం", "value": "₹50,000 వరకు 3 విడతలు + ఏటా ₹1,200 క్యాష్‌బ్యాక్" },
+          { "label": "దరఖాస్తు విధానం", "value": "ఆన్‌లైన్ / MEPMA / బ్యాంకు / CSC" },
+          { "label": "హెల్ప్‌లైన్ / గడువు", "value": "1800-11-1979 · 15–30 రోజుల్లో మంజూరు" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Active Urban Street Vendor: Must be engaged in street vending (pushcart, roadside stall, fruit/vegetable/tea/tailoring/cobbler kiosk) in GHMC or any Telangana Municipality / Town Vending Committee (TVC) area.",
+          "Identity & Vending Proof: Must hold a Certificate of Vending (CoV) / Vendor ID Card issued by GHMC/ULB, OR be listed in the ULB/MEPMA street vendor survey, OR obtain a digital Letter of Recommendation (LoR) from the ULB/MEPMA.",
+          "Sequential Loan Graduation: All tranches are 100% collateral-free; timely full repayment of Tranche 1 unlocks Tranche 2, and timely repayment of Tranche 2 unlocks Tranche 3 plus a UPI-linked RuPay Credit Card (₹10,000–₹30,000 limit).",
+          "Required Documents: Aadhaar Card (linked to mobile for eKYC), Active Savings Bank Account with IFSC, ULB Vendor ID / CoV / LoR, and passport photo."
+        ],
+        "te": [
+          "పట్టణ వీధి వ్యాపారి అర్హత: GHMC లేదా ఏదైనా తెలంగాణ మున్సిపాలిటీ పరిధిలో తోపుడు బండి, రోడ్డు పక్కన పండ్లు/కూరగాయలు/టీ/టైలరింగ్ వంటి వీధి వ్యాపారం చేస్తుండాలి.",
+          "గుర్తింపు పత్రం: GHMC/ULB జారీ చేసిన సర్టిఫికెట్ ఆఫ్ వెండింగ్ (CoV) / వెండర్ ID కార్డు ఉండాలి, లేదా ULB/MEPMA సర్వే జాబితాలో పేరు లేదా Letter of Recommendation (LoR) ఉండాలి.",
+          "వరుస రుణ పెంపు: అన్ని విడతలకు ఎలాంటి పూచీకత్తు అవసరం లేదు; 1వ విడత సకాలంలో తీరిస్తే 2వ విడత, 2వ విడత తీరిస్తే 3వ విడత + UPI ఆధారిత RuPay క్రెడిట్ కార్డు లభిస్తుంది.",
+          "అవసరమైన పత్రాలు: మొబైల్ లింక్ ఉన్న ఆధార్ కార్డు, IFSC తో యాక్టివ్ బ్యాంకు ఖాతా, వెండర్ ID/CoV/LoR మరియు పాస్‌పోర్ట్ ఫోటో."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Step 1 — Verify Vendor ID / LoR: Check your name in the ULB/MEPMA street vendor survey list or apply online for a Letter of Recommendation (LoR) through your GHMC Circle / Municipal MEPMA Community Organiser.",
+          "Step 2 — Apply Online or at Bank/CSC: Visit pmsvanidhi.mohua.gov.in (or visit a CSC/MEPMA camp), authenticate via mobile OTP & Aadhaar eKYC, and upload your CoV/LoR and bank passbook details.",
+          "Step 3 — Select Preferred Lender: Choose your nearby Public Sector Bank, Regional Rural Bank, Cooperative Bank, or registered MFI/NBFC on the portal; track sanction status by Application Number.",
+          "Step 4 — Disbursement & Digital Rewards: Receive the loan directly into your bank account (0% collateral), enable a UPI QR code for customer payments to earn up to ₹100/month cashback, and pay EMIs on time for quarterly 7% interest subsidy DBT."
+        ],
+        "te": [
+          "దశ 1 — వెండర్ ID / LoR నిర్ధారణ: మీ ULB/MEPMA వీధి వ్యాపారుల సర్వే జాబితాలో పేరు తనిఖీ చేయండి లేదా మీ GHMC సర్కిల్ / మున్సిపల్ MEPMA కమ్యూనిటీ ఆర్గనైజర్ ద్వారా LoR కోసం దరఖాస్తు చేయండి.",
+          "దశ 2 — ఆన్‌లైన్ లేదా CSC/MEPMA లో దరఖాస్తు: pmsvanidhi.mohua.gov.in లో మొబైల్ OTP & ఆధార్ eKYC తో లాగిన్ అయి CoV/LoR మరియు బ్యాంకు వివరాలు అప్‌లోడ్ చేయండి.",
+          "దశ 3 — బ్యాంకు ఎంపిక: పోర్టల్‌లో మీ సమీప ప్రభుత్వ బ్యాంకు, గ్రామీణ బ్యాంకు లేదా MFI ను ఎంచుకుని అప్లికేషన్ నంబర్‌తో స్థితిని ట్రాక్ చేయండి.",
+          "దశ 4 — రుణ జమ & ప్రోత్సాహకాలు: బ్యాంకు ఖాతాలో రుణం జమ అయిన తర్వాత UPI QR కోడ్ ఉపయోగించి నెలకు ₹100 వరకు క్యాష్‌బ్యాక్ మరియు సకాలపు వాయిదాలపై త్రైమాసిక 7% వడ్డీ రాయితీ DBT పొందండి."
+        ]
+      },
+      "fees": {
+        "en": "₹0 — Free government livelihood credit scheme (no application fee, no processing fee for street vendor micro-loans; 7% per annum interest subsidy is credited quarterly via DBT on timely repayment).",
+        "te": "₹0 — పూర్తిగా ఉచిత ప్రభుత్వ జీవనోపాధి రుణ పథకం (దరఖాస్తు లేదా ప్రాసెసింగ్ ఫీజు లేదు; సకాలంలో వాయిదాలు చెల్లిస్తే 7% వార్షిక వడ్డీ రాయితీ DBT ద్వారా ఖాతాలో జమ అవుతుంది)."
+      },
+      "howToPay": {
+        "en": "No fee payable to apply — loan proceeds are credited directly to the vendor's bank account, and monthly EMIs are repaid to the lending bank via auto-debit, UPI, or bank branch deposit.",
+        "te": "దరఖాస్తుకు ఎలాంటి చెల్లింపు అవసరం లేదు — రుణం నేరుగా బ్యాంకు ఖాతాలో జమ అవుతుంది; నెలవారీ వాయిదాలను ఆటో-డెబిట్, UPI లేదా బ్యాంకు బ్రాంచ్ ద్వారా తిరిగి చెల్లించాలి."
+      },
+      "whereToAvail": {
+        "en": "Online at pmsvanidhi.mohua.gov.in; offline facilitation at MEPMA Urban Community Development Centres, GHMC Circle Offices, Municipal Town Vending Committees (TVCs), Common Service Centres (CSCs), and all scheduled commercial banks.",
+        "te": "pmsvanidhi.mohua.gov.in లో ఆన్‌లైన్‌లో; భౌతికంగా MEPMA పట్టణ కమ్యూనిటీ కేంద్రాలు, GHMC సర్కిల్ కార్యాలయాలు, మున్సిపల్ టౌన్ వెండింగ్ కమిటీలు (TVC), CSCలు మరియు అన్ని బ్యాంకు బ్రాంచ్‌లలో పొందవచ్చు."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Loan Tranche / Incentive", "Amount / Subsidy Cap", "Tenure & Unlock Rule"],
+          "te": ["రుణ విడత / ప్రోత్సాహకం", "మొత్తం / రాయితీ పరిమితి", "కాలపరిమితి & నిబంధన"]
+        },
+        "rows": {
+          "en": [
+            ["1st Tranche Working Capital", "Up to ₹10,000 – ₹15,000", "12 months · 0% collateral · CoV / LoR required"],
+            ["2nd Tranche Working Capital", "Up to ₹20,000 – ₹25,000", "18 months · Unlocks on full repayment of 1st loan"],
+            ["3rd Tranche Working Capital", "Up to ₹50,000", "36 months · Unlocks on full repayment of 2nd loan"],
+            ["Interest Subsidy & Digital Cashback", "7% p.a. DBT + up to ₹1,200/yr UPI cashback", "Credited quarterly for standard, prompt-repaying accounts"]
+          ],
+          "te": [
+            ["1వ విడత వర్కింగ్ క్యాపిటల్", "₹10,000 – ₹15,000 వరకు", "12 నెలలు · పూచీకత్తు లేదు · CoV / LoR అవసరం"],
+            ["2వ విడత వర్కింగ్ క్యాపిటల్", "₹20,000 – ₹25,000 వరకు", "18 నెలలు · 1వ రుణం పూర్తిగా తీరిస్తే మంజూరు"],
+            ["3వ విడత వర్కింగ్ క్యాపిటల్", "₹50,000 వరకు", "36 నెలలు · 2వ రుణం పూర్తిగా తీరిస్తే మంజూరు"],
+            ["వడ్డీ రాయితీ & డిజిటల్ క్యాష్‌బ్యాక్", "ఏటా 7% DBT + ఏటా ₹1,200 వరకు UPI క్యాష్‌బ్యాక్", "సకాలంలో వాయిదాలు కట్టే ఖాతాలకు త్రైమాసిక జమ"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Do not pay middlemen or agents to submit a PM SVANidhi form—application is 100% free via MEPMA Community Organisers or pmsvanidhi.mohua.gov.in, and accepting digital UPI payments builds your credit track record for ₹25,000 and ₹50,000 upgrades.",
+        "te": "PM SVANidhi దరఖాస్తు కోసం దళారులకు ఎప్పుడూ డబ్బు ఇవ్వకండి—MEPMA ఆర్గనైజర్లు లేదా పోర్టల్ ద్వారా ఇది 100% ఉచితం. అలాగే UPI ద్వారా చెల్లింపులు స్వీకరిస్తే ₹25,000 & ₹50,000 రుణ పెంపు సులభమవుతుంది."
+      },
+      "sources": [
+        {
+          "type": "national",
+          "title": {
+            "en": "PM SVANidhi — Official Ministry of Housing & Urban Affairs Portal",
+            "te": "PM SVANidhi — కేంద్ర గృహ & పట్టణ వ్యవహారాల శాఖ అధికారిక పోర్టల్"
+          },
+          "url": "https://pmsvanidhi.mohua.gov.in/",
+          "goRef": "MoHUA PM SVANidhi Scheme Guidelines (DAY-NULM / Urban Street Vendors)",
+          "verify": {
+            "en": "Apply directly for 1st/2nd/3rd tranche vendor loans, LoR requests, and track 7% interest subsidy.",
+            "te": "1వ/2వ/3వ విడత రుణాలు, LoR దరఖాస్తు మరియు 7% వడ్డీ రాయితీ స్థితిని నేరుగా తనిఖీ చేయండి."
+          }
+        },
+        {
+          "type": "portal",
+          "title": {
+            "en": "MEPMA Telangana — Mission for Elimination of Poverty in Municipal Areas",
+            "te": "మెప్మా (MEPMA) తెలంగాణ — పట్టణ పేదరిక నిర్మూలన మిషన్"
+          },
+          "url": "https://efms.serp.telangana.gov.in/MEPMATG",
+          "goRef": "MA&UD Telangana MEPMA Urban Street Vendor Facilitation Guidelines",
+          "verify": {
+            "en": "Verify Telangana ULB-wise MEPMA street vendor facilitation and Town Vending Committee support.",
+            "te": "తెలంగాణ పట్టణాల వారీగా MEPMA వీధి వ్యాపారుల సహాయం & TVC వివరాలు చూడండి."
+          }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "mepma-urban-shg-bank-linkage",
+      "deptId": "maud",
+      "kind": "opportunity",
+      "opportunitySector": "women-shg",
+      "category": "opportunities-schemes",
+      "subcategoryId": "urban-women-shg-credit",
+      "officeType": "praja-palana",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "MEPMA Urban Women SHG Bank Linkage & Interest-Free Loans (Up to ₹10 Lakh)",
+        "te": "MEPMA పట్టణ మహిళా SHG బ్యాంకు లింకేజీ & వడ్డీ లేని రుణాలు (₹10 లక్షల వరకు)"
+      },
+      "summary": {
+        "en": "Collateral-free bank credit linkage for urban women Self-Help Groups (SHGs) across GHMC and all Telangana municipalities through MEPMA, backed by Telangana’s Vaddi Leni Runalu (0% effective interest up to ₹10 lakh) and ₹10,000–₹15,000 Revolving Fund grants.",
+        "te": "GHMC మరియు అన్ని తెలంగాణ మున్సిపాలిటీలలోని పట్టణ మహిళా స్వయం సహాయక సంఘాలకు (SHG) MEPMA ద్వారా పూచీకత్తు లేని బ్యాంకు రుణాలు, ₹10 లక్షల వరకు వడ్డీ లేని రుణాల (0% వడ్డీ) రీయింబర్స్‌మెంట్ మరియు ₹10,000–₹15,000 రివాల్వింగ్ ఫండ్ గ్రాంట్లు."
+      },
+      "facts": {
+        "en": [
+          { "label": "Fee / Subsidy", "value": "₹0 Fee · 0% Interest up to ₹10 Lakh" },
+          { "label": "Benefit / Scope", "value": "SHG Credit up to ₹20L+ · ₹10k–₹15k RF Grant" },
+          { "label": "Apply Mode", "value": "MEPMA SLF / TLF / Bank Linkage Portal" },
+          { "label": "Helpline / SLA", "value": "ULB MEPMA Mission Coordinator · 30 Days" }
+        ],
+        "te": [
+          { "label": "ఫీజు / రాయితీ", "value": "₹0 ఫీజు · ₹10 లక్షల వరకు 0% వడ్డీ" },
+          { "label": "ప్రయోజనం", "value": "₹20 లక్షల+ బ్యాంకు రుణం · ₹10k–₹15k RF గ్రాంట్" },
+          { "label": "దరఖాస్తు విధానం", "value": "MEPMA SLF / TLF & బ్యాంకు లింకేజీ" },
+          { "label": "హెల్ప్‌లైన్ / గడువు", "value": "ULB MEPMA మిషన్ కోఆర్డినేటర్ · 30 రోజులు" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Urban Women SHG Membership: Group of 10–15 urban women (5–10 for special/disabled/elderly groups) residing in GHMC or any Telangana Municipality, registered under MEPMA and federated into a Slum Level Federation (SLF) / Town Level Federation (TLF).",
+          "Panchasutra Discipline: Regular monthly meetings, weekly/monthly savings, internal lending, 95%+ prompt loan repayment, and updated bookkeeping (graded Grade-A/B after 6 months for bank linkage).",
+          "Interest-Free Loan Ceiling (Vaddi Leni Runalu): Promptly repaying urban SHGs qualify for state interest reimbursement making loans up to ₹10 lakh effectively 0% interest (under DAY-NULM + Telangana state top-up).",
+          "Required Documents: SHG Resolution copy, Member Aadhaar & Voter IDs, Group Bank Savings Passbook, Panchasutra grading sheet, and SLF/MEPMA Resource Person recommendation."
+        ],
+        "te": [
+          "పట్టణ మహిళా SHG సభ్యత్వం: GHMC లేదా ఏదైనా మున్సిపాలిటీలో నివసించే 10–15 మంది మహిళలు (ప్రత్యేక/దివ్యాంగ గ్రూపులకు 5–10 మంది) MEPMA లో నమోదై SLF/TLF లో సభ్యులై ఉండాలి.",
+          "పంచసూత్ర నియమాలు: క్రమం తప్పకుండా సమావేశాలు, పొదుపు, అంతర్గత రుణాలు, 95%+ సకాలపు తిరిగి చెల్లింపు & ఖాతా పుస్తకాల నిర్వహణ (6 నెలల తర్వాత గ్రేడింగ్).",
+          "వడ్డీ లేని రుణ పరిమితి: వాయిదాలను సకాలంలో చెల్లించే పట్టణ SHGలకు ₹10 లక్షల వరకు బ్యాంకు రుణాలపై పూర్తి వడ్డీని ప్రభుత్వమే భరిస్తుంది (0% వడ్డీ).",
+          "అవసరమైన పత్రాలు: SHG తీర్మానం కాపీ, సభ్యుల ఆధార్, గ్రూప్ బ్యాంకు పాస్‌బుక్, పంచసూత్ర గ్రేడింగ్ షీట్ మరియు SLF/MEPMA సిఫార్సు."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Step 1 — Form / Join an SHG via MEPMA: Approach your ward MEPMA Resource Person (RP) or Slum Level Federation (SLF) to form a 10-member urban women SHG and open a joint SHG Savings Account at a nearby bank.",
+          "Step 2 — Complete 6-Month Panchasutra & Revolving Fund: Maintain regular savings and internal lending for 3–6 months to receive a ₹10,000–₹15,000 DAY-NULM Revolving Fund (RF) grant and Grade-A/B rating.",
+          "Step 3 — Submit Bank Linkage Micro-Credit Plan (MCP): Prepare the group's Micro-Credit Plan with your MEPMA Community Organiser (CO) and submit the bank-linkage application to your linked bank branch.",
+          "Step 4 — Disbursement & Interest Reimbursement: Upon bank sanction (1st dose ₹1–3L, scaling up to ₹10L–₹20L in repeat doses), pay monthly EMIs on time so Telangana MEPMA credits the interest subvention / Vaddi Leni Runalu reimbursement directly."
+        ],
+        "te": [
+          "దశ 1 — MEPMA ద్వారా SHG ఏర్పాటు: మీ వార్డు MEPMA రిసోర్స్ పర్సన్ (RP) లేదా SLF ను సంప్రదించి 10 మందితో మహిళా SHG ఏర్పాటు చేసి సమీప బ్యాంకులో గ్రూప్ ఖాతా తెరవండి.",
+          "దశ 2 — 6 నెలల పంచసూత్ర & రివాల్వింగ్ ఫండ్: 3–6 నెలలు క్రమశిక్షణతో పొదుపు నిర్వహించి ₹10,000–₹15,000 రివాల్వింగ్ ఫండ్ (RF) గ్రాంట్ మరియు గ్రేడ్-A/B అర్హత పొందండి.",
+          "దశ 3 — మైక్రో-క్రెడిట్ ప్లాన్ (MCP) సమర్పణ: MEPMA కమ్యూనిటీ ఆర్గనైజర్ సహాయంతో MCP సిద్ధం చేసి బ్యాంకు లింకేజీ దరఖాస్తును మీ బ్యాంకు బ్రాంచ్‌లో సమర్పించండి.",
+          "దశ 4 — రుణ మంజూరు & వడ్డీ రీయింబర్స్‌మెంట్: తొలి విడత ₹1–3 లక్షల నుండి క్రమంగా ₹10–20 లక్షల వరకు రుణం పొంది వాయిదాలు సకాలంలో కడితే 0% వడ్డీ ప్రయోజనం ఖాతాలో జమ అవుతుంది."
+        ]
+      },
+      "fees": {
+        "en": "₹0 — Free government SHG credit & interest subvention scheme (no collateral required up to ₹10–₹20 lakh per RBI/DAY-NULM norms; 100% interest reimbursed by Telangana Govt up to ₹10 lakh on prompt repayment).",
+        "te": "₹0 — పూర్తిగా ఉచిత ప్రభుత్వ SHG రుణ & వడ్డీ రాయితీ పథకం (RBI/DAY-NULM ప్రకారం ₹10–₹20 లక్షల వరకు పూచీకత్తు అవసరం లేదు; సకాలపు చెల్లింపుపై ₹10 లక్షల వరకు 100% వడ్డీ రీయింబర్స్‌మెంట్)."
+      },
+      "howToPay": {
+        "en": "No payment required to join or apply — Revolving Fund grants and interest subvention are transferred directly via DBT to the SHG bank account; loan EMIs are paid at the lending bank branch or via bank transfer.",
+        "te": "నమోదు లేదా దరఖాస్తుకు ఎలాంటి చెల్లింపు లేదు — RF గ్రాంట్ మరియు వడ్డీ రీయింబర్స్‌మెంట్ నేరుగా SHG బ్యాంకు ఖాతాలో DBT ద్వారా జమ అవుతాయి; రుణ వాయిదాలను బ్యాంకులో చెల్లించాలి."
+      },
+      "whereToAvail": {
+        "en": "Offline at Ward-level Slum Level Federations (SLFs), Town Level Federations (TLFs), GHMC Urban Community Development (UCD) Wing, and Municipal MEPMA Project Director Offices; tracked on efms.serp.telangana.gov.in/MEPMATG.",
+        "te": "వార్డు స్థాయి SLFలు, పట్టణ TLFలు, GHMC అర్బన్ కమ్యూనిటీ డెవలప్‌మెంట్ (UCD) విభాగం మరియు మున్సిపల్ MEPMA ప్రాజెక్ట్ డైరెక్టర్ కార్యాలయాలలో పొందవచ్చు; efms.serp.telangana.gov.in/MEPMATG లో ట్రాక్ చేయవచ్చు."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["SHG Linkage Tier / Grant", "Credit / Grant Limit", "Interest & Collateral Rule"],
+          "te": ["SHG విడత / గ్రాంట్", "రుణం / గ్రాంట్ పరిమితి", "వడ్డీ & పూచీకత్తు నిబంధన"]
+        },
+        "rows": {
+          "en": [
+            ["Revolving Fund (RF) Grant", "₹10,000 – ₹15,000 per SHG", "Non-repayable seed grant after 3–6 months Panchasutra"],
+            ["1st & 2nd Dose Bank Linkage", "₹1 Lakh – ₹5 Lakh per SHG", "0% collateral · 0% net interest on prompt repayment"],
+            ["Enhanced Interest-Free Ceiling", "Up to ₹10 Lakh per SHG", "Telangana Govt bears full interest for prompt-paying SHGs"],
+            ["Higher Enterprise Linkage (3rd+ Dose)", "₹10 Lakh – ₹20 Lakh+", "Collateral-free up to ₹20L under RBI NRLM/NULM norms"]
+          ],
+          "te": [
+            ["రివాల్వింగ్ ఫండ్ (RF) గ్రాంట్", "SHG కు ₹10,000 – ₹15,000", "3–6 నెలల పంచసూత్ర తర్వాత తిరిగి చెల్లించనక్కర్లేని గ్రాంట్"],
+            ["1వ & 2వ విడత బ్యాంకు లింకేజీ", "SHG కు ₹1 లక్ష – ₹5 లక్షలు", "పూచీకత్తు లేదు · సకాలపు చెల్లింపుపై 0% నికర వడ్డీ"],
+            ["పెంచిన వడ్డీ లేని రుణ పరిమితి", "SHG కు ₹10 లక్షల వరకు", "సకాలంలో చెల్లించే SHGల వడ్డీని పూర్తిగా ప్రభుత్వమే భరిస్తుంది"],
+            ["అధిక వ్యాపార రుణ విడత (3వ+)", "₹10 లక్షలు – ₹20 లక్షలు+", "RBI నిబంధనల ప్రకారం ₹20 లక్షల వరకు పూచీకత్తు రహితం"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Never default even by a single month on your SHG bank EMI—missing the due date disqualifies the group from Vaddi Leni Runalu (0% interest reimbursement) for that cycle and forces the group to bear full commercial interest.",
+        "te": "SHG బ్యాంకు వాయిదాను ఒక్క నెల కూడా ఆలస్యం చేయకండి—గడువు దాటితే ఆ కాలానికి వడ్డీ లేని రుణాల (0% వడ్డీ) రీయింబర్స్‌మెంట్ నిలిచిపోయి పూర్తి బ్యాంకు వడ్డీ భారం పడుతుంది."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": {
+            "en": "MEPMA Telangana — Urban SHG & eFMS Portal",
+            "te": "మెప్మా (MEPMA) తెలంగాణ — పట్టణ SHG & eFMS పోర్టల్"
+          },
+          "url": "https://efms.serp.telangana.gov.in/MEPMATG",
+          "goRef": "MA&UD Telangana MEPMA SHG Bank Linkage & Vaddi Leni Runalu (Up to ₹10L) Orders",
+          "verify": {
+            "en": "Check SHG profile, bank linkage status, Revolving Fund, and SLF/TLF federation records.",
+            "te": "SHG ప్రొఫైల్, బ్యాంకు లింకేజీ స్థితి, రివాల్వింగ్ ఫండ్ & SLF/TLF వివరాలు తనిఖీ చేయండి."
+          }
+        },
+        {
+          "type": "national",
+          "title": {
+            "en": "DAY-NULM — Deendayal Antyodaya Yojana National Urban Livelihoods Mission",
+            "te": "DAY-NULM — జాతీయ పట్టణ జీవనోపాధి మిషన్"
+          },
+          "url": "https://nulm.gov.in/",
+          "goRef": "MoHUA DAY-NULM Social Mobilisation & Institution Development (SM&ID) Guidelines",
+          "verify": {
+            "en": "Verify national Revolving Fund (₹10k–₹15k) and SHG interest subvention norms.",
+            "te": "రివాల్వింగ్ ఫండ్ మరియు SHG వడ్డీ రాయితీ కేంద్ర నిబంధనలను పరిశీలించండి."
+          }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "mepma-nulm-sep-micro-enterprise",
+      "deptId": "maud",
+      "kind": "opportunity",
+      "opportunitySector": "msme-industry",
+      "category": "opportunities-schemes",
+      "subcategoryId": "urban-micro-enterprise-sep",
+      "officeType": "praja-palana",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "MEPMA / DAY-NULM Self-Employment Loans: Individual (₹2L) & Group (₹10L) Micro-Enterprises",
+        "te": "MEPMA / DAY-NULM స్వయం ఉపాధి రుణాలు: వ్యక్తిగత (₹2 లక్షలు) & గ్రూప్ (₹10 లక్షలు) యూనిట్లు"
+      },
+      "summary": {
+        "en": "Subsidized bank loans for urban poor youth, artisans, and women SHG groups in Telangana to start tailoring, food-processing, retail, repair, or service micro-enterprises—up to ₹2 lakh under SEP-I and ₹10 lakh under SEP-G with interest subvention capping effective interest at 7% (and 4% for prompt women SHG groups).",
+        "te": "తెలంగాణలోని పట్టణ పేద యువత, హస్తకళాకారులు & మహిళా గ్రూపులు టైలరింగ్, ఫుడ్ ప్రాసెసింగ్, రిటైల్ లేదా సర్వీస్ యూనిట్లు పెట్టడానికి SEP-I కింద ₹2 లక్షలు & SEP-G కింద ₹10 లక్షల వరకు వడ్డీ రాయితీ రుణాలు (వడ్డీ భారం 7% లోపు; సకాలపు మహిళా గ్రూపులకు 4%)."
+      },
+      "facts": {
+        "en": [
+          { "label": "Fee / Subsidy", "value": "₹0 Fee · Interest capped at 7% (4% Women SHG)" },
+          { "label": "Benefit / Scope", "value": "SEP-I up to ₹2L · SEP-G up to ₹10L" },
+          { "label": "Apply Mode", "value": "MEPMA ULB Cell / DAY-NULM / Bank" },
+          { "label": "Helpline / SLA", "value": "ULB MEPMA Office · 30–45 Days Sanction" }
+        ],
+        "te": [
+          { "label": "ఫీజు / రాయితీ", "value": "₹0 ఫీజు · 7% వడ్డీ పరిమితి (మహిళా SHG 4%)" },
+          { "label": "ప్రయోజనం", "value": "SEP-I ₹2 లక్షల వరకు · SEP-G ₹10 లక్షల వరకు" },
+          { "label": "దరఖాస్తు విధానం", "value": "MEPMA ULB సెల్ / DAY-NULM / బ్యాంకు" },
+          { "label": "హెల్ప్‌లైన్ / గడువు", "value": "ULB MEPMA కార్యాలయం · 30–45 రోజులు" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Urban Poor Residency: Applicant must be an urban resident (18+ years) within GHMC or any Telangana Municipality, preferably from an urban poor / White Ration Card / SHG household (minimum 30% reserved for women, 15% SC, 7.5% ST, 3% PwD).",
+          "Individual vs Group Thresholds: SEP-I supports single entrepreneurs with project cost up to ₹2 lakh; SEP-G supports groups of 5+ members (at least 70% urban poor) with project cost up to ₹10 lakh.",
+          "Zero Collateral & Margin Money Waiver: Under DAY-NULM SEP guidelines, no collateral security is required, and margin money is waived for loans up to ₹50,000 (5%–10% margin for larger SEP-I/G units).",
+          "Required Documents: Aadhaar, Urban Residence/Ration Card, Simple Project Report / Quotation for machinery/stock, Passport Photos, Bank Account details, and SHG/Caste certificate (if applicable)."
+        ],
+        "te": [
+          "పట్టణ నివాస అర్హత: దరఖాస్తుదారు GHMC లేదా తెలంగాణ మున్సిపాలిటీ పరిధిలో నివసిస్తున్న 18+ ఏళ్ల పట్టణ పేద / తెల్ల రేషన్ కార్డు / SHG కుటుంబ సభ్యులై ఉండాలి (మహిళలకు 30%, SC 15%, ST 7.5%, దివ్యాంగులకు 3% ప్రాధాన్యత).",
+          "వ్యక్తిగత vs గ్రూప్ పరిమితులు: SEP-I కింద వ్యక్తిగత యూనిట్లకు ₹2 లక్షల వరకు, SEP-G కింద కనీసం 5 మంది సభ్యుల గ్రూపులకు ₹10 లక్షల వరకు ప్రాజెక్ట్ రుణం లభిస్తుంది.",
+          "పూచీకత్తు & మార్జిన్ మినహాయింపు: DAY-NULM నిబంధనల ప్రకారం పూచీకత్తు అవసరం లేదు; ₹50,000 వరకు మార్జిన్ మనీ మినహాయింపు (పెద్ద యూనిట్లకు 5%–10% మార్జిన్).",
+          "అవసరమైన పత్రాలు: ఆధార్, రేషన్ కార్డు/నివాస ఆధారం, యంత్రాలు/సరుకు కొటేషన్ లేదా ప్రాజెక్ట్ రిపోర్ట్, ఫోటోలు, బ్యాంకు ఖాతా వివరాలు & SHG/కుల ధృవపత్రం."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Step 1 — Prepare Simple Enterprise Plan: Decide your micro-enterprise activity (e.g., boutique, catering, e-rickshaw, Kirana, beauty parlour, mobile repair, food cart) and get an equipment/stock quotation.",
+          "Step 2 — Submit Application to MEPMA / ULB Task Force: Approach your GHMC UCD Circle or Municipal MEPMA Community Organiser to submit your SEP-I or SEP-G application on the DAY-NULM / MEPMA portal.",
+          "Step 3 — ULB Task Force Scrutiny & Bank Forwarding: The Municipal Task Force Committee screens viability and forwards recommended files directly to your local bank branch.",
+          "Step 4 — Sanction, EDPs & Interest Subvention: Complete free Entrepreneurship Development Programme (EDP) orientation if scheduled, receive loan disbursement into vendor/unit account, and get automatic interest subvention above 7%."
+        ],
+        "te": [
+          "దశ 1 — వ్యాపార ప్రణాళిక: మీరు ప్రారంభించాలనుకున్న యూనిట్ (టైలరింగ్, క్యాటరింగ్, కిరాణా, బ్యూటీ పార్లర్, మొబైల్ రిపేర్, ఫుడ్ కార్ట్) ఎంచుకుని యంత్రాలు/సరుకు కొటేషన్ తీసుకోండి.",
+          "దశ 2 — MEPMA / ULB లో దరఖాస్తు: GHMC UCD సర్కిల్ లేదా మున్సిపల్ MEPMA కమ్యూనిటీ ఆర్గనైజర్ ద్వారా DAY-NULM / MEPMA పోర్టల్‌లో SEP-I లేదా SEP-G దరఖాస్తు సమర్పించండి.",
+          "దశ 3 — టాస్క్ ఫోర్స్ పరిశీలన & బ్యాంకుకు సిఫార్సు: మున్సిపల్ టాస్క్ ఫోర్స్ కమిటీ ప్రాజెక్ట్ అర్హతను పరిశీలించి సిఫార్సు చేసిన దరఖాస్తులను సంబంధిత బ్యాంకుకు పంపుతుంది.",
+          "దశ 4 — రుణ మంజూరు & వడ్డీ రాయితీ: ఉచిత EDP శిక్షణ తర్వాత బ్యాంకు రుణం మంజూరవుతుంది; సకాలంలో వాయిదాలు చెల్లిస్తే 7% పైబడిన వడ్డీని ప్రభుత్వం భరిస్తుంది."
+        ]
+      },
+      "fees": {
+        "en": "₹0 — Free government entrepreneurship credit scheme (no application fee; interest subvention reimburses the gap between the bank's lending rate and 7% p.a., plus an additional 3% subvention bringing effective rate to 4% for prompt women SHGs).",
+        "te": "₹0 — పూర్తిగా ఉచిత ప్రభుత్వ స్వయం ఉపాధి రుణ పథకం (దరఖాస్తు ఫీజు లేదు; బ్యాంకు వడ్డీ రేటుకు మరియు 7% కి మధ్య ఉన్న తేడాను ప్రభుత్వం రాయితీగా చెల్లిస్తుంది; సకాలపు మహిళా SHG గ్రూపులకు అదనపు 3% రాయితీతో నికర వడ్డీ 4%)."
+      },
+      "howToPay": {
+        "en": "No payment required to apply — interest subvention is routed through the lending bank directly into the borrower's loan account; EMIs are repaid over 3–7 years per bank sanction terms.",
+        "te": "దరఖాస్తుకు ఎలాంటి చెల్లింపు అవసరం లేదు — వడ్డీ రాయితీ బ్యాంకు ద్వారా నేరుగా రుణ ఖాతాలో సర్దుబాటు అవుతుంది; రుణ వాయిదాలను 3–7 ఏళ్లలో బ్యాంకులో చెల్లించాలి."
+      },
+      "whereToAvail": {
+        "en": "Offline at GHMC Urban Community Development (UCD) Circle Offices and Municipal MEPMA Offices across all Telangana ULBs; scheme portal at nulm.gov.in and efms.serp.telangana.gov.in/MEPMATG.",
+        "te": "GHMC అర్బన్ కమ్యూనిటీ డెవలప్‌మెంట్ (UCD) సర్కిల్ కార్యాలయాలు మరియు అన్ని మున్సిపాలిటీలలోని MEPMA కార్యాలయాలలో పొందవచ్చు; పోర్టల్స్: nulm.gov.in మరియు efms.serp.telangana.gov.in/MEPMATG."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["SEP Component", "Max Project / Loan Limit", "Interest Subvention & Collateral"],
+          "te": ["SEP విభాగం", "గరిష్ట ప్రాజెక్ట్ / రుణ పరిమితి", "వడ్డీ రాయితీ & పూచీకత్తు"]
+        },
+        "rows": {
+          "en": [
+            ["SEP-I (Individual Micro-Enterprise)", "Up to ₹2,00,000", "Interest capped at 7% p.a. · 0% collateral"],
+            ["SEP-G (Group Enterprise — 5+ members)", "Up to ₹10,00,000", "Interest capped at 7% p.a. · 0% collateral"],
+            ["Women SHG Enterprise (Prompt Repayment)", "Up to ₹10,00,000 (SEP-G)", "Additional 3% subvention → 4% effective interest"],
+            ["Repayment Tenure & Moratorium", "3 to 7 years", "6–18 months initial moratorium depending on venture"]
+          ],
+          "te": [
+            ["SEP-I (వ్యక్తిగత మైక్రో-ఎంటర్‌ప్రైజ్)", "₹2,00,000 వరకు", "గరిష్టంగా 7% వార్షిక వడ్డీ · పూచీకత్తు లేదు"],
+            ["SEP-G (గ్రూప్ యూనిట్ — 5+ సభ్యులు)", "₹10,00,000 వరకు", "గరిష్టంగా 7% వార్షిక వడ్డీ · పూచీకత్తు లేదు"],
+            ["మహిళా SHG యూనిట్లు (సకాలపు చెల్లింపు)", "₹10,00,000 వరకు (SEP-G)", "అదనపు 3% రాయితీ → నికర వడ్డీ 4% మాత్రమే"],
+            ["తిరిగి చెల్లింపు కాలం & మారటోరియం", "3 నుండి 7 సంవత్సరాలు", "వ్యాపారం బట్టి 6–18 నెలల ప్రారంభ మారటోరియం"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Pair your MEPMA SEP application with a free Udyam MSME Registration (udyamregistration.gov.in) so banks classify your venture as Priority Sector Lending, speeding up sanction and CGTMSE guarantee coverage.",
+        "te": "మీ MEPMA SEP దరఖాస్తుతో పాటే ఉచిత ఉద్యమ్ (Udyam) MSME రిజిస్ట్రేషన్ చేసుకుంటే బ్యాంకులు దీనిని ప్రాధాన్యతా రంగ రుణంగా గుర్తించి త్వరగా మంజూరు చేస్తాయి."
+      },
+      "sources": [
+        {
+          "type": "national",
+          "title": {
+            "en": "DAY-NULM — Self-Employment Programme (SEP-I & SEP-G) Guidelines",
+            "te": "DAY-NULM — స్వయం ఉపాధి కార్యక్రమం (SEP-I & SEP-G) మార్గదర్శకాలు"
+          },
+          "url": "https://nulm.gov.in/",
+          "goRef": "MoHUA DAY-NULM Self-Employment Programme (SEP) Operational Guidelines",
+          "verify": {
+            "en": "Verify ₹2 lakh individual / ₹10 lakh group caps and 7% / 4% interest subvention rules.",
+            "te": "₹2 లక్షల వ్యక్తిగత / ₹10 లక్షల గ్రూప్ పరిమితులు & 7%/4% వడ్డీ రాయితీ నిబంధనలు చూడండి."
+          }
+        },
+        {
+          "type": "portal",
+          "title": {
+            "en": "MEPMA Telangana — Urban Livelihoods & Micro-Enterprise Portal",
+            "te": "మెప్మా (MEPMA) తెలంగాణ — పట్టణ జీవనోపాధి పోర్టల్"
+          },
+          "url": "https://efms.serp.telangana.gov.in/MEPMATG",
+          "goRef": "MA&UD Telangana MEPMA SEP Task Force & Bank Linkage Circulars",
+          "verify": {
+            "en": "Check ULB MEPMA contacts and district-wise SEP enterprise targets.",
+            "te": "పట్టణాల వారీగా MEPMA సంప్రదింపు వివరాలు & SEP లక్ష్యాలను పరిశీలించండి."
+          }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "online-property-mutation-ghmc-cdma",
+      "deptId": "maud",
+      "kind": "service",
+      "opportunitySector": null,
+      "category": "housing-property",
+      "subcategoryId": "property-tax-permits-lrs",
+      "officeType": "praja-palana",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "Online Property Tax Mutation (Name Transfer) in GHMC & CDMA Municipalities",
+        "te": "GHMC & CDMA మున్సిపాలిటీలలో ఆన్‌లైన్ ఆస్తి పన్ను మ్యూటేషన్ (పేరు మార్పు)"
+      },
+      "summary": {
+        "en": "Update municipal Property Tax (PTIN) ownership records after buying, gifting, or inheriting an urban flat or house in Telangana—covering instant SRO auto-mutation verification and manual online mutation for pre-2021 deeds or legal-heir transfers (0.1% mutation fee, min ₹3,000 in Corporations / ₹1,000 in Municipalities).",
+        "te": "తెలంగాణలో పట్టణ ఇల్లు లేదా ఫ్లాట్ కొనుగోలు, గిఫ్ట్ లేదా వారసత్వం తర్వాత మున్సిపల్ ఆస్తి పన్ను (PTIN) రికార్డులో పేరు మార్పు (మ్యూటేషన్)—SRO ఆటో-మ్యూటేషన్ తనిఖీ మరియు 2021 పూర్వపు డీడ్‌లు/వారసత్వ బదిలీలకు ఆన్‌లైన్ దరఖాస్తు విధానం."
+      },
+      "facts": {
+        "en": [
+          { "label": "Fee / Subsidy", "value": "0.1% of Value (Min ₹3,000 GHMC / ₹1,000 ULB)" },
+          { "label": "Benefit / Scope", "value": "Legal PTIN Ownership Update (Sale / Gift / Heir)" },
+          { "label": "Apply Mode", "value": "Auto via IGRS SRO · Online CDMA / MeeSeva" },
+          { "label": "Helpline / SLA", "value": "040-2111 1111 · 7–15 Working Days" }
+        ],
+        "te": [
+          { "label": "ఫీజు / రాయితీ", "value": "విలువలో 0.1% (కనీసం ₹3,000 GHMC / ₹1,000 ULB)" },
+          { "label": "ప్రయోజనం", "value": "PTIN లో అధికారిక యజమాని పేరు మార్పు" },
+          { "label": "దరఖాస్తు విధానం", "value": "IGRS ఆటో-మ్యూటేషన్ · ఆన్‌లైన్ CDMA / మీసేవ" },
+          { "label": "హెల్ప్‌లైన్ / గడువు", "value": "040-2111 1111 · 7–15 పని దినాలు" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Auto-Mutation vs Manual Mutation: Properties registered at a Telangana Sub-Registrar Office (SRO) after June 16, 2021 trigger digital auto-mutation to GHMC/CDMA—always verify PTIN name within 15 days and file manually if stuck or unlinked.",
+          "Pre-2021 Deeds, Court Decrees & Legal Heir Succession: Ownership transfers via older Sale/Gift Deeds, Partition Deeds, or Death-cum-Succession (without a fresh SRO sale deed) require an online manual Mutation application via MeeSeva / CDMA eMunicipal / GHMC.",
+          "Zero Property Tax Arrears Prerequisite: All pending GHMC or Municipal Property Tax dues on the PTIN must be cleared before the mutation order is approved.",
+          "Required Documents: Registered Sale/Gift/Settlement Deed, Link Documents, Latest Encumbrance Certificate (EC), Old PTIN Tax Receipt, Death & Family Member / Legal Heir Certificate (for succession), and Owner Aadhaar."
+        ],
+        "te": [
+          "ఆటో-మ్యూటేషన్ vs మాన్యువల్ మ్యూటేషన్: జూన్ 16, 2021 తర్వాత SRO లో రిజిస్టర్ అయిన ఆస్తులకు GHMC/CDMA కు ఆటోమేటిక్‌గా పేరు మార్పు డేటా వెళ్తుంది—15 రోజుల్లో PTIN పేరు సరిచూసుకుని మారకపోతే ఆన్‌లైన్‌లో దరఖాస్తు చేయాలి.",
+          "2021 పూర్వపు డీడ్‌లు & వారసత్వ బదిలీ: పాత సేల్/గిఫ్ట్ డీడ్‌లు, కోర్టు ఉత్తర్వులు లేదా వారసత్వ బదిలీలకు మీసేవ / CDMA ఇ-మున్సిపల్ / GHMC ద్వారా ఆన్‌లైన్ మ్యూటేషన్ తప్పనిసరి.",
+          "పన్ను బకాయిలు సున్నా షరతు: మ్యూటేషన్ ఆమోదం పొందడానికి ఆ PTIN పై ఉన్న పాత ఆస్తి పన్ను బకాయిలన్నీ పూర్తిగా చెల్లించి ఉండాలి.",
+          "అవసరమైన పత్రాలు: రిజిస్టర్డ్ సేల్/గిఫ్ట్ డీడ్, లింక్ డాక్యుమెంట్లు, తాజా EC, పాత PTIN పన్ను రసీదు, వారసత్వమైతే మరణ & ఫ్యామిలీ మెంబర్ సర్టిఫికెట్ మరియు యజమాని ఆధార్."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Step 1 — Clear Tax & Verify Auto-Mutation: Check your PTIN on onlinepayments.ghmc.gov.in or emunicipal.telangana.gov.in; clear any arrears and check if SRO registration already updated the owner name.",
+          "Step 2 — Submit Online Mutation Request: If manual mutation is needed, apply on emunicipal.telangana.gov.in (non-GHMC ULBs) or at a MeeSeva Centre (for GHMC Property Tax Mutation) with your PTIN and SRO Document Number.",
+          "Step 3 — Upload Deeds & Pay Mutation Fee: Upload PDF copies of Sale Deed, Link Documents, EC, and Death/Legal Heir proof (if applicable), then pay the statutory 0.1% mutation fee (subject to minimum slab).",
+          "Step 4 — Revenue Scrutiny & Proceedings: After verification by the GHMC Deputy Commissioner / Municipal Revenue Officer (7–15 days), download the digitally signed Mutation Proceeding and updated PTIN Tax Receipt."
+        ],
+        "te": [
+          "దశ 1 — బకాయిలు చెల్లించి ఆటో-మ్యూటేషన్ చూడండి: onlinepayments.ghmc.gov.in లేదా emunicipal.telangana.gov.in లో PTIN తనిఖీ చేసి బకాయిలు చెల్లించండి; పేరు అప్‌డేట్ అయిందో లేదో చూడండి.",
+          "దశ 2 — ఆన్‌లైన్ మ్యూటేషన్ దరఖాస్తు: పేరు మారకపోతే లేదా పాత/వారసత్వ ఆస్తి అయితే emunicipal.telangana.gov.in (మున్సిపాలిటీలు) లో లేదా మీసేవ కేంద్రంలో (GHMC) దరఖాస్తు చేయండి.",
+          "దశ 3 — పత్రాల అప్‌లోడ్ & ఫీజు చెల్లింపు: సేల్ డీడ్, లింక్ డాక్యుమెంట్లు, EC (మరియు వారసత్వ పత్రాలు) అప్‌లోడ్ చేసి 0.1% మ్యూటేషన్ ఫీజు చెల్లించండి.",
+          "దశ 4 — అధికారుల తనిఖీ & ప్రొసీడింగ్స్: GHMC డిప్యూటీ కమిషనర్ / మున్సిపల్ రెవెన్యూ అధికారి 7–15 రోజుల్లో ఆమోదించిన తర్వాత డిజిటల్ మ్యూటేషన్ ప్రొసీడింగ్ & కొత్త PTIN రసీదు డౌన్‌లోడ్ చేసుకోండి."
+        ]
+      },
+      "fees": {
+        "en": "0.1% of the registered market value of the property OR ₹3,000 in Municipal Corporations (GHMC, GWMC, etc.) / ₹1,000 in Municipalities, whichever is higher (plus ₹45–₹62 MeeSeva user charge if filed at a kiosk).",
+        "te": "ఆస్తి రిజిస్ట్రేషన్/మార్కెట్ విలువలో 0.1% లేదా మున్సిపల్ కార్పొరేషన్లలో (GHMC, GWMC మొదలైనవి) కనీసం ₹3,000 / మున్సిపాలిటీలలో కనీసం ₹1,000—వీటిలో ఏది ఎక్కువైతే అది (మీసేవలో ₹45–₹62 సర్వీస్ ఛార్జి అదనం)."
+      },
+      "howToPay": {
+        "en": "For new SRO registrations, mutation fee is collected seamlessly during IGRS slot/registration; for manual mutations, pay via UPI, NetBanking, Debit/Credit Card, or T-Wallet on CDMA eMunicipal / MeeSeva Counter.",
+        "te": "కొత్త SRO రిజిస్ట్రేషన్లలో ఫీజు IGRS వద్దే వసూలు అవుతుంది; మాన్యువల్ మ్యూటేషన్‌కు CDMA ఇ-మున్సిపల్ పోర్టల్ లేదా మీసేవ కౌంటర్లో UPI, నెట్‌బ్యాంకింగ్, కార్డు లేదా T-Wallet ద్వారా చెల్లించాలి."
+      },
+      "whereToAvail": {
+        "en": "Online at emunicipal.telangana.gov.in (all 140+ ULBs) and onlinepayments.ghmc.gov.in; offline at MeeSeva Centres, GHMC Circle Offices, and Municipal Revenue Sections.",
+        "te": "emunicipal.telangana.gov.in (140+ మున్సిపాలిటీలు) మరియు onlinepayments.ghmc.gov.in లో ఆన్‌లైన్‌లో; భౌతికంగా మీసేవ కేంద్రాలు, GHMC సర్కిల్ కార్యాలయాలు మరియు మున్సిపల్ రెవెన్యూ విభాగాలలో పొందవచ్చు."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["ULB Category / Transfer Type", "Statutory Mutation Fee", "Processing Mode & SLA"],
+          "te": ["మున్సిపల్ వర్గం / బదిలీ రకం", "చట్టబద్ధ మ్యూటేషన్ ఫీజు", "ప్రక్రియ & గడువు"]
+        },
+        "rows": {
+          "en": [
+            ["Municipal Corporations (GHMC, GWMC, etc.)", "0.1% of market value OR ₹3,000 (whichever higher)", "Auto via SRO (15 days) / MeeSeva manual"],
+            ["Municipalities (CDMA Towns)", "0.1% of market value OR ₹1,000 (whichever higher)", "Online on CDMA eMunicipal · 7–15 days"],
+            ["SRO Auto-Mutation (Post-June 2021 Deeds)", "Collected during SRO registration", "Automatic digital push from IGRS to PTIN"],
+            ["Legal Heir / Death Succession Mutation", "Standard slab (₹1,000 / ₹3,000 min)", "Requires Death + Family Member Certificate"]
+          ],
+          "te": [
+            ["మున్సిపల్ కార్పొరేషన్లు (GHMC, GWMC)", "మార్కెట్ విలువలో 0.1% లేదా ₹3,000 (ఏది ఎక్కువైతే అది)", "SRO ఆటో (15 రోజులు) / మీసేవ మాన్యువల్"],
+            ["మున్సిపాలిటీలు (CDMA పట్టణాలు)", "మార్కెట్ విలువలో 0.1% లేదా ₹1,000 (ఏది ఎక్కువైతే అది)", "CDMA ఇ-మున్సిపల్ ఆన్‌లైన్ · 7–15 రోజులు"],
+            ["SRO ఆటో-మ్యూటేషన్ (జూన్ 2021 తర్వాత)", "SRO రిజిస్ట్రేషన్ సమయంలోనే వసూలు", "IGRS నుండి PTIN కు ఆటోమేటిక్ డేటా బదిలీ"],
+            ["వారసత్వ / మరణ తదనంతర మ్యూటేషన్", "సాధారణ శ్లాబ్ (₹1,000 / ₹3,000 కనీసం)", "మరణ & ఫ్యామిలీ మెంబర్ సర్టిఫికెట్ తప్పనిసరి"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Even when your SRO Sale Deed includes auto-mutation, log into the GHMC/CDMA portal 15 days after registration to download a fresh Property Tax receipt showing YOUR name—and simultaneously update your HMWSSB/CDMA water tap and TSSPDCL/TGNPDCL electricity meter names.",
+        "te": "SRO లో ఆటో-మ్యూటేషన్ అయినప్పటికీ, రిజిస్ట్రేషన్ తర్వాత 15 రోజులకు GHMC/CDMA పోర్టల్‌లో మీ పేరుతో కొత్త ఆస్తి పన్ను రసీదు వచ్చిందో లేదో తప్పక సరిచూసుకోండి—అలాగే నల్లా & కరెంట్ మీటర్ పేర్లు కూడా మార్చుకోండి."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": {
+            "en": "CDMA eMunicipal Telangana — Property Tax & Online Mutation",
+            "te": "CDMA ఇ-మున్సిపల్ తెలంగాణ — ఆస్తి పన్ను & ఆన్‌లైన్ మ్యూటేషన్"
+          },
+          "url": "https://emunicipal.telangana.gov.in",
+          "goRef": "G.O.Ms.No. 184 MA&UD & Telangana Municipalities Act, 2019 (Uniform Mutation Fee)",
+          "verify": {
+            "en": "Submit online mutation applications, verify PTIN ownership, and download digital mutation orders.",
+            "te": "ఆన్‌లైన్ మ్యూటేషన్ దరఖాస్తు, PTIN యజమాని పేరు తనిఖీ & డిజిటల్ ఉత్తర్వుల కోసం చూడండి."
+          }
+        },
+        {
+          "type": "portal",
+          "title": {
+            "en": "GHMC Online Payments — PTIN Ownership & Receipts Check",
+            "te": "GHMC ఆన్‌లైన్ పేమెంట్స్ — PTIN యజమాని & రసీదుల తనిఖీ"
+          },
+          "url": "https://onlinepayments.ghmc.gov.in/PTax/PT_Recipts_Main",
+          "goRef": "GHMC Act, 1955 (Sec. 207–208 Assessment Book Transfer of Title)",
+          "verify": {
+            "en": "Verify updated owner name on Greater Hyderabad PTIN and clear arrears before mutation.",
+            "te": "గ్రేటర్ హైదరాబాద్ PTIN పై యజమాని పేరు & బకాయిల వివరాలను తనిఖీ చేయండి."
+          }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "ghmc-cdma-advertisement-hoarding-permit",
+      "deptId": "maud",
+      "kind": "service",
+      "opportunitySector": null,
+      "category": "business-commerce",
+      "subcategoryId": "sector-licences",
+      "officeType": "labour-business",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "GHMC & Municipal Advertisement, Shop Glow-Sign & Hoarding Permits",
+        "te": "GHMC & మున్సిపల్ ప్రకటనలు, దుకాణం గ్లో-సైన్ బోర్డులు & హోర్డింగ్ అనుమతులు"
+      },
+      "summary": {
+        "en": "Mandatory municipal permission and annual advertisement fee rules for shop fascia boards (>15% / non-exempt sizes), illuminated glow-signs, unipoles, digital LED screens, and hoardings in GHMC and Telangana municipalities—preventing ₹10,000–₹1,00,000+ unauthorised hoarding penalties and dismantling.",
+        "te": "GHMC మరియు తెలంగాణ మున్సిపాలిటీలలో దుకాణం ఫాసియా బోర్డులు, గ్లో-సైన్ బోర్డులు, యూనిపోల్స్, LED స్క్రీన్లు మరియు హోర్డింగ్‌లకు తప్పనిసరి మున్సిపల్ అనుమతి & వార్షిక ప్రకటన ఫీజు నిబంధనలు—అక్రమ బోర్డులపై భారీ జరిమానాలు & తొలగింపు చర్యలను నివారించే విధానం."
+      },
+      "facts": {
+        "en": [
+          { "label": "Fee / Subsidy", "value": "Per Sq. Ft / Sq. M by Zone & Illumination" },
+          { "label": "Benefit / Scope", "value": "Legal Shop Signage, Unipoles & Hoardings" },
+          { "label": "Apply Mode", "value": "Online GHMC / CDMA ULB Advt Wing" },
+          { "label": "Helpline / SLA", "value": "040-2111 1111 · 15–30 Days Approval" }
+        ],
+        "te": [
+          { "label": "ఫీజు / రాయితీ", "value": "జోన్ & లైటింగ్ బట్టి చ.అడుగు / చ.మీ ఆధారంగా" },
+          { "label": "ప్రయోజనం", "value": "చట్టబద్ధ దుకాణ బోర్డులు, యూనిపోల్స్ & హోర్డింగ్‌లు" },
+          { "label": "దరఖాస్తు విధానం", "value": "ఆన్‌లైన్ GHMC / CDMA ప్రకటన విభాగం" },
+          { "label": "హెల్ప్‌లైన్ / గడువు", "value": "040-2111 1111 · 15–30 రోజుల్లో ఆమోదం" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Prior Written Permission Mandatory: Under the GHMC Act (Sec. 420–421) and Telangana Municipalities Act, 2019, displaying any commercial hoarding, unipole, rooftop sign, LED screen, or banner visible from a public street requires prior municipal permission.",
+          "Shop Nameboard vs Paid Advertisement: A single modest shop nameboard stating only the trade name on the premises usually falls under basic Trade Licence norms—however, illuminated glow-signs, third-party brand logos (e.g., mobile/cement/beverage branding), or oversized boards attract separate Advertisement Fee.",
+          "Structural Stability & Height Limits: Rooftop/wall hoardings and unipoles require a certified Structural Engineer stability certificate, owner/landlord NOC, and compliance with traffic/disaster-safety setbacks (zero flex banners on public dividers/poles).",
+          "Required Documents: Active GHMC/ULB Trade Licence (TIN), Property Tax PTIN receipt, Site Layout & Exact Dimensions (sq. ft.), Building Owner NOC, Structural Stability Certificate (for hoardings/unipoles), and Design Mockup."
+        ],
+        "te": [
+          "ముందస్తు అనుమతి తప్పనిసరి: GHMC చట్టం (సెక్షన్ 420–421) మరియు తెలంగాణ మున్సిపాలిటీల చట్టం, 2019 ప్రకారం ప్రజలకు కనిపించేలా హోర్డింగ్‌లు, యూనిపోల్స్, రూఫ్‌టాప్ సైన్లు, LED స్క్రీన్లు లేదా బ్యానర్లు పెట్టడానికి ముందస్తు మున్సిపల్ అనుమతి తప్పనిసరి.",
+          "దుకాణ బోర్డు vs ప్రకటన పన్ను: దుకాణం ముందు కేవలం దుకాణం పేరు ఉన్న సాధారణ బోర్డు కాకుండా, గ్లో-సైన్ బోర్డులు, మూడవ పక్ష బ్రాండ్ లోగోలు లేదా పెద్ద బోర్డులకు ప్రత్యేక ప్రకటన ఫీజు వర్తిస్తుంది.",
+          "స్ట్రక్చరల్ స్టెబిలిటీ నిబంధన: హోర్డింగ్‌లు & యూనిపోల్స్‌కు స్ట్రక్చరల్ ఇంజనీర్ ధృవీకరణ పత్రం, భవన యజమాని NOC మరియు ట్రాఫిక్ భద్రత ప్రమాణాలు తప్పనిసరి (రోడ్డు డివైడర్లపై ఫ్లెక్సీలు పూర్తిగా నిషేధం).",
+          "అవసరమైన పత్రాలు: యాక్టివ్ ట్రేడ్ లైసెన్స్ (TIN), PTIN రసీదు, బోర్డు కొలతలు (చ.అడుగులు), యజమాని NOC, స్ట్రక్చరల్ స్టెబిలిటీ సర్టిఫికెట్ మరియు డిజైన్ నమూనా."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Step 1 — Measure & Classify Display: Determine exact display area (length × breadth in sq. ft./sq. m) and category (non-illuminated shop fascia, illuminated glow-sign, digital LED, unipole, or temporary event hoarding).",
+          "Step 2 — Obtain Structural & Owner NOCs: For hoardings/unipoles, get a licensed Structural Engineer safety certificate and written consent from the building/land owner.",
+          "Step 3 — Apply via GHMC / Municipal Advertisement Wing: Submit the advertisement permission form with Trade Licence TIN, PTIN, photos, and dimensions via GHMC Head/Zonal Office (AdMIRE / Advertisement Wing) or CDMA ULB portal.",
+          "Step 4 — Pay Annual Fee & Display Permit Number: Pay the calculated advertisement fee online or via demand challan, receive the QR/Permit Number, and display the permit ID visibly on the hoarding corner."
+        ],
+        "te": [
+          "దశ 1 — కొలతలు & వర్గీకరణ: బోర్డు లేదా హోర్డింగ్ ఖచ్చితమైన విస్తీర్ణం (చ.అడుగులు/చ.మీ) మరియు రకం (నాన్-లైటెడ్, గ్లో-సైన్, LED, యూనిపోల్) నిర్ధారించుకోండి.",
+          "దశ 2 — NOC & స్ట్రక్చరల్ సర్టిఫికెట్: హోర్డింగ్‌లు/యూనిపోల్స్ కోసం స్ట్రక్చరల్ ఇంజనీర్ భద్రతా పత్రం మరియు భవన/స్థల యజమాని NOC తీసుకోండి.",
+          "దశ 3 — మున్సిపల్ ప్రకటన విభాగంలో దరఖాస్తు: ట్రేడ్ లైసెన్స్ TIN, PTIN, ఫోటోలు & కొలతలతో GHMC ప్రకటన విభాగం (AdMIRE) లేదా CDMA ULB పోర్టల్/కార్యాలయంలో దరఖాస్తు చేయండి.",
+          "దశ 4 — ఫీజు చెల్లింపు & పర్మిట్ ప్రదర్శన: నిర్ధారిత ప్రకటన ఫీజును ఆన్‌లైన్‌లో లేదా చలాన్ ద్వారా చెల్లించి పర్మిట్ నంబర్ పొంది, బోర్డు మూలలో స్పష్టంగా ప్రదర్శించండి."
+        ]
+      },
+      "fees": {
+        "en": "Calculated per sq. ft. / sq. m per annum based on road/zone classification (Prime Commercial Corridors vs Secondary Roads) and display type (non-illuminated, illuminated/glow-sign, or digital LED), as notified in the ULB/GHMC Advertisement Fee Schedule.",
+        "te": "రహదారి/జోన్ వర్గీకరణ (ప్రధాన వాణిజ్య రోడ్లు vs సాధారణ రోడ్లు) మరియు బోర్డు రకం (సాధారణ, గ్లో-సైన్, డిజిటల్ LED) ఆధారంగా చ.అడుగు / చ.మీ కు వార్షిక ప్రకటన ఫీజు వసూలు చేస్తారు."
+      },
+      "howToPay": {
+        "en": "Online via GHMC Online Payments / AdMIRE portal (UPI, NetBanking, Cards) or Demand Draft / e-Challan at GHMC Zonal Office & Municipal Treasury counters.",
+        "te": "GHMC ఆన్‌లైన్ పేమెంట్స్ / AdMIRE పోర్టల్ ద్వారా (UPI, నెట్‌బ్యాంకింగ్, కార్డులు) లేదా GHMC జోనల్ / మున్సిపల్ కార్యాలయ కౌంటర్లలో డిమాండ్ డ్రాఫ్ట్ / ఇ-చలాన్ ద్వారా చెల్లించాలి."
+      },
+      "whereToAvail": {
+        "en": "Online via ghmc.gov.in / onlinepayments.ghmc.gov.in and emunicipal.telangana.gov.in; physical applications at GHMC Advertisement Wing (Head Office, Tank Bund / Zonal Offices) and respective Municipal Commissioners' Offices.",
+        "te": "ghmc.gov.in / onlinepayments.ghmc.gov.in మరియు emunicipal.telangana.gov.in ద్వారా ఆన్‌లైన్‌లో; భౌతికంగా GHMC ప్రకటన విభాగం (ట్యాంక్ బండ్ ప్రధాన కార్యాలయం / జోనల్ కార్యాలయాలు) మరియు సంబంధిత మున్సిపల్ కార్యాలయాలలో పొందవచ్చు."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Advertisement / Signage Type", "Permit & Fee Rule", "Compliance Warning"],
+          "te": ["ప్రకటన / బోర్డు రకం", "అనుమతి & ఫీజు నియమం", "హెచ్చరిక / జరిమానా"]
+        },
+        "rows": {
+          "en": [
+            ["Own Shop Nameboard (Non-illuminated, basic size)", "Covered under basic shop norms; check local ULB size cap", "Oversized boards require Advertisement Fee"],
+            ["Illuminated Glow-Sign / Brand Co-branded Fascia", "Annual per sq. ft. Advertisement Fee by road tier", "Must display valid TIN & paid Advt receipt"],
+            ["Commercial Hoardings / Unipoles / LED Screens", "Zone-wise annual per sq. ft. fee + Stability Cert", "Unpermitted structures dismantled + heavy fine"],
+            ["Unauthorized Flex Banners / Wall Posters / Pole Ads", "Strictly prohibited across GHMC & ULBs", "Instant seizure + compounding fine via EV&DM / HYDRAA"]
+          ],
+          "te": [
+            ["దుకాణం పేరు బోర్డు (సాధారణ పరిమాణం)", "ప్రాథమిక దుకాణ నిబంధనల పరిధిలో ఉంటుంది", "పరిమితి దాటిన బోర్డులకు ప్రకటన ఫీజు వర్తిస్తుంది"],
+            ["గ్లో-సైన్ / ఇతర బ్రాండ్ లోగో బోర్డులు", "రోడ్డు శ్రేణి ప్రకారం చ.అడుగుకు వార్షిక ఫీజు", "TIN మరియు ప్రకటన రసీదు కలిగి ఉండాలి"],
+            ["వాణిజ్య హోర్డింగ్‌లు / యూనిపోల్స్ / LED స్క్రీన్లు", "జోన్ ప్రకారం వార్షిక ఫీజు + స్టెబిలిటీ సర్టిఫికెట్", "అనుమతి లేకుంటే కూల్చివేత + భారీ జరిమానా"],
+            ["అక్రమ ఫ్లెక్సీలు / గోడ పోస్టర్లు / పోల్ ప్రకటనలు", "GHMC & మున్సిపాలిటీలలో పూర్తిగా నిషేధం", "తక్షణ తొలగింపు + EV&DM / HYDRAA ద్వారా జరిమానా"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Before letting a brand distributor mount a free illuminated shop board with their product logo above your store, clarify in writing who pays the annual GHMC/Municipal Advertisement Fee—notices and fines are issued against the shop's PTIN/TIN holder.",
+        "te": "ఏదైనా కంపెనీ తమ బ్రాండ్ లోగోతో మీ దుకాణం పైన ఉచితంగా గ్లో-సైన్ బోర్డు పెడతామంటే, దాని వార్షిక GHMC/మున్సిపల్ ప్రకటన ఫీజు ఎవరు కట్టాలో ముందుగా లిఖితపూర్వకంగా తేల్చుకోండి—జరిమానా నోటీసులు దుకాణ యజమానిపైనే వస్తాయి."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": {
+            "en": "GHMC Official Portal — Advertisement & Trade Licensing Wing",
+            "te": "GHMC అధికారిక పోర్టల్ — ప్రకటన & ట్రేడ్ లైసెన్సింగ్ విభాగం"
+          },
+          "url": "https://www.ghmc.gov.in",
+          "goRef": "GHMC Act, 1955 (Sec. 420–421 Advertisement Tax/Permission) & GHMC Advertisement Policy",
+          "verify": {
+            "en": "Verify authorized hoarding zones, annual fee schedules, and enforcement guidelines.",
+            "te": "అధికారిక హోర్డింగ్ జోన్లు, వార్షిక ఫీజు పట్టిక & నిబంధనలను పరిశీలించండి."
+          }
+        },
+        {
+          "type": "portal",
+          "title": {
+            "en": "CDMA Telangana — Municipal Advertisement & Trade Rules",
+            "te": "CDMA తెలంగాణ — మున్సిపల్ ప్రకటన & ట్రేడ్ నిబంధనలు"
+          },
+          "url": "https://cdma.telangana.gov.in",
+          "goRef": "Telangana Municipalities Act, 2019 (Sec. 114–118 Advertisement Regulations)",
+          "verify": {
+            "en": "Check non-GHMC municipality signage rules and online municipal fee services.",
+            "te": "GHMC వెలుపలి మున్సిపాలిటీల ప్రకటన నిబంధనలు & ఆన్‌లైన్ ఫీజు వివరాలు చూడండి."
+          }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "ghmc-municipal-community-hall-booking",
+      "deptId": "maud",
+      "kind": "service",
+      "opportunitySector": null,
+      "category": "utilities-civic",
+      "subcategoryId": "water-civic-sand",
+      "officeType": "praja-palana",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "GHMC & Municipal Community / Marriage Hall Online Booking",
+        "te": "GHMC & మున్సిపల్ కమ్యూనిటీ / కళ్యాణ మండపాల ఆన్‌లైన్ బుకింగ్"
+      },
+      "summary": {
+        "en": "Book affordable government-owned GHMC Multipurpose Function Halls and Municipal Community Halls across Telangana for weddings, receptions, and family events—at fixed tariffs of ₹10,000–₹20,000/day (plus 18% GST and refundable deposit), saving up to 70% compared to private function halls.",
+        "te": "తెలంగాణ అంతటా పెళ్లిళ్లు, రిసెప్షన్లు మరియు కుటుంబ వేడుకల కోసం GHMC మల్టీపర్పస్ ఫంక్షన్ హాళ్లు మరియు మున్సిపల్ కమ్యూనిటీ హాళ్లను రోజుకు ₹10,000–₹20,000 (+18% GST & రిఫండబుల్ డిపాజిట్) స్థిర ధరలకే ఆన్‌లైన్‌లో బుక్ చేసుకోండి."
+      },
+      "facts": {
+        "en": [
+          { "label": "Fee / Subsidy", "value": "₹10,000 – ₹20,000/day (+18% GST · 50% Half-Day)" },
+          { "label": "Benefit / Scope", "value": "Subsidized Civic Halls for Weddings & Events" },
+          { "label": "Apply Mode", "value": "Online GHMC / CDMA eMunicipal Portal" },
+          { "label": "Helpline / SLA", "value": "040-2111 1111 · Instant Slot Confirmation" }
+        ],
+        "te": [
+          { "label": "ఫీజు / రాయితీ", "value": "రోజుకు ₹10,000 – ₹20,000 (+18% GST · సగం రోజు 50%)" },
+          { "label": "ప్రయోజనం", "value": "తక్కువ ధరలో వివాహ & శుభకార్య మండపాలు" },
+          { "label": "దరఖాస్తు విధానం", "value": "ఆన్‌లైన్ GHMC / CDMA ఇ-మున్సిపల్ పోర్టల్" },
+          { "label": "హెల్ప్‌లైన్ / గడువు", "value": "040-2111 1111 · తక్షణ స్లాట్ నిర్ధారణ" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Open to All Urban Citizens: Any resident can book a GHMC Community/Multipurpose Hall or Municipal Function Hall on a transparent first-come, first-served basis for weddings, engagements, community meetings, or cultural events.",
+          "Shift & Full-Day Options: GHMC halls support full-day (24-hour) or half-day shift bookings (50% of daily rent), subject to calendar availability.",
+          "Mandatory Civic Rules: Single-use plastics are prohibited inside municipal halls; music/loudspeakers must stop by 10:00 PM per Police & Pollution norms; premises must be handed over undamaged to claim the 30% security deposit refund.",
+          "Required Documents: Applicant Aadhaar Card, Residence Proof, Active Mobile Number (for OTP), and Event Invitation / Purpose declaration."
+        ],
+        "te": [
+          "పౌరులందరికీ అవకాశం: హైదరాబాద్ & అన్ని మున్సిపాలిటీలలోని నివాసితులు వివాహాలు, నిశ్చితార్థాలు, సామాజిక కార్యక్రమాల కోసం ఫస్ట్-కమ్ ఫస్ట్-సర్వ్డ్ పద్ధతిలో బుక్ చేసుకోవచ్చు.",
+          "పూర్తి రోజు & సగం రోజు సదుపాయం: ఖాళీని బట్టి పూర్తి రోజు (24 గంటలు) లేదా సగం రోజు షిఫ్ట్ (అద్దెలో 50%) బుకింగ్ సదుపాయం ఉంటుంది.",
+          "తప్పనిసరి నిబంధనలు: హాళ్లలో సింగిల్-యూజ్ ప్లాస్టిక్ నిషేధం; రాత్రి 10 గంటల తర్వాత లౌడ్‌స్పీకర్లు ఆపాలి; హాల్‌కు నష్టం లేకుండా అప్పగిస్తేనే 30% సెక్యూరిటీ డిపాజిట్ వాపసు వస్తుంది.",
+          "అవసరమైన పత్రాలు: దరఖాస్తుదారు ఆధార్ కార్డు, చిరునామా ఆధారం, మొబైల్ నంబర్ (OTP కోసం) మరియు వేడుక వివరాలు."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Step 1 — Check Live Availability: Visit onlinepayments.ghmc.gov.in (GHMC) or emunicipal.telangana.gov.in (CDMA Municipalities) → Citizen Services → Community / Function Hall Booking.",
+          "Step 2 — Select Hall & Date: Filter by Circle/Ward or Municipality, check hall plinth capacity (<2,000 / 2,000–4,000 / >4,000 sq. yds), and pick an available green date slot.",
+          "Step 3 — Upload ID & Pay Online: Enter applicant Aadhaar, mobile OTP, and event details; pay rent + 18% GST + 20% sanitation fee + 30% refundable security deposit online.",
+          "Step 4 — Download Allotment & Claim Deposit Refund: Present the digital allotment letter to the Hall Caretaker on event day; after post-event inspection, the 30% security deposit is refunded to your bank account."
+        ],
+        "te": [
+          "దశ 1 — ఖాళీ తేదీల తనిఖీ: onlinepayments.ghmc.gov.in (GHMC) లేదా emunicipal.telangana.gov.in (మున్సిపాలిటీలు) → Citizen Services → Community Hall Booking తెరవండి.",
+          "దశ 2 — హాల్ & తేదీ ఎంపిక: మీ సర్కిల్/వార్డు లేదా పట్టణంలోని హాల్ పరిమాణం (<2,000 / 2,000–4,000 / >4,000 చ.గజాలు) చూసి ఖాళీగా ఉన్న తేదీని ఎంచుకోండి.",
+          "దశ 3 — ఆన్‌లైన్ చెల్లింపు: ఆధార్, మొబైల్ OTP & వేడుక వివరాలు నమోదు చేసి అద్దె + 18% GST + 20% పారిశుధ్య ఛార్జి + 30% రిఫండబుల్ డిపాజిట్ చెల్లించండి.",
+          "దశ 4 — అలాట్‌మెంట్ & డిపాజిట్ వాపసు: వేడుక రోజున డిజిటల్ బుకింగ్ పత్రాన్ని కేర్‌టేకర్‌కు చూపించండి; కార్యక్రమం తర్వాత తనిఖీ పూర్తయ్యాక 30% సెక్యూరిటీ డిపాజిట్ తిరిగి బ్యాంకు ఖాతాలో జమ అవుతుంది."
+        ]
+      },
+      "fees": {
+        "en": "GHMC fixed rent by plot/hall size: ₹10,000/day (<2,000 sq. yds), ₹15,000/day (2,000–4,000 sq. yds), ₹20,000/day (>4,000 sq. yds) plus 18% GST, 20% non-refundable sanitation charge, and 30% refundable security deposit (50% rent for half-day shift). Non-GHMC municipal halls charge lower ULB-specific rates.",
+        "te": "GHMC స్థిర అద్దె: ₹10,000/రోజు (<2,000 చ.గ.), ₹15,000/రోజు (2,000–4,000 చ.గ.), ₹20,000/రోజు (>4,000 చ.గ.) + 18% GST, 20% పారిశుధ్య ఛార్జి మరియు 30% రిఫండబుల్ సెక్యూరిటీ డిపాజిట్ (సగం రోజుకు 50% అద్దె). ఇతర మున్సిపాలిటీలలో ఇంకా తక్కువ ధరలు ఉంటాయి."
+      },
+      "howToPay": {
+        "en": "Online via UPI, NetBanking, Debit/Credit Card, or T-Wallet on GHMC Online Payments / CDMA eMunicipal Portal (no cash accepted for hall reservation).",
+        "te": "GHMC ఆన్‌లైన్ పేమెంట్స్ లేదా CDMA ఇ-మున్సిపల్ పోర్టల్‌లో UPI, నెట్‌బ్యాంకింగ్, డెబిట్/క్రెడిట్ కార్డు లేదా T-Wallet ద్వారా మాత్రమే ఆన్‌లైన్‌లో చెల్లించాలి."
+      },
+      "whereToAvail": {
+        "en": "Online at onlinepayments.ghmc.gov.in (GHMC) and emunicipal.telangana.gov.in (all other municipalities); physical hall inspection via GHMC Circle Offices and Municipal Offices.",
+        "te": "onlinepayments.ghmc.gov.in (GHMC) మరియు emunicipal.telangana.gov.in (ఇతర మున్సిపాలిటీలు) లో ఆన్‌లైన్‌లో; హాల్ ప్రత్యక్ష పరిశీలన కోసం GHMC సర్కిల్ లేదా మున్సిపల్ కార్యాలయాలను సంప్రదించవచ్చు."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["GHMC Hall Size / Fee Component", "Standard Rate / Percentage", "Booking & Refund Rule"],
+          "te": ["GHMC హాల్ పరిమాణం / ఫీజు అంశం", "అధికారిక ధర / శాతం", "బుకింగ్ & వాపసు నియమం"]
+        },
+        "rows": {
+          "en": [
+            ["Small Hall (<2,000 sq. yds)", "₹10,000 / day (+ 18% GST)", "50% rent (₹5,000 + GST) for half-day shift"],
+            ["Medium Hall (2,000 – 4,000 sq. yds)", "₹15,000 / day (+ 18% GST)", "Ideal for 300–500 guest weddings/events"],
+            ["Large Hall (>4,000 sq. yds)", "₹20,000 / day (+ 18% GST)", "Large multipurpose function complexes"],
+            ["Sanitation & Security Deposit", "20% Sanitation + 30% Deposit", "20% non-refundable; 30% refunded post-event"]
+          ],
+          "te": [
+            ["చిన్న హాల్ (<2,000 చ.గజాలు)", "రోజుకు ₹10,000 (+ 18% GST)", "సగం రోజు షిఫ్ట్‌కు 50% అద్దె (₹5,000 + GST)"],
+            ["మధ్యస్థ హాల్ (2,000 – 4,000 చ.గజాలు)", "రోజుకు ₹15,000 (+ 18% GST)", "300–500 మంది అతిథుల వేడుకలకు అనుకూలం"],
+            ["పెద్ద హాల్ (>4,000 చ.గజాలు)", "రోజుకు ₹20,000 (+ 18% GST)", "పెద్ద మల్టీపర్పస్ ఫంక్షన్ హాళ్లు"],
+            ["పారిశుధ్య ఛార్జి & సెక్యూరిటీ డిపాజిట్", "20% పారిశుధ్యం + 30% డిపాజిట్", "20% తిరిగి రాదు; 30% వేడుక తర్వాత వాపసు"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Visit the physical hall with the GHMC Circle Caretaker BEFORE paying online to check kitchen space, power backup/generator charges, and parking capacity—electricity/generator charges are usually separate from base hall rent.",
+        "te": "ఆన్‌లైన్‌లో బుక్ చేసే ముందే సంబంధిత GHMC సర్కిల్ కేర్‌టేకర్‌తో హాల్‌ను ప్రత్యక్షంగా చూసి వంటగది, పార్కింగ్ & జనరేటర్/కరెంట్ ఛార్జీల వివరాలు తెలుసుకోండి—కరెంట్ ఛార్జీలు సాధారణంగా అదనంగా ఉంటాయి."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": {
+            "en": "GHMC Online Payments — Community & Function Hall Booking",
+            "te": "GHMC ఆన్‌లైన్ పేమెంట్స్ — కమ్యూనిటీ & ఫంక్షన్ హాల్ బుకింగ్"
+          },
+          "url": "https://onlinepayments.ghmc.gov.in/",
+          "goRef": "GHMC Standing Committee Community / Multipurpose Function Hall Tariff Guidelines",
+          "verify": {
+            "en": "Check hall availability by GHMC circle, calculate rent + GST + deposit, and book online.",
+            "te": "GHMC సర్కిల్ వారీగా హాళ్ల ఖాళీ, అద్దె + GST + డిపాజిట్ వివరాలు చూసి ఆన్‌లైన్‌లో బుక్ చేయండి."
+          }
+        },
+        {
+          "type": "portal",
+          "title": {
+            "en": "CDMA eMunicipal Telangana — Municipal Community Hall Services",
+            "te": "CDMA ఇ-మున్సిపల్ తెలంగాణ — మున్సిపల్ కమ్యూనిటీ హాల్ సేవలు"
+          },
+          "url": "https://emunicipal.telangana.gov.in",
+          "goRef": "Telangana Municipalities Act, 2019 (Municipal Public Hall User Charges)",
+          "verify": {
+            "en": "Book municipal function and community halls in non-GHMC Telangana towns.",
+            "te": "GHMC వెలుపలి తెలంగాణ పట్టణాలలో మున్సిపల్ ఫంక్షన్ హాళ్లను బుక్ చేసుకోండి."
+          }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "ghmc-cd-waste-septage-desludging",
+      "deptId": "maud",
+      "kind": "service",
+      "opportunitySector": null,
+      "category": "environment-water",
+      "subcategoryId": "urban-sanitation-waste",
+      "officeType": "praja-palana",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "GHMC C&D (Construction) Waste Pickup & Licensed Septage Desludging",
+        "te": "GHMC నిర్మాణ వ్యర్థాల (C&D Waste) పికప్ & లైసెన్స్‌డ్ సెప్టిక్ ట్యాంక్ శుభ్రత"
+      },
+      "summary": {
+        "en": "Book official GHMC Construction & Demolition (C&D) rubble pickup (~₹390–₹435/tonne) instead of illegal roadside dumping, and hire HMWSSB/ULB-licensed septage desludging tankers (with mandatory STP disposal tracking) to keep neighbourhoods clean and avoid ₹5,000–₹25,000+ civic fines.",
+        "te": "రోడ్లపై నిర్మాణ వ్యర్థాలు వేసి భారీ జరిమానాలు కట్టకుండా GHMC అధికారిక C&D వ్యర్థాల పికప్ (~₹390–₹435/టన్ను) బుక్ చేయడం మరియు STP డిస్పోజల్ ట్రాకింగ్ ఉన్న లైసెన్స్‌డ్ సెప్టిక్ ట్యాంక్ డీస్లడ్జింగ్ ట్యాంకర్ల సేవలు పొందే విధానం."
+      },
+      "facts": {
+        "en": [
+          { "label": "Fee / Subsidy", "value": "~₹390–₹435 / Tonne (C&D) · Regulated Tanker Fee" },
+          { "label": "Benefit / Scope", "value": "Legal Debris Removal & Safe Septic Cleaning" },
+          { "label": "Apply Mode", "value": "040-2111 1111 (C&D) · 155313 (Septage)" },
+          { "label": "Helpline / SLA", "value": "24×7 Helplines · 24–72 Hours Pickup" }
+        ],
+        "te": [
+          { "label": "ఫీజు / రాయితీ", "value": "~₹390–₹435 / టన్ను (C&D) · నియంత్రిత ట్యాంకర్ ధర" },
+          { "label": "ప్రయోజనం", "value": "చట్టబద్ధ వ్యర్థాల తొలగింపు & సురక్షిత సెప్టిక్ శుభ్రత" },
+          { "label": "దరఖాస్తు విధానం", "value": "040-2111 1111 (C&D) · 155313 (సెప్టేజ్)" },
+          { "label": "హెల్ప్‌లైన్ / గడువు", "value": "24×7 హెల్ప్‌లైన్లు · 24–72 గంటల్లో పికప్" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Mandatory C&D Debris Channeling: Under C&D Waste Management Rules 2016 and GHMC bye-laws, homeowners doing renovations, demolishers, and builders CANNOT dump concrete, bricks, or tiles on footpaths, open plots, or lakes (attracts heavy penalties and HYDRAA/GHMC seizure).",
+          "Licensed Septage Desludging Only: Properties without underground sewer connections in ORR/peri-urban municipalities must use ULB/HMWSSB-licensed vacuum desludging tankers that discharge exclusively at authorized STPs / Faecal Sludge Treatment Plants (FSTPs).",
+          "Building Permit C&D Integration: Large new constructions (>200 sq. m) applying on TG-bPASS pay advance C&D waste management charges linked to sanctioned built-up area.",
+          "Required Details: Exact House/Plot Address, PTIN or TG-bPASS Application ID (if new build), Estimated Tonnage / Septic Tank Capacity (3,000–12,000 L), and Contact Mobile Number."
+        ],
+        "te": [
+          "తప్పనిసరి C&D వ్యర్థాల నిర్వహణ: C&D వేస్ట్ నిబంధనలు 2016 & GHMC ఉపనియమాల ప్రకారం మరమ్మతులు/కూల్చివేతల ఇటుకలు, కాంక్రీటు వ్యర్థాలను రోడ్లు, ఖాళీ ప్లాట్లు లేదా చెరువులలో వేయడం చట్టవిరుద్ధం (భారీ జరిమానాలు & వాహన సీజ్).",
+          "లైసెన్స్‌డ్ సెప్టేజ్ ట్యాంకర్లు మాత్రమే: అండర్‌గ్రౌండ్ డ్రైనేజీ లేని శివారు ప్రాంతాల్లో కేవలం ULB/HMWSSB లైసెన్స్ కలిగి, STP/FSTP లలో మాత్రమే వ్యర్థాలను వదిలే ట్యాంకర్లనే వినియోగించాలి.",
+          "TG-bPASS అనుసంధానం: పెద్ద నిర్మాణాలకు TG-bPASS లోనే నిర్మాణ విస్తీర్ణం ఆధారంగా C&D ఛార్జీలు వర్తిస్తాయి.",
+          "అవసరమైన వివరాలు: ఇల్లు/ప్లాట్ చిరునామా, PTIN లేదా TG-bPASS ID, అంచనా టన్నులు / సెప్టిక్ ట్యాంక్ సామర్థ్యం (3,000–12,000 L) మరియు మొబైల్ నంబర్."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Step 1 — Segregate & Store Inside Plot: Stack renovation bricks, concrete, and soil neatly inside your own premises without blocking the public road or stormwater drain.",
+          "Step 2 — Book GHMC C&D Pickup: Call 040-2111 1111 (or use the MyGHMC app / Circle Sanitation Wing) to log a C&D waste pickup request; an authorized agency vehicle (Jeedimetla / Fathullaguda recycling plant partner) schedules pickup.",
+          "Step 3 — Book Licensed Septage Tanker: For septic tank cleaning in GHMC/ORR/CDMA towns, call HMWSSB 155313 or your Municipal Sanitation Office to request a GPS-tracked licensed desludging vehicle.",
+          "Step 4 — Collect Digital / Plant Receipt: Pay the per-tonne / per-trip regulated fee and keep the official recycling/STP disposal receipt as compliance proof against municipal notices."
+        ],
+        "te": [
+          "దశ 1 — ప్లాట్ లోపలే నిల్వ చేయండి: మరమ్మతు వ్యర్థాలను రోడ్డు లేదా డ్రైనేజీకి అడ్డురాకుండా మీ స్థలం లోపలే ఉంచండి.",
+          "దశ 2 — GHMC C&D పికప్ బుకింగ్: 040-2111 1111కు కాల్ చేసి (లేదా MyGHMC యాప్ ద్వారా) C&D వ్యర్థాల పికప్ బుక్ చేయండి; జీడిమెట్ల/ఫతుల్లాగూడ ప్లాంట్ వాహనం వ్యర్థాలను తీసుకెళ్తుంది.",
+          "దశ 3 — లైసెన్స్‌డ్ సెప్టిక్ ట్యాంకర్ బుకింగ్: సెప్టిక్ ట్యాంక్ శుభ్రత కోసం 155313 (HMWSSB) లేదా మున్సిపల్ పారిశుధ్య కార్యాలయం ద్వారా GPS ట్రాకింగ్ ఉన్న లైసెన్స్‌డ్ ట్యాంకర్ బుక్ చేయండి.",
+          "దశ 4 — రసీదు భద్రపరచండి: నిర్ణీత టన్ను/ట్రిప్ ఛార్జి చెల్లించి అధికారిక రీసైక్లింగ్/STP డిస్పోజల్ రసీదును భద్రపరచండి."
+        ]
+      },
+      "fees": {
+        "en": "GHMC C&D waste collection & processing charges are ~₹390–₹435 per tonne (household renovation trips billed by weight/trip); septage desludging charges depend on tanker capacity (3,000–12,000 L), high-pressure jetting requirement, and hose reach, with zero illegal dumping penalty.",
+        "te": "GHMC C&D వ్యర్థాల సేకరణ & ప్రాసెసింగ్ ఛార్జి టన్నుకు సుమారు ₹390–₹435; సెప్టిక్ ట్యాంక్ శుభ్రత ఛార్జి ట్యాంకర్ సామర్థ్యం (3,000–12,000 లీటర్లు), జెట్టింగ్ అవసరం & పైపు పొడవుపై ఆధారపడి ఉంటుంది."
+      },
+      "howToPay": {
+        "en": "Pay via UPI, Online Challan, or authorized collection receipt to the GHMC C&D Concessionaire / HMWSSB-registered Septage Operator; large builder C&D fees are paid online inside TG-bPASS.",
+        "te": "అధికారిక GHMC C&D ఏజెన్సీ లేదా HMWSSB-నమోదిత సెప్టేజ్ ఆపరేటర్‌కు UPI, ఆన్‌లైన్ చలాన్ ద్వారా చెల్లించి అధికారిక రసీదు తీసుకోవాలి; పెద్ద ప్రాజెక్టులకు TG-bPASS లోనే ఆన్‌లైన్‌లో చెల్లిస్తారు."
+      },
+      "whereToAvail": {
+        "en": "GHMC 24×7 helpline 040-2111 1111 & MyGHMC App (C&D pickup), HMWSSB helpline 155313 (septage & sewer jetting), and Municipal Sanitation Offices across all CDMA towns (FSTP centres).",
+        "te": "GHMC హెల్ప్‌లైన్ 040-2111 1111 & MyGHMC యాప్ (C&D పికప్), HMWSSB హెల్ప్‌లైన్ 155313 (సెప్టేజ్ & డ్రైనేజీ) మరియు అన్ని CDMA మున్సిపల్ పారిశుధ్య కార్యాలయాలలో (FSTP కేంద్రాలు) పొందవచ్చు."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Waste / Sanitation Service", "Official Tariff / Rule", "Disposal & Penalty Note"],
+          "te": ["వ్యర్థం / పారిశుధ్య సేవ", "అధికారిక ధర / నియమం", "డిస్పోజల్ & జరిమానా వివరాలు"]
+        },
+        "rows": {
+          "en": [
+            ["GHMC C&D Debris Pickup & Processing", "~₹390 – ₹435 per tonne", "Sent to Jeedimetla / Fathullaguda C&D plants"],
+            ["Septage Desludging (3,000 – 12,000 L)", "By tanker capacity & hose distance", "Mandatory GPS-tracked discharge at STP/FSTP"],
+            ["Illegal Dumping on Streets / Lakes", "₹5,000 – ₹25,000+ fine + vehicle seizure", "Citizens can report dumpers on MyGHMC / HYDRAA"],
+            ["Manual Scavenging (Prohibited)", "Strictly illegal criminal offence", "Only mechanized suction/jetting permitted by law"]
+          ],
+          "te": [
+            ["GHMC C&D నిర్మాణ వ్యర్థాల పికప్", "టన్నుకు ~₹390 – ₹435", "జీడిమెట్ల / ఫతుల్లాగూడ రీసైక్లింగ్ ప్లాంట్లకు తరలింపు"],
+            ["సెప్టిక్ ట్యాంక్ డీస్లడ్జింగ్ (3k–12k L)", "ట్యాంకర్ సామర్థ్యం & పైపు దూరం ఆధారంగా", "STP/FSTP లలో మాత్రమే GPS ట్రాకింగ్‌తో విసర్జన"],
+            ["రోడ్లు / చెరువుల్లో అక్రమ వ్యర్థాల డంపింగ్", "₹5,000 – ₹25,000+ జరిమానా + వాహన సీజ్", "ఉల్లంఘనులపై MyGHMC / HYDRAA లో ఫిర్యాదు చేయవచ్చు"],
+            ["మాన్యువల్ స్కావెంజింగ్ (నిషేధం)", "చట్టరీత్యా కఠిన నేరం", "కేవలం యంత్రాలతో కూడిన సక్షన్/జెట్టింగ్ మాత్రమే అనుమతి"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Never hire an unlicensed roadside vacuum tanker that dumps sewage into nearby open drains or lakes—ask for the HMWSSB/ULB permit ID and STP disposal slip, because property owners can also face environmental fines if caught dumping illegally.",
+        "te": "మురుగును సమీప నాలాలు లేదా చెరువుల్లో వదిలే అక్రమ ట్యాంకర్లను ఎప్పుడూ పిలవకండి—HMWSSB/ULB అనుమతి నంబర్ & STP డిస్పోజల్ స్లిప్ అడగండి, లేకపోతే ఆస్తి యజమానులపై కూడా జరిమానా పడవచ్చు."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": {
+            "en": "GHMC — Construction & Demolition (C&D) Waste & Sanitation Wing",
+            "te": "GHMC — నిర్మాణ & కూల్చివేత (C&D) వ్యర్థాల నిర్వహణ విభాగం"
+          },
+          "url": "https://www.ghmc.gov.in",
+          "goRef": "Construction and Demolition Waste Management Rules, 2016 & GHMC Sanitation Bye-Laws",
+          "verify": {
+            "en": "Verify authorized C&D recycling plant locations, user charges, and helpline booking.",
+            "te": "అధికారిక C&D రీసైక్లింగ్ ప్లాంట్లు, ఛార్జీలు & హెల్ప్‌లైన్ బుకింగ్ వివరాలు చూడండి."
+          }
+        },
+        {
+          "type": "portal",
+          "title": {
+            "en": "HMWSSB — Sewerage, Septage & 155313 Desludging Services",
+            "te": "HMWSSB — డ్రైనేజీ, సెప్టేజ్ & 155313 శుభ్రత సేవలు"
+          },
+          "url": "https://www.hyderabadwater.gov.in",
+          "goRef": "Telangana Faecal Sludge & Septage Management (FSSM) Policy & Prohibition of Manual Scavenging Act, 2013",
+          "verify": {
+            "en": "Locate authorized STP/FSTP disposal facilities and licensed desludging operators.",
+            "te": "అధికారిక STP/FSTP కేంద్రాలు & లైసెన్స్‌డ్ సెప్టేజ్ ఆపరేటర్ల వివరాలు తెలుసుకోండి."
+          }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "hmda-land-use-zoning-certificate",
+      "deptId": "maud",
+      "kind": "service",
+      "opportunitySector": null,
+      "category": "housing-property",
+      "subcategoryId": "property-tax-permits-lrs",
+      "officeType": "praja-palana",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "HMDA Land Use Information (LUI) & Master Plan 2031 Zoning Certificate",
+        "te": "HMDA భూ వినియోగ సమాచారం (LUI) & మాస్టర్ ప్లాన్ 2031 జోనింగ్ సర్టిఫికెట్"
+      },
+      "summary": {
+        "en": "Verify the official Master Plan 2031 zoning classification (Residential, Commercial, Industrial, Bio-Conservation, Peri-Urban, or Water Body) of any survey number in Hyderabad Metropolitan Region and obtain an official online Land Use Information (LUI) Certificate via HMDA / TG-bPASS before buying land or applying for a bank loan.",
+        "te": "హైదరాబాద్ మెట్రోపాలిటన్ ప్రాంతంలోని ఏ సర్వే నంబర్ యొక్క మాస్టర్ ప్లాన్ 2031 జోనింగ్ వర్గీకరణ (నివాస, వాణిజ్య, పారిశ్రామిక, బయో-కన్జర్వేషన్, పెరి-అర్బన్ లేదా చెరువు) అయినా తనిఖీ చేసి, భూమి కొనే ముందు లేదా బ్యాంకు రుణం కోసం HMDA / TG-bPASS ద్వారా అధికారిక LUI సర్టిఫికెట్ పొందండి."
+      },
+      "facts": {
+        "en": [
+          { "label": "Fee / Subsidy", "value": "Free Map View · Nominal Online LUI Cert Fee" },
+          { "label": "Benefit / Scope", "value": "Official Zoning Proof across HMDA Region" },
+          { "label": "Apply Mode", "value": "Online (lui.tsbpass.telangana.gov.in)" },
+          { "label": "Helpline / SLA", "value": "1800-599-2266 · 7–15 Days Online Issue" }
+        ],
+        "te": [
+          { "label": "ఫీజు / రాయితీ", "value": "మ్యాప్ పరిశీలన ఉచితం · LUI పత్రానికి నామమాత్రపు ఫీజు" },
+          { "label": "ప్రయోజనం", "value": "HMDA పరిధిలో అధికారిక జోనింగ్ ధృవీకరణ" },
+          { "label": "దరఖాస్తు విధానం", "value": "ఆన్‌లైన్ (lui.tsbpass.telangana.gov.in)" },
+          { "label": "హెల్ప్‌లైన్ / గడువు", "value": "1800-599-2266 · 7–15 రోజుల్లో జారీ" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Open to Any Landowner or Buyer: You do not need to be the current owner to inspect Master Plan zoning or apply for an official Land Use Information (LUI) certificate by District, Mandal, Village, and Survey Number.",
+          "Why LUI Matters Before Buying: Even if a land parcel is non-prohibited on IGRS, building residential apartments or commercial complexes is illegal if the HMDA Master Plan designates the survey number as Conservation/Green Zone, Recreational, Buffer, or Industrial.",
+          "Change of Land Use (CLU) Separate Process: If you own land in a restricted or agricultural/peri-urban zone and wish to convert it, a formal CLU application under HMDA Act requires separate Gazette notification and steep per-sq.m conversion charges.",
+          "Required Details: District, Mandal, Revenue Village Name, Exact Survey Number(s) / Sub-Division, Rough Location Sketch / KML Coordinates (optional), and Applicant Mobile/Email."
+        ],
+        "te": [
+          "కొనుగోలుదారులకు & యజమానులకు అవకాశం: భూమి యజమాని కాకపోయినా జిల్లా, మండలం, గ్రామం & సర్వే నంబర్ ద్వారా మాస్టర్ ప్లాన్ జోనింగ్ పరిశీలించి అధికారిక LUI సర్టిఫికెట్ పొందవచ్చు.",
+          "కొనుగోలు ముందు ఎందుకు ముఖ్యం: IGRS లో నిషేధిత జాబితాలో లేకపోయినా, HMDA మాస్టర్ ప్లాన్‌లో అది కన్జర్వేషన్/గ్రీన్ జోన్, బఫర్ లేదా ఇండస్ట్రియల్ జోన్‌లో ఉంటే ఇళ్లు/అపార్ట్‌మెంట్లు కట్టడానికి అనుమతి రాదు.",
+          "భూ వినియోగ మార్పిడి (CLU): జోన్ మార్చాలంటే HMDA చట్టం ప్రకారం ప్రత్యేక CLU దరఖాస్తు, ప్రభుత్వ గెజిట్ నోటిఫికేషన్ & చ.మీ వారీగా మార్పిడి ఛార్జీలు చెల్లించాల్సి ఉంటుంది.",
+          "అవసరమైన వివరాలు: జిల్లా, మండలం, రెవెన్యూ గ్రామం పేరు, ఖచ్చితమైన సర్వే నంబర్ / సబ్-డివిజన్ మరియు దరఖాస్తుదారు మొబైల్/ఈమెయిల్."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Step 1 — Access LUI Portal: Open the official TG-bPASS / HMDA Land Use Information portal (lui.tsbpass.telangana.gov.in) or navigate from hmda.gov.in → Online Services.",
+          "Step 2 — Enter Cadastral Details: Select District, Mandal, Village, and enter the exact Survey Number(s) shown on the Sale Deed / Bhu Bharati ROR-1B.",
+          "Step 3 — Pay Processing Fee Online: Review the application summary and pay the nominal Land Use Information certificate fee via UPI/NetBanking/Card.",
+          "Step 4 — Download Signed Zoning Certificate: Once HMDA Planning Wing verifies the Master Plan 2031 overlay and proposed master plan roads, download the digitally signed Land Use Certificate showing exact land-use zone & road widening impact."
+        ],
+        "te": [
+          "దశ 1 — LUI పోర్టల్ తెరవండి: అధికారిక TG-bPASS / HMDA భూ వినియోగ సమాచార పోర్టల్ (lui.tsbpass.telangana.gov.in) లేదా hmda.gov.in → Online Services లోకి వెళ్లండి.",
+          "దశ 2 — సర్వే నంబర్ వివరాలు: సేల్ డీడ్ లేదా భూ భారతి ROR-1B లోని జిల్లా, మండలం, గ్రామం మరియు ఖచ్చితమైన సర్వే నంబర్ నమోదు చేయండి.",
+          "దశ 3 — ఆన్‌లైన్ ఫీజు చెల్లింపు: దరఖాస్తు వివరాలు సరిచూసి UPI/నెట్‌బ్యాంకింగ్/కార్డు ద్వారా నామమాత్రపు LUI సర్టిఫికెట్ ఫీజు చెల్లించండి.",
+          "దశ 4 — డిజిటల్ జోనింగ్ పత్రం డౌన్‌లోడ్: HMDA ప్లానింగ్ విభాగం మాస్టర్ ప్లాన్ 2031 జోన్ & ప్రతిపాదిత రోడ్ల విస్తరణను పరిశీలించి జారీ చేసిన డిజిటల్ సర్టిఫికెట్ డౌన్‌లోడ్ చేసుకోండి."
+        ]
+      },
+      "fees": {
+        "en": "Free to view public Master Plan 2031 PDF maps on hmda.gov.in; nominal online processing fee per survey-number application for a digitally signed Land Use Information (LUI) Certificate on TG-bPASS (separate Change of Land Use fees apply under G.O.Ms.No. 223 if converting zones).",
+        "te": "hmda.gov.in లో పబ్లిక్ మాస్టర్ ప్లాన్ 2031 PDF మ్యాప్ల పరిశీలన ఉచితం; TG-bPASS లో డిజిటల్ LUI సర్టిఫికెట్‌కు నామమాత్రపు ఆన్‌లైన్ ఫీజు వర్తిస్తుంది (జోన్ మార్పు CLU కోసం G.O.Ms.No. 223 ప్రకారం ప్రత్యేక ఛార్జీలు ఉంటాయి)."
+      },
+      "howToPay": {
+        "en": "Online via UPI, NetBanking, or Debit/Credit Card inside the TG-bPASS Land Use Information (LUI) payment gateway.",
+        "te": "TG-bPASS భూ వినియోగ సమాచార (LUI) పోర్టల్ పేమెంట్ గేట్‌వేలో UPI, నెట్‌బ్యాంకింగ్ లేదా డెబిట్/క్రెడిట్ కార్డు ద్వారా ఆన్‌లైన్‌లో చెల్లించాలి."
+      },
+      "whereToAvail": {
+        "en": "Online at lui.tsbpass.telangana.gov.in, tgbpass.telangana.gov.in, and hmda.gov.in; physical assistance at HMDA Head Office, Tarnaka, Hyderabad (or HMDA Zonal Planning Offices).",
+        "te": "lui.tsbpass.telangana.gov.in, tgbpass.telangana.gov.in మరియు hmda.gov.in లలో ఆన్‌లైన్‌లో; భౌతిక సహాయం HMDA ప్రధాన కార్యాలయం, తార్నాక, హైదరాబాద్ వద్ద పొందవచ్చు."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["HMDA Master Plan Zone", "Permitted Urban Activity", "Key Citizen Caution"],
+          "te": ["HMDA మాస్టర్ ప్లాన్ జోన్", "అనుమతించే నిర్మాణ రకం", "పౌరుల జాగ్రత్త"]
+        },
+        "rows": {
+          "en": [
+            ["Residential / Multi-Purpose Use Zone", "Houses, apartments, local retail & layouts", "Verify proposed 100ft/150ft master plan road cuts"],
+            ["Commercial / Work Centre Zone", "Offices, malls, hotels, commercial towers", "Higher parking, Fire NOC & commercial setbacks apply"],
+            ["Conservation / Green / Bio-Conservation (GO 111)", "Agriculture, parks; strict construction limits", "No high-density residential layouts or apartments"],
+            ["Water Body / Buffer / Recreational Zone", "Lakes, nalas, greenbelts only", "Zero building permission or LRS allowed"]
+          ],
+          "te": [
+            ["నివాస / మల్టీ-పర్పస్ జోన్", "ఇళ్లు, అపార్ట్‌మెంట్లు, స్థానిక దుకాణాలు & లేఅవుట్లు", "ప్రతిపాదిత మాస్టర్ ప్లాన్ రోడ్డు విస్తరణ ఉందేమో చూడండి"],
+            ["వాణిజ్య / వర్క్ సెంటర్ జోన్", "ఆఫీసులు, మాల్స్, హోటళ్లు, వాణిజ్య భవనాలు", "అదనపు పార్కింగ్, ఫైర్ NOC నిబంధనలు వర్తిస్తాయి"],
+            ["కన్జర్వేషన్ / గ్రీన్ / బయో-కన్జర్వేషన్ (GO 111)", "వ్యవసాయం, పార్కులు; కఠిన నిర్మాణ పరిమితులు", "పెద్ద నివాస లేఅవుట్లు/అపార్ట్‌మెంట్లకు అనుమతి లేదు"],
+            ["వాటర్ బాడీ / బఫర్ / రీక్రియేషనల్ జోన్", "చెరువులు, నాలాలు, గ్రీన్‌బెల్ట్ మాత్రమే", "భవన నిర్మాణ అనుమతి లేదా LRS అసలు రాదు"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Always check BOTH the Land Use Zone AND proposed Master Plan Roads on your LUI Certificate—a plot in a Residential Zone can still lose 30%–50% of its frontage to a planned 100-foot Master Plan road.",
+        "te": "LUI సర్టిఫికెట్‌లో కేవలం జోన్ మాత్రమే కాకుండా ప్రతిపాదిత మాస్టర్ ప్లాన్ రోడ్లను కూడా తప్పక చూడండి—నివాస జోన్‌లో ఉన్న ప్లాట్ అయినా 100 అడుగుల మాస్టర్ ప్లాన్ రోడ్డు విస్తరణలో స్థలం పోయే అవకాశం ఉంటుంది."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": {
+            "en": "TG-bPASS / HMDA Land Use Information (LUI) Official Portal",
+            "te": "TG-bPASS / HMDA భూ వినియోగ సమాచారం (LUI) అధికారిక పోర్టల్"
+          },
+          "url": "https://lui.tsbpass.telangana.gov.in/",
+          "goRef": "HMDA Act, 2008 & Master Plan 2031 Zoning Regulations (G.O.Ms.No. 223 / G.O.Ms.No. 33 MA&UD)",
+          "verify": {
+            "en": "Apply online for an official Land Use Information Certificate by village and survey number.",
+            "te": "గ్రామం & సర్వే నంబర్ ద్వారా అధికారిక భూ వినియోగ సమాచార (LUI) పత్రం కోసం దరఖాస్తు చేయండి."
+          }
+        },
+        {
+          "type": "portal",
+          "title": {
+            "en": "Hyderabad Metropolitan Development Authority (HMDA) Official Portal",
+            "te": "హైదరాబాద్ మెట్రోపాలిటన్ డెవలప్‌మెంట్ అథారిటీ (HMDA) పోర్టల్"
+          },
+          "url": "https://www.hmda.gov.in",
+          "goRef": "HMDA Master Plan 2031 & Development Promotion Regulations",
+          "verify": {
+            "en": "Inspect Master Plan 2031 zoning maps, lake FTL layers, and layout approval circulars.",
+            "te": "మాస్టర్ ప్లాన్ 2031 జోనింగ్ మ్యాప్లు, చెరువుల FTL & లేఅవుట్ అనుమతి నిబంధనలు చూడండి."
+          }
+        }
+      ],
+      "related": []
+    }
+  ]
+}

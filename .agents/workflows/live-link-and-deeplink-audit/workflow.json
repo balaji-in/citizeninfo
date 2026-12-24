@@ -1,0 +1,14 @@
+{
+  "name": "live-link-and-deeplink-audit",
+  "description": "Audit all explicit and inline official source URLs, group dead/404 or generic root links by portal cluster, and fan out research agents to find verified replacement deep links.",
+  "entry": "audit_workflow.py",
+  "args": {
+    "type": "object",
+    "properties": {
+      "offline": {
+        "type": "boolean",
+        "description": "If true, runs structural offline audit only without live HTTP checks."
+      }
+    }
+  }
+}

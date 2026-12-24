@@ -1,0 +1,1270 @@
+{
+  "deptId": "home",
+  "deptNum": "25",
+  "deptName": {
+    "en": "Home Department (Telangana Police & Fire Services)",
+    "te": "హోం శాఖ (తెలంగాణ పోలీస్ & అగ్నిమాపక సేవలు)"
+  },
+  "portal": "https://www.tspolice.gov.in",
+  "helpline": "112 / 100 (Police) · 101 (Fire) · 1930 (Cyber) · 1064 (ACB) · 1908 (Anti-Narcotics)",
+  "officialOverview": {
+    "en": "The Home Department of Telangana oversees Telangana State Police, Telangana State Disaster Response and Fire Services, Telangana Prisons & Correctional Services, Anti-Corruption Bureau (ACB), Telangana Anti-Narcotics Bureau (TGANB), Women Safety Wing (SHE Teams, Bharosa & T-Safe), and Telangana State Level Police Recruitment Board (TGPRB). It delivers essential citizen safety, verification, FIR/e-FIR, cybercrime relief, and fire NOC services alongside Crime Victim Compensation welfare, Rah-Veer Good Samaritan cash rewards, PSARA security agency licensing, prisoner skill rehabilitation, and uniformed recruitment opportunities.",
+    "te": "తెలంగాణ ప్రభుత్వ హోం శాఖ రాష్ట్ర పోలీస్, విపత్తు స్పందన & అగ్నిమాపక సేవలు, జైళ్లు & సంస్కరణ సేవలు, అవినీతి నిరోధక శాఖ (ACB), తెలంగాణ యాంటీ నార్కోటిక్స్ బ్యూరో (TGANB), మహిళా భద్రతా విభాగం (SHE టీమ్స్, భరోసా & T-Safe), మరియు పోలీస్ రిక్రూట్‌మెంట్ బోర్డు (TGPRB) లను నిర్వహిస్తుంది. ఇది పౌర భద్రత, పోలీస్ వెరిఫికేషన్, FIR/e-FIR, సైబర్ నేరాల సహాయం, ఫైర్ NOC సేవలతో పాటు నేర బాధితుల పరిహార పథకం, రాహ్-వీర్ గుడ్ సమారిటన్ నగదు బహుమతి, PSARA సెక్యూరిటీ ఏజెన్సీ లైసెన్స్, ఖైదీల నైపుణ్య పునరావాసం మరియు పోలీస్/ఫైర్ ఉద్యోగ అవకాశాలను అందిస్తుంది."
+  },
+  "existingUpgrades": {
+    "traffic-e-challan": {
+      "kind": "service",
+      "fees": {
+        "en": "Statutory traffic compounding fines range from ₹100 to ₹10,000+ per offence under the Motor Vehicles (Amendment) Act, 2019 & Telangana Traffic Police schedule (plus ₹35 MeeSeva user charge if paid via MeeSeva). Online photo-evidence check and challan dispute submission carry ₹0 fee.",
+        "te": "మోటారు వాహనాల (సవరణ) చట్టం, 2019 మరియు తెలంగాణ ట్రాఫిక్ పోలీస్ నిబంధనల ప్రకారం ఉల్లంఘనను బట్టి ₹100 నుండి ₹10,000+ వరకు జరిమానా ఉంటుంది (మీసేవ ద్వారా చెల్లిస్తే ₹35 యూజర్ ఛార్జీ అదనం). ఆన్‌లైన్‌లో ఫోటో ఆధారాల పరిశీలన మరియు ఫిర్యాదు దాఖలు ₹0 (ఉచితం)."
+      },
+      "howToPay": {
+        "en": "Online via UPI, Net Banking, Debit/Credit Card, or T-Wallet on echallan.tspolice.gov.in and parivahan.gov.in; offline via MeeSeva Centres (Cash/UPI/Card), Traffic Police e-Challan compounding booths, or Virtual Courts / Lok Adalat (vcourts.gov.in).",
+        "te": "ఆన్‌లైన్‌లో echallan.tspolice.gov.in లేదా parivahan.gov.in లో UPI, నెట్ బ్యాంకింగ్, కార్డ్ లేదా T-Wallet ద్వారా చెల్లించవచ్చు; ఆఫ్‌లైన్‌లో మీసేవ కేంద్రాలు, ట్రాఫిక్ పోలీస్ కౌంటర్లు లేదా వర్చువల్ కోర్టు/లోక్ అదాలత్ (vcourts.gov.in) ద్వారా చెల్లించవచ్చు."
+      },
+      "whereToAvail": {
+        "en": "Online at https://echallan.tspolice.gov.in and https://echallan.parivahan.gov.in; offline at any MeeSeva Centre or jurisdictional Traffic Police Station / Commissionerate Traffic Helpdesk.",
+        "te": "ఆన్‌లైన్‌లో https://echallan.tspolice.gov.in మరియు https://echallan.parivahan.gov.in ద్వారా; ఆఫ్‌లైన్‌లో మీసేవ కేంద్రాలు లేదా సంబంధిత ట్రాఫిక్ పోలీస్ స్టేషన్ / కమిషనరేట్ ట్రాఫిక్ హెల్ప్‌డెస్క్ వద్ద."
+      },
+      "goRef": "Motor Vehicles Act, 1988 (as amended by Act 32 of 2019) & Telangana Police Integrated e-Challan Guidelines"
+    },
+    "anti-corruption-acb-1064": {
+      "kind": "service",
+      "fees": {
+        "en": "₹0 (Free — Filing a bribery trap complaint, disproportionate assets tip-off, or public servant misconduct report with Telangana ACB is 100% free and confidential).",
+        "te": "₹0 (ఉచితం — లంచం డిమాండ్, అక్రమాస్తులు లేదా ప్రభుత్వ ఉద్యోగుల అవినీతిపై తెలంగాణ ACB కి ఫిర్యాదు చేయడం 100% ఉచితం మరియు గోప్యంగా ఉంచబడుతుంది)."
+      },
+      "howToPay": {
+        "en": "No payment required — completely free statutory vigilance reporting service.",
+        "te": "ఎటువంటి రుసుము చెల్లించాల్సిన అవసరం లేదు — ఇది పూర్తిగా ఉచిత అవినీతి నిరోధక ఫిర్యాదు సేవ."
+      },
+      "whereToAvail": {
+        "en": "24x7 Toll-Free Helpline 1064, WhatsApp 9440446106, online at https://acb.telangana.gov.in, or in person at ACB Head Quarters (Banjara Hills, Hyderabad) and District ACB DSP Range Offices.",
+        "te": "24x7 టోల్-ఫ్రీ హెల్ప్‌లైన్ 1064, వాట్సాప్ 9440446106, ఆన్‌లైన్‌లో https://acb.telangana.gov.in ద్వారా లేదా హైదరాబాద్ బంజారాహిల్స్‌లోని ACB ప్రధాన కార్యాలయం మరియు జిల్లా ACB DSP కార్యాలయాల్లో."
+      },
+      "goRef": "Prevention of Corruption Act, 1988 (as amended 2018) & Telangana ACB Citizen Charter"
+    },
+    "passport-police-verification": {
+      "kind": "service",
+      "fees": {
+        "en": "₹0 separate police verification fee (already covered in the MEA Passport application fee: ₹1,500 for 36-page 10-year Fresh/Re-issue, ₹2,000 for 60-page, ₹1,000 for minors, plus ₹2,000 extra for Tatkaal). Police officers are strictly prohibited from demanding cash.",
+        "te": "పోలీస్ వెరిఫికేషన్ కోసం ప్రత్యేకంగా ₹0 (ఉచితం — ఇది పాస్‌పోర్ట్ ఫీజు ₹1,500 [36 పేజీలు], ₹2,000 [60 పేజీలు], మైనర్లకు ₹1,000 మరియు తత్కాల్‌కు అదనంగా ₹2,000 లోనే కలిసి ఉంటుంది). పోలీసులకు నగదు ఇవ్వాల్సిన అవసరం లేదు."
+      },
+      "howToPay": {
+        "en": "Passport fee is paid online at passportindia.gov.in via UPI, Net Banking, Debit/Credit Card, or SBI Challan; zero payment is made to Telangana Police during address verification.",
+        "te": "పాస్‌పోర్ట్ ఫీజును passportindia.gov.in పోర్టల్‌లో UPI, నెట్ బ్యాంకింగ్, కార్డ్ లేదా SBI చలాన్ ద్వారా చెల్లించాలి; చిరునామా తనిఖీ సమయంలో పోలీసులకు ఎటువంటి నగదు చెల్లించకూడదు."
+      },
+      "whereToAvail": {
+        "en": "Initiated automatically via https://www.passportindia.gov.in and mPassport Seva App; field verification conducted at applicant's residence by Special Branch / local Police Station Officer via mPassport Police App.",
+        "te": "https://www.passportindia.gov.in మరియు mPassport Seva యాప్ ద్వారా ప్రారంభమవుతుంది; స్థానిక పోలీస్ స్టేషన్ / స్పెషల్ బ్రాంచ్ అధికారి mPassport Police యాప్ ద్వారా మీ చిరునామా వద్ద తనిఖీ చేస్తారు."
+      },
+      "goRef": "Passports Act, 1967 & Passports Rules, 1980 (Ministry of External Affairs & Telangana Police Special Branch)"
+    },
+    "police-clearance-certificate-pcc": {
+      "kind": "service",
+      "fees": {
+        "en": "Passport Seva PCC (for foreign employment, visa, or immigration): ₹500–₹750 MEA statutory fee (standard ₹500 Passport Seva fee plus applicable processing/PSK charges; verify live fee on passportindia.gov.in). Domestic Police Clearance / Character Certificate via Telangana Police i-Verify / MeeSeva: ₹500 departmental fee (or ~₹80 incl. ₹35 MeeSeva user charge for basic domestic verification categories).",
+        "te": "విదేశీ ఉద్యోగం/వీసా/ఇమ్మిగ్రేషన్ PCC: పాస్‌పోర్ట్ సేవా పోర్టల్‌లో ₹500–₹750 వరకు MEA చట్టబద్ధ ఫీజు ఉంటుంది. దేశీయ ఉద్యోగం లేదా లైసెన్స్ కోసం తెలంగాణ పోలీస్ i-Verify / మీసేవ ద్వారా చరిత్ర ధృవీకరణకు ₹500 శాఖాపరమైన ఫీజు (లేదా ప్రాథమిక ధృవీకరణ కేటగిరీలకు ₹35 మీసేవ ఛార్జీతో కలిపి సుమారు ₹80) ఉంటుంది."
+      },
+      "howToPay": {
+        "en": "Online via UPI, Net Banking, or Card on passportindia.gov.in (for MEA PCC), or via T-Wallet, UPI, Card, Net Banking, or Cash at MeeSeva (ts.meeseva.telangana.gov.in) / Telangana Police Citizen Portal (citizen.tspolice.gov.in).",
+        "te": "MEA PCC కోసం passportindia.gov.in లో UPI/నెట్ బ్యాంకింగ్/కార్డ్ ద్వారా; దేశీయ PCC కోసం ts.meeseva.telangana.gov.in లేదా citizen.tspolice.gov.in లో T-Wallet, UPI, కార్డ్ లేదా మీసేవ కౌంటర్లో నగదు ద్వారా చెల్లించాలి."
+      },
+      "whereToAvail": {
+        "en": "Online at https://www.passportindia.gov.in & Passport Seva Kendras (PSKs) for international PCC; https://www.tspolice.gov.in, https://citizen.tspolice.gov.in, and MeeSeva Centres (https://ts.meeseva.telangana.gov.in) for domestic police verification.",
+        "te": "అంతర్జాతీయ PCC కోసం https://www.passportindia.gov.in మరియు PSK కేంద్రాలు; దేశీయ పోలీస్ వెరిఫికేషన్ కోసం https://www.tspolice.gov.in, https://citizen.tspolice.gov.in మరియు మీసేవ కేంద్రాలు (https://ts.meeseva.telangana.gov.in)."
+      },
+      "goRef": "Passports Act, 1967 (MEA PCC Guidelines) & Telangana State Police i-Verify / MeeSeva Citizen Charter"
+    },
+    "lost-document-police-report": {
+      "kind": "service",
+      "fees": {
+        "en": "₹0 (Free) when filed directly on Telangana Police digital Lost Report / Hawk Eye / Citizen Portal; nominal ₹35–₹45 MeeSeva service charge applies only if opting for physical MeeSeva kiosk filing.",
+        "te": "తెలంగాణ పోలీస్ డిజిటల్ లాస్ట్ రిపోర్ట్ / హాక్ ఐ / సిటిజన్ పోర్టల్‌లో నేరుగా నమోదు చేస్తే ₹0 (ఉచితం); మీసేవ కేంద్రం ద్వారా దరఖాస్తు చేస్తే ₹35–₹45 వరకు నామమాత్రపు మీసేవ ఛార్జీ వర్తిస్తుంది."
+      },
+      "howToPay": {
+        "en": "No payment required online (₹0); Cash, UPI, or T-Wallet at MeeSeva Centre only if filing through a MeeSeva operator.",
+        "te": "ఆన్‌లైన్‌లో ఎటువంటి చెల్లింపు అవసరం లేదు (₹0); మీసేవ కేంద్రంలో దరఖాస్తు చేస్తే నగదు, UPI లేదా T-Wallet ద్వారా సర్వీస్ ఛార్జీ చెల్లించాలి."
+      },
+      "whereToAvail": {
+        "en": "Online at https://www.tspolice.gov.in, https://citizen.tspolice.gov.in, and Hawk Eye App; offline at MeeSeva Centres (https://ts.meeseva.telangana.gov.in) or any jurisdictional Police Station.",
+        "te": "ఆన్‌లైన్‌లో https://www.tspolice.gov.in, https://citizen.tspolice.gov.in మరియు Hawk Eye యాప్ ద్వారా; ఆఫ్‌లైన్‌లో మీసేవ కేంద్రాలు లేదా సంబంధిత పోలీస్ స్టేషన్‌లో."
+      },
+      "goRef": "Telangana Police Digital Lost Article / Missing Document Certificate Guidelines"
+    },
+    "she-teams-harassment": {
+      "kind": "service",
+      "fees": {
+        "en": "₹0 (Free — Emergency rescue, stalking/harassment complaint filing, counselling, Bharosa support, and T-Safe cab/auto monitoring are 100% free).",
+        "te": "₹0 (ఉచితం — అత్యవసర సహాయం, వేధింపుల ఫిర్యాదు నమోదు, కౌన్సెలింగ్, భరోసా సహాయం మరియు T-Safe ప్రయాణ పర్యవేక్షణ 100% ఉచితం)."
+      },
+      "howToPay": {
+        "en": "No payment required — completely free women and child safety service.",
+        "te": "ఎటువంటి రుసుము చెల్లించాల్సిన అవసరం లేదు — ఇది పూర్తిగా ఉచిత మహిళా మరియు శిశు భద్రతా సేవ."
+      },
+      "whereToAvail": {
+        "en": "Dial 100 or 112 (Press 8 for T-Safe IVR), T-Safe Mobile App, Hawk Eye App, Women Safety Wing portal (https://womensafetywing.telangana.gov.in), SHE Teams WhatsApp numbers per district, and District Bharosa Centres.",
+        "te": "డయల్ 100 లేదా 112 (T-Safe IVR కోసం 8 నొక్కండి), T-Safe యాప్, Hawk Eye యాప్, https://womensafetywing.telangana.gov.in పోర్టల్, జిల్లా SHE టీమ్స్ మరియు భరోసా కేంద్రాల ద్వారా."
+      },
+      "goRef": "Telangana Police Women Safety Wing Charter; Bharatiya Nyaya Sanhita (BNS), 2023 Sections 74–79"
+    },
+    "cyber-fraud-1930": {
+      "kind": "service",
+      "fees": {
+        "en": "₹0 (Free — Dialing 1930 or filing a complaint on cybercrime.gov.in to freeze fraudulent bank transactions in the Golden Hour is completely free).",
+        "te": "₹0 (ఉచితం — ఆర్థిక సైబర్ మోసం జరిగినప్పుడు 1930 కు కాల్ చేయడం లేదా cybercrime.gov.in లో ఫిర్యాదు చేసి బ్యాంకు ఖాతాను ఫ్రీజ్ చేయడం పూర్తిగా ఉచితం)."
+      },
+      "howToPay": {
+        "en": "No payment required — completely free national-state cybercrime response service. Refund of frozen amounts is processed via court/Lok Adalat order directly to the victim's bank account.",
+        "te": "ఎటువంటి చెల్లింపు అవసరం లేదు — ఇది పూర్తిగా ఉచితం. ఫ్రీజ్ అయిన నగదు కోర్టు/లోక్ అదాలత్ ఉత్తర్వు ద్వారా బాధితుని బ్యాంకు ఖాతాకు తిరిగి జమ చేయబడుతుంది."
+      },
+      "whereToAvail": {
+        "en": "24x7 National Cyber Helpline 1930, https://cybercrime.gov.in, Telangana Cyber Security Bureau (TGCSB) via https://www.tspolice.gov.in, and District Cyber Crime Police Stations.",
+        "te": "24x7 జాతీయ సైబర్ హెల్ప్‌లైన్ 1930, https://cybercrime.gov.in పోర్టల్, తెలంగాణ సైబర్ సెక్యూరిటీ బ్యూరో (TGCSB) మరియు జిల్లా సైబర్ క్రైమ్ పోలీస్ స్టేషన్ల వద్ద."
+      },
+      "goRef": "Information Technology Act, 2000 & MHA I4C Citizen Financial Cyber Fraud Reporting and Management System (CFCFRMS)"
+    },
+    "ceir-stolen-phone-blocking": {
+      "kind": "service",
+      "fees": {
+        "en": "₹0 (Free — Blocking lost/stolen mobile IMEI numbers, tracking alerts, and unblocking recovered phones on CEIR / Sanchar Saathi is 100% free).",
+        "te": "₹0 (ఉచితం — పోయిన లేదా దొంగిలించబడిన మొబైల్ IMEI బ్లాక్ చేయడం, ట్రాక్ చేయడం మరియు ఫోన్ దొరికిన తర్వాత అన్‌బ్లాక్ చేయడం 100% ఉచితం)."
+      },
+      "howToPay": {
+        "en": "No payment required — completely free telecom & police integration portal.",
+        "te": "ఎటువంటి రుసుము అవసరం లేదు — ఇది పూర్తిగా ఉచిత టెలికాం మరియు పోలీస్ సమన్వయ సేవ."
+      },
+      "whereToAvail": {
+        "en": "Online at https://www.ceir.gov.in and https://sancharsaathi.gov.in (after obtaining a Police Lost Report / FIR number from https://www.tspolice.gov.in or local Police Station).",
+        "te": "ఆన్‌లైన్‌లో https://www.ceir.gov.in మరియు https://sancharsaathi.gov.in పోర్టళ్లలో (ముందుగా tspolice.gov.in లేదా పోలీస్ స్టేషన్ నుండి లాస్ట్ రిపోర్ట్ / FIR నంబర్ పొంది నమోదు చేయాలి)."
+      },
+      "goRef": "Department of Telecommunications (DoT) Central Equipment Identity Register (CEIR) & Telangana Police Integration Guidelines"
+    },
+    "police-fir-zero-fir": {
+      "kind": "service",
+      "fees": {
+        "en": "₹0 (Free — Registering an FIR or e-FIR and receiving a free copy of the FIR under Section 173(2) of BNSS, 2023 is strictly free by law).",
+        "te": "₹0 (ఉచితం — BNSS 2023 సెక్షన్ 173(2) ప్రకారం FIR లేదా e-FIR నమోదు చేయడం మరియు FIR కాపీని పొందడం చట్టప్రకారం పూర్తిగా ఉచితం)."
+      },
+      "howToPay": {
+        "en": "No payment required — demanding any fee for FIR registration is a punishable offence (report to 1064 ACB or senior police officers).",
+        "te": "ఎటువంటి రుసుము చెల్లించకూడదు — FIR నమోదుకు డబ్బు అడగడం చట్టవిరుద్ధం (అలా అడిగితే 1064 ACB కి ఫిర్యాదు చేయవచ్చు)."
+      },
+      "whereToAvail": {
+        "en": "Any Police Station in Telangana, online e-FIR / Citizen Portal at https://www.tspolice.gov.in and https://citizen.tspolice.gov.in, or via emergency helpline 112 / 100.",
+        "te": "తెలంగాణలోని ఏదైనా పోలీస్ స్టేషన్‌లో, ఆన్‌లైన్‌లో https://www.tspolice.gov.in / https://citizen.tspolice.gov.in లో e-FIR ద్వారా లేదా 112 / 100 ద్వారా."
+      },
+      "goRef": "Bharatiya Nagarik Suraksha Sanhita (BNSS), 2023 — Section 173 (Information in Cognizable Cases)"
+    },
+    "zero-fir-rights": {
+      "kind": "service",
+      "fees": {
+        "en": "₹0 (Free — Zero FIR registration at any police station irrespective of territorial jurisdiction and obtaining the free FIR copy carry zero cost).",
+        "te": "₹0 (ఉచితం — నేరం జరిగిన ప్రాంతంతో సంబంధం లేకుండా ఏ పోలీస్ స్టేషన్‌లోనైనా Zero FIR నమోదు చేయడం మరియు ఉచిత కాపీ పొందడం పూర్తిగా ఉచితం)."
+      },
+      "howToPay": {
+        "en": "No payment required — Zero FIR is a free statutory right under BNSS Section 173(1).",
+        "te": "ఎటువంటి రుసుము అవసరం లేదు — BNSS సెక్షన్ 173(1) కింద Zero FIR పూర్తిగా ఉచిత చట్టబద్ధ హక్కు."
+      },
+      "whereToAvail": {
+        "en": "Any nearest Police Station across Telangana or India, Women Police Stations, Bharosa Centres, or via Dial 112 / https://www.tspolice.gov.in.",
+        "te": "తెలంగాణ లేదా భారతదేశంలోని సమీప పోలీస్ స్టేషన్, మహిళా పోలీస్ స్టేషన్లు, భరోసా కేంద్రాలు లేదా డయల్ 112 / https://www.tspolice.gov.in ద్వారా."
+      },
+      "goRef": "Bharatiya Nagarik Suraksha Sanhita (BNSS), 2023 — Section 173(1) (Mandatory Zero FIR Provision)"
+    },
+    "tenant-domestic-help-police-verification": {
+      "kind": "service",
+      "fees": {
+        "en": "₹0 via Hawk Eye App self-intimation module; ~₹80 (incl. ₹35 MeeSeva charge) to ₹500 for formal Police Verification Certificate (i-Verify / MeeSeva) when requested for employment or gated communities.",
+        "te": "Hawk Eye యాప్ ద్వారా అద్దెదారు/పనివారి సమాచారం నమోదు చేయడం ₹0 (ఉచితం); అధికారిక పోలీస్ వెరిఫికేషన్ సర్టిఫికెట్ (i-Verify / మీసేవ) కోసం ₹80 (₹35 మీసేవ ఛార్జీతో సహా) నుండి ₹500 వరకు ఫీజు ఉంటుంది."
+      },
+      "howToPay": {
+        "en": "No payment for Hawk Eye submission; UPI, T-Wallet, Net Banking, Card, or Cash at MeeSeva (ts.meeseva.telangana.gov.in) or citizen.tspolice.gov.in for formal verification certificates.",
+        "te": "Hawk Eye లో ఉచితం; అధికారిక ధృవీకరణ పత్రం కోసం ts.meeseva.telangana.gov.in లేదా citizen.tspolice.gov.in లో UPI, T-Wallet, కార్డ్ లేదా మీసేవ వద్ద నగదు ద్వారా చెల్లించాలి."
+      },
+      "whereToAvail": {
+        "en": "Hawk Eye Mobile App, https://www.tspolice.gov.in, https://citizen.tspolice.gov.in, MeeSeva Centres (https://ts.meeseva.telangana.gov.in), and local Police Station.",
+        "te": "Hawk Eye యాప్, https://www.tspolice.gov.in, https://citizen.tspolice.gov.in, మీసేవ కేంద్రాలు మరియు స్థానిక పోలీస్ స్టేషన్‌లో."
+      },
+      "goRef": "Telangana Public Safety (Measures) Enforcement Act, 2013 & Commissionerate Tenant/Domestic Help Verification Guidelines"
+    },
+    "police-event-loudspeaker-permit": {
+      "kind": "service",
+      "fees": {
+        "en": "Nominal statutory loudspeaker licence fee (~₹100/day under Hyderabad City Loudspeakers Rules, plus applicable MeeSeva/portal user charges); commercial/mega events may require separate Traffic, Fire NOC, and GHMC/Municipal ground fees.",
+        "te": "లౌడ్‌స్పీకర్ అనుమతికి నామమాత్రపు చట్టబద్ధ ఫీజు (హైదరాబాద్ సిటీ లౌడ్‌స్పీకర్స్ నిబంధనల ప్రకారం రోజుకు సుమారు ₹100 + మీసేవ/పోర్టల్ ఛార్జీలు); భారీ వాణిజ్య కార్యక్రమాలకు ట్రాఫిక్, ఫైర్ NOC మరియు మున్సిపల్ ఫీజులు అదనంగా ఉండవచ్చు."
+      },
+      "howToPay": {
+        "en": "Online via Commissionerate Police permission portals (linked from tspolice.gov.in), MeeSeva (UPI/T-Wallet/Card/Cash), or IFMIS Cyber Treasury e-Challan (ifmis.telangana.gov.in).",
+        "te": "కమిషనరేట్ పోలీస్ అనుమతి పోర్టల్ (tspolice.gov.in), మీసేవ (UPI/T-Wallet/కార్డ్/నగదు) లేదా IFMIS సైబర్ ట్రెజరీ ఈ-చలాన్ ద్వారా చెల్లించవచ్చు."
+      },
+      "whereToAvail": {
+        "en": "Online via https://www.tspolice.gov.in (Commissionerate Event/Loudspeaker Permission portals) and MeeSeva Centres; offline through jurisdictional SHO / ACP / DSP offices.",
+        "te": "ఆన్‌లైన్‌లో https://www.tspolice.gov.in (కమిషనరేట్ ఈవెంట్/లౌడ్‌స్పీకర్ పోర్టల్స్) మరియు మీసేవ కేంద్రాల ద్వారా; ఆఫ్‌లైన్‌లో సంబంధిత SHO / ACP / DSP కార్యాలయాల ద్వారా."
+      },
+      "goRef": "Hyderabad City Police Act, 1348F; Hyderabad City Loudspeakers (Regulation of Use and Licensing) Rules, 1963; Noise Pollution (Regulation and Control) Rules, 2000"
+    },
+    "arms-licence-ndal-alis": {
+      "kind": "service",
+      "fees": {
+        "en": "Under Arms Rules, 2016 (Schedule IV): Initial grant fee ₹1,000 for Handgun/Revolver/Pistol (₹500 for Rifle/Shotgun); Renewal fee ₹500/year (e.g., ₹1,500 for 3-year block); Late renewal penalty up to ₹2,000 under Rule 27 if applied after expiry; Duplicate/UIN services ₹500.",
+        "te": "ఆయుధ నియమాలు, 2016 (షెడ్యూల్ IV) ప్రకారం: రివాల్వర్/పిస్టల్ కొత్త లైసెన్స్ ఫీజు ₹1,000 (రైఫిల్/షాట్‌గన్ ₹500); రెన్యువల్ ఫీజు సంవత్సరానికి ₹500 (3 ఏళ్లకు ₹1,500); గడువు దాటిన తర్వాత దరఖాస్తు చేస్తే రూల్ 27 కింద ₹2,000 వరకు ఆలస్య రుసుము; డూప్లికేట్/UIN సేవలకు ₹500."
+      },
+      "howToPay": {
+        "en": "IFMIS Cyber Treasury e-Challan (ifmis.telangana.gov.in) under State Police / Home Department head of account, Bharatkosh (bharatkosh.gov.in) for Central/PB licences, or Demand Draft as instructed by the Licensing Authority.",
+        "te": "రాష్ట్ర పోలీస్/హోం శాఖ ఖాతా శీర్షిక కింద IFMIS సైబర్ ట్రెజరీ ఈ-చలాన్ (ifmis.telangana.gov.in), కేంద్ర కేటగిరీలకు Bharatkosh (bharatkosh.gov.in) లేదా లైసెన్సింగ్ అథారిటీ సూచించిన డీడీ ద్వారా చెల్లించాలి."
+      },
+      "whereToAvail": {
+        "en": "Online application on https://ndal-alis.gov.in (MHA NDAL-ALIS Portal); physical scrutiny & biometric submission at Commissioner of Police (Arms Section) in Commissionerates or District Collector & District Magistrate (Arms Section) in Districts.",
+        "te": "ఆన్‌లైన్‌లో https://ndal-alis.gov.in (NDAL-ALIS పోర్టల్) లో దరఖాస్తు చేసి, కమిషనరేట్లలో పోలీస్ కమిషనర్ (ఆర్మ్స్ సెక్షన్) వద్ద లేదా జిల్లాల్లో జిల్లా కలెక్టర్ & మెజిస్ట్రేట్ కార్యాలయంలో భౌతిక ధృవీకరణ పూర్తి చేయాలి."
+      },
+      "goRef": "Arms Act, 1959 & Arms Rules, 2016 (Rule 27 & Schedule IV); MHA NDAL-ALIS Guidelines"
+    },
+    "anti-narcotics-tganb-1908": {
+      "kind": "service",
+      "fees": {
+        "en": "₹0 (Free — Reporting drug peddling, ganja cultivation, or substance abuse via 1908 TGANB / EAGLE Force is 100% free and informer identity is strictly protected).",
+        "te": "₹0 (ఉచితం — 1908 TGANB / EAGLE ఫోర్స్ ద్వారా డ్రగ్స్ రవాణా లేదా అమ్మకాలపై సమాచారం ఇవ్వడం 100% ఉచితం; సమాచారం ఇచ్చిన వారి వివరాలు గోప్యంగా ఉంచబడతాయి)."
+      },
+      "howToPay": {
+        "en": "No payment required — completely free public safety and anti-narcotics reporting service.",
+        "te": "ఎటువంటి రుసుము అవసరం లేదు — ఇది పూర్తిగా ఉచిత మత్తుపదార్థాల నిరోధక ఫిర్యాదు సేవ."
+      },
+      "whereToAvail": {
+        "en": "Toll-free Helpline 1908, Telangana Anti-Narcotics Bureau (TGANB / EAGLE) via https://www.tspolice.gov.in, or any local Police Station.",
+        "te": "టోల్-ఫ్రీ హెల్ప్‌లైన్ 1908, https://www.tspolice.gov.in ద్వారా తెలంగాణ యాంటీ నార్కోటిక్స్ బ్యూరో (TGANB / EAGLE) లేదా సమీప పోలీస్ స్టేషన్ వద్ద."
+      },
+      "goRef": "Narcotic Drugs and Psychotropic Substances (NDPS) Act, 1985 & Telangana Anti-Narcotics Bureau (TGANB) Charter"
+    },
+    "building-fire-noc": {
+      "kind": "service",
+      "fees": {
+        "en": "Provisional NOC Fire Precaution Fee: ₹10 per sq.m. of total built-up area (all floors incl. basement/stilt). High-rise buildings (30m–45m): additional user charge ₹100 per sq.m. (G.O.Ms.No.181). Fire Audit fees: ₹25,000 (<15m) and ₹50,000 (>15m, G.O.Ms.No.180). Inspection/Revision fee: 5%–10% of statutory fee (capped at ₹25,000–₹50,000).",
+        "te": "ప్రొవిజనల్ ఫైర్ NOC ఫీజు: మొత్తం బిల్టప్ ఏరియాలో చదరపు మీటరుకు ₹10 (బేస్‌మెంట్/స్టిల్ట్ సహా). 30–45 మీటర్ల హై-రైజ్ భవనాలకు అదనపు యూజర్ ఛార్జీ చ.మీ.కు ₹100 (G.O.Ms.No.181). ఫైర్ ఆడిట్ ఫీజు: 15 మీ. లోపు ₹25,000, 15 మీ. పైన ₹50,000 (G.O.Ms.No.180)."
+      },
+      "howToPay": {
+        "en": "Online payment gateway on fire.telangana.gov.in / TG-bPASS (Net Banking, UPI, Debit/Credit Card) or IFMIS Cyber Treasury e-Challan (ifmis.telangana.gov.in) under Telangana Fire Services Head of Account.",
+        "te": "fire.telangana.gov.in లేదా TG-bPASS ఆన్‌లైన్ పేమెంట్ గేట్‌వే (నెట్ బ్యాంకింగ్, UPI, కార్డ్) లేదా తెలంగాణ అగ్నిమాపక శాఖ ఖాతా కింద IFMIS సైబర్ ట్రెజరీ ఈ-చలాన్ ద్వారా చెల్లించాలి."
+      },
+      "whereToAvail": {
+        "en": "Online at https://fire.telangana.gov.in and integrated https://tgbpass.telangana.gov.in; inspections and final clearances via District Fire Officer (DFO) and Directorate of Telangana State Disaster Response and Fire Services, Hyderabad.",
+        "te": "ఆన్‌లైన్‌లో https://fire.telangana.gov.in మరియు https://tgbpass.telangana.gov.in ద్వారా; తనిఖీలు మరియు తుది అనుమతుల కోసం జిల్లా ఫైర్ ఆఫీసర్ (DFO) మరియు రాష్ట్ర అగ్నిమాపక సేవల డైరెక్టరేట్, హైదరాబాద్ ద్వారా."
+      },
+      "goRef": "Telangana Fire Service Act, 1999; Telangana Fire Service Rules, 2006; G.O.Ms.No.180 & G.O.Ms.No.181 (Home Services.IV Dept.)"
+    },
+    "firecracker-pandal-temp-fire-noc": {
+      "kind": "service",
+      "fees": {
+        "en": "Form LE-5 temporary retail firecracker licence (Explosives Rules, 2008): ₹300 scrutiny fee + ₹600 licence fee (District Magistrate/Police Commissioner) or ₹1,200 (PESO), plus Telangana Fire Services temporary NOC / inspection fee (typically ₹500–₹2,500 depending on stall/pandal area and municipal ground charges).",
+        "te": "పేలుడు పదార్థాల నియమాలు, 2008 (ఫారం LE-5) ప్రకారం తాత్కాలిక టపాసుల దుకాణం లైసెన్స్‌కు ₹300 స్క్రూటినీ ఫీజు + ₹600 లైసెన్స్ ఫీజు (కలెక్టర్/పోలీస్ కమిషనర్) లేదా ₹1,200 (PESO), అదనంగా తెలంగాణ ఫైర్ సర్వీసెస్ తాత్కాలిక NOC ఫీజు (సుమారు ₹500–₹2,500) వర్తిస్తుంది."
+      },
+      "howToPay": {
+        "en": "IFMIS Cyber Treasury e-Challan (ifmis.telangana.gov.in), online via fire.telangana.gov.in / Police single-window festival portal, or Bharatkosh (bharatkosh.gov.in) for PESO-regulated permissions.",
+        "te": "IFMIS సైబర్ ట్రెజరీ ఈ-చలాన్ (ifmis.telangana.gov.in), fire.telangana.gov.in / పోలీస్ సింగిల్-విండో ఫెస్టివల్ పోర్టల్ లేదా PESO అనుమతుల కోసం Bharatkosh (bharatkosh.gov.in) ద్వారా చెల్లించాలి."
+      },
+      "whereToAvail": {
+        "en": "Online at https://fire.telangana.gov.in and https://www.tspolice.gov.in (Single-Window Festival/Cracker Portal); offline via District Fire Office, Commissioner of Police / District Magistrate (Collectorate), and GHMC/Municipal circles.",
+        "te": "ఆన్‌లైన్‌లో https://fire.telangana.gov.in మరియు https://www.tspolice.gov.in (సింగిల్-విండో పోర్టల్) ద్వారా; ఆఫ్‌లైన్‌లో జిల్లా ఫైర్ కార్యాలయం, పోలీస్ కమిషనర్ / జిల్లా కలెక్టర్ కార్యాలయం మరియు మున్సిపల్ సర్కిల్ కార్యాలయాల్లో."
+      },
+      "goRef": "Explosives Act, 1884 & Explosives Rules, 2008 (Form LE-5); Telangana Fire Service Act, 1999"
+    }
+  },
+  "items": [
+    {
+      "id": "t-safe-real-time-travel-monitoring",
+      "deptId": "home",
+      "kind": "service",
+      "opportunitySector": null,
+      "category": "justice-police",
+      "subcategoryId": "women-citizen-safety",
+      "officeType": "police-bharosa",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "T-Safe Real-Time Women & Citizen Travel Safety Monitoring",
+        "te": "T-Safe రియల్-టైమ్ మహిళా & పౌర ప్రయాణ భద్రతా పర్యవేక్షణ"
+      },
+      "summary": {
+        "en": "Proactive GPS and IVR-based live trip monitoring service by the Telangana Police Women Safety Wing for women and citizens commuting in cabs, auto-rickshaws, and buses — automatically alerting police control rooms on route deviations or unexplained stops.",
+        "te": "క్యాబ్‌లు, ఆటోలు మరియు బస్సులలో ప్రయాణించే మహిళలు మరియు పౌరుల కోసం తెలంగాణ పోలీస్ మహిళా భద్రతా విభాగం అందించే ముందస్తు GPS మరియు IVR లైవ్ ప్రయాణ పర్యవేక్షణ సేవ — మార్గం మారినా లేదా వాహనం అనుమానాస్పదంగా ఆగినా వెంటనే పోలీసులకు అలర్ట్ వెళ్తుంది."
+      },
+      "facts": {
+        "en": [
+          { "label": "Fee", "value": "₹0 (100% Free)" },
+          { "label": "Access Mode", "value": "T-Safe App or Dial 100 → Press 8 (No smartphone needed)" },
+          { "label": "Monitoring", "value": "Automated GPS + Periodic IVR check-in + 4-digit PIN" },
+          { "label": "Helpline / SLA", "value": "100 / 112 (Immediate Control Room Dispatch)" }
+        ],
+        "te": [
+          { "label": "ఫీజు", "value": "₹0 (100% ఉచితం)" },
+          { "label": "వినియోగ విధానం", "value": "T-Safe యాప్ లేదా డయల్ 100 → 8 నొక్కండి (ఫీచర్ ఫోన్లోనూ పనిచేస్తుంది)" },
+          { "label": "పర్యవేక్షణ", "value": "ఆటోమేటెడ్ GPS + IVR కాల్స్ + 4-అంకెల రహస్య PIN" },
+          { "label": "హెల్ప్‌లైన్ / స్పందన", "value": "100 / 112 (తక్షణ పోలీస్ సహాయం)" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Open to all women, students, night-shift employees, senior citizens, and vulnerable travelers commuting anywhere across Telangana.",
+          "Works with both smartphones (via T-Safe App) and basic/feature phones (via Dial 100 and Press 8 IVR option).",
+          "No residency proof or prior paperwork needed — instant mobile OTP registration.",
+          "Information required at trip start: Vehicle registration number, boarding point, destination, and emergency contact number."
+        ],
+        "te": [
+          "తెలంగాణ అంతటా ప్రయాణించే మహిళలు, విద్యార్థినులు, నైట్-షిఫ్ట్ ఉద్యోగులు, వృద్ధులు మరియు ఇతర పౌరులందరికీ వర్తిస్తుంది.",
+          "స్మార్ట్‌ఫోన్ (T-Safe యాప్) మరియు సాధారణ ఫీచర్ ఫోన్ (100 కు కాల్ చేసి 8 నొక్కడం) రెండింటిలోనూ పనిచేస్తుంది.",
+          "ముందస్తు పత్రాలు లేదా నివాస రుజువు అవసరం లేదు — మొబైల్ OTP తో తక్షణ నమోదు.",
+          "ప్రయాణం ప్రారంభంలో వాహనం నంబర్, ఎక్కిన ప్రాంతం, గమ్యస్థానం మరియు అత్యవసర కాంటాక్ట్ నంబర్ ఉంటే సరిపోతుంది."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Install the official T-Safe App (Women Safety Wing, Telangana Police) and complete one-time mobile OTP setup with your 4-digit safety PIN and emergency contacts (or simply dial 100 / 112 and press 8 on any phone).",
+          "Before boarding a cab, auto, or bus, start a trip by entering the vehicle number and destination.",
+          "Answer the automated periodic safety verification calls by entering your safe PIN; if you are in danger, enter your decoy/distress response or press SOS.",
+          "If the vehicle deviates from the route, halts abnormally, or you miss verification calls, the T-Safe Command Desk immediately calls you and dispatches the nearest Patrol / Blue Colts / SHE Team."
+        ],
+        "te": [
+          "అధికారిక T-Safe యాప్ (తెలంగాణ పోలీస్ మహిళా భద్రతా విభాగం) డౌన్‌లోడ్ చేసి మొబైల్ OTP, 4-అంకెల భద్రతా PIN మరియు అత్యవసర నంబర్లను సెట్ చేయండి (లేదా ఏ ఫోన్ నుంచైనా 100/112 కు కాల్ చేసి 8 నొక్కండి).",
+          "క్యాబ్, ఆటో లేదా బస్సు ఎక్కే ముందు వాహనం నంబర్ మరియు గమ్యస్థానాన్ని నమోదు చేసి ట్రిప్ ప్రారంభించండి.",
+          "ప్రయాణ మధ్యలో వచ్చే ఆటోమేటెడ్ IVR కాల్స్‌కు మీ భద్రతా PIN ద్వారా స్పందించండి; ప్రమాదంలో ఉంటే SOS బటన్ లేదా అలర్ట్ కోడ్ ఉపయోగించండి.",
+          "వాహనం దారి మళ్లినా, అనవసరంగా ఆగినా లేదా మీరు కాల్స్‌కు స్పందించకపోయినా, T-Safe కంట్రోల్ రూమ్ నుండి తక్షణమే కాల్ చేసి సమీపంలోని పెట్రోల్ / SHE టీమ్‌ను పంపిస్తారు."
+        ]
+      },
+      "fees": {
+        "en": "₹0 (Free — T-Safe app registration, automated IVR verification calls, GPS monitoring, and emergency police dispatch carry zero charges).",
+        "te": "₹0 (ఉచితం — T-Safe యాప్ నమోదు, ఆటోమేటెడ్ IVR కాల్స్, GPS పర్యవేక్షణ మరియు అత్యవసర పోలీస్ సహాయానికి ఎటువంటి రుసుము లేదు)."
+      },
+      "howToPay": {
+        "en": "No payment required — completely free public safety service funded by the Government of Telangana.",
+        "te": "ఎటువంటి చెల్లింపు అవసరం లేదు — ఇది తెలంగాణ ప్రభుత్వం ఉచితంగా అందించే పౌర భద్రతా సేవ."
+      },
+      "whereToAvail": {
+        "en": "T-Safe Mobile App (Google Play / App Store), Dial 100 / 112 (Option 8) from any phone, Women Safety Wing Portal (https://womensafetywing.telangana.gov.in), and Telangana Police Control Rooms across all 33 districts.",
+        "te": "T-Safe మొబైల్ యాప్, ఏ ఫోన్ నుంచైనా డయల్ 100 / 112 (ఆప్షన్ 8), మహిళా భద్రతా విభాగం పోర్టల్ (https://womensafetywing.telangana.gov.in) మరియు 33 జిల్లాల పోలీస్ కంట్రోల్ రూమ్‌ల ద్వారా."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Access Mode", "Fee", "Key Capability"],
+          "te": ["విధానం", "ఫీజు", "ప్రధాన సౌకర్యం"]
+        },
+        "rows": {
+          "en": [
+            ["T-Safe Smartphone App", "₹0 (Free)", "Live GPS route tracking, auto-deviation alerts & silent SOS"],
+            ["Dial 100 / 112 → Press 8 (IVR)", "₹0 (Free)", "Works on basic feature phones without internet; automated check-in calls"],
+            ["Emergency Patrol / SHE Team Dispatch", "₹0 (Free)", "Triggered automatically on missed verification or distress PIN"]
+          ],
+          "te": [
+            ["T-Safe స్మార్ట్‌ఫోన్ యాప్", "₹0 (ఉచితం)", "లైవ్ GPS ట్రాకింగ్, మార్గం మారితే అలర్ట్ & సైలెంట్ SOS"],
+            ["డయల్ 100 / 112 → 8 నొక్కడం (IVR)", "₹0 (ఉచితం)", "ఇంటర్నెట్ లేని సాధారణ ఫోన్లలోనూ పనిచేస్తుంది; ఆటోమేటెడ్ కాల్ చెక్-ఇన్"],
+            ["అత్యవసర పెట్రోల్ / SHE టీమ్ సహాయం", "₹0 (ఉచితం)", "కాల్ స్పందన లేకపోయినా లేదా డిస్ట్రెస్ PIN నొక్కినా తక్షణ స్పందన"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Always photograph or enter the vehicle number plate before getting inside an auto or cab at night, and never share your 4-digit T-Safe safety PIN with the driver. Even if your mobile data drops, dialing 100 and pressing 8 keeps police monitoring active.",
+        "te": "రాత్రివేళల్లో ఆటో లేదా క్యాబ్ ఎక్కే ముందే వాహనం నంబర్ ప్లేట్‌ను నమోదు చేయండి మరియు మీ 4-అంకెల భద్రతా PIN ను డ్రైవర్‌కు ఎప్పుడూ చెప్పకండి. మొబైల్ డేటా లేకపోయినా 100 కు కాల్ చేసి 8 నొక్కితే పోలీస్ పర్యవేక్షణ కొనసాగుతుంది."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": {
+            "en": "Women Safety Wing — Telangana State Police Official Portal",
+            "te": "మహిళా భద్రతా విభాగం — తెలంగాణ రాష్ట్ర పోలీస్ అధికారిక పోర్టల్"
+          },
+          "url": "https://womensafetywing.telangana.gov.in",
+          "goRef": "Telangana Police Women Safety Wing (T-Safe Initiative, Home Dept.)",
+          "verify": {
+            "en": "Verify T-Safe App details, SHE Teams, Bharosa Centres, and emergency women safety helplines.",
+            "te": "T-Safe యాప్ వివరాలు, SHE టీమ్స్, భరోసా కేంద్రాలు మరియు మహిళా భద్రతా హెల్ప్‌లైన్లను పరిశీలించవచ్చు."
+          }
+        },
+        {
+          "type": "portal",
+          "title": {
+            "en": "Telangana State Police Official Portal",
+            "te": "తెలంగాణ రాష్ట్ర పోలీస్ అధికారిక పోర్టల్"
+          },
+          "url": "https://www.tspolice.gov.in",
+          "goRef": "Telangana Police Citizen Safety Guidelines (Dial 100 / 112)",
+          "verify": {
+            "en": "Access statewide police citizen services, helpline numbers, and safety advisories.",
+            "te": "రాష్ట్రవ్యాప్త పోలీస్ పౌర సేవలు, హెల్ప్‌లైన్ నంబర్లు మరియు భద్రతా సూచనలను చూడవచ్చు."
+          }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "tspolice-citizen-portal-services",
+      "deptId": "home",
+      "kind": "service",
+      "opportunitySector": null,
+      "category": "justice-police",
+      "subcategoryId": "police-citizen-portal",
+      "officeType": "police-bharosa",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "Telangana Police Citizen Portal: Employee Verification, Missing Persons & Stolen Vehicle Search",
+        "te": "తెలంగాణ పోలీస్ సిటిజన్ పోర్టల్: ఉద్యోగి వెరిఫికేషన్, తప్పిపోయిన వ్యక్తులు & దొంగిలించబడిన వాహనాల శోధన"
+      },
+      "summary": {
+        "en": "Integrated digital citizen services via Telangana Police Citizen Portal (i-Verify / CCTNS) and MeeSeva for employer antecedent verification, missing person searches, unidentified body matching, stolen/recovered vehicle verification before buying used vehicles, and online grievance tracking.",
+        "te": "తెలంగాణ పోలీస్ సిటిజన్ పోర్టల్ (i-Verify / CCTNS) మరియు మీసేవ ద్వారా ఉద్యోగుల నేపథ్య తనిఖీ, తప్పిపోయిన వ్యక్తుల వివరాలు, గుర్తుతెలియని మృతదేహాల శోధన, సెకండ్ హ్యాండ్ వాహనం కొనే ముందు దొంగిలించబడిన వాహనాల స్థితి పరిశీలన మరియు ఫిర్యాదుల ట్రాకింగ్ సేవలు లభిస్తాయి."
+      },
+      "facts": {
+        "en": [
+          { "label": "Fee", "value": "₹0 (Public Search) · ₹80–₹500 (Formal Verification)" },
+          { "label": "Key Services", "value": "i-Verify, Missing Person, Stolen Vehicle Search, Petition Status" },
+          { "label": "Apply Mode", "value": "Online (citizen.tspolice.gov.in) / MeeSeva" },
+          { "label": "SLA", "value": "Instant (Searches) · 7–15 working days (Verification)" }
+        ],
+        "te": [
+          { "label": "ఫీజు", "value": "₹0 (పబ్లిక్ శోధన) · ₹80–₹500 (అధికారిక వెరిఫికేషన్)" },
+          { "label": "ప్రధాన సేవలు", "value": "i-Verify, మిస్సింగ్ పర్సన్, దొంగిలించబడిన వాహన శోధన, ఫిర్యాదు స్థితి" },
+          { "label": "దరఖాస్తు విధానం", "value": "ఆన్‌లైన్ (citizen.tspolice.gov.in) / మీసేవ" },
+          { "label": "గడువు", "value": "తక్షణం (శోధన) · 7–15 పని దినాలు (వెరిఫికేషన్)" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Public CCTNS Search services (Stolen/Recovered Vehicles, Missing Persons, Unidentified Dead Bodies, Arrested Persons list): Open to any citizen without login or fee.",
+          "Employee / Antecedent / Character Verification (i-Verify): Open to Telangana residents, private employers, contractors, and agencies seeking background clearance.",
+          "Required details for search: Vehicle Registration / Engine / Chassis number (for vehicles) or Name, Age, District, and Date Range (for missing persons).",
+          "Required documents for formal Employee/Character Verification: Aadhaar Card, passport-size photo, current & permanent address proof, and employer/purpose request letter."
+        ],
+        "te": [
+          "పబ్లిక్ CCTNS శోధన సేవలు (దొంగిలించబడిన/రికవరీ అయిన వాహనాలు, తప్పిపోయిన వ్యక్తులు, గుర్తుతెలియని మృతదేహాలు): పౌరులందరికీ లాగిన్ మరియు ఫీజు లేకుండా అందుబాటులో ఉంటాయి.",
+          "ఉద్యోగి / నేపథ్య / చరిత్ర ధృవీకరణ (i-Verify): తెలంగాణ నివాసితులు, ప్రైవేట్ సంస్థలు, కాంట్రాక్టర్లు మరియు ఏజెన్సీలు దరఖాస్తు చేయవచ్చు.",
+          "శోధనకు అవసరమైన వివరాలు: వాహన రిజిస్ట్రేషన్ / ఇంజిన్ / ఛాసిస్ నంబర్ లేదా వ్యక్తి పేరు, వయస్సు, జిల్లా వివరాలు.",
+          "అధికారిక వెరిఫికేషన్ కోసం పత్రాలు: ఆధార్ కార్డు, పాస్‌పోర్ట్ సైజు ఫోటో, ప్రస్తుత మరియు శాశ్వత చిరునామా రుజువు, మరియు యజమాని అభ్యర్థన లేఖ."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Visit https://www.tspolice.gov.in or https://citizen.tspolice.gov.in (or visit a MeeSeva centre for assisted verification filing).",
+          "For free searches (Stolen Vehicle / Missing Person), open Citizen Services → Public Search, enter Vehicle/Chassis/Person parameters, and view instant CCTNS records.",
+          "For Employee/Character Verification (i-Verify), register/log in with mobile OTP, select Verification Category, upload photo, ID, and address documents, and pay the applicable verification fee online.",
+          "Track application status online as the local Police Station completes field verification and download the digitally signed Police Verification Certificate."
+        ],
+        "te": [
+          "https://www.tspolice.gov.in లేదా https://citizen.tspolice.gov.in పోర్టల్‌ను సందర్శించండి (లేదా సహాయం కోసం మీసేవ కేంద్రానికి వెళ్లండి).",
+          "ఉచిత శోధన (దొంగిలించబడిన వాహనం / తప్పిపోయిన వ్యక్తి) కోసం సిటిజన్ సర్వీసెస్ → పబ్లిక్ సెర్చ్ లోకి వెళ్లి వాహనం/ఛాసిస్/వ్యక్తి వివరాలను నమోదు చేసి తక్షణమే CCTNS రికార్డులను చూడండి.",
+          "ఉద్యోగి/చరిత్ర వెరిఫికేషన్ (i-Verify) కోసం మొబైల్ OTP తో లాగిన్ అయి, సంబంధిత విభాగాన్ని ఎంచుకొని ఫోటో, ID మరియు చిరునామా పత్రాలు అప్‌లోడ్ చేసి నిర్ణీత ఫీజు చెల్లించండి.",
+          "స్థానిక పోలీస్ స్టేషన్ తనిఖీ పూర్తయిన తర్వాత ఆన్‌లైన్‌లోనే స్థితిని ట్రాక్ చేసి డిజిటల్ సంతకం గల సర్టిఫికెట్‌ను డౌన్‌లోడ్ చేసుకోండి."
+        ]
+      },
+      "fees": {
+        "en": "₹0 (Free) for Missing Person, Stolen/Recovered Vehicle Search, and FIR/Petition Status checks. Formal Employee/Character Verification (i-Verify / MeeSeva) ranges from ~₹80 (incl. ₹35 MeeSeva charge) to ₹500 depending on verification category.",
+        "te": "తప్పిపోయిన వ్యక్తులు, దొంగిలించబడిన వాహనాల శోధన మరియు పిటిషన్ స్థితి తనిఖీ ₹0 (ఉచితం). అధికారిక ఉద్యోగి/చరిత్ర వెరిఫికేషన్ (i-Verify / మీసేవ) కేటగిరీని బట్టి సుమారు ₹80 (₹35 మీసేవ ఛార్జీ సహా) నుండి ₹500 వరకు ఉంటుంది."
+      },
+      "howToPay": {
+        "en": "No payment required for public CCTNS searches. For paid i-Verify / MeeSeva verification certificates, pay via UPI, Net Banking, Debit/Credit Card, T-Wallet, or Cash at MeeSeva counter.",
+        "te": "పబ్లిక్ CCTNS శోధనలకు ఎటువంటి చెల్లింపు అవసరం లేదు. పెయిడ్ i-Verify / మీసేవ వెరిఫికేషన్ సర్టిఫికెట్ల కోసం UPI, నెట్ బ్యాంకింగ్, కార్డ్, T-Wallet లేదా మీసేవ కౌంటర్లో నగదు ద్వారా చెల్లించాలి."
+      },
+      "whereToAvail": {
+        "en": "Online at https://www.tspolice.gov.in, https://citizen.tspolice.gov.in, and https://ts.meeseva.telangana.gov.in; offline at MeeSeva Centres and local Police Stations / Commissionerate Special Branch Verification Desks.",
+        "te": "ఆన్‌లైన్‌లో https://www.tspolice.gov.in, https://citizen.tspolice.gov.in మరియు https://ts.meeseva.telangana.gov.in లో; ఆఫ్‌లైన్‌లో మీసేవ కేంద్రాలు మరియు స్థానిక పోలీస్ స్టేషన్లు / స్పెషల్ బ్రాంచ్ వెరిఫికేషన్ కౌంటర్లలో."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Citizen Portal Service", "Fee", "Turnaround / Access"],
+          "te": ["సిటిజన్ పోర్టల్ సేవ", "ఫీజు", "సమయం / అందుబాటు"]
+        },
+        "rows": {
+          "en": [
+            ["Stolen / Recovered Vehicle Search (CCTNS)", "₹0 (Free)", "Instant online search by Reg/Engine/Chassis No."],
+            ["Missing Persons / Unidentified Bodies Search", "₹0 (Free)", "Instant online statewide CCTNS matching"],
+            ["Petition / Grievance Status Tracking", "₹0 (Free)", "Instant online tracking by Petition ID"],
+            ["Domestic Employee / Character Verification (i-Verify / MeeSeva)", "₹80 – ₹500 (by category)", "7–15 working days after Police Station verification"]
+          ],
+          "te": [
+            ["దొంగిలించబడిన / రికవరీ వాహన శోధన (CCTNS)", "₹0 (ఉచితం)", "వాహన/ఇంజిన్/ఛాసిస్ నంబర్ ద్వారా తక్షణ శోధన"],
+            ["తప్పిపోయిన వ్యక్తులు / గుర్తుతెలియని మృతదేహాల శోధన", "₹0 (ఉచితం)", "రాష్ట్రవ్యాప్త CCTNS డేటాబేస్ లో తక్షణ పరిశీలన"],
+            ["పిటిషన్ / ఫిర్యాదు స్థితి ట్రాకింగ్", "₹0 (ఉచితం)", "పిటిషన్ ID ద్వారా తక్షణ ట్రాకింగ్"],
+            ["ఉద్యోగి / చరిత్ర వెరిఫికేషన్ (i-Verify / మీసేవ)", "₹80 – ₹500 (విభాగాన్ని బట్టి)", "పోలీస్ స్టేషన్ తనిఖీ తర్వాత 7–15 పని దినాలు"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Before purchasing any pre-owned bike or car in Telangana, always run its Engine and Chassis number through the free Stolen Vehicle Search on tspolice.gov.in (and Vahan) so you never unknowingly buy stolen property.",
+        "te": "తెలంగాణలో సెకండ్ హ్యాండ్ బైక్ లేదా కారు కొనే ముందు, tspolice.gov.in లోని ఉచిత దొంగిలించబడిన వాహనాల శోధనలో ఇంజిన్ మరియు ఛాసిస్ నంబర్‌ను తప్పకుండా తనిఖీ చేయండి."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": {
+            "en": "Telangana State Police Citizen Portal (CCTNS / i-Verify)",
+            "te": "తెలంగాణ రాష్ట్ర పోలీస్ సిటిజన్ పోర్టల్ (CCTNS / i-Verify)"
+          },
+          "url": "https://citizen.tspolice.gov.in",
+          "goRef": "CCTNS Citizen Services & Telangana Police i-Verify Framework",
+          "verify": {
+            "en": "Search stolen vehicles, missing persons, verify employee antecedents, and track petitions.",
+            "te": "దొంగిలించబడిన వాహనాలు, తప్పిపోయిన వ్యక్తుల శోధన, ఉద్యోగి వెరిఫికేషన్ మరియు పిటిషన్ ట్రాకింగ్."
+          }
+        },
+        {
+          "type": "meeseva",
+          "title": {
+            "en": "Telangana MeeSeva Citizen Portal (Police Department Services)",
+            "te": "తెలంగాణ మీసేవ సిటిజన్ పోర్టల్ (పోలీస్ శాఖ సేవలు)"
+          },
+          "url": "https://ts.meeseva.telangana.gov.in",
+          "goRef": "Telangana ESD (MeeSeva) Police Department Service Charter",
+          "verify": {
+            "en": "Apply for Police Clearance / Verification Certificates and Lost Document services via MeeSeva.",
+            "te": "మీసేవ ద్వారా పోలీస్ వెరిఫికేషన్ / క్లియరెన్స్ సర్టిఫికెట్లు మరియు లాస్ట్ డాక్యుమెంట్ సేవలకు దరఖాస్తు చేయవచ్చు."
+          }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "crime-victim-compensation-scheme",
+      "deptId": "home",
+      "kind": "welfare",
+      "opportunitySector": "welfare-grant",
+      "category": "social-welfare",
+      "subcategoryId": "victim-compensation",
+      "officeType": "police-bharosa",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "Telangana Crime Victim Compensation Scheme (Acid Attack, POCSO & Violent Crime Relief)",
+        "te": "తెలంగాణ నేర బాధితుల పరిహార పథకం (యాసిడ్ దాడి, POCSO & హింసాత్మక నేరాల సహాయం)"
+      },
+      "summary": {
+        "en": "Statutory financial compensation and rehabilitation grant administered under Section 357A CrPC / Section 396 BNSS through District Legal Services Authorities (DLSA / TSLSA) and Telangana Home Department for victims of acid attacks, sexual assault, POCSO offences, human trafficking, and violent crimes.",
+        "te": "యాసిడ్ దాడులు, లైంగిక దాడి, POCSO కేసులు, మానవ అక్రమ రవాణా మరియు హింసాత్మక నేరాల బాధితులకు సెక్షన్ 357A CrPC / సెక్షన్ 396 BNSS కింద తెలంగాణ హోం శాఖ మరియు జిల్లా న్యాయ సేవాధికార సంస్థల (DLSA / TSLSA) ద్వారా ఆర్థిక పరిహారం మరియు పునరావాస సహాయం అందించే పథకం."
+      },
+      "facts": {
+        "en": [
+          { "label": "Application Fee", "value": "₹0 (100% Free)" },
+          { "label": "Acid Attack Relief", "value": "Min ₹3,00,000 (+ free medical/reconstructive surgery)" },
+          { "label": "Sexual Assault / POCSO", "value": "₹4,00,000–₹7,00,000+ (+50% enhancement for minors)" },
+          { "label": "Authority / Helpline", "value": "DLSA / TSLSA (15100) · Bharosa Centres · 112" }
+        ],
+        "te": [
+          { "label": "దరఖాస్తు ఫీజు", "value": "₹0 (100% ఉచితం)" },
+          { "label": "యాసిడ్ దాడి పరిహారం", "value": "కనీసం ₹3,00,000 (+ ఉచిత వైద్యం/ప్లాస్టిక్ సర్జరీ)" },
+          { "label": "లైంగిక దాడి / POCSO", "value": "₹4,00,000–₹7,00,000+ (మైనర్లకు 50% అదనపు పెంపు)" },
+          { "label": "సంస్థ / హెల్ప్‌లైన్", "value": "DLSA / TSLSA (15100) · భరోసా కేంద్రాలు · 112" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Victims or dependents who suffered physical injury, psychological trauma, permanent disability, or loss of life due to a crime reported via FIR within Telangana (including cases where the offender is not traced or convicted).",
+          "Covered categories: Acid Attack survivors, Rape/Sexual Assault survivors, Child victims under POCSO Act, Human Trafficking, Burns (>25%), Loss of Life/Disability, and Miscarriage/Loss of Fertility resulting from assault.",
+          "Interim relief can be granted immediately upon FIR registration before trial completion (e.g., ₹1,00,000 within 15 days for acid attacks as per Supreme Court & NALSA norms).",
+          "Required documents: Copy of FIR/e-FIR, Medico-Legal Certificate (MLC) / Medical & Hospital bills, Identity/Age proof (Aadhaar/Birth Certificate for POCSO), Bank passbook, and Court/Police recommendation (if any)."
+        ],
+        "te": [
+          "తెలంగాణలో FIR నమోదైన నేరంలో శారీరక గాయం, మానసిక వేదన, శాశ్వత వైకల్యం లేదా ప్రాణనష్టం పొందిన బాధితులు లేదా వారిపై ఆధారపడిన కుటుంబ సభ్యులు అర్హులు (నిందితుడు దొరకకపోయినా పరిహారం లభిస్తుంది).",
+          "కవర్ అయ్యే విభాగాలు: యాసిడ్ దాడి బాధితులు, లైంగిక దాడి బాధితులు, POCSO చట్టం కింద చిన్నారులు, మానవ అక్రమ రవాణా, 25% పైగా కాలిన గాయాలు, ప్రాణనష్టం మరియు శాశ్వత వైకల్యం.",
+          "విచారణ పూర్తి కాకముందే FIR నమోదైన వెంటనే తక్షణ మధ్యంతర పరిహారం (ఉదా. యాసిడ్ దాడికి 15 రోజుల్లో ₹1,00,000) మంజూరు చేయబడుతుంది.",
+          "అవసరమైన పత్రాలు: FIR కాపీ, మెడికో-లీగల్ సర్టిఫికెట్ (MLC) / ఆసుపత్రి బిల్లులు, ఆధార్/వయస్సు ధృవీకరణ (POCSO కోసం), బ్యాంకు పాస్‌బుక్ మరియు పోలీస్/కోర్టు సిఫార్సు."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Register an FIR immediately at the nearest Police Station or Bharosa Centre (or ensure the Hospital records a Medico-Legal Case).",
+          "Submit a Victim Compensation application (free of cost) directly to the District Legal Services Authority (DLSA) at the District Court Complex, or through the Trial Court / Bharosa Centre / Investigating Officer.",
+          "DLSA verifies the FIR, MLC, and trauma report (completing inquiry generally within 30–60 days; urgent interim relief within 15 days for acid attack/POCSO).",
+          "Approved compensation is transferred directly via DBT/NEFT to the victim's bank account (or kept in an interest-bearing Fixed Deposit until age 18 for minor POCSO victims)."
+        ],
+        "te": [
+          "వెంటనే సమీప పోలీస్ స్టేషన్ లేదా భరోసా కేంద్రంలో FIR నమోదు చేయండి (లేదా ఆసుపత్రిలో MLC నమోదయ్యేలా చూడండి).",
+          "జిల్లా కోర్టు సముదాయంలోని జిల్లా న్యాయ సేవాధికార సంస్థ (DLSA) వద్ద నేరుగా లేదా ట్రయల్ కోర్టు / భరోసా కేంద్రం / దర్యాప్తు అధికారి ద్వారా ఉచితంగా పరిహార దరఖాస్తు సమర్పించండి.",
+          "DLSA అధికారులు FIR, వైద్య నివేదికలను పరిశీలించి (సాధారణంగా 30–60 రోజుల్లో; యాసిడ్ దాడి/POCSO కేసుల్లో తక్షణ మధ్యంతర సహాయం 15 రోజుల్లో) పరిహారాన్ని నిర్ణయిస్తారు.",
+          "మంజూరైన మొత్తం నేరుగా బాధితుని బ్యాంకు ఖాతాలోకి DBT ద్వారా జమ చేయబడుతుంది (మైనర్ POCSO బాధితులైతే 18 ఏళ్లు వచ్చే వరకు ఫిక్స్‌డ్ డిపాజిట్‌లో సురక్షితంగా ఉంచబడుతుంది)."
+        ]
+      },
+      "fees": {
+        "en": "₹0 (Free — Zero application, legal aid, or processing fee is charged by DLSA, TSLSA, Police, or Bharosa Centres).",
+        "te": "₹0 (ఉచితం — DLSA, TSLSA, పోలీస్ లేదా భరోసా కేంద్రాల వద్ద దరఖాస్తుకు లేదా న్యాయ సహాయానికి ఎటువంటి ఫీజు లేదు)."
+      },
+      "howToPay": {
+        "en": "No payment required — compensation is a statutory welfare grant credited directly via bank transfer (DBT / NEFT / Fixed Deposit for minors).",
+        "te": "ఎటువంటి చెల్లింపు అవసరం లేదు — మంజూరైన పరిహారం నేరుగా బాధితుని బ్యాంకు ఖాతాకు DBT/NEFT ద్వారా జమ అవుతుంది."
+      },
+      "whereToAvail": {
+        "en": "District Legal Services Authority (DLSA) at every District Court Complex, Telangana State Legal Services Authority (https://tslsa.telangana.gov.in), NALSA portal (https://nalsa.gov.in), District Bharosa Centres, and jurisdictional Police Stations. Legal Aid Helpline: 15100.",
+        "te": "ప్రతి జిల్లా కోర్టులోని జిల్లా న్యాయ సేవాధికార సంస్థ (DLSA), తెలంగాణ రాష్ట్ర న్యాయ సేవాధికార సంస్థ (https://tslsa.telangana.gov.in), NALSA పోర్టల్ (https://nalsa.gov.in), భరోసా కేంద్రాలు మరియు స్థానిక పోలీస్ స్టేషన్ల వద్ద. హెల్ప్‌లైన్: 15100."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Crime / Injury Category", "Compensation Slab", "Key Statutory Provision"],
+          "te": ["నేరం / గాయం విభాగం", "పరిహార మొత్తం", "ముఖ్య నిబంధన"]
+        },
+        "rows": {
+          "en": [
+            ["Acid Attack (Disfigurement / Injury)", "Min ₹3,00,000 (up to ₹7–8L+ with NALSA scale)", "₹1,00,000 interim within 15 days + free medical/surgery"],
+            ["Rape / Gang Rape (Adult)", "₹4,00,000 – ₹10,00,000", "NALSA 2018 & Telangana Victim Compensation Schedule"],
+            ["POCSO Sexual Assault (Minor)", "Enhanced by 50% over standard slab", "Managed via Special Court/DLSA; FD protection till majority"],
+            ["Loss of Life / Permanent Disability (>80%)", "₹2,00,000 – ₹5,00,000+ (by dependency/slab)", "Paid to dependents/survivor via DLSA inquiry"]
+          ],
+          "te": [
+            ["యాసిడ్ దాడి (వైకల్యం / గాయాలు)", "కనీసం ₹3,00,000 (NALSA ప్రకారం ₹7–8 లక్షల వరకు)", "15 రోజుల్లో ₹1,00,000 మధ్యంతర సహాయం + ఉచిత చికిత్స"],
+            ["లైంగిక దాడి / గ్యాంగ్ రేప్ (పెద్దలు)", "₹4,00,000 – ₹10,00,000", "NALSA 2018 & తెలంగాణ బాధిత పరిహార షెడ్యూల్ ప్రకారం"],
+            ["POCSO లైంగిక వేధింపు (మైనర్లు)", "సాధారణ స్లాబ్ కంటే 50% అదనం", "ప్రత్యేక కోర్టు/DLSA పర్యవేక్షణలో మేజర్ అయ్యే వరకు FD"],
+            ["ప్రాణనష్టం / శాశ్వత వైకల్యం (>80%)", "₹2,00,000 – ₹5,00,000+", "DLSA విచారణ తర్వాత కుటుంబ సభ్యులకు/బాధితునికి"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "You do not have to wait years for the criminal trial to finish — apply immediately for Interim Compensation through DLSA or your nearest Bharosa Centre with just the FIR and hospital MLC. Under Supreme Court orders, all government and private hospitals must treat acid attack and sexual assault survivors free of cost.",
+        "te": "పరిహారం కోసం కోర్టు కేసు తుది తీర్పు వచ్చే వరకు ఏళ్ల తరబడి వేచి ఉండాల్సిన అవసరం లేదు — FIR మరియు ఆసుపత్రి MLC కాపీతో వెంటనే DLSA లేదా భరోసా కేంద్రం ద్వారా మధ్యంతర పరిహారానికి దరఖాస్తు చేయండి. యాసిడ్ దాడి మరియు లైంగిక దాడి బాధితులకు ప్రభుత్వ మరియు ప్రైవేట్ ఆసుపత్రుల్లో ఉచిత వైద్యం అందించడం తప్పనిసరి."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": {
+            "en": "Telangana State Legal Services Authority (TSLSA)",
+            "te": "తెలంగాణ రాష్ట్ర న్యాయ సేవాధికార సంస్థ (TSLSA)"
+          },
+          "url": "https://tslsa.telangana.gov.in",
+          "goRef": "G.O.Ms.No.9, Law (LA&J Home Courts.B) Dept., dt. 07-03-2015 (Telangana Victim Compensation Scheme)",
+          "verify": {
+            "en": "Locate District Legal Services Authorities (DLSAs), free legal aid clinics, and victim compensation guidelines.",
+            "te": "జిల్లా న్యాయ సేవాధికార సంస్థల (DLSA) చిరునామాలు, ఉచిత న్యాయ సహాయం మరియు బాధిత పరిహార నిబంధనలను చూడవచ్చు."
+          }
+        },
+        {
+          "type": "national",
+          "title": {
+            "en": "NALSA Compensation Scheme for Women Victims/Survivors of Sexual Assault/Other Crimes",
+            "te": "NALSA మహిళా మరియు లైంగిక దాడి బాధితుల పరిహార పథకం"
+          },
+          "url": "https://nalsa.gov.in",
+          "goRef": "Section 357A CrPC / Section 396 BNSS, 2023 & NALSA Scheme 2018 (Supreme Court Nipun Saxena Mandate)",
+          "verify": {
+            "en": "Verify national minimum-maximum compensation slabs for acid attacks, sexual assault, and POCSO victims.",
+            "te": "యాసిడ్ దాడులు, లైంగిక దాడులు మరియు POCSO బాధితుల కోసం జాతీయ కనీస-గరిష్ట పరిహార స్లాబ్‌లను పరిశీలించవచ్చు."
+          }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "rah-veer-good-samaritan-award",
+      "deptId": "home",
+      "kind": "opportunity",
+      "opportunitySector": "welfare-grant",
+      "category": "opportunities-schemes",
+      "subcategoryId": "good-samaritan-reward",
+      "officeType": "police-bharosa",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "Rah-Veer (Good Samaritan) Road Accident Cash Reward & Legal Protection",
+        "te": "రాహ్-వీర్ (గుడ్ సమారిటన్) రోడ్డు ప్రమాద సహాయ నగదు బహుమతి & చట్టపరమైన రక్షణ"
+      },
+      "summary": {
+        "en": "Government cash reward and full legal immunity for citizens who save lives by rushing seriously injured road accident victims to hospital within the Golden Hour — offering ₹25,000 per rescue (up to 5 times/year) plus eligibility for ₹1,00,000 National Rah-Veer awards.",
+        "te": "రోడ్డు ప్రమాదాల్లో తీవ్రంగా గాయపడిన వారిని గోల్డెన్ అవర్‌లో ఆసుపత్రికి తరలించి ప్రాణాలు కాపాడే పౌరులకు పూర్తి చట్టపరమైన రక్షణతో పాటు ప్రతి సహాయానికి ₹25,000 నగదు బహుమతి (సంవత్సరానికి 5 సార్లు వరకు) మరియు ₹1,00,000 జాతీయ రాహ్-వీర్ అవార్డుకు అర్హత కల్పించే పథకం."
+      },
+      "facts": {
+        "en": [
+          { "label": "Cash Reward", "value": "₹25,000 per rescue + Certificate (₹1L Top 10 National)" },
+          { "label": "Annual Limit", "value": "Up to 5 awards per individual per year" },
+          { "label": "Legal Shield", "value": "Full civil & criminal immunity (MV Act Sec 134A)" },
+          { "label": "Disbursement", "value": "Direct Bank Transfer (PFMS DBT) via e-DAR" }
+        ],
+        "te": [
+          { "label": "నగదు బహుమతి", "value": "₹25,000 + ప్రశంసా పత్రం (టాప్ 10 జాతీయ అవార్డు ₹1 లక్ష)" },
+          { "label": "వార్షిక పరిమితి", "value": "ఒక వ్యక్తి సంవత్సరానికి గరిష్టంగా 5 సార్లు పొందవచ్చు" },
+          { "label": "చట్టపరమైన రక్షణ", "value": "సివిల్ & క్రిమినల్ కేసుల నుండి పూర్తి రక్షణ (MV చట్టం సెక్షన్ 134A)" },
+          { "label": "చెల్లింపు విధానం", "value": "e-DAR ద్వారా నేరుగా బ్యాంకు ఖాతాకు (PFMS DBT)" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Any bystander/citizen ('Rah-Veer' / Good Samaritan) who voluntarily assists and transports a victim with fatal/grievous injury from a motor vehicle accident to a hospital/trauma centre within the Golden Hour (first 1 hour), helping save their life.",
+          "Both single rescuers and groups are eligible (if multiple rescuers save one victim, ₹25,000 is shared equally; if multiple victims are saved, ₹25,000 per victim subject to scheme cap).",
+          "An individual can receive the Rah-Veer award up to 5 times in a calendar/financial year.",
+          "Details required at hospital/police verification (voluntary for reward claim): Name, mobile number, bank account/IFSC (for PFMS DBT), and hospital admission/police acknowledgement slip."
+        ],
+        "te": [
+          "మోటారు వాహన ప్రమాదంలో తీవ్రంగా గాయపడిన వ్యక్తిని గోల్డెన్ అవర్ (మొదటి గంట) లోపు స్వచ్ఛందంగా ఆసుపత్రి/ట్రామా కేంద్రానికి తీసుకెళ్లి ప్రాణాలు కాపాడిన ఏ పౌరుడైనా (రాహ్-వీర్) అర్హులు.",
+          "ఒక్కరే కాకుండా పలువురు కలిసి సహాయం చేసినా అర్హులే (ఒక బాధితుడిని పలువురు రక్షిస్తే ₹25,000 సమానంగా పంచబడుతుంది).",
+          "ఒక వ్యక్తి సంవత్సరానికి గరిష్టంగా 5 సార్లు రాహ్-వీర్ బహుమతిని పొందవచ్చు.",
+          "బహుమతి క్లెయిమ్ కోసం అవసరమైన వివరాలు: పేరు, మొబైల్ నంబర్, బ్యాంకు ఖాతా/IFSC (PFMS DBT కోసం) మరియు ఆసుపత్రి/పోలీస్ రసీదు."
+        ]
+      },
+      "steps": {
+        "en": [
+          "In a road accident, dial 108 (Ambulance) / 112 (Police) and immediately help transport the grievously injured victim to the nearest hospital or trauma care centre.",
+          "At the hospital, hand over the victim — doctors cannot demand upfront payment or detain you. Share your name and phone number voluntarily if you wish to be considered for the Rah-Veer award (police/hospital issues an acknowledgement).",
+          "Police record the rescue in the e-DAR (e-Detailed Accident Report) portal and forward the case to the District-Level Appraisal Committee chaired by the District Collector / DM.",
+          "Upon committee verification (typically monthly review), the ₹25,000 cash reward is credited directly to your bank account via PFMS DBT along with a Certificate of Appreciation."
+        ],
+        "te": [
+          "రోడ్డు ప్రమాదం జరిగినప్పుడు 108 (అంబులెన్స్) / 112 (పోలీస్) కు కాల్ చేసి, తీవ్రంగా గాయపడిన వ్యక్తిని వెంటనే సమీప ఆసుపత్రికి తరలించండి.",
+          "ఆసుపత్రిలో బాధితుడిని అప్పగించండి — వైద్యులు మీ నుండి ముందస్తు డబ్బు అడగకూడదు లేదా మిమ్మల్ని నిర్బంధించకూడదు. రాహ్-వీర్ అవార్డు కోసం మీ పేరు, ఫోన్ నంబర్ ఇచ్చి ఆసుపత్రి/పోలీస్ నుండి అక్నాలెడ్జ్‌మెంట్ పొందండి.",
+          "పోలీసులు మీ వివరాలను e-DAR పోర్టల్‌లో నమోదు చేసి జిల్లా కలెక్టర్ నేతృత్వంలోని జిల్లా స్థాయి అప్రైజల్ కమిటీకి పంపిస్తారు.",
+          "కమిటీ ఆమోదం తర్వాత ₹25,000 నగదు బహుమతి PFMS DBT ద్వారా నేరుగా మీ బ్యాంకు ఖాతాలో జమ అవుతుంది మరియు ప్రశంసా పత్రం అందించబడుతుంది."
+        ]
+      },
+      "fees": {
+        "en": "₹0 (Free — Citizens pay zero fees; the scheme awards ₹25,000 per verified life-saving rescue and ₹1,00,000 to the Top 10 National Rah-Veers annually).",
+        "te": "₹0 (ఉచితం — పౌరులు ఎటువంటి ఫీజు చెల్లించాల్సిన అవసరం లేదు; ప్రతి ధృవీకరించబడిన ప్రాణరక్షణకు ₹25,000 మరియు ఏటా టాప్ 10 జాతీయ రాహ్-వీర్లకు ₹1,00,000 బహుమతి లభిస్తుంది)."
+      },
+      "howToPay": {
+        "en": "No payment required — cash reward is credited directly to the Good Samaritan's bank account via PFMS Direct Benefit Transfer (DBT).",
+        "te": "ఎటువంటి చెల్లింపు అవసరం లేదు — నగదు బహుమతి PFMS DBT ద్వారా నేరుగా సహాయకుని బ్యాంకు ఖాతాకు జమ అవుతుంది."
+      },
+      "whereToAvail": {
+        "en": "Any nearest hospital/trauma centre and local Police Station recording the accident on e-DAR; District Collectorate / District Road Safety Committee and Transport/Police Departments in Telangana (MoRTH portal: https://morth.nic.in).",
+        "te": "సమీప ఆసుపత్రి/ట్రామా కేంద్రం మరియు ప్రమాదాన్ని e-DAR లో నమోదు చేసే స్థానిక పోలీస్ స్టేషన్; తెలంగాణలోని జిల్లా కలెక్టరేట్ / జిల్లా రోడ్డు భద్రతా కమిటీ మరియు రవాణా/పోలీస్ శాఖలు (MoRTH పోర్టల్: https://morth.nic.in)."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Reward / Protection Tier", "Amount / Benefit", "Condition / Limit"],
+          "te": ["బహుమతి / రక్షణ స్థాయి", "మొత్తం / ప్రయోజనం", "నియమం / పరిమితి"]
+        },
+        "rows": {
+          "en": [
+            ["State/District Rah-Veer Award", "₹25,000 + Certificate", "Up to 5 times/year per person for Golden-Hour life-saving rescue"],
+            ["Shared Rescue (Multiple Good Samaritans)", "₹25,000 divided equally", "When 2+ citizens jointly rescue the same victim"],
+            ["National Top-10 Rah-Veer Honour", "₹1,00,000 + Trophy", "Selected annually from top state-awarded rescuers"],
+            ["Legal Protection (Sec 134A MV Act)", "100% Liability Immunity", "No forced detention, repeated court summons, or personal disclosure"]
+          ],
+          "te": [
+            ["రాష్ట్ర/జిల్లా రాహ్-వీర్ అవార్డు", "₹25,000 + ప్రశంసా పత్రం", "గోల్డెన్ అవర్‌లో ప్రాణాలు కాపాడినందుకు ఏటా గరిష్టంగా 5 సార్లు"],
+            ["సమిష్టి సహాయం (పలువురు వ్యక్తులు)", "₹25,000 సమాన పంపిణీ", "ఒక బాధితుడిని ఇద్దరు లేదా అంతకంటే ఎక్కువ మంది కాపాడితే"],
+            ["జాతీయ టాప్-10 రాహ్-వీర్ గౌరవం", "₹1,00,000 + ట్రోఫీ", "రాష్ట్ర అవార్డు పొందిన వారిలో నుండి ఏటా ఎంపిక"],
+            ["చట్టపరమైన రక్షణ (MV చట్టం సెక్షన్ 134A)", "100% కేసుల నుండి రక్షణ", "అనవసర విచారణలు, పోలీస్ నిర్బంధం లేదా ఆసుపత్రి బిల్లుల ఒత్తిడి ఉండదు"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Under Section 134A of the Motor Vehicles Act, 1988 (amended 2019), police and hospitals cannot force a Good Samaritan to stay for paperwork or pay emergency admission fees. You only share your contact details voluntarily if you want to be nominated for the ₹25,000 Rah-Veer cash reward.",
+        "te": "మోటారు వాహనాల చట్టం సెక్షన్ 134A ప్రకారం, సహాయం చేసిన పౌరుడిని పోలీసులు గానీ, ఆసుపత్రులు గానీ పేపర్ వర్క్ కోసం బలవంతంగా ఆపకూడదు లేదా బిల్లులు అడగకూడదు. ₹25,000 రాహ్-వీర్ బహుమతి కావాలనుకుంటేనే స్వచ్ఛందంగా మీ ఫోన్ నంబర్ ఇవ్వండి."
+      },
+      "sources": [
+        {
+          "type": "national",
+          "title": {
+            "en": "Ministry of Road Transport & Highways (MoRTH) — Rah-Veer / Good Samaritan Scheme",
+            "te": "కేంద్ర రోడ్డు రవాణా & రహదారుల మంత్రిత్వ శాఖ (MoRTH) — రాహ్-వీర్ పథకం"
+          },
+          "url": "https://morth.nic.in",
+          "goRef": "Section 134A of Motor Vehicles Act, 1988 (Amended 2019) & MoRTH Rah-Veer Revised Guidelines",
+          "verify": {
+            "en": "Verify Good Samaritan legal protection rules, ₹25,000 reward norms, and e-DAR PFMS workflow.",
+            "te": "గుడ్ సమారిటన్ చట్టపరమైన రక్షణ నిబంధనలు, ₹25,000 బహుమతి నియమాలు మరియు e-DAR విధానాన్ని చూడవచ్చు."
+          }
+        },
+        {
+          "type": "national",
+          "title": {
+            "en": "MyScheme — Rah-Veer (Good Samaritan) Scheme Portal",
+            "te": "మైస్కీమ్ — రాహ్-వీర్ (గుడ్ సమారిటన్) పథకం పోర్టల్"
+          },
+          "url": "https://www.myscheme.gov.in",
+          "goRef": "MoRTH Good Samaritan Notification & e-DAR Appraisal Guidelines",
+          "verify": {
+            "en": "Check official citizen eligibility, document checklist, and annual award limits.",
+            "te": "అధికారిక పౌర అర్హత, పత్రాల జాబితా మరియు వార్షిక అవార్డు పరిమితులను తనిఖీ చేయవచ్చు."
+          }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "prisons-e-mulakat-rehabilitation",
+      "deptId": "home",
+      "kind": "service",
+      "opportunitySector": null,
+      "category": "justice-police",
+      "subcategoryId": "prisons-mulakat-rehab",
+      "officeType": "police-bharosa",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "Telangana Prisons: e-Mulakat Online Visit Booking & Prisoner Skill/MyNation Rehabilitation",
+        "te": "తెలంగాణ జైళ్లు: e-ములాఖత్ ఆన్‌లైన్ సందర్శన బుకింగ్ & ఖైదీల నైపుణ్య/MyNation పునరావాసం"
+      },
+      "summary": {
+        "en": "Digital booking for physical and video-call inmate visits (e-Mulakat) across Telangana Central and District Prisons (Cherlapally, Chanchalguda, Warangal, etc.), alongside vocational training, prison wage earnings, and MyNation inmate-crafted retail & post-release rehabilitation.",
+        "te": "చర్లపల్లి, చంచల్‌గూడ, వరంగల్ సహా తెలంగాణలోని కేంద్ర మరియు జిల్లా జైళ్లలో ఖైదీలను నేరుగా లేదా వీడియో కాల్ ద్వారా కలవడానికి ఆన్‌లైన్ e-ములాఖత్ బుకింగ్, అలాగే ఖైదీలకు వృత్తి నైపుణ్య శిక్షణ, వేతన ఉపాధి, MyNation ఉత్పత్తుల విక్రయం మరియు విడుదల అనంతర పునరావాస సేవలు."
+      },
+      "facts": {
+        "en": [
+          { "label": "e-Mulakat Fee", "value": "₹0 (100% Free Online Booking)" },
+          { "label": "Visit Modes", "value": "Physical Jail Visit & Video Conference e-Mulakat" },
+          { "label": "Rehab Brand", "value": "MyNation Stores (Inmate-manufactured goods)" },
+          { "label": "Portal", "value": "eprisons.nic.in · prisons.telangana.gov.in" }
+        ],
+        "te": [
+          { "label": "e-ములాఖత్ ఫీజు", "value": "₹0 (100% ఉచిత ఆన్‌లైన్ బుకింగ్)" },
+          { "label": "సందర్శన విధానం", "value": "ప్రత్యక్ష ములాఖత్ & వీడియో కాల్ e-ములాఖత్" },
+          { "label": "పునరావాస బ్రాండ్", "value": "MyNation స్టోర్లు (ఖైదీలు తయారు చేసిన ఉత్పత్తులు)" },
+          { "label": "పోర్టల్", "value": "eprisons.nic.in · prisons.telangana.gov.in" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "e-Mulakat Visits: Immediate family members, blood relatives, legal advocates, and approved friends of undertrial or convicted inmates lodged in Telangana prisons.",
+          "Prisoner Rehabilitation & Wages: Inmates undergoing reformation programs in Telangana Prisons receive skill training (carpentry, textiles, steel furniture, bakery, dairy, petrol bunks) and daily labour wages.",
+          "Valid Government Photo ID required for every visitor (Aadhaar, Voter ID, Driving Licence, or Passport; Advocate Bar Council ID for lawyers).",
+          "Inmate details required for e-Mulakat booking: Prison name, Prisoner Name, Father's/Husband's Name, and Age/Prisoner ID (if known)."
+        ],
+        "te": [
+          "e-ములాఖత్ సందర్శన: తెలంగాణ జైళ్లలో ఉన్న విచారణ ఖైదీలు లేదా శిక్ష పడిన ఖైదీల కుటుంబ సభ్యులు, రక్తసంబంధీకులు, న్యాయవాదులు మరియు ఆమోదిత స్నేహితులు అర్హులు.",
+          "ఖైదీల పునరావాసం & వేతనాలు: జైళ్లలోని సంస్కరణ కార్యక్రమాల కింద వడ్రంగి, వస్త్ర తయారీ, బేకరీ, డెయిరీ, పెట్రోల్ బంకులు వంటి వృత్తి శిక్షణతో పాటు రోజువారీ వేతనం లభిస్తుంది.",
+          "సందర్శకులందరికీ ప్రభుత్వ ఫోటో గుర్తింపు కార్డు (ఆధార్, ఓటర్ ID, DL లేదా పాస్‌పోర్ట్; న్యాయవాదులకు బార్ కౌన్సిల్ ID) తప్పనిసరి.",
+          "బుకింగ్ కోసం ఖైదీ వివరాలు: జైలు పేరు, ఖైదీ పేరు, తండ్రి/భర్త పేరు మరియు వయస్సు/ఖైదీ ID."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Visit https://eprisons.nic.in (National Prisons Information Portal) → 'New Visit Registration' or access via https://prisons.telangana.gov.in.",
+          "Select State ('Telangana'), select the specific Central/District/Special Prison, choose Visit Mode ('Physical' or 'Video Conference'), and enter visitor & inmate details.",
+          "Submit and verify via Mobile OTP/Captcha to receive your Booking Reference Number.",
+          "Once Prison Superintendent/Jailor approves the slot, you receive an SMS/Email with the exact date, time slot, and secure video-call PIN/link (for virtual Mulakat) or gate pass details (for physical visit)."
+        ],
+        "te": [
+          "https://eprisons.nic.in పోర్టల్‌లో 'New Visit Registration' పై క్లిక్ చేయండి లేదా https://prisons.telangana.gov.in ద్వారా ప్రవేశించండి.",
+          "రాష్ట్రం ('Telangana'), సంబంధిత కేంద్ర/జిల్లా జైలు పేరు, సందర్శన విధానం ('Physical' లేదా 'Video Conference') ఎంచుకొని సందర్శకుడు మరియు ఖైదీ వివరాలను నమోదు చేయండి.",
+          "మొబైల్ OTP/క్యాప్చాతో సమర్పించి బుకింగ్ రిఫరెన్స్ నంబర్ పొందండి.",
+          "జైలు అధికారులు స్లాట్‌ను ఆమోదించిన తర్వాత మీకు SMS/ఈమెయిల్ ద్వారా తేదీ, సమయం మరియు వీడియో కాల్ లింక్/PIN (లేదా ప్రత్యక్ష సందర్శన పాస్ వివరాలు) అందుతాయి."
+        ]
+      },
+      "fees": {
+        "en": "₹0 (Free — Booking physical or video e-Mulakat appointments on eprisons.nic.in and accessing prison reformation/welfare desks is completely free).",
+        "te": "₹0 (ఉచితం — eprisons.nic.in లో ప్రత్యక్ష లేదా వీడియో e-ములాఖత్ బుకింగ్ మరియు జైలు సంస్కరణ సేవలు పూర్తిగా ఉచితం)."
+      },
+      "howToPay": {
+        "en": "No payment required — e-Mulakat scheduling is 100% free. Citizens supporting inmate rehabilitation can purchase MyNation inmate-made goods at retail counters via UPI, Card, or Cash.",
+        "te": "ఎటువంటి రుసుము చెల్లించనవసరం లేదు — e-ములాఖత్ పూర్తిగా ఉచితం. ఖైదీల పునరావాసానికి తోడ్పడటానికి MyNation స్టోర్లలో ఖైదీలు తయారు చేసిన ఉత్పత్తులను UPI, కార్డ్ లేదా నగదుతో కొనుగోలు చేయవచ్చు."
+      },
+      "whereToAvail": {
+        "en": "Online at https://eprisons.nic.in and https://prisons.telangana.gov.in; physical visits and Prisoner Welfare/Rehabilitation desks at Central Prisons (Cherlapally, Chanchalguda, Warangal, Nizamabad) and District/Sub-Jails across Telangana; MyNation outlets across Hyderabad and major towns.",
+        "te": "ఆన్‌లైన్‌లో https://eprisons.nic.in మరియు https://prisons.telangana.gov.in లో; ప్రత్యక్షంగా చర్లపల్లి, చంచల్‌గూడ, వరంగల్, నిజామాబాద్ కేంద్ర జైళ్లు మరియు జిల్లా జైళ్లలోని ప్రిజనర్ వెల్ఫేర్ డెస్క్ వద్ద; MyNation విక్రయ కేంద్రాల్లో."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Telangana Prisons Service", "Fee", "Notes / Scope"],
+          "te": ["తెలంగాణ జైళ్ల సేవ", "ఫీజు", "వివరాలు / పరిధి"]
+        },
+        "rows": {
+          "en": [
+            ["Physical e-Mulakat Slot Booking", "₹0 (Free)", "Eliminates long queues; requires original Photo ID at jail gate"],
+            ["Video-Call e-Mulakat (Virtual Visit)", "₹0 (Free)", "Allows distant families to speak with inmates via secure link & OTP"],
+            ["Inmate Vocational Training & MyNation", "₹0 (Paid Wages to Inmates)", "Inmates earn wages deposited to family/release accounts"],
+            ["Prison Welfare / Unnatis Rehabilitation Desk", "₹0 (Free)", "Post-release job placement, legal aid & family support"]
+          ],
+          "te": [
+            ["ప్రత్యక్ష e-ములాఖత్ స్లాట్ బుకింగ్", "₹0 (ఉచితం)", "జైలు గేటు వద్ద క్యూలైన్లు లేకుండా అసలు ఫోటో ID తో ప్రవేశం"],
+            ["వీడియో కాల్ e-ములాఖత్ (వర్చువల్)", "₹0 (ఉచితం)", "దూర ప్రాంతాల్లో ఉన్న కుటుంబాలు సురక్షిత లింక్ & OTP తో మాట్లాడవచ్చు"],
+            ["ఖైదీల వృత్తి శిక్షణ & MyNation", "₹0 (ఖైదీలకు వేతనం)", "ఖైదీలు సంపాదించే వేతనం వారి కుటుంబ/విడుదల ఖాతాలో జమ అవుతుంది"],
+            ["ప్రిజనర్ వెల్ఫేర్ / పునరావాస విభాగం", "₹0 (ఉచితం)", "విడుదల తర్వాత ఉపాధి, న్యాయ సహాయం మరియు కుటుంబ తోడ్పాటు"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Book your e-Mulakat slot at least 1–2 days in advance and ensure the visitor's name matches their Aadhaar/Govt ID exactly. Never pay any middleman outside jail gates for Mulakat passes — official online scheduling is 100% free.",
+        "te": "e-ములాఖత్ స్లాట్‌ను కనీసం 1–2 రోజుల ముందే బుక్ చేసుకోండి మరియు మీ పేరు ఆధార్/ID కార్డులో ఉన్నట్లుగా సరిగ్గా ఉండేలా చూడండి. జైలు బయట ఎవరికీ ములాఖత్ పాస్‌ల కోసం డబ్బులు ఇవ్వకండి — ఆన్‌లైన్ బుకింగ్ పూర్తిగా ఉచితం."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": {
+            "en": "Telangana Prisons & Correctional Services Department",
+            "te": "తెలంగాణ జైళ్లు & సంస్కరణ సేవల శాఖ"
+          },
+          "url": "https://prisons.telangana.gov.in",
+          "goRef": "Telangana Prisons & Correctional Services Charter; MyNation Rehabilitation Program",
+          "verify": {
+            "en": "Verify prison locations, inmate reformation programs, MyNation outlets, and e-Mulakat links.",
+            "te": "జైళ్ల వివరాలు, ఖైదీల సంస్కరణ కార్యక్రమాలు, MyNation స్టోర్లు మరియు e-ములాఖత్ లింకులను పరిశీలించవచ్చు."
+          }
+        },
+        {
+          "type": "national",
+          "title": {
+            "en": "ePrisons — National Prisons Information Portal (e-Mulakat)",
+            "te": "ఈ-ప్రిజన్స్ — జాతీయ జైళ్ల సమాచార పోర్టల్ (e-ములాఖత్)"
+          },
+          "url": "https://eprisons.nic.in",
+          "goRef": "MHA / NIC ePrisons & e-Mulakat Citizen Portal Guidelines",
+          "verify": {
+            "en": "Book online physical or video-call e-Mulakat appointments and track visit approval status.",
+            "te": "ఆన్‌లైన్ ప్రత్యక్ష లేదా వీడియో కాల్ e-ములాఖత్ అపాయింట్‌మెంట్ బుక్ చేసి ఆమోద స్థితిని చూడవచ్చు."
+          }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "psara-private-security-licence",
+      "deptId": "home",
+      "kind": "opportunity",
+      "opportunitySector": "msme-industry",
+      "category": "opportunities-schemes",
+      "subcategoryId": "psara-security-licence",
+      "officeType": "labour-business",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "Private Security Agency Licence (PSARA) — Business & Employment Opportunity",
+        "te": "ప్రైవేట్ సెక్యూరిటీ ఏజెన్సీ లైసెన్స్ (PSARA) — వ్యాపార & ఉపాధి అవకాశం"
+      },
+      "summary": {
+        "en": "Statutory 5-year licence issued by the Telangana Home Department (Controlling Authority) under PSARA 2005, enabling entrepreneurs, ex-servicemen, and firms to legally establish and operate private security guard agencies across 1 district, 2–5 districts, or all of Telangana.",
+        "te": "PSARA 2005 చట్టం కింద తెలంగాణ హోం శాఖ (కంట్రోలింగ్ అథారిటీ) జారీ చేసే 5-సంవత్సరాల చట్టబద్ధ లైసెన్స్. దీని ద్వారా వ్యాపారవేత్తలు, మాజీ సైనికులు మరియు సంస్థలు 1 జిల్లా, 2–5 జిల్లాలు లేదా తెలంగాణ రాష్ట్రవ్యాప్తంగా ప్రైవేట్ సెక్యూరిటీ గార్డ్ ఏజెన్సీలను చట్టబద్ధంగా స్థాపించి నిర్వహించవచ్చు."
+      },
+      "facts": {
+        "en": [
+          { "label": "Govt Licence Fee", "value": "₹5,000 (1 Dist) · ₹10,000 (2–5 Dists) · ₹25,000 (Whole State)" },
+          { "label": "Validity", "value": "5 Years (Renewable 45 days before expiry)" },
+          { "label": "Apply Portal", "value": "psara.gov.in (Home Dept Controlling Authority)" },
+          { "label": "SLA", "value": "60 days statutory decision timeline" }
+        ],
+        "te": [
+          { "label": "ప్రభుత్వ లైసెన్స్ ఫీజు", "value": "₹5,000 (1 జిల్లా) · ₹10,000 (2–5 జిల్లాలు) · ₹25,000 (రాష్ట్రం మొత్తం)" },
+          { "label": "చెల్లుబాటు", "value": "5 సంవత్సరాలు (గడువుకు 45 రోజుల ముందు రెన్యువల్)" },
+          { "label": "దరఖాస్తు పోర్టల్", "value": "psara.gov.in (హోం శాఖ కంట్రోలింగ్ అథారిటీ)" },
+          { "label": "గడువు", "value": "60 రోజుల్లో చట్టబద్ధమైన నిర్ణయం" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Applicant entity: Indian citizen (Proprietorship, Partnership, LLP, or Private Limited Company registered in India with majority Indian shareholding; foreign equity capped as per FDI norms).",
+          "Clean criminal & financial record: No conviction for offences involving moral turpitude or imprisonment ≥2 years; not dismissed/removed from government/armed forces on misconduct.",
+          "Mandatory Training MoU: Signed Memorandum of Understanding (MoU) with a Telangana-recognized private security guard training institute.",
+          "Required documents: Form I/V application, PAN, GST & EPFO/ESIC/Shop & Establishment registrations, Training Institute MoU, Security Guard uniform/logo sample (must not resemble Police/Army uniforms), and Police Antecedent Verification of Directors/Partners."
+        ],
+        "te": [
+          "దరఖాస్తుదారు: భారతీయ పౌరుడు (ప్రొప్రైటర్‌షిప్, పార్ట్‌నర్‌షిప్, LLP లేదా భారతదేశంలో నమోదైన ప్రైవేట్ లిమిటెడ్ కంపెనీ; భారతీయ వాటాదారుల మెజారిటీ ఉండాలి).",
+          "నేర రహిత & ఆర్థిక రికార్డు: నైతిక నేరాలు లేదా 2 ఏళ్లకు మించిన జైలు శిక్ష ఉండకూడదు; ప్రభుత్వ/సైనిక సేవల నుండి దుష్ప్రవర్తనతో తొలగించబడి ఉండకూడదు.",
+          "తప్పనిసరి శిక్షణ MoU: తెలంగాణలో గుర్తింపు పొందిన ప్రైవేట్ సెక్యూరిటీ శిక్షణా సంస్థతో చేసుకున్న ఒప్పందం (MoU).",
+          "అవసరమైన పత్రాలు: ఫారం I/V దరఖాస్తు, PAN, GST, EPFO/ESIC/షాప్ & ఎస్టాబ్లిష్‌మెంట్ రిజిస్ట్రేషన్లు, శిక్షణా సంస్థ MoU, గార్డ్ యూనిఫాం/లోగో నమూనా (పోలీస్/ఆర్మీ యూనిఫాంను పోలి ఉండకూడదు), డైరెక్టర్లు/భాగస్వాముల పోలీస్ వెరిఫికేషన్."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Register your business entity (GST, EPFO, ESIC, Labour Shop & Establishment) and sign a formal Training MoU with a recognized security training institute in Telangana.",
+          "Apply online on the MHA PSARA National Portal (https://psara.gov.in) selecting 'Telangana', upload Form I, Training MoU, ID/address proofs, and uniform specifications.",
+          "Pay the statutory government fee (₹5,000 / ₹10,000 / ₹25,000 based on district coverage) via IFMIS Cyber Treasury e-Challan / authorized treasury payment.",
+          "Police verification (antecedent check) of all proprietors/partners/directors is conducted via Telangana Police; upon clearance, the Controlling Authority (Home Dept / DGP Office) grants the 5-year PSARA Licence within ~60 days."
+        ],
+        "te": [
+          "మీ వ్యాపార సంస్థను (GST, EPFO, ESIC, లేబర్ రిజిస్ట్రేషన్) నమోదు చేసుకొని, తెలంగాణలో గుర్తింపు పొందిన సెక్యూరిటీ ట్రైనింగ్ ఇన్‌స్టిట్యూట్‌తో MoU కుదుర్చుకోండి.",
+          "MHA PSARA జాతీయ పోర్టల్ (https://psara.gov.in) లో 'Telangana' ఎంచుకొని ఆన్‌లైన్‌లో ఫారం I, MoU, గుర్తింపు పత్రాలు మరియు యూనిఫాం వివరాలను అప్‌లోడ్ చేయండి.",
+          "జిల్లాల పరిధిని బట్టి చట్టబద్ధమైన ప్రభుత్వ ఫీజును (₹5,000 / ₹10,000 / ₹25,000) IFMIS సైబర్ ట్రెజరీ ఈ-చలాన్ / అధీకృత ఖజానా ద్వారా చెల్లించండి.",
+          "యజమానులు/డైరెక్టర్లందరి పోలీస్ వెరిఫికేషన్ పూర్తయిన తర్వాత, హోం శాఖ కంట్రోలింగ్ అథారిటీ సుమారు 60 రోజుల్లో 5-సంవత్సరాల PSARA లైసెన్స్‌ను మంజూరు చేస్తుంది."
+        ]
+      },
+      "fees": {
+        "en": "Statutory 5-year PSARA Licence Fee (Section 7(3) of PSARA Act, 2005): ₹5,000 for 1 District; ₹10,000 for 2 to 5 Districts; ₹25,000 for the entire State of Telangana (plus applicable Police Antecedent Verification and Training MoU costs).",
+        "te": "PSARA చట్టం, 2005 సెక్షన్ 7(3) ప్రకారం 5-సంవత్సరాల చట్టబద్ధ లైసెన్స్ ఫీజు: 1 జిల్లాకు ₹5,000; 2 నుండి 5 జిల్లాలకు ₹10,000; తెలంగాణ రాష్ట్రం మొత్తానికి ₹25,000 (పోలీస్ వెరిఫికేషన్ మరియు ట్రైనింగ్ MoU ఖర్చులు అదనం)."
+      },
+      "howToPay": {
+        "en": "IFMIS Cyber Treasury e-Challan (ifmis.telangana.gov.in) under the Telangana Home Department / Controlling Authority PSARA Head of Account, or Demand Draft / online treasury payment as specified on psara.gov.in.",
+        "te": "తెలంగాణ హోం శాఖ / కంట్రోలింగ్ అథారిటీ PSARA ఖాతా శీర్షిక కింద IFMIS సైబర్ ట్రెజరీ ఈ-చలాన్ (ifmis.telangana.gov.in) లేదా psara.gov.in లో సూచించిన డీడీ/ఆన్‌లైన్ ట్రెజరీ ద్వారా చెల్లించాలి."
+      },
+      "whereToAvail": {
+        "en": "Online at https://psara.gov.in (MHA PSARA Portal); Controlling Authority — Office of the Principal Secretary (Home Department) / Additional DGP (Controlling Authority, PSARA), Lakdikapul, Hyderabad, and District SP / Commissioner of Police offices for antecedent verification.",
+        "te": "ఆన్‌లైన్‌లో https://psara.gov.in (MHA PSARA పోర్టల్); కంట్రోలింగ్ అథారిటీ — హోం శాఖ / అదనపు DGP (PSARA) కార్యాలయం, లక్డీకాపూల్, హైదరాబాద్ మరియు నేపథ్య తనిఖీ కోసం జిల్లా SP / పోలీస్ కమిషనర్ కార్యాలయాలు."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Coverage Area in Telangana", "Statutory Fee (5 Years)", "Key Compliance Requirement"],
+          "te": ["తెలంగాణలో సేవా పరిధి", "చట్టబద్ధ ఫీజు (5 ఏళ్లు)", "ప్రధాన నిబంధన"]
+        },
+        "rows": {
+          "en": [
+            ["Single District (1 District)", "₹5,000", "Valid only in the specified district"],
+            ["2 to 5 Districts", "₹10,000", "Covers up to 5 named Telangana districts"],
+            ["Whole State (All 33 Districts)", "₹25,000", "Statewide operations across Telangana"],
+            ["5-Year Renewal (45 days prior)", "Same slab fee", "Must apply ≥45 days before expiry to avoid lapse"]
+          ],
+          "te": [
+            ["ఒకే జిల్లా (1 జిల్లా)", "₹5,000", "నిర్దేశించిన ఒక జిల్లాలో మాత్రమే పనిచేయడానికి"],
+            ["2 నుండి 5 జిల్లాలు", "₹10,000", "పేర్కొన్న 5 తెలంగాణ జిల్లాల వరకు అనుమతి"],
+            ["రాష్ట్రం మొత్తం (33 జిల్లాలు)", "₹25,000", "తెలంగాణ వ్యాప్తంగా సెక్యూరిటీ సేవలకు అనుమతి"],
+            ["5 ఏళ్ల రెన్యువల్ (45 రోజుల ముందు)", "అదే స్లాబ్ ఫీజు", "గడువు ముగియడానికి కనీసం 45 రోజుల ముందే దరఖాస్తు చేయాలి"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Do not apply without signing a valid Training Institute MoU and ensuring your guard uniform colour/badge design does not mimic Telangana Police, Army, or paramilitary uniforms — uniform similarity and missing EPF/ESI registrations are the top reasons PSARA files are returned.",
+        "te": "గుర్తింపు పొందిన శిక్షణా సంస్థతో MoU మరియు EPF/ESI రిజిస్ట్రేషన్ లేకుండా దరఖాస్తు చేయకండి. మీ గార్డుల యూనిఫాం రంగు లేదా బ్యాడ్జ్ తెలంగాణ పోలీస్ లేదా ఆర్మీ యూనిఫాంను పోలి ఉండకూడదు — ఇవే దరఖాస్తు తిరస్కరణకు ప్రధాన కారణాలు."
+      },
+      "sources": [
+        {
+          "type": "national",
+          "title": {
+            "en": "Ministry of Home Affairs — PSARA Official Portal",
+            "te": "కేంద్ర హోం మంత్రిత్వ శాఖ — PSARA అధికారిక పోర్టల్"
+          },
+          "url": "https://psara.gov.in",
+          "goRef": "Private Security Agencies (Regulation) Act, 2005 (Section 7) & Telangana Private Security Agencies Rules",
+          "verify": {
+            "en": "Apply online for Telangana PSARA licence, check Controlling Authority contacts, and track application status.",
+            "te": "తెలంగాణ PSARA లైసెన్స్‌కు ఆన్‌లైన్‌లో దరఖాస్తు చేసి, కంట్రోలింగ్ అథారిటీ వివరాలు మరియు అప్లికేషన్ స్థితిని చూడవచ్చు."
+          }
+        },
+        {
+          "type": "portal",
+          "title": {
+            "en": "Telangana State Police Official Portal",
+            "te": "తెలంగాణ రాష్ట్ర పోలీస్ అధికారిక పోర్టల్"
+          },
+          "url": "https://www.tspolice.gov.in",
+          "goRef": "Telangana Controlling Authority (PSARA) Antecedent Verification Guidelines",
+          "verify": {
+            "en": "Verify state police verification requirements and Telangana Home Department security guidelines.",
+            "te": "రాష్ట్ర పోలీస్ వెరిఫికేషన్ నియమాలు మరియు హోం శాఖ సెక్యూరిటీ మార్గదర్శకాలను చూడవచ్చు."
+          }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "tgprb-police-fire-recruitment",
+      "deptId": "home",
+      "kind": "opportunity",
+      "opportunitySector": "youth-skills",
+      "category": "opportunities-schemes",
+      "subcategoryId": "police-fire-recruitment",
+      "officeType": "police-bharosa",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "Telangana Police, Fire & Prisons Uniformed Recruitment (TGPRB — Constables, SIs & Firemen)",
+        "te": "తెలంగాణ పోలీస్, ఫైర్ & జైళ్ల శాఖ నియామకాలు (TGPRB — కానిస్టేబుల్స్, SIలు & ఫైర్‌మెన్)"
+      },
+      "summary": {
+        "en": "Merit-based direct government recruitment conducted by the Telangana State Level Police Recruitment Board (TGPRB) for Stipendiary Cadet Trainee (SCT) Sub-Inspectors, Police Constables, Firemen (Fire Services), Jail Warders, and Special Police Battalions with SC/ST fee concessions and local reservation.",
+        "te": "తెలంగాణ స్టేట్ లెవల్ పోలీస్ రిక్రూట్‌మెంట్ బోర్డు (TGPRB) ద్వారా సబ్-ఇన్‌స్పెక్టర్ (SI), పోలీస్ కానిస్టేబుల్, అగ్నిమాపక సిబ్బంది (ఫైర్‌మెన్), జైలు వార్డర్లు మరియు ప్రత్యేక పోలీస్ బెటాలియన్ పోస్టులకు SC/ST ఫీజు రాయితీ మరియు స్థానిక రిజర్వేషన్లతో పారదర్శక ప్రభుత్వ ఉద్యోగ నియామకాలు."
+      },
+      "facts": {
+        "en": [
+          { "label": "Application Fee", "value": "Notified per exam (e.g. ₹800–₹1,000 OC/BC; 50% off for SC/ST)" },
+          { "label": "Posts Covered", "value": "SCT SI, Police Constable, Fireman, Warder, Driver/Tech" },
+          { "label": "Apply Portal", "value": "tgprb.in (Online Application & Hall Tickets)" },
+          { "label": "Stages", "value": "Prelims (PWT) → Physical (PMT/PET) → Final Written Exam" }
+        ],
+        "te": [
+          { "label": "దరఖాస్తు ఫీజు", "value": "నోటిఫికేషన్ ప్రకారం (OC/BC ₹800–₹1,000; SC/ST కు 50% రాయితీ)" },
+          { "label": "పోస్టులు", "value": "SCT SI, కానిస్టేబుల్, ఫైర్‌మెన్, జైలు వార్డర్, డ్రైవర్/టెక్నికల్" },
+          { "label": "దరఖాస్తు పోర్టల్", "value": "tgprb.in (ఆన్‌లైన్ దరఖాస్తు & హాల్ టికెట్లు)" },
+          { "label": "ఎంపిక దశలు", "value": "ప్రిలిమ్స్ (PWT) → ఫిజికల్ (PMT/PET) → ఫైనల్ పరీక్ష" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Citizenship & Local Status: Indian citizens satisfying Telangana Local Cadre / Presidential Order (95% local reservation in Multi-Zonal/Zonal/District cadres).",
+          "Education: Intermediate (10+2) or equivalent for SCT Police Constable / Fireman / Jail Warder; Bachelor's Degree from a recognized university for SCT Sub-Inspector (SI).",
+          "Age & Physical Standards: Post-specific age bands (typically 18–22/25 years for Constables & 21–25 years for SIs, with statutory age relaxations for SC/ST/BC/EWS/Ex-Servicemen/Home Guards) and height/chest/1600m run standards notified per recruitment.",
+          "Required documents: SSC memo (date of birth), Intermediate/Degree certificates, Telangana Study/Residence certificates (Class 1–7), Community/Non-Creamy Layer/EWS certificate, and Driving Licence (for Driver/Transport posts)."
+        ],
+        "te": [
+          "స్థానికత: భారతీయ పౌరులై ఉండి తెలంగాణ లోకల్ కేడర్ / రాష్ట్రపతి ఉత్తర్వుల ప్రకారం అర్హత ఉండాలి (95% స్థానిక రిజర్వేషన్ వర్తిస్తుంది).",
+          "విద్యార్హత: కానిస్టేబుల్ / ఫైర్‌మెన్ / జైలు వార్డర్ పోస్టులకు ఇంటర్మీడియట్ (10+2); సబ్-ఇన్‌స్పెక్టర్ (SI) పోస్టులకు గుర్తింపు పొందిన విశ్వవిద్యాలయం నుండి డిగ్రీ ఉత్తీర్ణత.",
+          "వయస్సు & శారీరక ప్రమాణాలు: పోస్టును బట్టి కనీస-గరిష్ట వయస్సు (SC/ST/BC/EWS/మాజీ సైనికులు/హోం గార్డులకు వయో సడలింపులతో) మరియు ఎత్తు/పరుగు (1600 మీ.) ప్రమాణాలు వర్తిస్తాయి.",
+          "అవసరమైన పత్రాలు: SSC మెమో, ఇంటర్/డిగ్రీ సర్టిఫికెట్లు, 1–7 తరగతుల స్టడీ/నివాస ధృవీకరణ పత్రాలు, కుల/నాన్-క్రీమీ లేయర్/EWS సర్టిఫికెట్ మరియు డ్రైవింగ్ లైసెన్స్ (డ్రైవర్ పోస్టులకు)."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Monitor official notifications on https://www.tgprb.in and register with your mobile number to create your candidate profile.",
+          "Select the eligible post(s) (SCT SI, Constable, Fireman, Warder, Technical), fill Part-I application details, and pay the one-time recruitment fee online.",
+          "Download Hall Tickets and appear for Preliminary Written Test (PWT), followed by Physical Measurement Test (PMT) & Physical Efficiency Test (PET) — 1600m/800m run, long jump, shot put — and complete Part-II application if shortlisted.",
+          "Appear for the Final Written Examination (FWE), verify original certificates, and undergo medical & antecedent verification before final appointment."
+        ],
+        "te": [
+          "https://www.tgprb.in లో అధికారిక నోటిఫికేషన్‌ను పరిశీలించి మీ మొబైల్ నంబర్‌తో క్యాండిడేట్ ప్రొఫైల్‌ను నమోదు చేయండి.",
+          "అర్హమైన పోస్టులను (SCT SI, కానిస్టేబుల్, ఫైర్‌మెన్, వార్డర్) ఎంచుకొని, పార్ట్-I వివరాలు నింపి ఆన్‌లైన్‌లో వన్-టైమ్ రిక్రూట్‌మెంట్ ఫీజు చెల్లించండి.",
+          "హాల్ టికెట్ డౌన్‌లోడ్ చేసుకొని ప్రిలిమినరీ రాత పరీక్ష (PWT), ఆపై శారీరక కొలతలు (PMT/PET - రన్నింగ్, లాంగ్ జంప్, షాట్ పుట్) పూర్తి చేసి, అర్హత సాధించిన తర్వాత పార్ట్-II దరఖాస్తు సమర్పించండి.",
+          "ఫైనల్ రాత పరీక్ష (FWE), ఒరిజినల్ సర్టిఫికెట్ల పరిశీలన, వైద్య పరీక్ష మరియు పోలీస్ నేపథ్య తనిఖీ అనంతరం తుది నియామకం జరుగుతుంది."
+        ]
+      },
+      "fees": {
+        "en": "One-time end-to-end recruitment fee per notification (historically ₹800 for Constables / ₹1,000 for SIs for OC/BC/EWS locals, with 50% concession — ₹400/₹500 — for SC/ST candidates of Telangana; exact current fee is specified in each active TGPRB notification).",
+        "te": "ప్రతి నోటిఫికేషన్‌కు వన్-టైమ్ రిక్రూట్‌మెంట్ ఫీజు (సాధారణంగా తెలంగాణ OC/BC/EWS అభ్యర్థులకు కానిస్టేబుల్‌కు ₹800 / SI కి ₹1,000; SC/ST అభ్యర్థులకు 50% రాయితీతో ₹400 / ₹500 ఉంటుంది; ప్రస్తుత ఖచ్చితమైన ఫీజు ప్రతి నోటిఫికేషన్‌లో ప్రకటించబడుతుంది)."
+      },
+      "howToPay": {
+        "en": "Online payment exclusively on https://www.tgprb.in via Debit/Credit Card, Net Banking, UPI, or TS/AP Online / MeeSeva payment channels specified in the notification.",
+        "te": "కేవలం https://www.tgprb.in పోర్టల్‌లో డెబిట్/క్రెడిట్ కార్డ్, నెట్ బ్యాంకింగ్, UPI లేదా నోటిఫికేషన్‌లో సూచించిన TS Online / మీసేవ ఛానెళ్ల ద్వారా మాత్రమే చెల్లించాలి."
+      },
+      "whereToAvail": {
+        "en": "Online exclusively at https://www.tgprb.in (Telangana State Level Police Recruitment Board, DGP Office Complex, Lakdikapul, Hyderabad); physical PET/PMT venues and certificate verification centres notified per district/commissionerate.",
+        "te": "ఆన్‌లైన్‌లో కేవలం https://www.tgprb.in (TGPRB, DGP కార్యాలయ సముదాయం, లక్డీకాపూల్, హైదరాబాద్) లో; శారీరక పరీక్షలు మరియు సర్టిఫికెట్ వెరిఫికేషన్ జిల్లా/కమిషనరేట్ కేంద్రాల్లో జరుగుతాయి."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Post / Cadre (Home Dept)", "Minimum Education", "Selection Pipeline"],
+          "te": ["పోస్టు / విభాగం (హోం శాఖ)", "కనీస విద్యార్హత", "ఎంపిక ప్రక్రియ"]
+        },
+        "rows": {
+          "en": [
+            ["SCT Police Constable (Civil / AR / TSSP)", "Intermediate (10+2)", "PWT → PMT/PET → Final Written Exam"],
+            ["Fireman (Telangana Fire Services) & Jail Warder", "Intermediate (10+2)", "PWT → PMT/PET → Final Written Exam"],
+            ["SCT Sub-Inspector (Civil / AR / TSSP / Station Fire Officer)", "Bachelor's Degree", "PWT → PMT/PET → Final Written Exam (Papers I–IV)"],
+            ["Police Constable Driver / Mechanic / IT&C", "10+2 / ITI / Diploma + DL", "PWT → PMT/PET → Driving/Trade Test → FWE"]
+          ],
+          "te": [
+            ["SCT పోలీస్ కానిస్టేబుల్ (సివిల్ / AR / TSSP)", "ఇంటర్మీడియట్ (10+2)", "PWT → PMT/PET → ఫైనల్ రాత పరీక్ష"],
+            ["ఫైర్‌మెన్ (అగ్నిమాపక శాఖ) & జైలు వార్డర్", "ఇంటర్మీడియట్ (10+2)", "PWT → PMT/PET → ఫైనల్ రాత పరీక్ష"],
+            ["SCT సబ్-ఇన్‌స్పెక్టర్ (SI / స్టేషన్ ఫైర్ ఆఫీసర్)", "డిగ్రీ", "PWT → PMT/PET → ఫైనల్ రాత పరీక్ష (పేపర్స్ I–IV)"],
+            ["పోలీస్ కానిస్టేబుల్ డ్రైవర్ / మెకానిక్ / IT&C", "10+2 / ITI / డిప్లొమా + DL", "PWT → PMT/PET → డ్రైవింగ్/ట్రేడ్ టెస్ట్ → FWE"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Apply strictly on tgprb.in and beware of touts or fake recruitment websites promising backdoor selection — TGPRB uses biometric RFID chips for running events and OMR/CBT transparency. Keep Class 1 to 7 Study Certificates ready well before the notification closes.",
+        "te": "కేవలం tgprb.in ద్వారా మాత్రమే దరఖాస్తు చేయండి మరియు ఉద్యోగాలు ఇప్పిస్తామనే దళారులను నమ్మకండి — TGPRB శారీరక పరీక్షల్లో బయోమెట్రిక్ & RFID టెక్నాలజీని ఉపయోగిస్తుంది. నోటిఫికేషన్ చివరి తేదీకి ముందే 1 నుండి 7వ తరగతి స్టడీ సర్టిఫికెట్లను సిద్ధంగా ఉంచుకోండి."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": {
+            "en": "Telangana State Level Police Recruitment Board (TGPRB) Official Portal",
+            "te": "తెలంగాణ స్టేట్ లెవల్ పోలీస్ రిక్రూట్‌మెంట్ బోర్డు (TGPRB) అధికారిక పోర్టల్"
+          },
+          "url": "https://www.tgprb.in",
+          "goRef": "Telangana Police, Fire & Prisons Recruitment Rules (G.O.Ms.No. / TGPRB Notifications)",
+          "verify": {
+            "en": "View live recruitment notifications, fee structure, syllabus, hall tickets, and results.",
+            "te": "తాజా ఉద్యోగ నోటిఫికేషన్లు, ఫీజు వివరాలు, సిలబస్, హాల్ టికెట్లు మరియు ఫలితాలను పరిశీలించవచ్చు."
+          }
+        },
+        {
+          "type": "portal",
+          "title": {
+            "en": "Telangana State Police Official Portal",
+            "te": "తెలంగాణ రాష్ట్ర పోలీస్ అధికారిక పోర్టల్"
+          },
+          "url": "https://www.tspolice.gov.in",
+          "goRef": "Telangana State Police Service & Cadre Guidelines",
+          "verify": {
+            "en": "Access department links, recruitment updates, and state police headquarters notifications.",
+            "te": "పోలీస్ శాఖ లింకులు, నియామక సమాచారం మరియు ప్రధాన కార్యాలయ ప్రకటనలను చూడవచ్చు."
+          }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "cyber-crime-volunteer-i4c",
+      "deptId": "home",
+      "kind": "opportunity",
+      "opportunitySector": "youth-skills",
+      "category": "opportunities-schemes",
+      "subcategoryId": "cyber-volunteer-program",
+      "officeType": "police-bharosa",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "I4C & TGCSB Cyber Crime Volunteer Program (Youth & Tech Expert Opportunity)",
+        "te": "I4C & TGCSB సైబర్ క్రైమ్ వాలంటీర్ ప్రోగ్రామ్ (యువత & టెక్ నిపుణుల అవకాశం)"
+      },
+      "summary": {
+        "en": "National-State civic policing opportunity under the MHA Indian Cyber Crime Coordination Centre (I4C) and Telangana Cyber Security Bureau (TGCSB), allowing students, IT professionals, and citizens to volunteer as Cyber Awareness Promoters, Unlawful Content Flaggers, or Cyber Experts.",
+        "te": "కేంద్ర హోం శాఖ (I4C) మరియు తెలంగాణ సైబర్ సెక్యూరిటీ బ్యూరో (TGCSB) సంయుక్త ఆధ్వర్యంలో విద్యార్థులు, IT నిపుణులు మరియు పౌరులు సైబర్ అవగాహన ప్రచారకులుగా, చట్టవిరుద్ధ కంటెంట్ ఫ్లాగర్లుగా లేదా సైబర్ నిపుణులుగా స్వచ్ఛంద సేవ చేసి గుర్తింపు పొందే అవకాశం."
+      },
+      "facts": {
+        "en": [
+          { "label": "Registration Fee", "value": "₹0 (Free)" },
+          { "label": "Volunteer Roles", "value": "Content Flagger · Cyber Awareness Promoter · Cyber Expert" },
+          { "label": "Apply Portal", "value": "cybercrime.gov.in (State Nodal: Telangana)" },
+          { "label": "Recognition", "value": "Official State Cyber Police Engagement & Experience" }
+        ],
+        "te": [
+          { "label": "రిజిస్ట్రేషన్ ఫీజు", "value": "₹0 (ఉచితం)" },
+          { "label": "వాలంటీర్ పాత్రలు", "value": "కంటెంట్ ఫ్లాగర్ · సైబర్ అవగాహన ప్రచారకుడు · సైబర్ నిపుణుడు" },
+          { "label": "దరఖాస్తు పోర్టల్", "value": "cybercrime.gov.in (రాష్ట్ర నోడల్: తెలంగాణ)" },
+          { "label": "గుర్తింపు", "value": "రాష్ట్ర సైబర్ పోలీస్ విభాగంతో పనిచేసే అధికారిక గుర్తింపు" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Indian citizens aged 18 years and above residing in Telangana with no criminal record.",
+          "Unlawful Content Flagger / Cyber Awareness Promoter: Open to college students, teachers, NSS/NCC volunteers, and citizens passionate about digital hygiene and reporting child sexual abuse material (CSAM), terrorism, or cyber scams.",
+          "Cyber Expert: Open to cybersecurity professionals, forensic analysts, network engineers, and ethical hackers with relevant degrees/certifications to assist state cyber units on technical advisories.",
+          "Required documents: Aadhaar/PAN/Voter ID, passport-size photo, resume/qualifications (for Cyber Expert role), and KYC verification by State Nodal Officer (Telangana Cyber Security Bureau)."
+        ],
+        "te": [
+          "క్రిమినల్ రికార్డు లేని 18 ఏళ్లు పైబడిన తెలంగాణ నివాసితులైన భారతీయ పౌరులు అర్హులు.",
+          "అన్‌లాఫుల్ కంటెంట్ ఫ్లాగర్ / సైబర్ అవగాహన ప్రచారకుడు: కళాశాల విద్యార్థులు, ఉపాధ్యాయులు, NSS/NCC వాలంటీర్లు మరియు డిజిటల్ భద్రతపై అవగాహన ఉన్న పౌరులు దరఖాస్తు చేయవచ్చు.",
+          "సైబర్ నిపుణుడు (Cyber Expert): సైబర్ సెక్యూరిటీ నిపుణులు, ఫోరెన్సిక్ విశ్లేషకులు, నెట్‌వర్క్ ఇంజనీర్లు మరియు సంబంధిత డిగ్రీ/సర్టిఫికేషన్ ఉన్నవారు అర్హులు.",
+          "అవసరమైన పత్రాలు: ఆధార్/PAN/ఓటర్ ID, ఫోటో, రెజ్యూమే/విద్యార్హత పత్రాలు (సైబర్ ఎక్స్‌పర్ట్ కోసం) మరియు రాష్ట్ర నోడల్ అధికారి (TGCSB) ద్వారా KYC ధృవీకరణ."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Visit https://cybercrime.gov.in and open the 'Cyber Volunteer' registration section.",
+          "Select State as 'Telangana', choose your preferred role (Cyber Volunteer Unlawful Content Flagger, Cyber Awareness Promoter, or Cyber Expert), and submit your personal & professional details.",
+          "Upload valid Government ID and educational/technical credentials (where applicable) and submit for Telangana State Nodal Police (TGCSB) verification.",
+          "Once approved after background check, access the volunteer dashboard to report unlawful online content, run community cyber-safety drives, or support state cyber advisories."
+        ],
+        "te": [
+          "https://cybercrime.gov.in పోర్టల్‌ను తెరిచి 'Cyber Volunteer' రిజిస్ట్రేషన్ విభాగంలోకి వెళ్లండి.",
+          "రాష్ట్రంగా 'Telangana' ఎంచుకొని, మీకు తగిన పాత్రను (కంటెంట్ ఫ్లాగర్, సైబర్ అవగాహన ప్రచారకుడు లేదా సైబర్ నిపుణుడు) ఎంచుకొని వివరాలను నమోదు చేయండి.",
+          "గుర్తింపు కార్డు మరియు విద్యార్హత/సాంకేతిక పత్రాలను అప్‌లోడ్ చేసి తెలంగాణ రాష్ట్ర నోడల్ పోలీస్ (TGCSB) ధృవీకరణ కోసం సమర్పించండి.",
+          "నేపథ్య తనిఖీ పూర్తయి ఆమోదం లభించిన తర్వాత, వాలంటీర్ డ్యాష్‌బోర్డ్ ద్వారా ఆన్‌లైన్ చట్టవిరుద్ధ కంటెంట్‌ను నివేదించవచ్చు లేదా సైబర్ అవగాహన కార్యక్రమాల్లో పాల్గొనవచ్చు."
+        ]
+      },
+      "fees": {
+        "en": "₹0 (Free — Cyber Volunteer registration, background verification, and portal access are 100% free; this is a voluntary civic service without monetary remuneration).",
+        "te": "₹0 (ఉచితం — సైబర్ వాలంటీర్ నమోదు, వెరిఫికేషన్ మరియు పోర్టల్ వినియోగం 100% ఉచితం; ఇది వేతనం లేని స్వచ్ఛంద పౌర సేవా కార్యక్రమం)."
+      },
+      "howToPay": {
+        "en": "No payment required — completely free MHA / Telangana Police civic cyber-safety program.",
+        "te": "ఎటువంటి చెల్లింపు అవసరం లేదు — ఇది కేంద్ర హోం శాఖ మరియు తెలంగాణ పోలీస్ ఉచితంగా నిర్వహించే పౌర సైబర్ భద్రతా కార్యక్రమం."
+      },
+      "whereToAvail": {
+        "en": "Online at https://cybercrime.gov.in (Cyber Volunteer Module); coordinated in Telangana by the Telangana Cyber Security Bureau (TGCSB) via https://www.tspolice.gov.in and District Cyber Crime Police Stations.",
+        "te": "ఆన్‌లైన్‌లో https://cybercrime.gov.in (సైబర్ వాలంటీర్ విభాగం) ద్వారా; తెలంగాణలో https://www.tspolice.gov.in మరియు జిల్లా సైబర్ క్రైమ్ పోలీస్ స్టేషన్ల ద్వారా తెలంగాణ సైబర్ సెక్యూరిటీ బ్యూరో (TGCSB) సమన్వయంతో."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Volunteer Track", "Fee / Stipend", "Role Scope"],
+          "te": ["వాలంటీర్ విభాగం", "ఫీజు / భృతి", "బాధ్యతలు"]
+        },
+        "rows": {
+          "en": [
+            ["Unlawful Content Flagger", "₹0 (Voluntary)", "Flag CSAM, terrorism, fake news & illegal content online"],
+            ["Cyber Awareness Promoter", "₹0 (Voluntary)", "Conduct cyber hygiene workshops in schools, colleges & RWAs"],
+            ["Cyber Expert", "₹0 (Voluntary)", "Provide domain/forensic advisories upon TGCSB/I4C request"]
+          ],
+          "te": [
+            ["అన్‌లాఫుల్ కంటెంట్ ఫ్లాగర్", "₹0 (స్వచ్ఛందం)", "CSAM, ఉగ్రవాద లేదా చట్టవిరుద్ధ ఆన్‌లైన్ కంటెంట్‌ను నివేదించడం"],
+            ["సైబర్ అవగాహన ప్రచారకుడు", "₹0 (స్వచ్ఛందం)", "పాఠశాలలు, కళాశాలలు మరియు కాలనీల్లో సైబర్ భద్రతా అవగాహన సదస్సులు"],
+            ["సైబర్ నిపుణుడు (Cyber Expert)", "₹0 (స్వచ్ఛందం)", "TGCSB/I4C అభ్యర్థన మేరకు సాంకేతిక/ఫోరెన్సిక్ సలహాలు అందించడం"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Volunteers are strictly prohibited from impersonating police officers, issuing legal notices, or using the Cyber Volunteer status for private commercial gain — misuse leads to immediate deregistration and legal action. Stick strictly to reporting and awareness.",
+        "te": "సైబర్ వాలంటీర్లు తమను తాము పోలీసు అధికారులమని చెప్పుకోవడం, నోటీసులు జారీ చేయడం లేదా వ్యక్తిగత వ్యాపార ప్రయోజనాల కోసం హోదాను వాడుకోవడం పూర్తిగా నిషేధం — ఉల్లంఘిస్తే నమోదు రద్దుతో పాటు చట్టపరమైన చర్యలు తీసుకుంటారు."
+      },
+      "sources": [
+        {
+          "type": "national",
+          "title": {
+            "en": "MHA National Cyber Crime Reporting Portal — Cyber Volunteer Concept",
+            "te": "కేంద్ర హోం శాఖ జాతీయ సైబర్ క్రైమ్ రిపోర్టింగ్ పోర్టల్ — సైబర్ వాలంటీర్"
+          },
+          "url": "https://cybercrime.gov.in",
+          "goRef": "MHA Indian Cyber Crime Coordination Centre (I4C) Cyber Volunteer Scheme Guidelines",
+          "verify": {
+            "en": "Register as a Cyber Volunteer for Telangana and review official Terms & Conditions.",
+            "te": "తెలంగాణ తరఫున సైబర్ వాలంటీర్‌గా నమోదు చేసుకొని అధికారిక నియమ నిబంధనలను చూడవచ్చు."
+          }
+        },
+        {
+          "type": "portal",
+          "title": {
+            "en": "Telangana State Police Official Portal (TGCSB)",
+            "te": "తెలంగాణ రాష్ట్ర పోలీస్ అధికారిక పోర్టల్ (TGCSB)"
+          },
+          "url": "https://www.tspolice.gov.in",
+          "goRef": "Telangana Cyber Security Bureau (TGCSB) Cyber Safety & Volunteer Guidelines",
+          "verify": {
+            "en": "Access Telangana Cyber Security Bureau advisories and district cyber units.",
+            "te": "తెలంగాణ సైబర్ సెక్యూరిటీ బ్యూరో సూచనలు మరియు జిల్లా సైబర్ విభాగాల వివరాలను చూడవచ్చు."
+          }
+        }
+      ],
+      "related": []
+    }
+  ]
+}

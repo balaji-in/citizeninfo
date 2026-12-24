@@ -1,0 +1,1682 @@
+{
+  "deptId": "finance",
+  "deptNum": "09",
+  "deptName": {
+    "en": "Finance & Commercial Taxes Department",
+    "te": "ఆర్థిక & వాణిజ్య పన్నుల శాఖ"
+  },
+  "portal": "https://www.tgct.gov.in",
+  "helpline": "1800-425-3787 (Commercial Tax) · 7042420033 (IFMIS)",
+  "officialOverview": {
+    "en": "The Telangana Finance & Commercial Taxes Department manages state tax compliance (TGST, E-Way Bills, Composition Scheme, and Professional Tax PTRC/PTEC), IFMIS Cyber Treasury e-Challan payments and refunds, unused e-Stamp refunds, state government pensioner/family pension and gratuity disbursements via Treasuries & Accounts, and institutional finance coordination through TSFC MSME term loans, SLBC priority-sector credit, and JanSamarth/MUDRA/Stand-Up India entrepreneurship financing.",
+    "te": "తెలంగాణ ఆర్థిక & వాణిజ్య పన్నుల శాఖ రాష్ట్ర పన్ను సేవలు (TGST, ఈ-వే బిల్లు, కంపోజిషన్ స్కీమ్, ప్రొఫెషనల్ ట్యాక్స్ PTRC/PTEC), IFMIS సైబర్ ట్రెజరీ ఈ-చలాన్ చెల్లింపులు & రీఫండ్‌లు, వాడని స్టాంప్ పేపర్ రీఫండ్‌లు, ట్రెజరీల ద్వారా పెన్షనర్/ఫ్యామిలీ పెన్షన్ & గ్రాట్యుటీ సేవలు, అలాగే TSFC MSME టర్మ్ రుణాలు, SLBC బ్యాంకింగ్ క్రెడిట్ ఫిర్యాదులు & JanSamarth/MUDRA/Stand-Up India వ్యాపార రుణ అవకాశాలను సమన్వయం చేస్తుంది."
+  },
+  "existingUpgrades": {
+    "gst-registration-telangana": {
+      "kind": "service",
+      "fees": {
+        "en": "₹0 (100% free on gst.gov.in — no government registration fee). Mandatory above ₹40 Lakh annual turnover (exclusive intra-state goods) or ₹20 Lakh (services/mixed), and from ₹1 for interstate supply or e-commerce sellers.",
+        "te": "₹0 (gst.gov.in లో పూర్తిగా ఉచితం — ప్రభుత్వ దరఖాస్తు ఫీజు లేదు). రాష్ట్రంలోపల వస్తువులకు ₹40 లక్షలు, సేవలు/మిశ్రమానికి ₹20 లక్షల టర్నోవర్ దాటితే తప్పనిసరి; ఇతర రాష్ట్రాల అమ్మకాలు & ఇ-కామర్స్‌కు ₹1 నుండే తప్పనిసరి."
+      },
+      "howToPay": {
+        "en": "No fee payable for GST registration. Subsequent monthly/quarterly GST tax payments are made on gst.gov.in via Netbanking, UPI, NEFT/RTGS, or Over-the-Counter (up to ₹10,000 per challan at authorized banks).",
+        "te": "నమోదుకు ఎటువంటి ఫీజు లేదు. తదుపరి GST పన్ను చెల్లింపులు gst.gov.in పోర్టల్‌లో నెట్‌బ్యాంకింగ్, UPI, NEFT/RTGS లేదా అధీకృత బ్యాంక్ కౌంటర్ (ఒక్కో చలాన్‌కు ₹10,000 వరకు) ద్వారా చెల్లించవచ్చు."
+      },
+      "whereToAvail": {
+        "en": "Online at National GST Portal (gst.gov.in) and Telangana Commercial Taxes Dealer Services (tgct.gov.in/tgportal/DLRServices); physical verification/helpdesk at TGCT Circle Offices (Commercial Tax Bhavan, Nampally, Hyderabad and district circles).",
+        "te": "ఆన్‌లైన్‌లో జాతీయ GST పోర్టల్ (gst.gov.in) & తెలంగాణ వాణిజ్య పన్నుల పోర్టల్ (tgct.gov.in/tgportal/DLRServices); భౌతిక సహాయం కోసం స్థానిక TGCT సర్కిల్ కార్యాలయాలు (కమర్షియల్ ట్యాక్స్ భవన్, నాంపల్లి, హైదరాబాద్ & జిల్లా కేంద్రాలు)."
+      },
+      "goRef": "Central & Telangana Goods and Services Tax (CGST / TGST) Act, 2017 (Act No. 23 of 2017) — Sec. 22, 24 & 25"
+    },
+    "professional-tax-ptrc-ptec": {
+      "kind": "service",
+      "fees": {
+        "en": "Registration: ₹0 (Free). PTRC monthly staff deduction: ₹0 (≤₹15,000/mo), ₹150/mo (₹15,001–₹20,000), ₹200/mo (>₹20,000). PTEC annual entity/self-employed tax: ₹2,500/year (with 5-year exemption for newly commenced businesses).",
+        "te": "నమోదు ఫీజు: ₹0 (ఉచితం). PTRC ఉద్యోగుల నెలవారీ పన్ను: ₹0 (≤₹15,000), ₹150 (₹15,001–₹20,000), ₹200 (>₹20,000). PTEC సంస్థ/స్వయం ఉపాధి వార్షిక పన్ను: ₹2,500/సం (కొత్త సంస్థలకు 5 ఏళ్ల మినహాయింపు)."
+      },
+      "howToPay": {
+        "en": "Online via Telangana Commercial Taxes (TGCT) e-Payment gateway / IFMIS Cyber Treasury e-Challan using Netbanking, Debit/Credit Card, UPI, or NEFT/RTGS on tgct.gov.in.",
+        "te": "tgct.gov.in లో తెలంగాణ వాణిజ్య పన్నుల (TGCT) ఈ-పేమెంట్ / IFMIS సైబర్ ట్రెజరీ ఈ-చలాన్ ద్వారా నెట్‌బ్యాంకింగ్, డెబిట్/క్రెడిట్ కార్డ్, UPI లేదా NEFT/RTGS తో చెల్లించాలి."
+      },
+      "whereToAvail": {
+        "en": "Online at TGCT Dealer Services Portal (tgct.gov.in/tgportal/DLRServices); physical helpdesk at jurisdictional Commercial Tax Officer (CTO) / Profession Tax Circle Offices across Telangana.",
+        "te": "ఆన్‌లైన్‌లో TGCT డీలర్ సర్వీసెస్ పోర్టల్ (tgct.gov.in/tgportal/DLRServices); భౌతికంగా మీ పరిధిలోని కమర్షియల్ ట్యాక్స్ ఆఫీసర్ (CTO) / ప్రొఫెషన్ ట్యాక్స్ సర్కిల్ కార్యాలయంలో పొందవచ్చు."
+      },
+      "goRef": "Telangana Tax on Professions, Trades, Callings and Employments Act, 1987 (Act No. 22 of 1987) — First Schedule & Sec. 4–7"
+    },
+    "pensioner-digital-life-certificate": {
+      "kind": "service",
+      "fees": {
+        "en": "₹0 (Free via Jeevan Pramaan + AadhaarFaceRD app, T-App Folio, Pension Disbursing Bank, or Sub-Treasury Office); ₹62 user charge at MeeSeva centres; ₹70 doorstep fee via India Post Payments Bank (IPPB) postman.",
+        "te": "₹0 (జీవన్ ప్రమాణ్ + AadhaarFaceRD యాప్, T-App ఫోలియో, బ్యాంక్ లేదా సబ్-ట్రెజరీలో ఉచితం); మీసేవ కేంద్రాల్లో ₹62 యూజర్ ఛార్జీ; IPPB పోస్ట్‌మ్యాన్ ఇంటి వద్ద సేవకు ₹70."
+      },
+      "howToPay": {
+        "en": "No payment required on Jeevan Pramaan / T-App Folio / Bank / Treasury. Pay ₹62 at MeeSeva or ₹70 to the IPPB Postman via UPI or Cash against an official digital receipt.",
+        "te": "జీవన్ ప్రమాణ్ / T-App ఫోలియో / బ్యాంకు / ట్రెజరీలో ఎటువంటి చెల్లింపు అవసరం లేదు. మీసేవ (₹62) లేదా IPPB పోస్ట్‌మ్యాన్ (₹70) సేవలకు UPI లేదా నగదు ద్వారా రసీదు పొంది చెల్లించండి."
+      },
+      "whereToAvail": {
+        "en": "Online from home via Jeevan Pramaan app (jeevanpramaan.gov.in) + AadhaarFaceRD or T-App Folio; acceptance status & payslips on IFMIS (ifmis.telangana.gov.in); physically at MeeSeva centres, Pension Disbursing Banks, or District/Sub-Treasury Offices (DTO/STO) and PPO Hyderabad.",
+        "te": "ఇంట్లో నుండే Jeevan Pramaan యాప్ + AadhaarFaceRD లేదా T-App ఫోలియో; స్థితి & పేస్లిప్ల కోసం IFMIS (ifmis.telangana.gov.in); భౌతికంగా మీసేవ, పెన్షన్ బ్యాంక్ శాఖలు లేదా సబ్-ట్రెజరీ (STO) / PPO హైదరాబాద్ కార్యాలయాలు."
+      },
+      "goRef": "Telangana Finance (Pension) Dept. G.O.s on GOIR & Telangana Revised Pension Rules, 1980 — Annual DLC Guidelines"
+    }
+  },
+  "items": [
+    {
+      "id": "tsfc-msme-term-working-capital-loans",
+      "deptId": "finance",
+      "kind": "opportunity",
+      "opportunitySector": "msme-industry",
+      "category": "opportunities-schemes",
+      "subcategoryId": "msme-industry-finance",
+      "officeType": "labour-business",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "TSFC MSME Term Loans, Composite Loans & Working Capital Schemes",
+        "te": "TSFC MSME టర్మ్ రుణాలు, కాంపోజిట్ రుణాలు & వర్కింగ్ క్యాపిటల్ పథకాలు"
+      },
+      "summary": {
+        "en": "Medium and long-term industrial credit (5–8 year repayment) from the Telangana State Financial Corporation (TSFC) for land, factory buildings, plant & machinery, equipment finance, and composite working capital, linkable with Telangana T-IDEA / T-PRIDE Pavala Vaddi interest subsidies.",
+        "te": "తెలంగాణ స్టేట్ ఫైనాన్షియల్ కార్పొరేషన్ (TSFC) ద్వారా భూమి, ఫ్యాక్టరీ భవనం, యంత్రాల కొనుగోలు, ఎక్విప్‌మెంట్ ఫైనాన్స్ & వర్కింగ్ క్యాపిటల్ కోసం 5–8 ఏళ్ల టర్మ్/కాంపోజిట్ రుణాలు — వీటిని తెలంగాణ T-IDEA / T-PRIDE పావలా వడ్డీ రాయితీలతో అనుసంధానించవచ్చు."
+      },
+      "facts": {
+        "en": [
+          {
+            "label": "Promoter Margin",
+            "value": "10%–25% equity margin (varies by sector & category)"
+          },
+          {
+            "label": "Repayment Tenure",
+            "value": "5 to 8 years (including moratorium/grace period)"
+          },
+          {
+            "label": "State Subsidy Link",
+            "value": "T-IDEA / T-PRIDE Pavala Vaddi (up to 3% effective rate)"
+          },
+          {
+            "label": "Head Office Help",
+            "value": "040-23201646 / 040-23202550 (Chirag Ali Lane, Hyd)"
+          }
+        ],
+        "te": [
+          {
+            "label": "ప్రమోటర్ మార్జిన్",
+            "value": "ప్రాజెక్ట్ వ్యయంలో 10%–25% (విభాగం & వర్గాన్ని బట్టి)"
+          },
+          {
+            "label": "రుణ చెల్లింపు కాలం",
+            "value": "5 నుండి 8 సంవత్సరాలు (మొరాటోరియం కాలంతో సహా)"
+          },
+          {
+            "label": "రాష్ట్ర వడ్డీ రాయితీ",
+            "value": "T-IDEA / T-PRIDE పావలా వడ్డీ (3% నికర వడ్డీ వరకు)"
+          },
+          {
+            "label": "TSFC ప్రధాన కార్యాలయం",
+            "value": "040-23201646 / 040-23202550 (చిరాగ్ అలీ లేన్, హైదరాబాద్)"
+          }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Eligible Entities: Micro, Small, and Medium Enterprises (MSMEs) in Telangana—proprietorships, partnerships, LLPs, or companies—holding a valid MSME Udyam Registration in manufacturing or eligible service sectors.",
+          "Location & Clearances: Unit must be established within Telangana and comply with TG-iPASS zoning, pollution, and local statutory approvals.",
+          "Viability & Margin: Project must be technically feasible and financially viable (acceptable Debt Service Coverage Ratio), with promoter contribution generally between 10% and 25% of project cost.",
+          "Documents Required: Udyam Certificate, Detailed Project Report (DPR), land/lease/building documents, machinery proforma invoices, KYC (PAN/Aadhaar), 3-year financials (for existing units), and TG-iPASS acknowledgment."
+        ],
+        "te": [
+          "అర్హమైన సంస్థలు: తెలంగాణలో తయారీ లేదా అర్హమైన సేవా రంగాలలో చెల్లుబాటు అయ్యే MSME ఉద్యమ్ రిజిస్ట్రేషన్ కలిగి ఉన్న ప్రొప్రైటర్‌షిప్, పార్ట్‌నర్‌షిప్, LLP లేదా ప్రైవేట్ లిమిటెడ్ సంస్థలు.",
+          "స్థలం & అనుమతులు: పరిశ్రమ తెలంగాణ రాష్ట్రంలో ఏర్పాటు చేయబడి TG-iPASS జోనింగ్, కాలుష్య & స్థానిక అనుమతులకు లోబడి ఉండాలి.",
+          "ప్రాజెక్ట్ అర్హత & మార్జిన్: ఆర్థికంగా లాభదాయకమైన (DSCR) ప్రాజెక్ట్ రిపోర్ట్ కలిగి ఉండి, మొత్తం వ్యయంలో 10%–25% ప్రమోటర్ వాటా (మార్జిన్) తీసుకురాగలగాలి.",
+          "అవసరమైన పత్రాలు: ఉద్యమ్ సర్టిఫికెట్, డీటెయిల్డ్ ప్రాజెక్ట్ రిపోర్ట్ (DPR), స్థలం/లీజు పత్రాలు, యంత్రాల కొటేషన్లు, PAN/ఆధార్ KYC, 3 ఏళ్ల ఆడిట్ నివేదికలు (పాత సంస్థలకు) & TG-iPASS రసీదు."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Step 1 — Obtain Udyam & DPR: Complete free MSME Udyam registration on udyamregistration.gov.in and prepare a Detailed Project Report (DPR) with machinery quotes and cash-flow projections.",
+          "Step 2 — Apply to TSFC Branch / Portal: Submit the term loan or composite loan application with collateral/security details to the nearest TSFC district branch or Head Office (Chirag Ali Lane, Abids, Hyderabad) and check status via esfc.telangana.gov.in.",
+          "Step 3 — Appraisal & Sanction: TSFC conducts technical-economic appraisal, site inspection, and title scrutiny before issuing the Sanction Letter specifying interest rate, moratorium, and security terms.",
+          "Step 4 — Disbursement & Subsidy Claim: Complete legal documentation and margin deposit for stage-wise disbursement directly to machinery/civil vendors, then apply on ipass.telangana.gov.in for T-IDEA / T-PRIDE capital and Pavala Vaddi interest reimbursements."
+        ],
+        "te": [
+          "దశ 1 — ఉద్యమ్ & DPR సిద్ధం చేయండి: udyamregistration.gov.in లో ఉచిత MSME ఉద్యమ్ నమోదు పూర్తి చేసి, యంత్రాల కొటేషన్లు & ఆర్థిక అంచనాలతో DPR సిద్ధం చేయండి.",
+          "దశ 2 — TSFC శాఖలో దరఖాస్తు: సమీప TSFC జిల్లా శాఖ లేదా ప్రధాన కార్యాలయంలో (చిరాగ్ అలీ లేన్, అబిడ్స్, హైదరాబాద్) టర్మ్/కాంపోజిట్ రుణ దరఖాస్తు సమర్పించి esfc.telangana.gov.in ద్వారా వివరాలు పరిశీలించండి.",
+          "దశ 3 — పరిశీలన & మంజూరు: TSFC అధికారులు సాంకేతిక-ఆర్థిక అంచనా, స్థల తనిఖీ & ఆస్తి పత్రాల పరిశీలన పూర్తి చేసి వడ్డీ రేటు, మొరాటోరియం వివరాలతో మంజూరు పత్రం జారీ చేస్తారు.",
+          "దశ 4 — రుణ విడుదల & రాయితీ క్లెయిమ్: మార్జిన్ మనీ & చట్టపరమైన ఒప్పందాలు పూర్తి చేసి దశలవారీగా రుణం పొందండి; అనంతరం T-IDEA / T-PRIDE వడ్డీ & పెట్టుబడి రాయితీలకు ipass.telangana.gov.in లో దరఖాస్తు చేయండి."
+        ]
+      },
+      "fees": {
+        "en": "Processing, appraisal, and legal/valuation fees vary by loan slab as per TSFC schedule; promoter margin is 10%–25% of project cost. Eligible micro/small units can claim Telangana T-IDEA / T-PRIDE interest subsidy (Pavala Vaddi) and capital subsidy via TG-iPASS.",
+        "te": "రుణ పరిమాణాన్ని బట్టి TSFC షెడ్యూల్ ప్రకారం ప్రాసెసింగ్, అప్రైజల్ & లీగల్/వాల్యుయేషన్ ఫీజులు వర్తిస్తాయి; ప్రమోటర్ మార్జిన్ 10%–25%. అర్హమైన సూక్ష్మ/చిన్న పరిశ్రమలు TG-iPASS ద్వారా T-IDEA / T-PRIDE పావలా వడ్డీ & పెట్టుబడి రాయితీలు పొందవచ్చు."
+      },
+      "howToPay": {
+        "en": "Application/processing fees and EMI repayments are paid directly to TSFC via NEFT/RTGS, NACH mandate, Demand Draft, or authorized TSFC e-payment channels—never pay cash to intermediaries.",
+        "te": "దరఖాస్తు/ప్రాసెసింగ్ ఫీజులు మరియు నెలవారీ EMI చెల్లింపులు NEFT/RTGS, NACH మాండేట్, డీడీ లేదా అధీకృత TSFC ఆన్‌లైన్ ఛానళ్ల ద్వారా నేరుగా TSFC ఖాతాలో జమ చేయాలి."
+      },
+      "whereToAvail": {
+        "en": "TSFC Head Office (5-9-194, Chirag Ali Lane, Abids, Hyderabad – 500001) and TSFC Regional/District Branch Offices; online tracking via esfc.telangana.gov.in and linked state industrial subsidies on ipass.telangana.gov.in/incentive.aspx.",
+        "te": "TSFC ప్రధాన కార్యాలయం (5-9-194, చిరాగ్ అలీ లేన్, అబిడ్స్, హైదరాబాద్ – 500001) & జిల్లా శాఖలు; ఆన్‌లైన్ సేవలకు esfc.telangana.gov.in మరియు రాష్ట్ర పారిశ్రామిక రాయితీలకు ipass.telangana.gov.in/incentive.aspx."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": [
+            "TSFC Credit Facility",
+            "Purpose Covered",
+            "Key Terms / Subsidy Link"
+          ],
+          "te": [
+            "TSFC రుణ పథకం",
+            "వినియోగ ఉద్దేశ్యం",
+            "ప్రధాన నిబంధనలు / రాయితీ"
+          ]
+        },
+        "rows": {
+          "en": [
+            [
+              "MSME Term Loan",
+              "Land, factory shed, plant & machinery for new/expansion units",
+              "5–8 yr tenure · 10%–25% promoter margin"
+            ],
+            [
+              "Composite Loan Scheme",
+              "Combined fixed asset + initial working capital for micro/small units",
+              "Single-window appraisal & reduced paperwork"
+            ],
+            [
+              "Equipment Finance",
+              "Modernization / standalone machinery purchase for existing units",
+              "Machinery hypothecation · faster sanction for track-record units"
+            ],
+            [
+              "Working Capital Term Loan",
+              "Core raw materials & operational liquidity support alongside term debt",
+              "Linkable with T-IDEA / T-PRIDE Pavala Vaddi interest reimbursement"
+            ]
+          ],
+          "te": [
+            [
+              "MSME టర్మ్ లోన్",
+              "కొత్త/విస్తరణ యూనిట్ల కోసం భూమి, షెడ్, ప్లాంట్ & యంత్రాలు",
+              "5–8 ఏళ్ల కాలపరిమితి · 10%–25% ప్రమోటర్ మార్జిన్"
+            ],
+            [
+              "కాంపోజిట్ లోన్ పథకం",
+              "సూక్ష్మ/చిన్న యూనిట్లకు స్థిర ఆస్తులు + ప్రారంభ వర్కింగ్ క్యాపిటల్ కలిపి",
+              "ఒకే దరఖాస్తుతో త్వరిత ఆమోదం & తక్కువ పత్రాలు"
+            ],
+            [
+              "ఎక్విప్‌మెంట్ ఫైనాన్స్",
+              "నడుస్తున్న యూనిట్లలో ఆధునికీకరణ / కొత్త యంత్రాల కొనుగోలు",
+              "యంత్రాల తనఖాపై మంచి ట్రాక్ రికార్డు ఉన్న సంస్థలకు వేగవంత రుణం"
+            ],
+            [
+              "వర్కింగ్ క్యాపిటల్ టర్మ్ లోన్",
+              "ముడి సరుకులు & రోజువారీ నిర్వహణ ఖర్చులకు మద్దతు",
+              "T-IDEA / T-PRIDE పావలా వడ్డీ రీయింబర్స్‌మెంట్‌తో అనుసంధానం"
+            ]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Sanction your term loan BEFORE purchasing machinery or starting construction, and file your TG-iPASS incentive application within the prescribed deadline after commencing commercial production so you don’t forfeit Telangana’s capital and Pavala Vaddi interest subsidies.",
+        "te": "యంత్రాలు కొనుగోలు చేసే లేదా నిర్మాణం ప్రారంభించే ముందే TSFC రుణ మంజూరు పొందండి; అలాగే వాణిజ్య ఉత్పత్తి మొదలైన తర్వాత గడువులోపు TG-iPASS రాయితీ దరఖాస్తు దాఖలు చేస్తే రాష్ట్ర పావలా వడ్డీ & పెట్టుబడి రాయితీ కోల్పోకుండా ఉంటారు."
+      },
+      "sources": [
+        {
+          "type": "act",
+          "title": {
+            "en": "State Financial Corporations Act, 1951 (Act No. 63 of 1951)",
+            "te": "స్టేట్ ఫైనాన్షియల్ కార్పొరేషన్స్ చట్టం, 1951 (చట్టం నం. 63/1951)"
+          },
+          "url": "https://www.indiacode.nic.in/handle/123456789/1362/simple-search?query=State+Financial+Corporations+Act+1951",
+          "goRef": "Central Act No. 63 of 1951 (Sec. 25 Business & Sec. 29 Recovery Powers)",
+          "verify": {
+            "en": "Verify statutory mandate of State Financial Corporations to extend MSME term and composite industrial credit.",
+            "te": "రాష్ట్ర ఫైనాన్షియల్ కార్పొరేషన్ల ద్వారా MSME టర్మ్ & కాంపోజిట్ రుణాల చట్టబద్ధ అధికారాన్ని పరిశీలించండి."
+          }
+        },
+        {
+          "type": "portal",
+          "title": {
+            "en": "Telangana State Financial Corporation (TSFC) — e-SFC Portal",
+            "te": "తెలంగాణ స్టేట్ ఫైనాన్షియల్ కార్పొరేషన్ (TSFC) — e-SFC పోర్టల్"
+          },
+          "url": "https://esfc.telangana.gov.in",
+          "goRef": "Telangana Finance & Industries Dept. Notification · TSFC Lending Guidelines",
+          "verify": {
+            "en": "Access official TSFC electronic portal notices, branch contacts, and auction/asset disclosures.",
+            "te": "TSFC అధికారిక ప్రకటనలు, శాఖల వివరాలు & నోటీసులను చూడండి."
+          }
+        },
+        {
+          "type": "portal",
+          "title": {
+            "en": "TG-iPASS Telangana — T-IDEA & T-PRIDE Industrial Incentives",
+            "te": "TG-iPASS తెలంగాణ — T-IDEA & T-PRIDE పారిశ్రామిక రాయితీలు"
+          },
+          "url": "https://ipass.telangana.gov.in/incentive.aspx",
+          "goRef": "Telangana MSME & Industrial Policy G.O.s (T-IDEA / T-PRIDE Pavala Vaddi)",
+          "verify": {
+            "en": "Apply for Telangana interest subsidy (Pavala Vaddi) and capital subsidy linked to term loans.",
+            "te": "టర్మ్ రుణాలకు అనుసంధానమైన తెలంగాణ పావలా వడ్డీ & పెట్టుబడి రాయితీలకు దరఖాస్తు చేయండి."
+          }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "jan-samarth-pmmy-mudra-credit-telangana",
+      "deptId": "finance",
+      "kind": "opportunity",
+      "opportunitySector": "msme-industry",
+      "category": "opportunities-schemes",
+      "subcategoryId": "msme-industry-finance",
+      "officeType": "labour-business",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "PM MUDRA Loans (Shishu to ₹20L Tarun Plus) & CGTMSE Collateral-Free Credit",
+        "te": "పీఎం ముద్రా రుణాలు (శిశు నుండి ₹20L తరుణ్ ప్లస్) & CGTMSE పూచీకత్తు లేని రుణాలు"
+      },
+      "summary": {
+        "en": "Apply digitally via JanSamarth (coordinated across Telangana banks by SLBC) for collateral-free micro and small business loans under PMMY—Shishu (≤₹50k), Kishore (₹50k–₹5L), Tarun (₹5L–₹10L), and Tarun Plus (₹10L–₹20L for repeat Tarun repayers)—backed by CGFMU/CGTMSE guarantees.",
+        "te": "SLBC తెలంగాణ ఆధ్వర్యంలోని బ్యాంకుల ద్వారా JanSamarth పోర్టల్‌లో పూచీకత్తు లేని పీఎం ముద్రా రుణాలు — శిశు (≤₹50 వేలు), కిశోర్ (₹50K–₹5L), తరుణ్ (₹5L–₹10L) & తరుణ్ ప్లస్ (₹10L–₹20L, గత తరుణ్ రుణం తిరిగి చెల్లించిన వారికి) — CGFMU/CGTMSE గ్యారెంటీతో పొందండి."
+      },
+      "facts": {
+        "en": [
+          {
+            "label": "Loan Categories",
+            "value": "Shishu ≤₹50k · Kishore ≤₹5L · Tarun ≤₹10L · Tarun Plus ≤₹20L"
+          },
+          {
+            "label": "Collateral Security",
+            "value": "₹0 Collateral (CGFMU / CGTMSE credit guarantee)"
+          },
+          {
+            "label": "Apply Portal",
+            "value": "jansamarth.in (60-sec digital eligibility)"
+          },
+          {
+            "label": "Telangana SLBC Help",
+            "value": "1800-425-8933 (SLBC Telangana)"
+          }
+        ],
+        "te": [
+          {
+            "label": "రుణ విభాగాలు",
+            "value": "శిశు ≤₹50K · కిశోర్ ≤₹5L · తరుణ్ ≤₹10L · తరుణ్ ప్లస్ ≤₹20L"
+          },
+          {
+            "label": "పూచీకత్తు (Collateral)",
+            "value": "₹0 (CGFMU / CGTMSE ప్రభుత్వ గ్యారెంటీ)"
+          },
+          {
+            "label": "దరఖాస్తు పోర్టల్",
+            "value": "jansamarth.in (డిజిటల్ అర్హత తనిఖీ)"
+          },
+          {
+            "label": "SLBC తెలంగాణ హెల్ప్‌లైన్",
+            "value": "1800-425-8933"
+          }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Eligible Activities: Any Indian citizen aged 18+ with a non-farm income-generating micro/small enterprise in manufacturing, trading, services, or allied agriculture (dairy, poultry, beekeeping, fishery) in Telangana.",
+          "Tarun Plus (₹10L–₹20L) Rule: Strictly reserved for existing entrepreneurs who previously availed a Tarun loan (₹5L–₹10L) and repaid it in full without default; first-time applicants can apply up to Tarun (₹10L).",
+          "Clean Credit History: Applicant must not be a wilful defaulter with any bank or financial institution.",
+          "Documents Required: Aadhaar, PAN, MSME Udyam Certificate, business address/licence proof (Shops Act or Trade Licence), machinery/stock quotations, and 6–12 months bank statement."
+        ],
+        "te": [
+          "అర్హత కలిగిన వ్యాపారాలు: తెలంగాణలో తయారీ, వ్యాపారం, సేవలు లేదా వ్యవసాయ అనుబంధ రంగాల్లో (పాడి, కోళ్ల పెంపకం, మత్స్య) ఆదాయాన్నిచ్చే సూక్ష్మ/చిన్న వ్యాపారం చేసే 18+ ఏళ్ల భారతీయ పౌరులు.",
+          "తరుణ్ ప్లస్ (₹10L–₹20L) నిబంధన: గతంలో తరుణ్ (₹5L–₹10L) ముద్రా రుణం తీసుకుని పూర్తిగా సకాలంలో తిరిగి చెల్లించిన వారికి మాత్రమే వర్తిస్తుంది; కొత్త వారు తరుణ్ (₹10L) వరకు దరఖాస్తు చేయవచ్చు.",
+          "బ్యాంక్ ట్రాక్ రికార్డ్: దరఖాస్తుదారు ఏ బ్యాంకులోనూ డిఫాల్టర్‌గా ఉండకూడదు.",
+          "అవసరమైన పత్రాలు: ఆధార్, PAN, MSME ఉద్యమ్ సర్టిఫికెట్, వ్యాపార చిరునామా/షాప్స్ యాక్ట్/ట్రేడ్ లైసెన్స్, యంత్రాలు/సరుకు కొటేషన్లు & 6–12 నెలల బ్యాంకు స్టేట్‌మెంట్."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Step 1 — Check Eligibility on JanSamarth: Visit jansamarth.in, select “Business Activity Loan → Pradhan Mantri MUDRA Yojana (PMMY)”, and answer the 1-minute questionnaire to view eligible loan slabs.",
+          "Step 2 — Digital KYC & Upload: Register with mobile OTP, complete Aadhaar/PAN/GST/ITR/bank statement verification, and upload your Udyam certificate and project quotation.",
+          "Step 3 — Select Telangana Bank Branch: Choose from matching PSU, Private, or Telangana Grameena Bank branches to receive instant in-principle digital sanction.",
+          "Step 4 — Branch Appraisal & Disbursement: Visit the selected branch for brief premises/activity verification; once approved, funds are credited via term loan or MUDRA working-capital RuPay card without third-party collateral."
+        ],
+        "te": [
+          "దశ 1 — JanSamarth లో అర్హత తనిఖీ: jansamarth.in లో “Business Activity Loan → Pradhan Mantri MUDRA Yojana (PMMY)” ఎంచుకుని ప్రాథమిక వివరాలు నమోదు చేయండి.",
+          "దశ 2 — డిజిటల్ KYC & పత్రాలు: మొబైల్ OTP తో లాగిన్ అయి ఆధార్, PAN, ITR/బ్యాంక్ స్టేట్‌మెంట్, ఉద్యమ్ సర్టిఫికెట్ & కొటేషన్లు అప్‌లోడ్ చేయండి.",
+          "దశ 3 — తెలంగాణ బ్యాంక్ శాఖ ఎంపిక: అందుబాటులో ఉన్న ప్రభుత్వ, ప్రైవేట్ లేదా తెలంగాణ గ్రామీణ బ్యాంక్ శాఖను ఎంచుకుని ఆన్‌లైన్‌లో ప్రాథమిక మంజూరు (In-principle sanction) పొందండి.",
+          "దశ 4 — శాఖ తనిఖీ & రుణ విడుదల: బ్యాంక్ అధికారి వ్యాపార స్థలాన్ని పరిశీలించిన తర్వాత ఎలాంటి ఆస్తి పూచీకత్తు లేకుండా టర్మ్ లోన్ లేదా ముద్రా కార్డు రూపంలో రుణం మంజూరు చేస్తారు."
+        ]
+      },
+      "fees": {
+        "en": "Portal application on JanSamarth is ₹0 (Free). Banks charge ₹0 processing fee on Shishu loans (up to ₹50,000); nominal bank processing/CGFMU guarantee fees may apply on Kishore/Tarun/Tarun Plus as per RBI/bank norms. No collateral required.",
+        "te": "JanSamarth పోర్టల్‌లో దరఖాస్తు ₹0 (ఉచితం). శిశు (≤₹50,000) రుణాలకు బ్యాంక్ ప్రాసెసింగ్ ఫీజు లేదు; కిశోర్/తరుణ్/తరుణ్ ప్లస్ రుణాలకు బ్యాంక్/CGFMU నిబంధనల ప్రకారం నామమాత్రపు ఛార్జీలు ఉండవచ్చు. ఆస్తి పూచీకత్తు అవసరం లేదు."
+      },
+      "howToPay": {
+        "en": "No upfront fee is payable online on JanSamarth. Applicable bank/CGFMU charges (if any for >₹50,000 loans) and monthly EMIs are settled directly with your sanctioning bank branch via NACH/auto-debit.",
+        "te": "JanSamarth పోర్టల్‌లో ముందస్తు ఫీజు ఏదీ చెల్లించాల్సిన అవసరం లేదు. వర్తించే బ్యాంక్/CGFMU రుసుములు & నెలవారీ EMIలు NACH/ఆటో-డెబిట్ ద్వారా నేరుగా మంజూరు చేసిన బ్యాంకుకు చెల్లించబడతాయి."
+      },
+      "whereToAvail": {
+        "en": "Online via JanSamarth (jansamarth.in); physically at any Public Sector Bank, Private Bank, Telangana Grameena Bank (RRB), or Cooperative Bank branch; escalation via Lead District Manager (LDM) and SLBC Telangana (1800-425-8933).",
+        "te": "ఆన్‌లైన్‌లో JanSamarth (jansamarth.in); భౌతికంగా రాష్ట్రంలోని ఏ ప్రభుత్వ/ప్రైవేట్ బ్యాంకు, తెలంగాణ గ్రామీణ బ్యాంకు లేదా సహకార బ్యాంకు శాఖలోనైనా; సహాయానికి జిల్లా లీడ్ బ్యాంక్ మేనేజర్ (LDM) & SLBC తెలంగాణ (1800-425-8933)."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": [
+            "PMMY MUDRA Tier",
+            "Loan Limit",
+            "Collateral & Guarantee Coverage"
+          ],
+          "te": [
+            "ముద్రా రుణ విభాగం",
+            "రుణ పరిమితి",
+            "పూచీకత్తు & గ్యారెంటీ వివరాలు"
+          ]
+        },
+        "rows": {
+          "en": [
+            [
+              "Shishu",
+              "Up to ₹50,000",
+              "₹0 Collateral · ₹0 processing fee in PSU banks · CGFMU cover"
+            ],
+            [
+              "Kishore",
+              "₹50,001 to ₹5 Lakh",
+              "₹0 Collateral · CGFMU guarantee · working capital or term"
+            ],
+            [
+              "Tarun",
+              "₹5,00,001 to ₹10 Lakh",
+              "₹0 Collateral · CGFMU guarantee · expansion & machinery"
+            ],
+            [
+              "Tarun Plus",
+              "₹10,00,001 to ₹20 Lakh",
+              "₹0 Collateral · CGFMU cover · ONLY for repeat Tarun repayers"
+            ]
+          ],
+          "te": [
+            [
+              "శిశు (Shishu)",
+              "₹50,000 వరకు",
+              "పూచీకత్తు లేదు · PSU బ్యాంకుల్లో ప్రాసెసింగ్ ఫీజు లేదు · CGFMU"
+            ],
+            [
+              "కిశోర్ (Kishore)",
+              "₹50,001 – ₹5 లక్షలు",
+              "పూచీకత్తు లేదు · CGFMU గ్యారెంటీ · వర్కింగ్ క్యాపిటల్/టర్మ్"
+            ],
+            [
+              "తరుణ్ (Tarun)",
+              "₹5,00,001 – ₹10 లక్షలు",
+              "పూచీకత్తు లేదు · CGFMU గ్యారెంటీ · వ్యాపార విస్తరణ & యంత్రాలు"
+            ],
+            [
+              "తరుణ్ ప్లస్ (Tarun Plus)",
+              "₹10,00,001 – ₹20 లక్షలు",
+              "పూచీకత్తు లేదు · గత తరుణ్ రుణం పూర్తిగా చెల్లించిన వారికి మాత్రమే"
+            ]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Always get your free MSME Udyam Registration first and apply through jansamarth.in so you get a trackable application ID—branches cannot silently reject a JanSamarth-tracked MUDRA request without recording a valid reason.",
+        "te": "ముందుగా ఉచిత MSME ఉద్యమ్ సర్టిఫికెట్ తీసుకుని jansamarth.in ద్వారా దరఖాస్తు చేయండి—పోర్టల్‌లో ట్రాకింగ్ ID ఉంటుంది కాబట్టి బ్యాంకులు సరైన కారణం చూపకుండా ముద్రా దరఖాస్తును తిరస్కరించలేవు."
+      },
+      "sources": [
+        {
+          "type": "national",
+          "title": {
+            "en": "JanSamarth National Portal — Credit-Linked Govt Schemes (PMMY)",
+            "te": "JanSamarth జాతీయ పోర్టల్ — ప్రభుత్వ క్రెడిట్ పథకాలు (PMMY)"
+          },
+          "url": "https://www.jansamarth.in",
+          "goRef": "Ministry of Finance (DFS) Guidelines · PMMY & Union Budget 2024–25 Tarun Plus ₹20L",
+          "verify": {
+            "en": "Check PMMY eligibility across Shishu, Kishore, Tarun, and Tarun Plus slabs and track digital bank approvals.",
+            "te": "శిశు, కిశోర్, తరుణ్ & తరుణ్ ప్లస్ ముద్రా రుణ అర్హత తనిఖీ & ఆన్‌లైన్ దరఖాస్తు చేయండి."
+          }
+        },
+        {
+          "type": "national",
+          "title": {
+            "en": "Department of Financial Services (Ministry of Finance) — PMMY & CGFMU",
+            "te": "కేంద్ర ఆర్థిక సేవల విభాగం (DFS) — PMMY & CGFMU వివరాలు"
+          },
+          "url": "https://financialservices.gov.in",
+          "goRef": "PMMY Operational Guidelines & CGFMU Credit Guarantee Scheme",
+          "verify": {
+            "en": "Verify collateral-free rules, Tarun Plus eligibility, and bank lending targets.",
+            "te": "పూచీకత్తు లేని నిబంధనలు, తరుణ్ ప్లస్ అర్హత & బ్యాంకింగ్ మార్గదర్శకాలను చూడండి."
+          }
+        },
+        {
+          "type": "national",
+          "title": {
+            "en": "Ministry of MSME — Udyam & CGTMSE Credit Guarantee Framework",
+            "te": "కేంద్ర MSME మంత్రిత్వ శాఖ — ఉద్యమ్ & CGTMSE క్రెడిట్ గ్యారెంటీ"
+          },
+          "url": "https://udyamregistration.gov.in",
+          "goRef": "MSMED Act, 2006 & CGTMSE Collateral-Free MSE Guarantee Norms",
+          "verify": {
+            "en": "Register free for Udyam Certificate required for priority MSME and CGTMSE bank lending.",
+            "te": "MSME ప్రాధాన్యత రుణాల కోసం ఉచిత ఉద్యమ్ సర్టిఫికెట్ పొందండి."
+          }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "stand-up-india-sc-st-women-greenfield-loans",
+      "deptId": "finance",
+      "kind": "opportunity",
+      "opportunitySector": "women-shg",
+      "category": "opportunities-schemes",
+      "subcategoryId": "women-sc-st-entrepreneur-credit",
+      "officeType": "labour-business",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "Stand-Up India ₹10 Lakh–₹1 Crore Composite Loans for SC, ST & Women",
+        "te": "స్టాండ్-అప్ ఇండియా: SC, ST & మహిళా పారిశ్రామికవేత్తలకు ₹10 లక్షలు–₹1 కోటి రుణాలు"
+      },
+      "summary": {
+        "en": "Bank composite loans from ₹10 Lakh up to ₹1 Crore (monitored per Telangana bank branch under SLBC) for SC, ST, and Women entrepreneurs setting up first-time greenfield units in manufacturing, services, trading, or agri-allied sectors, backed by NCGTC Credit Guarantee (CGSSI).",
+        "te": "కొత్త (గ్రీన్‌ఫీల్డ్) తయారీ, సేవా, వ్యాపార లేదా వ్యవసాయ అనుబంధ పరిశ్రమలు స్థాపించే SC, ST & మహిళా పారిశ్రామికవేత్తలకు ప్రతి బ్యాంక్ శాఖ ద్వారా ₹10 లక్షల నుండి ₹1 కోటి వరకు కాంపోజిట్ రుణాలు (SLBC పర్యవేక్షణ & NCGTC CGSSI గ్యారెంటీ సదుపాయం)."
+      },
+      "facts": {
+        "en": [
+          {
+            "label": "Loan Quantum",
+            "value": "₹10 Lakh to ₹1 Crore (Term + Working Capital)"
+          },
+          {
+            "label": "Target Borrowers",
+            "value": "SC, ST & Women (18+ yrs; ≥51% stake in firms)"
+          },
+          {
+            "label": "Max Margin Money",
+            "value": "Up to 15% (convergeable with state subsidies)"
+          },
+          {
+            "label": "Repayment Tenure",
+            "value": "Up to 7 years (incl. max 18-mo moratorium)"
+          }
+        ],
+        "te": [
+          {
+            "label": "రుణ పరిమితి",
+            "value": "₹10 లక్షల నుండి ₹1 కోటి వరకు (టర్మ్ + వర్కింగ్ క్యాపిటల్)"
+          },
+          {
+            "label": "లబ్ధిదారులు",
+            "value": "SC, ST & మహిళలు (18+ ఏళ్లు; సంస్థలో ≥51% వాటా)"
+          },
+          {
+            "label": "గరిష్ట మార్జిన్ మనీ",
+            "value": "15% వరకు (రాష్ట్ర రాయితీలతో కలపవచ్చు)"
+          },
+          {
+            "label": "చెల్లింపు కాలం",
+            "value": "గరిష్టంగా 7 ఏళ్లు (18 నెలల వరకు మొరాటోరియం)"
+          }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Eligible Persons: SC, ST, and/or Women entrepreneurs aged 18 years or above. For non-individual enterprises (Partnership/LLP/Company), at least 51% shareholding and controlling stake must be held by an SC/ST or Woman entrepreneur.",
+          "Greenfield Condition: Strictly for greenfield (first-time) projects in manufacturing, services, trading, or activities allied to agriculture—existing business expansions do not qualify.",
+          "No Default Record: Borrower must not be in default to any bank or financial institution.",
+          "Documents Required: Identity & address proof, Caste Certificate (for SC/ST), Udyam Registration, Detailed Project Report (DPR), shareholding proof (if entity), premises proof, and bank statements."
+        ],
+        "te": [
+          "అర్హత కలిగిన వారు: 18 ఏళ్లు నిండిన SC, ST లేదా మహిళా పారిశ్రామికవేత్తలు. భాగస్వామ్య/LLP/కంపెనీ సంస్థల్లో కనీసం 51% వాటా & నియంత్రణ SC/ST లేదా మహిళల పేరుపై ఉండాలి.",
+          "గ్రీన్‌ఫీల్డ్ నిబంధన: తయారీ, సేవలు, వ్యాపారం లేదా వ్యవసాయ అనుబంధ రంగాల్లో మొదటిసారి ప్రారంభించే (గ్రీన్‌ఫీల్డ్) కొత్త ప్రాజెక్టులకు మాత్రమే వర్తిస్తుంది.",
+          "బ్యాంక్ డిఫాల్ట్ ఉండకూడదు: దరఖాస్తుదారు ఏ బ్యాంకు/ఆర్థిక సంస్థలోనూ బకాయిదారుడిగా ఉండకూడదు.",
+          "అవసరమైన పత్రాలు: ఆధార్/PAN, కుల ధృవీకరణ పత్రం (SC/ST వారికి), ఉద్యమ్ సర్టిఫికెట్, ప్రాజెక్ట్ రిపోర్ట్ (DPR), వాటాల ఒప్పందం, స్థల ఆధారం & బ్యాంక్ స్టేట్‌మెంట్లు."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Step 1 — Check Readiness on Stand-Up Mitra / JanSamarth: Register on standupmitra.in or jansamarth.in and select “Stand-Up India” to access handholding support, DPR templates, and Telangana Lead District Manager (LDM) contacts.",
+          "Step 2 — Prepare Margin Convergence: Combine up to 15% borrower margin with eligible Telangana state schemes (e.g., T-PRIDE for SC/ST/Women or WE Hub mentoring) where permitted.",
+          "Step 3 — Submit Online & to Bank Branch: Apply online through JanSamarth/Stand-Up Mitra and submit the physical DPR set to your nearest Scheduled Commercial Bank branch.",
+          "Step 4 — CGSSI Guarantee & Disbursement: Bank assesses project viability, covers the loan under NCGTC’s Credit Guarantee Scheme for Stand-Up India (CGSSI) or collateral norms, and releases term + working capital funds."
+        ],
+        "te": [
+          "దశ 1 — Stand-Up Mitra / JanSamarth లో నమోదు: standupmitra.in లేదా jansamarth.in లో “Stand-Up India” ఎంచుకుని ప్రాథమిక అర్హత, DPR నమూనాలు & తెలంగాణ LDM సహాయ వివరాలను పొందండి.",
+          "దశ 2 — మార్జిన్ మనీ సిద్ధం: గరిష్టంగా 15% వరకు ప్రమోటర్ మార్జిన్‌ను (నిబంధనల మేరకు T-PRIDE వంటి రాష్ట్ర రాయితీలతో కలిపి) సిద్ధం చేయండి.",
+          "దశ 3 — ఆన్‌లైన్ & బ్యాంక్ దరఖాస్తు: JanSamarth/Stand-Up Mitra లో ఆన్‌లైన్ దరఖాస్తు చేసి, పూర్తి DPR కాపీని సమీప షెడ్యూల్డ్ కమర్షియల్ బ్యాంక్ శాఖలో సమర్పించండి.",
+          "దశ 4 — CGSSI గ్యారెంటీ & రుణ మంజూరు: బ్యాంక్ ప్రాజెక్ట్ సాధ్యతను పరిశీలించి NCGTC CGSSI గ్యారెంటీతో టర్మ్ & వర్కింగ్ క్యాపిటల్ రుణాన్ని విడుదల చేస్తుంది."
+        ]
+      },
+      "fees": {
+        "en": "Portal registration on Stand-Up Mitra / JanSamarth is ₹0 (Free). Interest rate is capped at the lowest applicable bank rate for that category (Base Rate / MCLR + 3% + tenor premium). Guarantee fee under CGSSI and nominal bank appraisal charges apply as per bank rules.",
+        "te": "Stand-Up Mitra / JanSamarth పోర్టల్‌లో నమోదు ₹0 (ఉచితం). వడ్డీ రేటు గరిష్టంగా బ్యాంక్ MCLR + 3% + టెనర్ ప్రీమియంకు మించకుండా ఉంటుంది. బ్యాంక్ నిబంధనల ప్రకారం CGSSI గ్యారెంటీ & అప్రైజల్ రుసుములు వర్తిస్తాయి."
+      },
+      "howToPay": {
+        "en": "No fee payable to apply on Stand-Up Mitra / JanSamarth. Applicable bank appraisal/CGSSI guarantee fees and loan EMIs are paid directly to the financing bank branch via bank debit/NACH.",
+        "te": "పోర్టల్‌లో దరఖాస్తు ఫీజు లేదు. వర్తించే బ్యాంక్/CGSSI గ్యారెంటీ ఫీజులు మరియు రుణ EMIలు NACH/ఆటో-డెబిట్ ద్వారా నేరుగా బ్యాంకుకు చెల్లించాలి."
+      },
+      "whereToAvail": {
+        "en": "Online via JanSamarth (jansamarth.in) and Stand-Up Mitra (standupmitra.in); physically at every Scheduled Commercial Bank branch in Telangana, District Industries Centre (DIC), Lead District Manager (LDM) office, or SLBC Telangana helpline (1800-425-8933).",
+        "te": "ఆన్‌లైన్‌లో JanSamarth (jansamarth.in) & Stand-Up Mitra (standupmitra.in); భౌతికంగా తెలంగాణలోని ప్రతి షెడ్యూల్డ్ కమర్షియల్ బ్యాంక్ శాఖ, జిల్లా పరిశ్రమల కేంద్రం (DIC), జిల్లా LDM కార్యాలయం లేదా SLBC హెల్ప్‌లైన్ (1800-425-8933)."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": [
+            "Scheme Parameter",
+            "Stand-Up India Rule",
+            "Citizen / State Convergence"
+          ],
+          "te": [
+            "పథకం అంశం",
+            "స్టాండ్-అప్ ఇండియా నిబంధన",
+            "రాష్ట్ర పథకాల అనుసంధానం"
+          ]
+        },
+        "rows": {
+          "en": [
+            [
+              "Loan Range",
+              "₹10 Lakh to ₹1 Crore (composite)",
+              "Covers 85% of project cost (min 10% own margin)"
+            ],
+            [
+              "Interest Ceiling",
+              "MCLR + 3% + tenor premium",
+              "Lowest applicable category bank rate"
+            ],
+            [
+              "Security / Guarantee",
+              "Primary asset + CGSSI (NCGTC) or collateral",
+              "Reduces third-party collateral hurdle for women & SC/ST"
+            ],
+            [
+              "Tenure & Moratorium",
+              "Up to 7 years (max 18-month moratorium)",
+              "Pairs with Telangana T-PRIDE / WE Hub mentoring"
+            ]
+          ],
+          "te": [
+            [
+              "రుణ పరిమితి",
+              "₹10 లక్షలు – ₹1 కోటి (కాంపోజిట్)",
+              "ప్రాజెక్ట్ వ్యయంలో 85% వరకు (కనీసం 10% సొంత వాటా)"
+            ],
+            [
+              "వడ్డీ గరిష్ట పరిమితి",
+              "MCLR + 3% + టెనర్ ప్రీమియం",
+              "ఆ విభాగానికి బ్యాంకు ఇచ్చే అత్యల్ప వడ్డీ రేటు"
+            ],
+            [
+              "గ్యారెంటీ / సెక్యూరిటీ",
+              "ఆస్తి తనఖా + CGSSI (NCGTC) గ్యారెంటీ",
+              "మహిళలు & SC/ST లకు పూచీకత్తు భారాన్ని తగ్గిస్తుంది"
+            ],
+            [
+              "కాలపరిమితి & మినహాయింపు",
+              "గరిష్టంగా 7 ఏళ్లు (18 నెలల మొరాటోరియం)",
+              "తెలంగాణ T-PRIDE / WE Hub మద్దతుతో అనుసంధానం"
+            ]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Stand-Up India mandates each Scheduled Commercial Bank branch to support at least one SC/ST and one Woman greenfield entrepreneur—if your branch delays without reason, escalate to your district’s Lead District Manager (LDM) listed on SLBC Telangana.",
+        "te": "ప్రతి షెడ్యూల్డ్ కమర్షియల్ బ్యాంక్ శాఖ కనీసం ఒక SC/ST మరియు ఒక మహిళా గ్రీన్‌ఫీల్డ్ పారిశ్రామికవేత్తకు రుణం ఇవ్వాలనే లక్ష్యం ఉంది—బ్రాంచ్ కారణం లేకుండా జాప్యం చేస్తే మీ జిల్లా LDM లేదా SLBC తెలంగాణకు ఫిర్యాదు చేయండి."
+      },
+      "sources": [
+        {
+          "type": "national",
+          "title": {
+            "en": "Stand-Up India Official Portal (SIDBI / DFS)",
+            "te": "స్టాండ్-అప్ ఇండియా అధికారిక పోర్టల్ (SIDBI / DFS)"
+          },
+          "url": "https://www.standupmitra.in",
+          "goRef": "Ministry of Finance (DFS) Stand-Up India Scheme Guidelines & CGSSI",
+          "verify": {
+            "en": "Check greenfield eligibility, handholding agencies in Telangana, and sample DPR guides.",
+            "te": "గ్రీన్‌ఫీల్డ్ అర్హత, తెలంగాణ హ్యాండ్‌హోల్డింగ్ కేంద్రాలు & DPR నమూనాలను చూడండి."
+          }
+        },
+        {
+          "type": "national",
+          "title": {
+            "en": "JanSamarth Portal — Stand-Up India Digital Application",
+            "te": "JanSamarth పోర్టల్ — స్టాండ్-అప్ ఇండియా ఆన్‌లైన్ దరఖాస్తు"
+          },
+          "url": "https://www.jansamarth.in",
+          "goRef": "Ministry of Finance Unified Credit Portal · Stand-Up India",
+          "verify": {
+            "en": "Apply online for ₹10L–₹1Cr SC/ST & Women greenfield enterprise loans across Indian banks.",
+            "te": "SC/ST & మహిళా గ్రీన్‌ఫీల్డ్ ₹10L–₹1Cr రుణాలకు ఆన్‌లైన్‌లో దరఖాస్తు చేయండి."
+          }
+        },
+        {
+          "type": "national",
+          "title": {
+            "en": "myScheme (Govt of India) — Stand-Up India Scheme",
+            "te": "myScheme (భారత ప్రభుత్వం) — స్టాండ్-అప్ ఇండియా పథకం"
+          },
+          "url": "https://www.myscheme.gov.in",
+          "goRef": "Dept. of Financial Services · Stand-Up India Official Fact Sheet",
+          "verify": {
+            "en": "Verify official age, 51% shareholding, margin money, and 7-year repayment criteria.",
+            "te": "వయస్సు, 51% వాటా, మార్జిన్ మనీ & 7 ఏళ్ల చెల్లింపు నిబంధనలను నిర్ధారించుకోండి."
+          }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "ifmis-cyber-treasury-echallan-refund",
+      "deptId": "finance",
+      "kind": "service",
+      "opportunitySector": null,
+      "category": "consumer-money",
+      "subcategoryId": "treasury-tax-payments",
+      "officeType": "meeseva",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "IFMIS Cyber Treasury e-Challan Payment, Verification & Refund Process",
+        "te": "IFMIS సైబర్ ట్రెజరీ ఈ-చలాన్ చెల్లింపు, ధృవీకరణ & రీఫండ్ విధానం"
+      },
+      "summary": {
+        "en": "Pay any Telangana government fee, stamp duty, court/police/tax remittance online via IFMIS Cyber Treasury (ifmis.telangana.gov.in / treasury.telangana.gov.in), verify Challan/GRN status, and claim refunds for failed debits (auto-reversal in 5–7 working days) or excess/duplicate challans via the concerned DDO.",
+        "te": "తెలంగాణ ప్రభుత్వ ఫీజులు, స్టాంప్ డ్యూటీ, కోర్టు/పోలీస్/పన్ను చెల్లింపులను IFMIS సైబర్ ట్రెజరీ (ifmis.telangana.gov.in / treasury.telangana.gov.in) ద్వారా ఆన్‌లైన్‌లో చెల్లించి, చలాన్/GRN స్థితిని తనిఖీ చేసి, విఫలమైన డెబిట్ (5–7 రోజుల్లో ఆటో రీఫండ్) లేదా అదనపు/డబుల్ చలాన్లకు DDO ద్వారా రీఫండ్ పొందే విధానం."
+      },
+      "facts": {
+        "en": [
+          {
+            "label": "Official Portal",
+            "value": "ifmis.telangana.gov.in · treasury.telangana.gov.in"
+          },
+          {
+            "label": "Portal Fee",
+            "value": "₹0 portal fee (bank gateway charges if any)"
+          },
+          {
+            "label": "Failed Debit Refund",
+            "value": "5–7 working days auto-reversal (RBI norm)"
+          },
+          {
+            "label": "IFMIS Helpline",
+            "value": "7042420033 (11 AM – 5 PM working days)"
+          }
+        ],
+        "te": [
+          {
+            "label": "అధికారిక పోర్టల్",
+            "value": "ifmis.telangana.gov.in · treasury.telangana.gov.in"
+          },
+          {
+            "label": "పోర్టల్ ఫీజు",
+            "value": "₹0 ప్రభుత్వ ఫీజు (గేట్‌వే ఛార్జీలు వర్తించవచ్చు)"
+          },
+          {
+            "label": "విఫల డెబిట్ రీఫండ్",
+            "value": "5–7 పనిదినాల్లో ఆటోమేటిక్ రీఫండ్ (RBI నిబంధన)"
+          },
+          {
+            "label": "IFMIS హెల్ప్‌లైన్",
+            "value": "7042420033 (పనిదినాల్లో ఉ.11 – సా.5)"
+          }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Who Can Use Cyber Treasury: Any citizen, business, or advocate remitting statutory fees, taxes, fines, or deposits to any Telangana State Government department.",
+          "Failed Payment Refund (Scenario A): Eligible for automatic reversal if money was debited from bank/UPI/card but Challan/GRN status did not turn ‘Success’ after daily reconciliation.",
+          "Excess / Duplicate Remittance Refund (Scenario B): Eligible if a valid challan was credited under a Head of Account (HOA) twice, in excess, or for a cancelled government service—requires administrative sanction by the concerned Departmental DDO.",
+          "Documents Required for DDO Refund: Original Cyber Treasury Challan / GRN print, bank statement showing debit, written refund application stating reason, Aadhaar/PAN, and bank passbook/cancelled cheque."
+        ],
+        "te": [
+          "ఎవరు ఉపయోగించవచ్చు: తెలంగాణ ప్రభుత్వ శాఖలకు చట్టబద్ధ ఫీజులు, పన్నులు, జరిమానాలు లేదా డిపాజిట్లు చెల్లించే ఏ పౌరుడైనా, వ్యాపార సంస్థ అయినా సైబర్ ట్రెజరీ ఉపయోగించవచ్చు.",
+          "విఫలమైన చెల్లింపు రీఫండ్ (విధానం A): బ్యాంక్/UPI నుండి డబ్బు కట్ అయి, రోజువారీ రీకన్సిలియేషన్ తర్వాత కూడా చలాన్ ‘Success’ కాకపోతే ఆటోమేటిక్‌గా వెనక్కి వస్తుంది.",
+          "అదనపు / డబుల్ చలాన్ రీఫండ్ (విధానం B): ఒకసారి చెల్లుబాటు అయ్యే చలాన్/GRN జారీ అయి ప్రభుత్వ హెడ్ ఆఫ్ అకౌంట్ (HOA) లో జమ అయితే, సంబంధిత శాఖ DDO ఆమోదంతోనే ట్రెజరీ బిల్లు ద్వారా రీఫండ్ పొందగలరు.",
+          "DDO రీఫండ్ పత్రాలు: అసలు సైబర్ ట్రెజరీ చలాన్/GRN కాపీ, డెబిట్ చూపే బ్యాంక్ స్టేట్‌మెంట్, కారణం తెలిపే లిఖితపూర్వక దరఖాస్తు, ఆధార్/PAN & క్యాన్సిల్డ్ చెక్/పాస్‌బుక్ కాపీ."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Step 1 — Generate & Pay e-Challan: Visit ifmis.telangana.gov.in (or the integrated departmental portal like IGRS/TGCT), choose Department, Service, DDO Code, and exact Head of Account (HOA), then pay via Netbanking, UPI, Debit/Credit Card, or NEFT/RTGS.",
+          "Step 2 — Verify Status Before Retrying: If a timeout occurs, check ‘Search Challan / Individual Challan Details’ on treasury.telangana.gov.in or ifmis.telangana.gov.in using your Challan/Reference Number before paying a second time.",
+          "Step 3 — Failed Debit Recovery: If debited without challan generation, wait 5–7 working days for auto-reconciliation; if not reversed, raise a chargeback/dispute with your bank using the Transaction Reference ID and call IFMIS helpline 7042420033.",
+          "Step 4 — Claim Refund for Excess/Duplicate Valid Challan: Submit a written refund request with challan copy and bank proof to the concerned Department’s Drawing & Disbursing Officer (DDO); after verifying Treasury credit scroll, the DDO passes a refund bill via IFMIS for electronic credit to your bank."
+        ],
+        "te": [
+          "దశ 1 — ఈ-చలాన్ సృష్టించి చెల్లించండి: ifmis.telangana.gov.in (లేదా IGRS/TGCT వంటి అనుసంధాన పోర్టల్) లో శాఖ, సేవ, DDO కోడ్ & సరైన హెడ్ ఆఫ్ అకౌంట్ (HOA) ఎంచుకుని నెట్‌బ్యాంకింగ్, UPI, కార్డ్ లేదా NEFT/RTGS ద్వారా చెల్లించండి.",
+          "దశ 2 — మళ్లీ చెల్లించే ముందు స్థితి చూడండి: లావాదేవీ టైమ్‌అవుట్ అయితే వెంటనే రెండోసారి చెల్లించకండి—treasury.telangana.gov.in / ifmis.telangana.gov.in లో ‘Search Challan’ ద్వారా చలాన్ స్థితి తనిఖీ చేయండి.",
+          "దశ 3 — విఫల డెబిట్ రీఫండ్: చలాన్ రాకుండా డబ్బు కట్ అయితే 5–7 పనిదినాలు ఆటో-రీకన్సిలియేషన్ కోసం వేచి ఉండండి; రాకపోతే ట్రాన్సాక్షన్ ID తో మీ బ్యాంకులో ఫిర్యాదు చేసి 7042420033 కు కాల్ చేయండి.",
+          "దశ 4 — జమ అయిన అదనపు చలాన్ రీఫండ్: చలాన్ చెల్లుబాటు అయి డబ్బు జమ అయితే, సంబంధిత శాఖ DDO కు లిఖితపూర్వక దరఖాస్తు & బ్యాంకు వివరాలు ఇవ్వండి; ట్రెజరీ స్క్రోల్ పరిశీలన తర్వాత DDO IFMIS ద్వారా రీఫండ్ బిల్లు పాస్ చేసి మీ ఖాతాకు జమ చేస్తారు."
+        ]
+      },
+      "fees": {
+        "en": "₹0 government surcharge for generating or verifying e-Challans on IFMIS Cyber Treasury (standard RBI/payment-gateway MDR may apply depending on card/mode). Note: Cyber Treasury itself does not deduct a fee for failed-debit reversals; departmental refund rules (e.g., 10% Stamp Duty deduction) apply only to specific statutory heads.",
+        "te": "IFMIS సైబర్ ట్రెజరీలో ఈ-చలాన్ సృష్టించుకోవడానికి ప్రభుత్వ అదనపు రుసుము ₹0 (కార్డు/గేట్‌వే ఛార్జీలు వర్తించవచ్చు). విఫలమైన డెబిట్ రీఫండ్‌లకు కోత ఉండదు; జమ అయిన చలాన్ల రీఫండ్‌లకు ఆయా శాఖల నిబంధనలు (ఉదా. స్టాంప్ డ్యూటీలో 10% కోత) వర్తిస్తాయి."
+      },
+      "howToPay": {
+        "en": "Authorized electronic channels on IFMIS Cyber Treasury: Netbanking (SBI & scheduled banks), UPI, Debit/Credit Card, and NEFT/RTGS Challan generation (for bank-branch remittance).",
+        "te": "IFMIS సైబర్ ట్రెజరీలో అధీకృత చెల్లింపు మార్గాలు: నెట్‌బ్యాంకింగ్, UPI, డెబిట్/క్రెడిట్ కార్డులు మరియు బ్యాంక్ శాఖ ద్వారా చెల్లించే NEFT/RTGS చలాన్."
+      },
+      "whereToAvail": {
+        "en": "Online at Telangana IFMIS (ifmis.telangana.gov.in) and Directorate of Treasuries & Accounts (treasury.telangana.gov.in); physically at the concerned Departmental DDO Office, District Treasury Office (DTO), or Sub-Treasury Office (STO).",
+        "te": "ఆన్‌లైన్‌లో తెలంగాణ IFMIS (ifmis.telangana.gov.in) & డైరెక్టరేట్ ఆఫ్ ట్రెజరీస్ (treasury.telangana.gov.in); భౌతికంగా సంబంధిత శాఖ DDO కార్యాలయం, జిల్లా ట్రెజరీ (DTO) లేదా సబ్-ట్రెజరీ (STO) కార్యాలయం."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": [
+            "Challan Situation",
+            "Who Processes Refund",
+            "Timeline & Action"
+          ],
+          "te": [
+            "చలాన్ పరిస్థితి",
+            "రీఫండ్ ఎవరు చేస్తారు",
+            "సమయం & చేయవలసిన పని"
+          ]
+        },
+        "rows": {
+          "en": [
+            [
+              "Money debited, Challan NOT generated",
+              "Payment Gateway / Issuing Bank",
+              "Auto-reversed in 5–7 working days; verify Challan Status first"
+            ],
+            [
+              "Duplicate Challan generated (both Success)",
+              "Departmental DDO + STO / DTO",
+              "Apply to DDO with both GRNs & bank proof for Treasury refund bill"
+            ],
+            [
+              "Wrong Head of Account (HOA) selected",
+              "Departmental DDO + Treasury",
+              "Request HOA alteration/refund via DDO before service consumption"
+            ],
+            [
+              "Challan generated (NEFT/Cash), unpaid",
+              "Auto-expires",
+              "Simply generate a fresh challan; no cancellation needed"
+            ]
+          ],
+          "te": [
+            [
+              "డబ్బు కట్ అయింది, చలాన్ రాలేదు",
+              "పేమెంట్ గేట్‌వే / మీ బ్యాంకు",
+              "5–7 పనిదినాల్లో ఆటో రీఫండ్; ముందుగా చలాన్ స్థితి తనిఖీ చేయండి"
+            ],
+            [
+              "రెండుసార్లు చలాన్ Success అయింది",
+              "సంబంధిత శాఖ DDO + STO / DTO",
+              "రెండు GRN కాపీలు & బ్యాంకు స్టేట్‌మెంట్‌తో DDO కు రీఫండ్ దరఖాస్తు ఇవ్వండి"
+            ],
+            [
+              "తప్పు హెడ్ ఆఫ్ అకౌంట్ (HOA) ఎంచుకున్నారు",
+              "సంబంధిత DDO + ట్రెజరీ",
+              "సేవ పొందే ముందే HOA మార్పు లేదా రీఫండ్ కోసం DDO ను సంప్రదించండి"
+            ],
+            [
+              "చలాన్ తీసుకున్నా ఇంకా డబ్బు కట్టలేదు",
+              "స్వయంగా రద్దవుతుంది",
+              "సమస్య లేదు — మళ్లీ కొత్త చలాన్ జనరేట్ చేసుకోవచ్చు"
+            ]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Never pay a second time immediately if your screen hangs after UPI/Netbanking debit—wait 2–4 hours and check ‘Individual Challan Details’ on treasury.telangana.gov.in first, because Cyber Treasury cannot auto-refund a second *successful* challan!",
+        "te": "UPI/నెట్‌బ్యాంకింగ్ డెబిట్ తర్వాత స్క్రీన్ ఆగిపోతే వెంటనే మళ్లీ చెల్లించకండి—2–4 గంటలు ఆగి treasury.telangana.gov.in లో ‘Individual Challan Details’ చెక్ చేయండి; ఎందుకంటే రెండోసారి కూడా ‘Success’ చలాన్ వస్తే ఆటోమేటిక్ రీఫండ్ రాదు, DDO ప్రక్రియ చేయాల్సి వస్తుంది!"
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": {
+            "en": "Telangana IFMIS — Integrated Financial Management & Information System",
+            "te": "తెలంగాణ IFMIS — ఇంటిగ్రేటెడ్ ఫైనాన్షియల్ మేనేజ్‌మెంట్ పోర్టల్"
+          },
+          "url": "https://ifmis.telangana.gov.in",
+          "goRef": "Telangana Treasury Code & Finance Dept. e-Payment Orders (GOIR)",
+          "verify": {
+            "en": "Generate e-Challans, verify Cyber Treasury payment status, and track treasury bills.",
+            "te": "ఈ-చలాన్లు రూపొందించి, సైబర్ ట్రెజరీ చెల్లింపు స్థితి & బిల్లుల స్థితిని తనిఖీ చేయండి."
+          }
+        },
+        {
+          "type": "portal",
+          "title": {
+            "en": "Directorate of Treasuries & Accounts (DTA) Telangana — Cyber Treasury",
+            "te": "డైరెక్టరేట్ ఆఫ్ ట్రెజరీస్ & అకౌంట్స్ (DTA) తెలంగాణ — సైబర్ ట్రెజరీ"
+          },
+          "url": "https://treasury.telangana.gov.in",
+          "goRef": "Telangana Treasury Code Rules · Cyber Treasury Challan Reports",
+          "verify": {
+            "en": "Check Individual/DDO/STO challan details, Head of Account directories, and helpline 7042420033.",
+            "te": "వ్యక్తిగత/DDO/STO చలాన్ వివరాలు, HOA కోడ్‌లు & హెల్ప్‌లైన్ 7042420033 వివరాలు చూడండి."
+          }
+        },
+        {
+          "type": "portal",
+          "title": {
+            "en": "Government of Telangana — GOIR (Finance Dept. Treasury Orders)",
+            "te": "తెలంగాణ ప్రభుత్వం — GOIR (ఆర్థిక శాఖ ట్రెజరీ G.O.లు)"
+          },
+          "url": "https://goir.telangana.gov.in",
+          "goRef": "Telangana Finance Dept. G.O.s on Cyber Treasury & Refund Procedures",
+          "verify": {
+            "en": "Search official Finance Department Government Orders governing e-Challan remittances and refunds.",
+            "te": "ఈ-చలాన్ చెల్లింపులు & రీఫండ్ నిబంధనలకు సంబంధించిన ఆర్థిక శాఖ G.O.లను పరిశీలించండి."
+          }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "unused-stamp-paper-estamp-refund",
+      "deptId": "finance",
+      "kind": "service",
+      "opportunitySector": null,
+      "category": "housing-property",
+      "subcategoryId": "igrs-property-deeds",
+      "officeType": "sub-registrar",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "Unused Stamp Paper, e-Stamp & Cancelled Registration Slot Refund Procedure",
+        "te": "వాడని స్టాంప్ పేపర్, ఈ-స్టాంప్ & రద్దైన రిజిస్ట్రేషన్ స్లాట్ రీఫండ్ విధానం"
+      },
+      "summary": {
+        "en": "Claim a refund for unused, spoiled, or cancelled stamp papers, e-Stamps, and IGRS/Bhu Bharati registration e-challans within the mandatory 6-month statutory limit under Sections 49–54 of the Indian Stamp Act, 1899—with a 10% administrative deduction on Stamp Duty and full refund of unutilized Registration Fees.",
+        "te": "వాడని లేదా రద్దైన స్టాంప్ పేపర్లు, ఈ-స్టాంపులు మరియు IGRS/భూ భారతి రిజిస్ట్రేషన్ ఈ-చలాన్లపై ఇండియన్ స్టాంప్ యాక్ట్, 1899 (సెక్షన్ 49–54) ప్రకారం కొనుగోలు తేదీ నుండి 6 నెలల్లోపు రీఫండ్ పొందండి — స్టాంప్ డ్యూటీలో 10% కోతతో, వాడని రిజిస్ట్రేషన్ ఫీజు పూర్తిగా వెనక్కి పొందవచ్చు."
+      },
+      "facts": {
+        "en": [
+          {
+            "label": "Statutory Time Limit",
+            "value": "Within 6 months of purchase / payment date"
+          },
+          {
+            "label": "Stamp Duty Deduction",
+            "value": "10% deduction (90% refunded)"
+          },
+          {
+            "label": "Reg. Fee / Double Pay",
+            "value": "100% refunded (if unutilized / technical double debit)"
+          },
+          {
+            "label": "Sanctioning Authority",
+            "value": "District Registrar / Collector of Stamps via SRO"
+          }
+        ],
+        "te": [
+          {
+            "label": "దరఖాస్తు గడువు",
+            "value": "కొనుగోలు / చెల్లింపు తేదీ నుండి 6 నెలల్లోపు"
+          },
+          {
+            "label": "స్టాంప్ డ్యూటీ కోత",
+            "value": "10% కోత (90% మొత్తం రీఫండ్)"
+          },
+          {
+            "label": "రిజిస్ట్రేషన్ ఫీజు / డబుల్ పే",
+            "value": "100% రీఫండ్ (సేవ వాడకపోతే / డబుల్ చెల్లింపు అయితే)"
+          },
+          {
+            "label": "మంజూరు అధికారి",
+            "value": "సబ్-రిజిస్ట్రార్ ద్వారా జిల్లా రిజిస్ట్రార్ / కలెక్టర్ ఆఫ్ స్టాంప్స్"
+          }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "6-Month Filing Window (Sec. 54): Applications for unused or cancelled stamps/e-challans MUST be filed within 6 months from the date of purchase or payment—applications after 6 months are time-barred under law.",
+          "Who Can Apply: Only the purchaser/remitter named on the stamp paper, e-Stamp certificate, or Cyber Treasury challan (or their legal representative with authorization).",
+          "Unutilized / Spoiled Proof: The stamp paper/e-challan must not have been used for any registered instrument; if a deal fell through after execution, a formal Cancellation Deed or both-party affidavit may be required.",
+          "Documents Required: Original unused stamp papers / e-Stamp certificate / IFMIS e-Challan receipt, ID proof (Aadhaar & PAN), cancelled cheque / bank passbook copy for ECS credit, and reason/cancellation proof."
+        ],
+        "te": [
+          "6 నెలల గడువు (సెక్షన్ 54): వాడని లేదా రద్దైన స్టాంప్ పేపర్లు/ఈ-చలాన్లకు కొనుగోలు/చెల్లింపు తేదీ నుండి కచ్చితంగా 6 నెలల్లోపు దరఖాస్తు చేయాలి—ఆ తర్వాత చట్టపరంగా రీఫండ్ కుదరదు.",
+          "దరఖాస్తు అర్హత: స్టాంప్ పేపర్, ఈ-స్టాంప్ లేదా ఈ-చలాన్‌పై పేరు ఉన్న అసలు కొనుగోలుదారు (లేదా అధికారిక ప్రతినిధి) మాత్రమే దరఖాస్తు చేయాలి.",
+          "వాడని ధృవీకరణ: ఆ స్టాంప్/చలాన్ ఏ రిజిస్టర్డ్ దస్తావేజులోనూ ఉపయోగించబడి ఉండకూడదు; డీల్ రద్దయితే రద్దు పత్రం/అఫిడవిట్ అవసరం కావచ్చు.",
+          "అవసరమైన పత్రాలు: అసలు వాడని స్టాంప్ పేపర్లు / ఈ-స్టాంప్ / IFMIS ఈ-చలాన్ రసీదు, ఆధార్ & PAN, ECS ఖాతా కోసం క్యాన్సిల్డ్ చెక్/పాస్‌బుక్ కాపీ & కారణం తెలిపే పత్రం."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Step 1 — Check Online Slot Refund Module (If Online Challan): If paid via IGRS Telangana (registration.telangana.gov.in) or Bhu Bharati slot booking and the slot was cancelled without registration, log into the portal’s ‘Slot Cancellation / e-Challan Refund’ module and submit Challan/Transaction ID.",
+          "Step 2 — Prepare Physical File (For Stamp Papers / Manual Claims): Draft a formal refund application addressed to the District Registrar / Collector of Stamps, attaching original unused stamps/e-Stamp/challan, Aadhaar, PAN, and cancelled cheque.",
+          "Step 3 — Sub-Registrar (SRO) Verification: Submit the file at the jurisdictional Sub-Registrar Office; the SRO checks registration scrolls and records to certify that the stamp/challan is unutilized and forwards it to the District Registrar.",
+          "Step 4 — Sanction & Treasury ECS Credit: The District Registrar sanctions the net refund (90% of Stamp/Transfer Duty + 100% of unutilized Registration Fee) and forwards the refund bill through the Treasury for direct ECS credit to your bank account."
+        ],
+        "te": [
+          "దశ 1 — ఆన్‌లైన్ స్లాట్ రీఫండ్ (IGRS/భూ భారతి): మీరు IGRS (registration.telangana.gov.in) లేదా భూ భారతిలో స్లాట్ బుక్ చేసి రిజిస్ట్రేషన్ కాకముందే రద్దు చేసుకుంటే, పోర్టల్‌లోని ‘Slot Cancellation / Refund’ మాడ్యూల్‌లో చలాన్ ID సమర్పించండి.",
+          "దశ 2 — భౌతిక దరఖాస్తు సిద్ధం (స్టాంప్ పేపర్లు / చలాన్లు): అసలు వాడని స్టాంప్ పేపర్లు/ఈ-స్టాంప్/చలాన్ రసీదు, ఆధార్, PAN & క్యాన్సిల్డ్ చెక్ జత చేసి జిల్లా రిజిస్ట్రార్ (కలెక్టర్ ఆఫ్ స్టాంప్స్) పేరిట దరఖాస్తు రాయండి.",
+          "దశ 3 — సబ్-రిజిస్ట్రార్ (SRO) ధృవీకరణ: మీ పరిధిలోని సబ్-రిజిస్ట్రార్ కార్యాలయంలో ఫైల్ సమర్పించండి; SRO రిజిస్ట్రేషన్ స్క్రోల్స్ తనిఖీ చేసి ఆ స్టాంప్/చలాన్ వాడలేదని సర్టిఫై చేసి జిల్లా రిజిస్ట్రార్‌కు పంపుతారు.",
+          "దశ 4 — మంజూరు & ట్రెజరీ ECS చెల్లింపు: జిల్లా రిజిస్ట్రార్ ఆమోదం తర్వాత (స్టాంప్/బదిలీ డ్యూటీలో 90% + వాడని రిజిస్ట్రేషన్ ఫీజు 100%) ట్రెజరీ బిల్లు ద్వారా నేరుగా మీ బ్యాంకు ఖాతాకు జమ అవుతుంది."
+        ]
+      },
+      "fees": {
+        "en": "₹0 application fee to submit a refund claim. Statutory deduction upon refund: 10% is deducted on Stamp Duty & Transfer Duty (90% refunded); unutilized Registration Fees/User Charges and duplicate technical payments are refunded 100% without deduction.",
+        "te": "రీఫండ్ దరఖాస్తు దాఖలు చేయడానికి ప్రత్యేక ఫీజు ₹0. రీఫండ్ మంజూరులో స్టాంప్ డ్యూటీ & ట్రాన్స్‌ఫర్ డ్యూటీపై 10% కోత (90% రీఫండ్) విధిస్తారు; వాడని రిజిస్ట్రేషన్ ఫీజు, యూజర్ ఛార్జీలు & సాంకేతిక డబుల్ చెల్లింపులు 100% వెనక్కి వస్తాయి."
+      },
+      "howToPay": {
+        "en": "No payment required from the citizen to claim a refund—the sanctioned net amount is credited electronically via Treasury ECS/NEFT directly into the purchaser’s verified bank account.",
+        "te": "రీఫండ్ కోసం ఎటువంటి ఫీజు చెల్లించనవసరం లేదు—మంజూరైన నికర మొత్తం ట్రెజరీ ECS/NEFT ద్వారా నేరుగా కొనుగోలుదారు బ్యాంకు ఖాతాలో జమ అవుతుంది."
+      },
+      "whereToAvail": {
+        "en": "Online for slot cancellations at IGRS Telangana (registration.telangana.gov.in); physically through your local Sub-Registrar Office (SRO) forwarding to the District Registrar / Collector of Stamps, plus Treasury credit tracking on ifmis.telangana.gov.in.",
+        "te": "ఆన్‌లైన్ స్లాట్ రద్దుకు IGRS తెలంగాణ (registration.telangana.gov.in); భౌతిక స్టాంప్/చలాన్ రీఫండ్‌కు స్థానిక సబ్-రిజిస్ట్రార్ కార్యాలయం (SRO) & జిల్లా రిజిస్ట్రార్ కార్యాలయం; ట్రెజరీ చెల్లింపు స్థితికి ifmis.telangana.gov.in."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": [
+            "Payment Component",
+            "Deduction Rule",
+            "Statutory Time Limit"
+          ],
+          "te": [
+            "చెల్లింపు విభాగం",
+            "కోత నిబంధన",
+            "చట్టపరమైన గడువు"
+          ]
+        },
+        "rows": {
+          "en": [
+            [
+              "Unused Stamp Paper / e-Stamp (Sec. 54)",
+              "10% deducted (90% refunded)",
+              "6 months from date of purchase"
+            ],
+            [
+              "Cancelled Deed / Transfer Duty Challan",
+              "10% deducted on Stamp/Transfer Duty",
+              "6 months from payment / cancellation"
+            ],
+            [
+              "Unutilized Registration Fee & User Charges",
+              "0% deduction (100% refunded)",
+              "Apply promptly within 6 months"
+            ],
+            [
+              "Technical Double Debit (Same Deed)",
+              "0% deduction (100% refunded on duplicate)",
+              "Verify on IFMIS & apply to SRO/DDO"
+            ]
+          ],
+          "te": [
+            [
+              "వాడని స్టాంప్ పేపర్ / ఈ-స్టాంప్ (సెక్షన్ 54)",
+              "10% కోత (90% రీఫండ్)",
+              "కొనుగోలు తేదీ నుండి 6 నెలల్లోపు"
+            ],
+            [
+              "రద్దైన దస్తావేజు స్టాంప్/ట్రాన్స్‌ఫర్ డ్యూటీ చలాన్",
+              "స్టాంప్/ట్రాన్స్‌ఫర్ డ్యూటీలో 10% కోత",
+              "చెల్లింపు / రద్దు తేదీ నుండి 6 నెలల్లోపు"
+            ],
+            [
+              "వాడని రిజిస్ట్రేషన్ ఫీజు & యూజర్ ఛార్జీలు",
+              "0% కోత (100% రీఫండ్)",
+              "6 నెలల్లోపు దరఖాస్తు చేయండి"
+            ],
+            [
+              "ఒకే దస్తావేజుపై సాంకేతిక డబుల్ పేమెంట్",
+              "0% కోత (డూప్లికేట్ మొత్తం 100% రీఫండ్)",
+              "IFMIS లో తనిఖీ చేసి SRO/DDO కు దరఖాస్తు"
+            ]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Do not wait for a delayed property deal to drag past 5 months—while an unused stamp paper doesn’t legally expire for use, your right to claim a cash refund expires strictly at 6 months from purchase!",
+        "te": "ఆస్తి డీల్ ఆలస్యమైతే 5 నెలలు దాటే వరకు ఆగకండి—స్టాంప్ పేపర్ ఉపయోగించడానికి గడువు లేకపోయినా, డబ్బు రీఫండ్ క్లెయిమ్ చేసే హక్కు కొనుగోలు చేసిన 6 నెలలకే ముగుస్తుంది!"
+      },
+      "sources": [
+        {
+          "type": "act",
+          "title": {
+            "en": "Indian Stamp Act, 1899 (Chapter V, Sections 49–54 — Allowance & Refund)",
+            "te": "భారతీయ స్టాంప్ చట్టం, 1899 (అధ్యాయం V, సెక్షన్ 49–54 — రీఫండ్ నిబంధనలు)"
+          },
+          "url": "https://www.indiacode.nic.in/handle/123456789/2331",
+          "goRef": "Central Act No. 2 of 1899 (as applicable to Telangana) · Sec. 49–54",
+          "verify": {
+            "en": "Verify statutory 6-month limit (Sec. 54), spoiled stamp rules (Sec. 49), and 10% deduction mandate.",
+            "te": "6 నెలల గడువు (సెక్షన్ 54), చెడిపోయిన స్టాంపులు (సెక్షన్ 49) & 10% కోత నిబంధనలను పరిశీలించండి."
+          }
+        },
+        {
+          "type": "portal",
+          "title": {
+            "en": "IGRS Telangana — Registration & Stamps Department",
+            "te": "IGRS తెలంగాణ — రిజిస్ట్రేషన్ & స్టాంపుల శాఖ"
+          },
+          "url": "https://registration.telangana.gov.in",
+          "goRef": "IGRS Telangana Circulars on Slot Cancellation & e-Challan Refund",
+          "verify": {
+            "en": "Check slot cancellation refund option, SRO directory, and e-Stamp/challan verification.",
+            "te": "స్లాట్ రద్దు రీఫండ్, SRO కార్యాలయాల చిరునామాలు & ఈ-చలాన్ తనిఖీ చూడండి."
+          }
+        },
+        {
+          "type": "portal",
+          "title": {
+            "en": "Telangana IFMIS & Directorate of Treasuries (Refund Bill Processing)",
+            "te": "తెలంగాణ IFMIS & ట్రెజరీల శాఖ (రీఫండ్ బిల్లుల ప్రాసెసింగ్)"
+          },
+          "url": "https://ifmis.telangana.gov.in",
+          "goRef": "Telangana Treasury Code · Refund of Revenue Heads",
+          "verify": {
+            "en": "Verify original challan remittance status and treasury refund bill credit.",
+            "te": "అసలు చలాన్ జమ స్థితి & ట్రెజరీ రీఫండ్ బిల్లు స్థితిని తనిఖీ చేయండి."
+          }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "telangana-pensioner-family-pension-gratuity-tracking",
+      "deptId": "finance",
+      "kind": "welfare",
+      "opportunitySector": null,
+      "category": "social-welfare",
+      "subcategoryId": "pensions-seniors-disability",
+      "officeType": "praja-palana",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "Telangana State Pensioner, Family Pension & Gratuity Tracking (Treasuries, IFMIS & PAG)",
+        "te": "తెలంగాణ ప్రభుత్వ పెన్షనర్, ఫ్యామిలీ పెన్షన్ & గ్రాట్యుటీ ట్రాకింగ్ (ట్రెజరీ, IFMIS & PAG)"
+      },
+      "summary": {
+        "en": "Track initial PPO, Retirement/Death Gratuity (Rule 46, including 80% Anticipatory Gratuity if delayed), Commutation (CVPO), and Family Pension (Rule 50) at PAG Telangana (cag.gov.in/ae/telangana/en), plus monthly pension slips, DR arrears, and e-Kuber bank credits on IFMIS and Treasuries & Accounts.",
+        "te": "PAG తెలంగాణ (cag.gov.in/ae/telangana/en) లో PPO, రిటైర్మెంట్/డెత్ గ్రాట్యుటీ (రూల్ 46 — జాప్యమైతే 80% అంటిసిపేటరీ గ్రాట్యుటీ), కమ్యుటేషన్ & ఫ్యామిలీ పెన్షన్ (రూల్ 50) ఆమోద స్థితిని, అలాగే IFMIS & ట్రెజరీ పోర్టల్‌లో నెలవారీ పెన్షన్ స్లిప్లు, DR బకాయిలు & e-Kuber బ్యాంకు జమలను ట్రాక్ చేయండి."
+      },
+      "facts": {
+        "en": [
+          {
+            "label": "Governing Rules",
+            "value": "Telangana Revised Pension Rules, 1980"
+          },
+          {
+            "label": "Qualifying Service",
+            "value": "Min 10 yrs (20 half-years) for Service Pension"
+          },
+          {
+            "label": "Delay Relief",
+            "value": "Up to 80% Anticipatory Gratuity & Provisional Pension"
+          },
+          {
+            "label": "Tracking Portals",
+            "value": "ifmis.telangana.gov.in · treasury.telangana.gov.in"
+          }
+        ],
+        "te": [
+          {
+            "label": "వర్తించే నిబంధనలు",
+            "value": "తెలంగాణ సవరించిన పెన్షన్ నిబంధనలు, 1980"
+          },
+          {
+            "label": "అర్హత సర్వీసు",
+            "value": "సర్వీస్ పెన్షన్‌కు కనీసం 10 ఏళ్లు (20 హాఫ్-ఇయర్స్)"
+          },
+          {
+            "label": "జాప్యం అయితే వెసులుబాటు",
+            "value": "80% వరకు అంటిసిపేటరీ గ్రాట్యుటీ & ప్రొవిజనల్ పెన్షన్"
+          },
+          {
+            "label": "ట్రాకింగ్ పోర్టళ్లు",
+            "value": "ifmis.telangana.gov.in · treasury.telangana.gov.in"
+          }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Service Pension & Gratuity: Regular Telangana State Government employees (pre-01.09.2004 service; plus PRC-notified gratuity for CPS/NPS staff) completing minimum 10 years qualifying service receive monthly pension + Retirement Gratuity (Rule 46); <10 years service qualifies for lump-sum Service Gratuity.",
+          "Enhanced Family Pension (Rule 50): Payable if an employee dies in service or a pensioner dies before age 65 (or within 7 years of retirement, whichever is earlier).",
+          "Family Pension Hierarchy: Category I—Spouse (until death/remarriage), sons/unmarried daughters up to age 25 (or earning/marriage), lifetime for medically certified disabled children. Category II (if no Cat I)—unmarried/widowed/divorced dependent daughters >25 yrs & dependent parents.",
+          "Documents Required: Pension Payment Order (PPO) ID, STO/DTO Code, Bank Account & IFSC, Death Certificate + Family Member Certificate (for Family Pension transfer), and Service Register (SR) verification by DDO."
+        ],
+        "te": [
+          "సర్వీస్ పెన్షన్ & గ్రాట్యుటీ: కనీసం 10 ఏళ్ల అర్హత సర్వీసు పూర్తి చేసిన తెలంగాణ ప్రభుత్వ ఉద్యోగులకు (01.09.2004 ముందు చేరినవారు; CPS/NPS వారికీ గ్రాట్యుటీ వర్తింపు) నెలవారీ పెన్షన్ + రూల్ 46 గ్రాట్యుటీ అందుతుంది (<10 ఏళ్లు ఉంటే సర్వీస్ గ్రాట్యుటీ).",
+          "ఎన్‌హాన్స్‌డ్ ఫ్యామిలీ పెన్షన్ (రూల్ 50): సర్వీసులో ఉండగా మరణించినా లేదా రిటైర్మెంట్ అయిన 7 ఏళ్లలోపు / 65 ఏళ్ల లోపు (ఏది ముందు అయితే అది) పెన్షనర్ మరణించినా పెరిగిన రేటుతో ఫ్యామిలీ పెన్షన్ వస్తుంది.",
+          "కుటుంబ పెన్షన్ అర్హత క్రమం: కేటగిరీ I—భార్య/భర్త, 25 ఏళ్ల లోపు కుమారులు/అవివాహిత కుమార్తెలు, వికలాంగ పిల్లలకు జీవితకాలం. కేటగిరీ II (కేటగిరీ I లేకపోతే)—25 ఏళ్లు దాటిన వితంతు/విడాకుల కుమార్తెలు & తల్లిదండ్రులు.",
+          "అవసరమైన పత్రాలు: PPO ID, STO/DTO కోడ్, బ్యాంక్ ఖాతా & IFSC, మరణ ధృవీకరణ + ఫ్యామిలీ మెంబర్ సర్టిఫికెట్ (ఫ్యామిలీ పెన్షన్ బదిలీకి) మరియు DDO ధృవీకరించిన సర్వీస్ రిజిస్టర్."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Step 1 — Track Initial PAG Authorization: 6 months prior to retirement (or upon family pension filing), your DDO/HOD submits pension papers to the Principal Accountant General (A&E), Telangana; track PPO, GPO (Gratuity), and CVPO authorization status on cag.gov.in/ae/telangana/en → Pensioner’s Corner.",
+          "Step 2 — Request Anticipatory Relief if Delayed: If final PAG authorization is delayed due to audit queries, apply through your DDO/HOD for Provisional Pension and up to 80% Anticipatory Gratuity under Telangana Revised Pension Rules.",
+          "Step 3 — Track Monthly Pension & Slips on IFMIS / Treasury: Visit treasury.telangana.gov.in → Net Services to Public → Pensioners Information (enter District, PPO No. & Account No.) or install the official ‘IFMIS Pensioner’ mobile app with PPO ID + OTP to download monthly slips, DR arrears, and Form-16.",
+          "Step 4 — Resolve Non-Credit / Family Pension Transfer: Monthly pensions credit via RBI e-Kuber; if unpaid or transferring to spouse/family pension, approach your District Treasury Officer (DTO) / Pension Payment Office (PPO), Hyderabad, or escalate on PAG Telangana’s Grievance portal."
+        ],
+        "te": [
+          "దశ 1 — PAG ఆమోదం ట్రాకింగ్: రిటైర్మెంట్‌కు 6 నెలల ముందే (లేదా ఫ్యామిలీ పెన్షన్ దరఖాస్తు తర్వాత) DDO పెన్షన్ పత్రాలను PAG (A&E) తెలంగాణకు పంపుతారు; cag.gov.in/ae/telangana/en → Pensioner’s Corner లో PPO, గ్రాట్యుటీ (GPO) & కమ్యుటేషన్ (CVPO) స్థితి చూడండి.",
+          "దశ 2 — ఆలస్యమైతే అంటిసిపేటరీ సహాయం: ఆడిట్ అభ్యంతరాల వల్ల తుది PPO ఆలస్యమైతే, నిబంధనల ప్రకారం ప్రొవిజనల్ పెన్షన్ & 80% వరకు అంటిసిపేటరీ గ్రాట్యుటీ కోసం DDO ద్వారా దరఖాస్తు చేయండి.",
+          "దశ 3 — IFMIS / ట్రెజరీలో నెలవారీ స్లిప్లు: treasury.telangana.gov.in → Net Services to Public → Pensioners Information లో లేదా ‘IFMIS Pensioner’ యాప్‌లో PPO ID & OTP తో లాగిన్ అయి నెలవారీ పెన్షన్ స్లిప్లు, DR బకాయిలు & ఫారం-16 డౌన్‌లోడ్ చేసుకోండి.",
+          "దశ 4 — జమ సమస్య / ఫ్యామిలీ పెన్షన్ బదిలీ: పెన్షన్ RBI e-Kuber ద్వారా జమ అవుతుంది; డబ్బు జమ కాకపోయినా లేదా ఫ్యామిలీ పెన్షన్ బదిలీ కోసమైనా మీ జిల్లా ట్రెజరీ (DTO) / హైదరాబాద్ PPO కార్యాలయం లేదా PAG గ్రీవెన్స్‌లో ఫిర్యాదు చేయండి."
+        ]
+      },
+      "fees": {
+        "en": "₹0 (100% Free government service). No fee is payable at PAG Telangana, IFMIS, or Treasury offices for pension authorization, gratuity release, family pension transfer, or downloading slips.",
+        "te": "₹0 (100% ఉచిత ప్రభుత్వ సేవ). పెన్షన్ మంజూరు, గ్రాట్యుటీ విడుదల, ఫ్యామిలీ పెన్షన్ బదిలీ లేదా పేస్లిప్ల డౌన్‌లోడ్ కోసం PAG, IFMIS లేదా ట్రెజరీ కార్యాలయాల్లో ఎటువంటి ఫీజు లేదు."
+      },
+      "howToPay": {
+        "en": "No payment required — pensions, gratuity, and family pension arrears are credited directly to the pensioner’s designated bank account via RBI’s e-Kuber Direct Benefit Transfer system.",
+        "te": "ఎటువంటి చెల్లింపు అవసరం లేదు — పెన్షన్, గ్రాట్యుటీ & బకాయిలు RBI e-Kuber ద్వారా నేరుగా పెన్షనర్ బ్యాంకు ఖాతాలో జమ చేయబడతాయి."
+      },
+      "whereToAvail": {
+        "en": "Online via IFMIS Telangana (ifmis.telangana.gov.in), Treasuries & Accounts (treasury.telangana.gov.in), IFMIS Pensioner App, and PAG Telangana (cag.gov.in/ae/telangana/en); physically at your District/Sub-Treasury Office (DTO/STO), Pension Payment Office (PPO) Hyderabad, or Office of PAG (A&E), Saifabad, Hyderabad.",
+        "te": "ఆన్‌లైన్‌లో IFMIS (ifmis.telangana.gov.in), ట్రెజరీస్ & అకౌంట్స్ (treasury.telangana.gov.in), IFMIS పెన్షనర్ యాప్ & PAG తెలంగాణ (cag.gov.in/ae/telangana/en); భౌతికంగా జిల్లా/సబ్-ట్రెజరీ (DTO/STO), PPO హైదరాబాద్ లేదా PAG (A&E) కార్యాలయం, సైఫాబాద్, హైదరాబాద్."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": [
+            "Pension / Benefit Type",
+            "Governing Rule",
+            "Tracking & Disbursement Channel"
+          ],
+          "te": [
+            "పెన్షన్ / ప్రయోజనం రకం",
+            "నిబంధన",
+            "ట్రాకింగ్ & చెల్లింపు మార్గం"
+          ]
+        },
+        "rows": {
+          "en": [
+            [
+              "Initial PPO, Gratuity (GPO) & Commutation",
+              "TS Revised Pension Rules, 1980 (Rule 46)",
+              "PAG Telangana (cag.gov.in/ae/telangana/en)"
+            ],
+            [
+              "Anticipatory Gratuity (on Delay)",
+              "Up to 80% Provisional Gratuity",
+              "Sanctioned by HOD / DDO via Treasury"
+            ],
+            [
+              "Monthly Service / Family Pension",
+              "Rule 50 (Enhanced & Normal rates)",
+              "IFMIS / treasury.telangana.gov.in (via RBI e-Kuber)"
+            ],
+            [
+              "Annual Life Certificate & Slips",
+              "Nov 1–30 (Oct 1 for age 80+)",
+              "Jeevan Pramaan + IFMIS Pensioner App"
+            ]
+          ],
+          "te": [
+            [
+              "మొదటి PPO, గ్రాట్యుటీ (GPO) & కమ్యుటేషన్",
+              "TS సవరించిన పెన్షన్ నిబంధనలు, 1980 (రూల్ 46)",
+              "PAG తెలంగాణ (cag.gov.in/ae/telangana/en)"
+            ],
+            [
+              "అంటిసిపేటరీ గ్రాట్యుటీ (జాప్యమైతే)",
+              "80% వరకు ప్రొవిజనల్ గ్రాట్యుటీ",
+              "HOD / DDO ద్వారా ట్రెజరీ నుండి మంజూరు"
+            ],
+            [
+              "నెలవారీ సర్వీస్ / ఫ్యామిలీ పెన్షన్",
+              "రూల్ 50 (ఎన్‌హాన్స్‌డ్ & సాధారణ రేట్లు)",
+              "IFMIS / treasury.telangana.gov.in (RBI e-Kuber)"
+            ],
+            [
+              "వార్షిక లైఫ్ సర్టిఫికెట్ & పేస్లిప్లు",
+              "నవంబర్ 1–30 (80+ వారికి అక్టోబర్ 1)",
+              "జీవన్ ప్రమాణ్ + IFMIS పెన్షనర్ యాప్"
+            ]
+          ]
+        }
+      },
+      "tips": {
+        "en": "For seamless Family Pension transfer after a pensioner’s demise, always ensure the spouse’s Aadhaar, date of birth, and joint bank account details are already recorded in the original PPO—otherwise PAG/Treasury requires fresh legal heir verification.",
+        "te": "పెన్షనర్ మరణానంతరం ఫ్యామిలీ పెన్షన్ సులభంగా బదిలీ కావాలంటే, అసలు PPO లోనే జీవిత భాగస్వామి ఆధార్, పుట్టిన తేదీ & జాయింట్ బ్యాంక్ ఖాతా వివరాలు ముందే నమోదై ఉన్నాయో లేదో సరిచూసుకోండి."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": {
+            "en": "Principal Accountant General (A&E) Telangana — Pensioner’s Corner",
+            "te": "ప్రిన్సిపల్ అకౌంటెంట్ జనరల్ (A&E) తెలంగాణ — పెన్షనర్ కార్నర్"
+          },
+          "url": "https://cag.gov.in/ae/telangana/en",
+          "goRef": "Telangana Revised Pension Rules, 1980 · PPO / GPO / CVPO Authorization",
+          "verify": {
+            "en": "Track pension authorization, gratuity (GPO), commutation status, and file initial pension grievances.",
+            "te": "పెన్షన్ మంజూరు, గ్రాట్యుటీ (GPO), కమ్యుటేషన్ స్థితి & గ్రీవెన్స్ వివరాలు తనిఖీ చేయండి."
+          }
+        },
+        {
+          "type": "portal",
+          "title": {
+            "en": "Directorate of Treasuries & Accounts (DTA) Telangana — Pensioners Info",
+            "te": "డైరెక్టరేట్ ఆఫ్ ట్రెజరీస్ & అకౌంట్స్ (DTA) తెలంగాణ — పెన్షనర్ల సమాచారం"
+          },
+          "url": "https://treasury.telangana.gov.in",
+          "goRef": "Telangana Finance (Pension) Dept. Treasury Disbursement Norms",
+          "verify": {
+            "en": "Look up District/PPO-wise pensioner details, monthly slips, and STO/DTO contacts.",
+            "te": "జిల్లా/PPO వారీ పెన్షనర్ వివరాలు, నెలవారీ స్లిప్లు & STO/DTO సంప్రదింపు వివరాలు చూడండి."
+          }
+        },
+        {
+          "type": "portal",
+          "title": {
+            "en": "Telangana IFMIS — Pensioner Portal & e-Kuber Disbursement",
+            "te": "తెలంగాణ IFMIS — పెన్షనర్ పోర్టల్ & e-Kuber చెల్లింపులు"
+          },
+          "url": "https://ifmis.telangana.gov.in",
+          "goRef": "Telangana Finance Dept. G.O.s on IFMIS Pension & e-Kuber Credits (GOIR)",
+          "verify": {
+            "en": "Download monthly pension slips, DR arrears statements, and verify Life Certificate status.",
+            "te": "నెలవారీ పెన్షన్ స్లిప్లు, DR బకాయిలు & లైఫ్ సర్టిఫికెట్ స్థితి డౌన్‌లోడ్ చేయండి."
+          }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "slbc-institutional-finance-credit-grievance",
+      "deptId": "finance",
+      "kind": "service",
+      "opportunitySector": null,
+      "category": "consumer-money",
+      "subcategoryId": "banking-credit-grievance",
+      "officeType": "consumer",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "SLBC Institutional Finance, KCC Crop Loans & Priority Sector Credit Grievance",
+        "te": "SLBC సంస్థాగత రుణాలు, కిసాన్ క్రెడిట్ కార్డ్ (KCC) & ప్రయారిటీ సెక్టార్ రుణ ఫిర్యాదులు"
+      },
+      "summary": {
+        "en": "Understand institutional farm and MSME credit targets coordinated by Telangana Finance Department’s Institutional Finance wing and SLBC Telangana (telanganaslbc.com / 1800-425-8933), collateral-free KCC crop loans up to ₹2 Lakh at 4% effective interest, and 3-tier grievance redressal up to the RBI Ombudsman.",
+        "te": "తెలంగాణ ఆర్థిక శాఖ సంస్థాగత రుణ విభాగం & SLBC తెలంగాణ (1800-425-8933) సమన్వయం చేసే బ్యాంకింగ్ రుణాలు, పూచీకత్తు లేకుండా ₹2 లక్షల వరకు 4% నికర వడ్డీతో KCC పంట రుణాలు మరియు బ్యాంకులు రుణాలు నిరాకరించినా లేదా ఆలస్యం చేసినా RBI అంబుడ్స్‌మన్ (CMS) వరకు 3-అంచెల ఫిర్యాదు విధానం."
+      },
+      "facts": {
+        "en": [
+          {
+            "label": "KCC Collateral-Free",
+            "value": "Up to ₹2 Lakh (crop & allied agri activities)"
+          },
+          {
+            "label": "Effective KCC Rate",
+            "value": "4% p.a. (on prompt repayment under MISS)"
+          },
+          {
+            "label": "SLBC Telangana Help",
+            "value": "1800-425-8933 (9:30 AM – 5:30 PM)"
+          },
+          {
+            "label": "RBI Ombudsman",
+            "value": "cms.rbi.org.in · Helpline 14448 (Free)"
+          }
+        ],
+        "te": [
+          {
+            "label": "KCC పూచీకత్తు మినహాయింపు",
+            "value": "₹2 లక్షల వరకు (పంట & అనుబంధ రంగాలు)"
+          },
+          {
+            "label": "KCC నికర వడ్డీ రేటు",
+            "value": "సంవత్సరానికి 4% (సకాలంలో చెల్లిస్తే MISS రాయితీ)"
+          },
+          {
+            "label": "SLBC తెలంగాణ హెల్ప్‌లైన్",
+            "value": "1800-425-8933 (ఉ.9:30 – సా.5:30)"
+          },
+          {
+            "label": "RBI అంబుడ్స్‌మన్",
+            "value": "cms.rbi.org.in · హెల్ప్‌లైన్ 14448 (ఉచితం)"
+          }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Priority Sector & KCC Borrowers: Telangana farmers (including tenant farmers with valid records), dairy/fishery farmers, SHGs, and MSMEs seeking institutional bank loans under RBI Priority Sector Lending (PSL) norms.",
+          "KCC Interest Subvention: Crop/allied loans up to ₹3 Lakh qualify for Modified Interest Subvention Scheme (MISS)—7% base rate reduced to 4% effective rate on prompt repayment; collateral waived up to ₹2 Lakh per RBI directive.",
+          "When to File Credit Grievance: If a bank branch refuses a KCC/MUDRA/Stand-Up India/SHG application without written reasons, demands illegal collateral under ₹2L KCC / ₹20L MUDRA, delays beyond 30 days, or misapplies drought restructuring / Rythu Runa Mafi credits.",
+          "Documents Required: Written loan acknowledgment or JanSamarth Application ID, Bhu Bharati passbook/Pahani (for crop loans) or Udyam/DPR (for MSME), bank branch rejection/delay proof, and Aadhaar/KYC."
+        ],
+        "te": [
+          "అర్హత కలిగిన రుణగ్రహీతలు: RBI ప్రయారిటీ సెక్టార్ రుణ నిబంధనల కింద పంట రుణాలు కోరే తెలంగాణ రైతులు, పాడి/మత్స్య రైతులు, మహిళా SHGలు & MSME వ్యాపారులు.",
+          "KCC వడ్డీ రాయితీ: ₹3 లక్షల వరకు స్వల్పకాలిక పంట రుణాలకు 7% వడ్డీ, సకాలంలో చెల్లిస్తే 3% అదనపు రాయితీతో నికరంగా 4% వడ్డీ వర్తిస్తుంది; ₹2 లక్షల వరకు ఆస్తి పూచీకత్తు అవసరం లేదు.",
+          "ఎప్పుడు ఫిర్యాదు చేయాలి: బ్యాంకు శాఖ రాతపూర్వక కారణం లేకుండా KCC/ముద్రా/SHG రుణం నిరాకరించినా, ₹2L KCC / ₹20L ముద్రా రుణాలకు అక్రమంగా పూచీకత్తు అడిగినా, 30 రోజులకు మించి జాప్యం చేసినా లేదా కరువు రీస్ట్రక్చరింగ్/రుణమాఫీ జమలో లోపాలు ఉన్నా.",
+          "అవసరమైన పత్రాలు: రుణ దరఖాస్తు రసీదు లేదా JanSamarth ID, భూ భారతి పాస్‌బుక్/పహాణీ (పంట రుణాలకు) లేదా ఉద్యమ్/DPR (MSME లకు), ఆధార్ & బ్యాంకు సంప్రదింపు వివరాలు."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Step 1 — Submit Trackable Application: Apply for KCC/Agri/MSME loans via jansamarth.in or obtain a dated physical acknowledgment receipt from your local bank branch.",
+          "Step 2 — Tier 1 Bank & LDM Escalation: If delayed or unfairly rejected, file a formal grievance with the bank’s Principal Grievance Redressal Officer (PGRO) and notify your district’s Lead District Manager (LDM) and SLBC Telangana (1800-425-8933 / slbctelangana@sbi.co.in).",
+          "Step 3 — Tier 2 RBI Integrated Ombudsman (CMS): If the bank fails to resolve within 30 days or gives an unsatisfactory reply, file a 100% free complaint online at cms.rbi.org.in (or call 14448) under the RBI Integrated Ombudsman Scheme, 2021.",
+          "Step 4 — District Collector / DCC Review: For systemic crop-loan denial or drought-relief restructuring issues in a mandal, submit a representation during Monday Praja Vani to the District Collector (who chairs the District Consultative Committee with LDM)."
+        ],
+        "te": [
+          "దశ 1 — రసీదుతో దరఖాస్తు: jansamarth.in ద్వారా లేదా బ్యాంక్ శాఖలో తేదీ వేసిన అధికారిక రసీదు (Acknowledgment) తీసుకుని KCC/వ్యవసాయ/MSME రుణ దరఖాస్తు ఇవ్వండి.",
+          "దశ 2 — మొదటి స్థాయి (బ్యాంక్ PGRO & LDM / SLBC): అన్యాయంగా తిరస్కరించినా లేదా ఆలస్యం చేసినా ఆ బ్యాంక్ PGRO కు మరియు మీ జిల్లా లీడ్ బ్యాంక్ మేనేజర్ (LDM) & SLBC తెలంగాణ (1800-425-8933 / slbctelangana@sbi.co.in) కు ఫిర్యాదు చేయండి.",
+          "దశ 3 — రెండో స్థాయి (RBI అంబుడ్స్‌మన్ CMS): 30 రోజుల్లో బ్యాంకు పరిష్కరించకపోతే cms.rbi.org.in లో (లేదా టోల్-ఫ్రీ 14448 ద్వారా) RBI ఇంటిగ్రేటెడ్ అంబుడ్స్‌మన్ స్కీమ్ కింద ఉచితంగా ఫిర్యాదు దాఖలు చేయండి.",
+          "దశ 4 — జిల్లా కలెక్టర్ / DCC సమీక్ష: మండల స్థాయిలో పంట రుణాలు లేదా కరువు రుణ రీస్ట్రక్చరింగ్ సమస్యలుంటే సోమవారం ప్రజావాణిలో జిల్లా కలెక్టర్ (DCC ఛైర్మన్) కు వినతిపత్రం ఇవ్వండి."
+        ]
+      },
+      "fees": {
+        "en": "₹0 (100% Free). Neither SLBC Telangana, LDM offices, JanSamarth, nor the RBI Integrated Ombudsman (CMS) charges any fee to file or resolve a banking/credit grievance.",
+        "te": "₹0 (100% ఉచితం). SLBC తెలంగాణ, LDM కార్యాలయాలు, JanSamarth లేదా RBI అంబుడ్స్‌మన్ (CMS) లో రుణ ఫిర్యాదులు దాఖలు చేయడానికి ఎటువంటి ఫీజు లేదు."
+      },
+      "howToPay": {
+        "en": "No payment required — institutional credit grievance redressal via SLBC, Bank PGRO, and RBI CMS is completely free for citizens.",
+        "te": "ఎటువంటి చెల్లింపు అవసరం లేదు — SLBC, బ్యాంక్ PGRO మరియు RBI CMS ద్వారా రుణ ఫిర్యాదుల పరిష్కారం పౌరులకు పూర్తిగా ఉచితం."
+      },
+      "whereToAvail": {
+        "en": "Online via RBI CMS (cms.rbi.org.in), JanSamarth (jansamarth.in), and SLBC Telangana (telanganaslbc.com); physically at your Bank Branch, District Lead Bank Manager (LDM) office, District Collectorate (Praja Vani / DCC), or SLBC Telangana Convenor (SBI LHO, Bank Street, Koti, Hyderabad – 500001).",
+        "te": "ఆన్‌లైన్‌లో RBI CMS (cms.rbi.org.in), JanSamarth (jansamarth.in) & SLBC తెలంగాణ (telanganaslbc.com); భౌతికంగా మీ బ్యాంక్ శాఖ, జిల్లా LDM కార్యాలయం, కలెక్టరేట్ (ప్రజావాణి) లేదా SLBC కన్వీనర్ కార్యాలయం (SBI LHO, కోఠి, హైదరాబాద్ – 500001)."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": [
+            "Credit / Grievance Area",
+            "Key RBI / Govt Limit",
+            "Where to Escalate"
+          ],
+          "te": [
+            "రుణం / ఫిర్యాదు అంశం",
+            "ప్రధాన RBI / ప్రభుత్వ నిబంధన",
+            "ఎక్కడ ఫిర్యాదు చేయాలి"
+          ]
+        },
+        "rows": {
+          "en": [
+            [
+              "KCC Crop & Allied Loans",
+              "Collateral-free up to ₹2L · 4% effective rate (MISS)",
+              "Bank PGRO → LDM / SLBC (1800-425-8933)"
+            ],
+            [
+              "MSME / MUDRA / Stand-Up Loans",
+              "₹0 collateral up to ₹20L (MUDRA) · written reason for rejection",
+              "JanSamarth ID → LDM → RBI CMS"
+            ],
+            [
+              "SHG Bank Linkage & Women Loans",
+              "Priority Sector mandate reviewed quarterly by SLBC",
+              "DRDA / MEPMA + District LDM"
+            ],
+            [
+              "Unresolved Bank Delay (>30 days)",
+              "RBI Integrated Ombudsman Scheme, 2021",
+              "cms.rbi.org.in / Toll-Free 14448"
+            ]
+          ],
+          "te": [
+            [
+              "KCC పంట & అనుబంధ రుణాలు",
+              "₹2L వరకు పూచీకత్తు లేదు · 4% నికర వడ్డీ (MISS)",
+              "బ్యాంక్ PGRO → LDM / SLBC (1800-425-8933)"
+            ],
+            [
+              "MSME / ముద్రా / స్టాండ్-అప్ రుణాలు",
+              "₹20L వరకు పూచీకత్తు లేదు · తిరస్కరణకు రాతపూర్వక కారణం",
+              "JanSamarth ID → LDM → RBI CMS"
+            ],
+            [
+              "మహిళా SHG బ్యాంకు లింకేజీ రుణాలు",
+              "SLBC త్రైమాసిక సమీక్షలో ప్రయారిటీ సెక్టార్ లక్ష్యాలు",
+              "DRDA / MEPMA + జిల్లా LDM"
+            ],
+            [
+              "30 రోజులు దాటిన బ్యాంక్ జాప్యం",
+              "RBI ఇంటిగ్రేటెడ్ అంబుడ్స్‌మన్ స్కీమ్, 2021",
+              "cms.rbi.org.in / టోల్-ఫ్రీ 14448"
+            ]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Banks are legally prohibited from demanding collateral security for KCC crop loans up to ₹2 Lakh or PMMY MUDRA loans up to ₹20 Lakh—never accept a verbal refusal; ask for a dated written rejection slip or JanSamarth status screenshot to file on RBI CMS.",
+        "te": "₹2 లక్షల వరకు KCC పంట రుణాలకు మరియు ₹20 లక్షల వరకు ముద్రా రుణాలకు బ్యాంకులు ఆస్తి పూచీకత్తు అడగకూడదు—మౌఖికంగా ‘రాదు’ అంటే నమ్మకండి; రాతపూర్వక తిరస్కరణ పత్రం లేదా JanSamarth స్క్రీన్‌షాట్ తీసుకుని RBI CMS లో ఫిర్యాదు చేయండి."
+      },
+      "sources": [
+        {
+          "type": "national",
+          "title": {
+            "en": "Reserve Bank of India — Complaint Management System (Integrated Ombudsman)",
+            "te": "రిజర్వ్ బ్యాంక్ ఆఫ్ ఇండియా — ఫిర్యాదుల నిర్వహణ పోర్టల్ (CMS అంబుడ్స్‌మన్)"
+          },
+          "url": "https://cms.rbi.org.in",
+          "goRef": "Reserve Bank – Integrated Ombudsman Scheme, 2021 & RBI PSL Master Directions",
+          "verify": {
+            "en": "File free complaints against any bank in Telangana for loan denial, illegal collateral demand, or delay.",
+            "te": "రుణ నిరాకరణ, అక్రమ పూచీకత్తు డిమాండ్ లేదా జాప్యంపై ఏ బ్యాంకుపైనైనా ఉచితంగా ఫిర్యాదు చేయండి."
+          }
+        },
+        {
+          "type": "national",
+          "title": {
+            "en": "JanSamarth National Portal — KCC & Agri/Business Credit Tracking",
+            "te": "JanSamarth జాతీయ పోర్టల్ — KCC & వ్యవసాయ/వ్యాపార రుణాల ట్రాకింగ్"
+          },
+          "url": "https://www.jansamarth.in",
+          "goRef": "Ministry of Finance & NABARD Modified Interest Subvention Scheme (MISS)",
+          "verify": {
+            "en": "Apply digitally for KCC crop/fisheries/animal husbandry loans and track branch-level action.",
+            "te": "KCC పంట/మత్స్య/పాడి రుణాలకు ఆన్‌లైన్ దరఖాస్తు & బ్రాంచ్ స్థితిని ట్రాక్ చేయండి."
+          }
+        },
+        {
+          "type": "portal",
+          "title": {
+            "en": "Finance Department, Government of Telangana (Institutional Finance)",
+            "te": "ఆర్థిక శాఖ, తెలంగాణ ప్రభుత్వం (సంస్థాగత రుణ విభాగం)"
+          },
+          "url": "https://finance.telangana.gov.in",
+          "goRef": "Telangana Finance Dept. Institutional Finance & SLBC Coordination Orders",
+          "verify": {
+            "en": "Check state budget allocations, institutional finance circulars, and farmer credit relief notifications.",
+            "te": "రాష్ట్ర బడ్జెట్, సంస్థాగత రుణ సర్క్యులర్లు & రైతు రుణ సహాయ ప్రకటనలను చూడండి."
+          }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "tgct-gst-helpdesk-eway-bill-composition",
+      "deptId": "finance",
+      "kind": "service",
+      "opportunitySector": null,
+      "category": "business-commerce",
+      "subcategoryId": "tax-labour-clearances",
+      "officeType": "labour-business",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "Commercial Taxes GST Helpdesk, Composition Scheme & E-Way Bill Services",
+        "te": "వాణిజ్య పన్నుల GST హెల్ప్‌లైన్, కంపోజిషన్ స్కీమ్ & ఈ-వే బిల్లు సేవలు"
+      },
+      "summary": {
+        "en": "Navigate post-registration GST compliance in Telangana: TGCT Helpdesk support (1800-425-3787 / tgct.gov.in), opting into the low-tax Composition Scheme (1% goods, 5% restaurants, 6% services via CMP-08 & GSTR-4), and generating or unblocking E-Way Bills (mandatory for goods >₹50,000) under Rule 138/138E.",
+        "te": "తెలంగాణలో GST నమోదు తర్వాతి సేవలు: TGCT హెల్ప్‌డెస్క్ (1800-425-3787 / tgct.gov.in), తక్కువ పన్ను కంపోజిషన్ స్కీమ్ (వస్తువులు 1%, రెస్టారెంట్లు 5%, సేవలు 6% — CMP-08 & GSTR-4) మరియు ₹50,000 పైబడిన సరుకు రవాణాకు ఈ-వే బిల్లు (రూల్ 138 & 138E అన్‌బ్లాకింగ్) పూర్తి మార్గదర్శకం."
+      },
+      "facts": {
+        "en": [
+          {
+            "label": "TGCT Helpdesk",
+            "value": "1800-425-3787 · tg_ctdhelpdesk@tgct.gov.in"
+          },
+          {
+            "label": "Composition Limit",
+            "value": "≤₹1.5 Cr (Goods 1% / Rest. 5%) · ≤₹50L (Services 6%)"
+          },
+          {
+            "label": "E-Way Bill Threshold",
+            "value": "Mandatory for consignment value >₹50,000"
+          },
+          {
+            "label": "GSTN / EWB Support",
+            "value": "0124-4688999 · selfservice.gstsystem.in"
+          }
+        ],
+        "te": [
+          {
+            "label": "TGCT హెల్ప్‌డెస్క్",
+            "value": "1800-425-3787 · tg_ctdhelpdesk@tgct.gov.in"
+          },
+          {
+            "label": "కంపోజిషన్ పరిమితి",
+            "value": "≤₹1.5 Cr (వస్తువులు 1% / రెస్టా. 5%) · ≤₹50L (సేవలు 6%)"
+          },
+          {
+            "label": "ఈ-వే బిల్లు పరిమితి",
+            "value": "₹50,000 దాటిన సరుకు రవాణాకు తప్పనిసరి"
+          },
+          {
+            "label": "GSTN / EWB సహాయం",
+            "value": "0124-4688999 · selfservice.gstsystem.in"
+          }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Composition Scheme (Sec. 10 TGST Act): Intra-state manufacturers/traders with preceding FY turnover ≤₹1.5 Crore (1% tax), non-alcohol restaurants (5% tax), or exclusive/mixed service providers ≤₹50 Lakh (6% tax under Sec. 10(2A)). Must NOT make inter-state outward sales or claim Input Tax Credit (ITC).",
+          "E-Way Bill Requirement (Rule 138): Mandatory for every registered supplier/recipient/transporter moving goods valued above ₹50,000 (inter-state or intra-state as notified) before dispatch starts.",
+          "Unblocking E-Way Bill (Rule 138E): If blocked due to non-filing of 2 consecutive CMP-08 statements or GSTR-3B returns, filing pending returns or obtaining jurisdictional TGCT Circle Officer order (EWB-05) restores generation.",
+          "Documents Required: Active Telangana GSTIN (starting with 36), Invoice / Bill of Supply details, HSN codes, vehicle/transporter ID (for Part-B of EWB-01), and turnover records."
+        ],
+        "te": [
+          "కంపోజిషన్ స్కీమ్ (TGST సెక్షన్ 10): గత ఏడాది టర్నోవర్ ₹1.5 కోట్ల లోపు ఉన్న రాష్ట్రంలోపల తయారీదారులు/వ్యాపారులు (1%), రెస్టారెంట్లు (5%) లేదా ₹50 లక్షల లోపు సేవా సంస్థలు (6%) అర్హులు. ఇతర రాష్ట్రాలకు అమ్మకాలు చేయకూడదు & ITC క్లెయిమ్ ఉండదు.",
+          "ఈ-వే బిల్లు (రూల్ 138): ₹50,000 పైబడిన సరుకు రవాణా చేసే ముందు ప్రతి రిజిస్టర్డ్ డీలర్/రవాణాదారు FORM GST EWB-01 జనరేట్ చేయడం తప్పనిసరి.",
+          "ఈ-వే బిల్లు అన్‌బ్లాకింగ్ (రూల్ 138E): వరుసగా 2 సార్లు CMP-08 లేదా GSTR-3B ఫైల్ చేయకపోతే ఈ-వే బిల్లు బ్లాక్ అవుతుంది; పెండింగ్ రిటర్న్‌లు ఫైల్ చేయడం ద్వారా లేదా సర్కిల్ ఆఫీసర్ అనుమతి (EWB-05) తో అన్‌బ్లాక్ చేసుకోవచ్చు.",
+          "అవసరమైన వివరాలు: యాక్టివ్ తెలంగాణ GSTIN (36 తో మొదలయ్యేది), ఇన్‌వాయిస్ / బిల్ ఆఫ్ సప్లై వివరాలు, HSN కోడ్‌లు & వాహన/ట్రాన్స్‌పోర్టర్ ID (EWB-01 Part-B కోసం)."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Step 1 — Opt Into Composition Scheme (Optional for Small Dealers): Log into gst.gov.in before March 31 of the preceding FY and file Form GST CMP-02; file quarterly Form CMP-08 by the 18th of the month after each quarter and annual Form GSTR-4.",
+          "Step 2 — Generate E-Way Bill Before Dispatch: Register on ewaybillgst.gov.in using your GSTIN, fill Part-A (invoice, HSN, value >₹50,000) and Part-B (vehicle number/transporter ID) in Form GST EWB-01, and carry the 12-digit EBN during transit.",
+          "Step 3 — Resolve Blocked E-Way Bill / Notice: File all pending CMP-08 / GSTR-3B returns to auto-unblock within 24 hours, or apply in Form EWB-05 to your Telangana Commercial Taxes Circle Officer for exceptional unblocking.",
+          "Step 4 — Use TGCT & GSTN Helpdesks: For state circle notices, refunds, or PTRC/GST queries call TGCT Toll-Free 1800-425-3787 (Mon–Sat, 10:30 AM–5:00 PM, except 2nd Sat) or email tg_ctdhelpdesk@tgct.gov.in; for portal technical glitches raise a ticket at selfservice.gstsystem.in."
+        ],
+        "te": [
+          "దశ 1 — కంపోజిషన్ స్కీమ్ ఎంపిక: చిన్న వ్యాపారులు మార్చి 31 లోపు gst.gov.in లో Form GST CMP-02 ద్వారా కంపోజిషన్ ఎంచుకుని, ప్రతి త్రైమాసికం తర్వాత 18వ తేదీ లోపు CMP-08 & ఏటా GSTR-4 ఫైల్ చేయాలి.",
+          "దశ 2 — సరుకు కదిలే ముందే ఈ-వే బిల్లు: మీ GSTIN తో ewaybillgst.gov.in లో లాగిన్ అయి EWB-01 లో Part-A (ఇన్‌వాయిస్, HSN, >₹50,000 విలువ) & Part-B (వాహన నంబర్) నింపి 12 అంకెల EBN తీసుకోండి.",
+          "దశ 3 — బ్లాక్ అయిన E-Way Bill అన్‌బ్లాకింగ్: పెండింగ్ CMP-08 / GSTR-3B రిటర్న్‌లు ఫైల్ చేస్తే 24 గంటల్లో అన్‌బ్లాక్ అవుతుంది; ప్రత్యేక పరిస్థితుల్లో మీ TGCT సర్కిల్ అధికారికి EWB-05 ద్వారా దరఖాస్తు చేయండి.",
+          "దశ 4 — TGCT & GSTN హెల్ప్‌డెస్క్ సహాయం: రాష్ట్ర సర్కిల్ నోటీసులు లేదా సందేహాల కోసం TGCT టోల్-ఫ్రీ 1800-425-3787 (సోమ–శని ఉ.10:30–సా.5, 2వ శనివారం మినహా) లేదా tg_ctdhelpdesk@tgct.gov.in కు, పోర్టల్ టెక్నికల్ సమస్యలకు selfservice.gstsystem.in లో టికెట్ పెట్టండి."
+        ]
+      },
+      "fees": {
+        "en": "₹0 portal/helpdesk fee for E-Way Bill generation, Composition opt-in, or TGCT helpline tickets. Under Composition Scheme, flat tax is 1% (traders/manufacturers), 5% (restaurants), or 6% (service providers) paid from turnover; late return filing attracts statutory late fees and interest.",
+        "te": "ఈ-వే బిల్లు జనరేషన్, కంపోజిషన్ ఎంపిక & TGCT హెల్ప్‌డెస్క్ సేవలకు పోర్టల్ ఫీజు ₹0. కంపోజిషన్ స్కీమ్‌లో టర్నోవర్‌పై 1% (వ్యాపారులు/తయారీ), 5% (రెస్టారెంట్లు) లేదా 6% (సేవలు) పన్ను వర్తిస్తుంది; ఆలస్య ఫైలింగ్‌కు చట్టపరమైన లేట్ ఫీజు & వడ్డీ పడుతుంది."
+      },
+      "howToPay": {
+        "en": "Quarterly CMP-08 / monthly GST tax challans are generated on gst.gov.in and paid online via Netbanking, UPI, NEFT/RTGS, or Over-the-Counter (≤₹10,000 per challan). E-Way Bill generation has zero fee.",
+        "te": "త్రైమాసిక CMP-08 / నెలవారీ GST పన్ను చలాన్లను gst.gov.in లో సృష్టించి నెట్‌బ్యాంకింగ్, UPI, NEFT/RTGS లేదా బ్యాంక్ కౌంటర్ (≤₹10,000) ద్వారా చెల్లించాలి. ఈ-వే బిల్లుకు ఎటువంటి ఫీజు లేదు."
+      },
+      "whereToAvail": {
+        "en": "Online at TGCT Portal (tgct.gov.in), E-Way Bill Portal (ewaybillgst.gov.in), GST Portal (gst.gov.in), and GST Self-Service (selfservice.gstsystem.in); physically at Telangana Commercial Taxes Circle Offices and Commercial Tax Bhavan, Nampally, Hyderabad.",
+        "te": "ఆన్‌లైన్‌లో TGCT పోర్టల్ (tgct.gov.in), ఈ-వే బిల్లు పోర్టల్ (ewaybillgst.gov.in), GST పోర్టల్ (gst.gov.in) & selfservice.gstsystem.in; భౌతికంగా తెలంగాణ వాణిజ్య పన్నుల సర్కిల్ కార్యాలయాలు & కమర్షియల్ ట్యాక్స్ భవన్, నాంపల్లి, హైదరాబాద్."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": [
+            "Service / Composition Category",
+            "Tax Rate / Threshold",
+            "Compliance & Due Date"
+          ],
+          "te": [
+            "సేవ / కంపోజిషన్ విభాగం",
+            "పన్ను రేటు / పరిమితి",
+            "నిబంధన & గడువు"
+          ]
+        },
+        "rows": {
+          "en": [
+            [
+              "Composition — Manufacturers & Traders",
+              "1% (0.5% CGST + 0.5% SGST) · ≤₹1.5 Cr",
+              "Quarterly CMP-08 (18th) + Annual GSTR-4; Bill of Supply only"
+            ],
+            [
+              "Composition — Restaurants (No Alcohol)",
+              "5% (2.5% CGST + 2.5% SGST) · ≤₹1.5 Cr",
+              "Quarterly CMP-08 + Annual GSTR-4; No ITC"
+            ],
+            [
+              "Composition — Service / Mixed Firms",
+              "6% (3% CGST + 3% SGST) · ≤₹50 Lakh",
+              "Sec. 10(2A); Intra-state supply only"
+            ],
+            [
+              "E-Way Bill (Form GST EWB-01)",
+              "₹0 Fee · Mandatory >₹50,000 goods",
+              "Valid 1 day per 200 km; blocked under Rule 138E on 2 defaults"
+            ]
+          ],
+          "te": [
+            [
+              "కంపోజిషన్ — తయారీ & వ్యాపారులు",
+              "1% (0.5% CGST + 0.5% SGST) · ≤₹1.5 Cr",
+              "త్రైమాసిక CMP-08 (18వ తేదీ) + వార్షిక GSTR-4; బిల్ ఆఫ్ సప్లై"
+            ],
+            [
+              "కంపోజిషన్ — రెస్టారెంట్లు",
+              "5% (2.5% CGST + 2.5% SGST) · ≤₹1.5 Cr",
+              "త్రైమాసిక CMP-08 + వార్షిక GSTR-4; ITC లేదు"
+            ],
+            [
+              "కంపోజిషన్ — సేవలు / మిశ్రమ సంస్థలు",
+              "6% (3% CGST + 3% SGST) · ≤₹50 లక్షలు",
+              "సెక్షన్ 10(2A); రాష్ట్రంలోపల అమ్మకాలకు మాత్రమే"
+            ],
+            [
+              "ఈ-వే బిల్లు (Form GST EWB-01)",
+              "₹0 ఫీజు · >₹50,000 సరుకుకు తప్పనిసరి",
+              "200 కి.మీ కు 1 రోజు వ్యాలిడిటీ; 2 రిటర్న్‌లు ఆపితే బ్లాక్ (రూల్ 138E)"
+            ]
+          ]
+        }
+      },
+      "tips": {
+        "en": "A Composition dealer must NEVER issue a Tax Invoice or charge GST separately to customers—always print “Composition taxable person, not eligible to collect tax on supplies” on your Bill of Supply, and never dispatch goods worth >₹50,000 without Part-B vehicle details on the E-Way Bill.",
+        "te": "కంపోజిషన్ డీలర్ ఎప్పుడూ కస్టమర్ల నుండి విడిగా GST వసూలు చేయకూడదు మరియు బిల్లుపై ‘Composition taxable person’ అని ముద్రించాలి; అలాగే ₹50,000 పైబడిన సరుకు రవాణాకు Part-B వాహన నంబర్ ఉన్న ఈ-వే బిల్లు లేకుండా పంపకండి."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": {
+            "en": "Telangana Commercial Taxes Department (TGCT) — Official Portal",
+            "te": "తెలంగాణ వాణిజ్య పన్నుల శాఖ (TGCT) — అధికారిక పోర్టల్"
+          },
+          "url": "https://www.tgct.gov.in",
+          "goRef": "Telangana Goods and Services Tax (TGST) Act, 2017 · Sec. 10 & Rule 138",
+          "verify": {
+            "en": "Access Telangana GST notifications, circle offices, dealer verification, and helpdesk 1800-425-3787.",
+            "te": "తెలంగాణ GST నోటిఫికేషన్లు, సర్కిల్ కార్యాలయాలు & హెల్ప్‌లైన్ 1800-425-3787 వివరాలు చూడండి."
+          }
+        },
+        {
+          "type": "national",
+          "title": {
+            "en": "National E-Way Bill System (GSTN / NIC)",
+            "te": "జాతీయ ఈ-వే బిల్లు పోర్టల్ (GSTN / NIC)"
+          },
+          "url": "https://ewaybillgst.gov.in",
+          "goRef": "CGST / TGST Rules, 2017 — Rule 138 (E-Way Bill) & Rule 138E (Blocking)",
+          "verify": {
+            "en": "Generate, update vehicle Part-B, cancel within 24 hours, or check E-Way Bill blocking status.",
+            "te": "ఈ-వే బిల్లు జనరేట్ చేయడం, Part-B వాహనం అప్‌డేట్ & బ్లాకింగ్ స్థితి తనిఖీ చేయండి."
+          }
+        },
+        {
+          "type": "national",
+          "title": {
+            "en": "GST Self-Service Grievance Portal & Main Portal",
+            "te": "GST సెల్ఫ్-సర్వీస్ గ్రీవెన్స్ పోర్టల్ & ప్రధాన పోర్టల్"
+          },
+          "url": "https://selfservice.gstsystem.in",
+          "goRef": "GSTN Technical & Return Filing Helpdesk (CMP-08 / GSTR-4 / EWB)",
+          "verify": {
+            "en": "Log technical tickets for return filing errors, E-Way Bill glitches, or GSTIN portal issues.",
+            "te": "రిటర్న్ ఫైలింగ్ లోపాలు, ఈ-వే బిల్లు సాంకేతిక సమస్యలపై టికెట్ నమోదు చేయండి."
+          }
+        }
+      ],
+      "related": []
+    }
+  ]
+}

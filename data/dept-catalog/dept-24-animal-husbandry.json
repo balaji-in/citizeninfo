@@ -1,0 +1,997 @@
+{
+  "deptId": "animal-husbandry",
+  "deptNum": "24",
+  "deptName": {
+    "en": "Animal Husbandry, Dairy Development & Fisheries",
+    "te": "పశుసంవర్ధక, పాడి & మత్స్య శాఖ"
+  },
+  "portal": "https://vahd.telangana.gov.in",
+  "helpline": "1962 (24×7 Mobile Vet) · 040-23305403",
+  "officialOverview": {
+    "en": "The Telangana Animal Husbandry, Dairy Development & Fisheries Department provides free doorstep veterinary care via 1962 Mobile Veterinary Clinics, free livestock vaccinations, Vijaya Dairy cooperative ₹4/litre milk incentives, and 100% free fish/prawn seed stocking with ₹5 Lakh fisher accident insurance. It also implements high-subsidy livelihood and agribusiness opportunities including 40%–60% PMMSY grants for freshwater pearl farming, ornamental fisheries, biofloc, RAS, cage culture, and fish transport vehicles, 50% NLM capital subsidies up to ₹50 Lakh for sheep, goat, poultry, and fodder units, AHIDF/NPDD dairy processing support, 85% subsidized livestock insurance, and 4% interest KCC working capital loans.",
+    "te": "తెలంగాణ పశుసంవర్ధక, పాడి పరిశ్రమ & మత్స్య శాఖ 1962 మొబైల్ వెటర్నరీ క్లినిక్‌ల ద్వారా ఇంటి వద్దకే ఉచిత పశువైద్యం, ఉచిత టీకాలు, విజయ డెయిరీ సహకార సంఘాల ద్వారా లీటరుకు ₹4 పాల ప్రోత్సాహకం మరియు మత్స్యకారులకు 100% ఉచిత చేప/రొయ్య పిల్లల పంపిణీతో పాటు ₹5 లక్షల ప్రమాద బీమాను అందిస్తుంది. అదనంగా మంచినీటి ముత్యాల సాగు, అలంకరణ చేపలు, బయోఫ్లాక్, RAS, కేజ్ కల్చర్ & చేపల రవాణా వాహనాలకు PMMSY కింద 40%–60% సబ్సిడీ, గొర్రెలు/మేకలు/కోళ్లు/పశుగ్రాస యూనిట్లకు NLM కింద ₹50 లక్షల వరకు 50% మూలధన సబ్సిడీ, AHIDF/NPDD డెయిరీ ప్రాసెసింగ్ సదుపాయాలు, 85% సబ్సిడీ పశువుల బీమా మరియు 4% వడ్డీతో KCC రుణాలను అందిస్తుంది."
+  },
+  "existingUpgrades": {
+    "mobile-vet-clinic-1962": {
+      "kind": "service",
+      "fees": {
+        "en": "₹0 (100% Free) for 1962 Mobile Veterinary Clinic doorstep emergency visits, seasonal FMD/HS/BQ/PPR vaccinations, deworming, and 12-digit Bharat Pashudhan ear-tagging; nominal/free at Government Veterinary Dispensaries for Artificial Insemination (AI).",
+        "te": "1962 మొబైల్ పశువైద్య అంబులెన్స్ ఇంటి వద్ద అత్యవసర సేవలు, సీజనల్ FMD/HS/BQ/PPR టీకాలు, నట్టల మందు & 12 అంకెల భారత్ పశుధన్ చెవి పోగు ట్యాగింగ్ ₹0 (100% ఉచితం); ప్రభుత్వ పశువైద్య ఆసుపత్రుల్లో కృత్రిమ గర్భధారణ (AI) ఉచితం లేదా నామమాత్రపు ఫీజు."
+      },
+      "howToPay": {
+        "en": "No payment required — 1962 Mobile Veterinary Clinic services, medicines, and seasonal vaccinations are funded 100% by the Government under LHDCP/ESVHD; subsidized livestock insurance farmer-share premiums are paid via official insurer e-payment or Mandal Veterinary Officer receipt.",
+        "te": "ఎటువంటి చెల్లింపు అవసరం లేదు — LHDCP/ESVHD కింద 1962 మొబైల్ వెట్ క్లినిక్ సేవలు, మందులు & టీకాలు 100% ప్రభుత్వం భరిస్తుంది; సబ్సిడీ పశువుల బీమా రైతు వాటా ప్రీమియంను మాత్రమే అధికారిక బీమా పోర్టల్ లేదా మండల పశువైద్య అధికారి రసీదు ద్వారా చెల్లించాలి."
+      },
+      "whereToAvail": {
+        "en": "Dial toll-free 1962 from any phone (24×7 State Call Centre) or visit vahd.telangana.gov.in; physically at your Village Veterinary Sub-Centre, Mandal Veterinary Dispensary / Area Veterinary Hospital, or District Joint Director (Animal Husbandry) office.",
+        "te": "ఏ ఫోన్ నుండైనా టోల్-ఫ్రీ 1962 కు కాల్ చేయండి (24×7 కాల్ సెంటర్) లేదా vahd.telangana.gov.in చూడండి; నేరుగా గ్రామ పశువైద్య ఉపకేంద్రం, మండల పశువైద్య ఆసుపత్రి లేదా జిల్లా జాయింట్ డైరెక్టర్ (పశుసంవర్ధక) కార్యాలయంలో పొందవచ్చు."
+      },
+      "goRef": "Livestock Health & Disease Control Programme (LHDCP — ESVHD Mobile Veterinary Units) & Telangana AHDD&F Dept. G.O.s"
+    },
+    "vijaya-dairy-milk-incentive": {
+      "kind": "welfare",
+      "fees": {
+        "en": "₹0 application or enrollment fee for dairy farmers joining a Vijaya Dairy (TSDDCF) or notified cooperative society; ₹4.00/litre State cash incentive (notified cooperative unions) paid over and above fat/SNF procurement price, plus up to 75% subsidy on fodder seeds.",
+        "te": "విజయ డెయిరీ (TSDDCF) లేదా నోటిఫై చేసిన సహకార సంఘంలో చేరడానికి దరఖాస్తు ఫీజు ₹0; కొవ్వు/SNF ఆధారిత పాల ధరకు అదనంగా లీటరుకు ₹4.00 రాష్ట్ర ప్రోత్సాహకం మరియు పశుగ్రాస విత్తనాలపై 75% వరకు సబ్సిడీ లభిస్తుంది."
+      },
+      "howToPay": {
+        "en": "No fee payable — base milk payments (fortnightly) and the ₹4/litre State incentive are credited directly to the farmer's Aadhaar-seeded bank account via Direct Benefit Transfer (DBT) linked to digital BMCU pour records.",
+        "te": "ఎటువంటి ఫీజు చెల్లించనవసరం లేదు — 15 రోజుల పాల బిల్లు మరియు లీటరుకు ₹4 రాష్ట్ర ప్రోత్సాహకం గ్రామీణ BMCU డిజిటల్ నమోదు ఆధారంగా రైతు ఆధార్-సీడెడ్ బ్యాంకు ఖాతాలో DBT ద్వారా నేరుగా జమ అవుతాయి."
+      },
+      "whereToAvail": {
+        "en": "Online info at vahd.telangana.gov.in; physically at your Village Milk Collection Centre / Bulk Milk Cooling Unit (BMCU), Vijaya Dairy (TSDDCF) District Deputy Director office, or notified Cooperative Milk Union (Karimnagar, Nalgonda-Rangareddy Mother Dairy, Mulkanoor).",
+        "te": "ఆన్‌లైన్ సమాచారం కోసం vahd.telangana.gov.in; నేరుగా గ్రామ పాల సేకరణ కేంద్రం / BMCU, విజయ డెయిరీ (TSDDCF) జిల్లా డిప్యూటీ డైరెక్టర్ కార్యాలయం లేదా నోటిఫై చేసిన సహకార డెయిరీ యూనిట్లలో (కరీంనగర్, నల్గొండ మదర్ డెయిరీ, ముల్కనూరు) పొందవచ్చు."
+      },
+      "goRef": "Telangana AHDD&F Dept. G.O.s on ₹4/Litre Cooperative Milk Producer Incentive (TSDDCF Vijaya Dairy & Allied Unions)"
+    },
+    "fisheries-welfare-insurance": {
+      "kind": "welfare",
+      "fees": {
+        "en": "₹0 — 100% State-funded free fish and juvenile prawn seed stocking in tanks/reservoirs for registered Fishermen Cooperative Societies (PFCS/FWCS), and ₹0 farmer premium for ₹5,00,000 PMMSY Group Accident Insurance (₹2.50L partial disability, ₹25,000 hospitalization).",
+        "te": "₹0 — నమోదిత మత్స్యకార సహకార సంఘాలకు (PFCS/FWCS) చెరువులు/రిజర్వాయర్లలో 100% ప్రభుత్వ ఖర్చుతో ఉచిత చేప, రొయ్య పిల్లల పంపిణీ మరియు ₹5,00,000 PMMSY గ్రూప్ ప్రమాద బీమాకు ₹0 ప్రీమియం (₹2.50L పాక్షిక వైకల్యం, ₹25,000 వైద్యం)."
+      },
+      "howToPay": {
+        "en": "No payment required for seed stocking or ₹5 Lakh Group Accident Insurance (100% Centre/State funded); for subsidized nets, mopeds, or ice boxes under PMMSY/IFDS, beneficiary contribution is paid via bank linkage or official DFO-approved challan/RTGS.",
+        "te": "చేప పిల్లల విడుదల లేదా ₹5 లక్షల గ్రూప్ ప్రమాద బీమాకు ఎటువంటి చెల్లింపు అవసరం లేదు (100% ప్రభుత్వ చెల్లింపు); PMMSY/IFDS సబ్సిడీ వలలు, మోపెడ్లు లేదా ఐస్ బాక్సులకు లబ్ధిదారు వాటాను బ్యాంకు లోన్ లేదా DFO ఆమోదిత చలాన్/RTGS ద్వారా చెల్లించాలి."
+      },
+      "whereToAvail": {
+        "en": "Online at fisheries.telangana.gov.in and tmatsya.telangana.gov.in; physically through your Primary Fishermen/Fisherwomen Cooperative Society (PFCS/FWCS), Mandal Fisheries Development Officer (FDO), or District Fisheries Officer (DFO).",
+        "te": "ఆన్‌లైన్‌లో fisheries.telangana.gov.in మరియు tmatsya.telangana.gov.in ద్వారా; నేరుగా మీ ప్రాథమిక మత్స్యకార/మహిళా సహకార సంఘం (PFCS/FWCS), మండల FDO లేదా జిల్లా మత్స్య అధికారి (DFO) కార్యాలయంలో పొందవచ్చు."
+      },
+      "goRef": "Telangana Fisheries Dept. Free Seed Stocking G.O.s & PMMSY Group Accident Insurance Scheme (GAIS) Guidelines"
+    }
+  },
+  "items": [
+    {
+      "id": "pmmsy-freshwater-pearl-ornamental",
+      "deptId": "animal-husbandry",
+      "kind": "opportunity",
+      "opportunitySector": "fisheries-livestock",
+      "category": "opportunities-schemes",
+      "subcategoryId": "pmmsy-aquaculture-opportunities",
+      "officeType": "agriculture",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "Freshwater Pearl Farming & Ornamental Fisheries Subsidy (PMMSY 40%–60%)",
+        "te": "మంచినీటి ముత్యాల సాగు & అలంకరణ చేపల పెంపకం సబ్సిడీ (PMMSY 40%–60%)"
+      },
+      "summary": {
+        "en": "High-value aquaculture entrepreneurship under Pradhan Mantri Matsya Sampada Yojana (PMMSY) offering 40% (General) and 60% (SC/ST/Women) capital subsidy for freshwater mussel pearl culture units and backyard-to-commercial ornamental fish breeding and rearing units.",
+        "te": "ప్రధానమంత్రి మత్స్య సంపద యోజన (PMMSY) కింద మంచినీటి ఆల్చిప్పలతో ముత్యాల సాగు యూనిట్లు మరియు పెరటి నుండి వాణిజ్య స్థాయి అలంకరణ చేపల (ఆర్నమెంటల్ ఫిష్) పెంపకం & ప్రజనన యూనిట్లకు జనరల్ కేటగిరీకి 40%, SC/ST/మహిళలకు 60% మూలధన సబ్సిడీ లభిస్తుంది."
+      },
+      "facts": {
+        "en": [
+          { "label": "PMMSY Subsidy", "value": "40% (General) / 60% (SC, ST & Women)" },
+          { "label": "Pearl Culture Unit Cost", "value": "₹0.20 Lakh / unit (max 5 units; or DPR tank unit)" },
+          { "label": "Ornamental Unit Cost", "value": "₹3L (Backyard) · ₹8L (Medium) · ₹25L (Integrated)" },
+          { "label": "Apply Portal", "value": "nfdp.dof.gov.in & District Fisheries Officer (DFO)" }
+        ],
+        "te": [
+          { "label": "PMMSY సబ్సిడీ", "value": "40% (జనరల్) / 60% (SC, ST & మహిళలు)" },
+          { "label": "ముత్యాల సాగు యూనిట్ ధర", "value": "యూనిట్‌కు ₹0.20 లక్షలు (గరిష్టంగా 5 యూనిట్లు / DPR ప్లాంట్)" },
+          { "label": "అలంకరణ చేపల యూనిట్ ధర", "value": "₹3L (పెరటి) · ₹8L (మధ్యస్థ) · ₹25L (ఇంటిగ్రేటెడ్)" },
+          { "label": "దరఖాస్తు పోర్టల్", "value": "nfdp.dof.gov.in & జిల్లా మత్స్య అధికారి (DFO)" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Eligible Applicants: Individual fish farmers, rural youth, women entrepreneurs, Self-Help Groups (SHGs), Fisherwomen Cooperatives (FWCS), FPOs, and private aquaculture entrepreneurs residing in Telangana.",
+          "Land & Water Access: Applicant must own land or hold a valid registered lease (minimum 7–10 years for capital units) with reliable freshwater supply suitable for pearl mussel tanks/ponds or ornamental glass/FRP rearing sheds.",
+          "Technical Training & Cap: Basic training in freshwater pearl implantation (mussel surgery) or ornamental breeding from ICAR-CIFA / NFDB / State Fisheries Training Centre is strongly recommended; standard bivalve/pearl unit assistance is capped at up to 5 units per beneficiary (or SLAC-approved DPR).",
+          "Required Documents: Aadhaar Card, Caste Certificate (for 60% SC/ST subsidy), Bank Passbook, Land Pattadar Passbook or Registered Lease Deed, Detailed Project Report (DPR) with geo-tagged site photos, and NFDP Registration ID."
+        ],
+        "te": [
+          "అర్హులు: తెలంగాణకు చెందిన వ్యక్తిగత మత్స్య రైతులు, గ్రామీణ యువత, మహిళా పారిశ్రామికవేత్తలు, స్వయం సహాయక సంఘాలు (SHGలు), మత్స్యకార సహకార సంఘాలు (FWCS) మరియు FPOలు అర్హులు.",
+          "భూమి & నీటి వసతి: సొంత భూమి లేదా కనీసం 7–10 ఏళ్ల రిజిస్టర్డ్ లీజు భూమితో పాటు మంచినీటి ట్యాంకులు/చెరువులు లేదా ఆర్నమెంటల్ షెడ్లకు నిరంతర మంచినీటి సదుపాయం ఉండాలి.",
+          "శిక్షణ & పరిమితి: ICAR-CIFA / NFDB / రాష్ట్ర మత్స్య శిక్షణ కేంద్రం నుండి ముత్యాల శస్త్రచికిత్స (ఇంప్లాంటేషన్) లేదా అలంకరణ చేపల పెంపకం శిక్షణ ఉండటం మంచిది; బైవాల్వ్/ముత్యాల యూనిట్లు లబ్ధిదారుకు గరిష్టంగా 5 యూనిట్ల వరకు (లేదా SLAC ఆమోదిత DPR) అనుమతిస్తారు.",
+          "అవసరమైన పత్రాలు: ఆధార్ కార్డు, కుల ధృవీకరణ పత్రం (60% SC/ST సబ్సిడీకి), బ్యాంకు పాస్‌బుక్, పట్టాదార్ పాస్‌బుక్ లేదా రిజిస్టర్డ్ లీజు పత్రం, జియో-ట్యాగ్ ఫోటోలతో కూడిన DPR మరియు NFDP రిజిస్ట్రేషన్ ID."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Register on the National Fisheries Digital Platform (nfdp.dof.gov.in) using Aadhaar and also enrol on the Telangana Fisheries tMatsya portal (tmatsya.telangana.gov.in) to obtain your beneficiary ID.",
+          "Prepare a Detailed Project Report (DPR) matching PMMSY component cost norms (e.g., ₹0.20 Lakh/unit for bivalve/pearl culture or ₹3L/₹8L/₹25L for freshwater ornamental units) along with land/lease proofs and site geo-coordinates.",
+          "Submit the proposal and DPR to the District Fisheries Officer (DFO) in Telangana during the state PMMSY Expression of Interest (EOI) window for technical scrutiny and State-Level Approval Committee (SLAC) sanction.",
+          "Upon receiving the Work Order / Sanction Letter, arrange the 40%–60% beneficiary share (self-finance or bank loan), build the tanks/sheds with geo-tagged verification at each stage, and receive PMMSY subsidy via Direct Benefit Transfer (DBT)."
+        ],
+        "te": [
+          "ఆధార్ సహాయంతో నేషనల్ ఫిషరీస్ డిజిటల్ ప్లాట్‌ఫారమ్ (nfdp.dof.gov.in) లో నమోదు చేసుకుని, తెలంగాణ tMatsya పోర్టల్ (tmatsya.telangana.gov.in) లోనూ లబ్ధిదారు ID పొందండి.",
+          "PMMSY యూనిట్ వ్యయ నిబంధనల ప్రకారం (ముత్యాల సాగు యూనిట్‌కు ₹0.20L లేదా ఆర్నమెంటల్ యూనిట్లకు ₹3L/₹8L/₹25L) భూమి/లీజు పత్రాలు మరియు జియో-ట్యాగ్ ఫోటోలతో సవివరమైన ప్రాజెక్ట్ నివేదిక (DPR) సిద్ధం చేయండి.",
+          "రాష్ట్ర PMMSY దరఖాస్తుల (EOI) ప్రకటన సమయంలో మీ ప్రతిపాదన & DPR ను జిల్లా మత్స్య అధికారి (DFO) కు సమర్పించండి; సాంకేతిక తనిఖీ అనంతరం రాష్ట్ర స్థాయి ఆమోద కమిటీ (SLAC) మంజూరు చేస్తుంది.",
+          "మంజూరు ఉత్తర్వు వచ్చాక మీ 40%–60% వాటాను (సొంత నిధులు లేదా బ్యాంకు రుణం) సమకూర్చుకుని యూనిట్ నిర్మించండి; ప్రతి దశలో జియో-ట్యాగ్ భౌతిక తనిఖీ తర్వాత సబ్సిడీ DBT ద్వారా బ్యాంకు ఖాతాలో జమ అవుతుంది."
+        ]
+      },
+      "fees": {
+        "en": "₹0 application fee to submit PMMSY proposals to the District Fisheries Officer or on NFDP/tMatsya. Government subsidy covers 40% (General) or 60% (SC, ST & Women) of approved PMMSY unit cost; the remaining 60% or 40% is beneficiary contribution / bank credit.",
+        "te": "NFDP/tMatsya లో లేదా జిల్లా మత్స్య అధికారి వద్ద PMMSY దరఖాస్తు సమర్పించడానికి ఫీజు ₹0. ఆమోదిత యూనిట్ వ్యయంలో జనరల్ కేటగిరీకి 40%, SC/ST/మహిళలకు 60% ప్రభుత్వ సబ్సిడీ లభిస్తుంది; మిగిలిన 60% లేదా 40% లబ్ధిదారు వాటా / బ్యాంకు రుణం ద్వారా భరించాలి."
+      },
+      "howToPay": {
+        "en": "No application or processing fee payable to the Fisheries Department. Beneficiary equity (40% or 60%) is invested directly into unit construction/equipment or financed via a scheduled bank project loan; subsidy is disbursed via DBT / PFMS upon physical verification.",
+        "te": "మత్స్య శాఖకు ఎటువంటి దరఖాస్తు లేదా ప్రాసెసింగ్ ఫీజు చెల్లించనవసరం లేదు. లబ్ధిదారు వాటా (40% లేదా 60%) ను నేరుగా యూనిట్ నిర్మాణం/పరికరాలపై లేదా బ్యాంకు ప్రాజెక్ట్ రుణం ద్వారా ఖర్చు చేయాలి; భౌతిక తనిఖీ తర్వాత సబ్సిడీ DBT/PFMS ద్వారా జమ అవుతుంది."
+      },
+      "whereToAvail": {
+        "en": "Online portals: nfdp.dof.gov.in, dof.gov.in, fisheries.telangana.gov.in, and tmatsya.telangana.gov.in; physically at your District Fisheries Officer (DFO) office, Mandal Fisheries Development Officer (FDO), and National Fisheries Development Board (NFDB) Headquarters, Rajendranagar, Hyderabad.",
+        "te": "ఆన్‌లైన్ పోర్టళ్లు: nfdp.dof.gov.in, dof.gov.in, fisheries.telangana.gov.in మరియు tmatsya.telangana.gov.in; నేరుగా జిల్లా మత్స్య అధికారి (DFO) కార్యాలయం, మండల FDO కార్యాలయం మరియు రాజేంద్రనగర్ (హైదరాబాద్) లోని NFDB ప్రధాన కార్యాలయంలో సంప్రదించవచ్చు."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["PMMSY Pearl / Ornamental Component", "Approved Unit Cost", "Govt Subsidy (40% Gen / 60% SC-ST-Women)"],
+          "te": ["PMMSY ముత్యాల / అలంకరణ చేపల విభాగం", "ఆమోదిత యూనిట్ వ్యయం", "ప్రభుత్వ సబ్సిడీ (40% జనరల్ / 60% SC-ST-మహిళలు)"]
+        },
+        "rows": {
+          "en": [
+            ["Bivalve / Freshwater Pearl Culture Unit (up to 5 units)", "₹0.20 Lakh / unit", "₹0.08 Lakh (Gen) / ₹0.12 Lakh (SC/ST/Women) per unit"],
+            ["Backyard Ornamental Fish Rearing Unit (Freshwater)", "₹3.00 Lakh", "₹1.20 Lakh (Gen) / ₹1.80 Lakh (SC/ST/Women)"],
+            ["Medium Scale Ornamental Fish Rearing Unit", "₹8.00 Lakh", "₹3.20 Lakh (Gen) / ₹4.80 Lakh (SC/ST/Women)"],
+            ["Integrated Ornamental Breeding & Rearing Unit (Freshwater)", "₹25.00 Lakh", "₹10.00 Lakh (Gen) / ₹15.00 Lakh (SC/ST/Women)"],
+            ["Freshwater Ornamental Fish Brood Bank", "₹100.00 Lakh", "₹40.00 Lakh (Gen) / ₹60.00 Lakh (SC/ST/Women)"]
+          ],
+          "te": [
+            ["బైవాల్వ్ / మంచినీటి ముత్యాల సాగు యూనిట్ (గరిష్టంగా 5)", "యూనిట్‌కు ₹0.20 లక్షలు", "₹0.08 లక్షలు (జనరల్) / ₹0.12 లక్షలు (SC/ST/మహిళలు)"],
+            ["పెరటి అలంకరణ చేపల పెంపకం యూనిట్ (మంచినీరు)", "₹3.00 లక్షలు", "₹1.20 లక్షలు (జనరల్) / ₹1.80 లక్షలు (SC/ST/మహిళలు)"],
+            ["మధ్యస్థ స్థాయి అలంకరణ చేపల పెంపకం యూనిట్", "₹8.00 లక్షలు", "₹3.20 లక్షలు (జనరల్) / ₹4.80 లక్షలు (SC/ST/మహిళలు)"],
+            ["ఇంటిగ్రేటెడ్ అలంకరణ చేపల ప్రజనన & పెంపకం యూనిట్", "₹25.00 లక్షలు", "₹10.00 లక్షలు (జనరల్) / ₹15.00 లక్షలు (SC/ST/మహిళలు)"],
+            ["మంచినీటి అలంకరణ చేపల బ్రూడ్ బ్యాంక్", "₹100.00 లక్షలు", "₹40.00 లక్షలు (జనరల్) / ₹60.00 లక్షలు (SC/ST/మహిళలు)"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Do not purchase mussels, tanks, or ornamental broodstock before receiving written PMMSY Work Order / SLAC sanction—retroactive investments made prior to approval are disqualified from subsidy.",
+        "te": "లిఖితపూర్వక PMMSY వర్క్ ఆర్డర్ / SLAC మంజూరు లేఖ రాకముందే ట్యాంకులు లేదా చేపల కొనుగోలు ప్రారంభించకండి—ముందస్తుగా చేసిన ఖర్చులకు సబ్సిడీ రాదు."
+      },
+      "sources": [
+        {
+          "type": "national",
+          "title": { "en": "Department of Fisheries (GoI) — PMMSY Operational Guidelines & Cost Norms", "te": "కేంద్ర మత్స్య శాఖ — PMMSY మార్గదర్శకాలు & యూనిట్ వ్యయ నిబంధనలు" },
+          "url": "https://dof.gov.in/pmmsy",
+          "goRef": "PMMSY Operational Guidelines (Dept. of Fisheries, MoFAHD, Govt. of India — Bivalve/Pearl & Ornamental Fisheries Annexures)",
+          "verify": { "en": "Verify unit cost ceilings, 40%/60% subsidy norms, and eligibility rules for pearl culture and ornamental fisheries.", "te": "ముత్యాల సాగు & అలంకరణ చేపల యూనిట్ వ్యయ పరిమితులు, 40%/60% సబ్సిడీ నిబంధనలను నిర్ధారించుకోండి." }
+        },
+        {
+          "type": "portal",
+          "title": { "en": "National Fisheries Digital Platform (NFDP) — Online Beneficiary Portal", "te": "నేషనల్ ఫిషరీస్ డిజిటల్ ప్లాట్‌ఫారమ్ (NFDP) — ఆన్‌లైన్ నమోదు" },
+          "url": "https://nfdp.dof.gov.in",
+          "goRef": "PMMSY Digital Registry & Credit/Subsidy Linkage Portal",
+          "verify": { "en": "Complete mandatory Aadhaar-based fisher/entrepreneur registration for PMMSY projects.", "te": "PMMSY ప్రాజెక్టుల కోసం తప్పనిసరి ఆధార్ ఆధారిత లబ్ధిదారు నమోదు పూర్తి చేయండి." }
+        },
+        {
+          "type": "portal",
+          "title": { "en": "Telangana Department of Fisheries & tMatsya Portal", "te": "తెలంగాణ మత్స్య శాఖ & tMatsya పోర్టల్" },
+          "url": "https://fisheries.telangana.gov.in",
+          "goRef": "Telangana State Fisheries Dept. SLAC / District EOI Notifications",
+          "verify": { "en": "Check Telangana district EOI windows and DFO contact details for PMMSY applications.", "te": "తెలంగాణ జిల్లా PMMSY దరఖాస్తు ప్రకటనలు & DFO సంప్రదింపు వివరాలను చూడండి." }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "pmmsy-biofloc-ras-cage-hatcheries",
+      "deptId": "animal-husbandry",
+      "kind": "opportunity",
+      "opportunitySector": "fisheries-livestock",
+      "category": "opportunities-schemes",
+      "subcategoryId": "pmmsy-aquaculture-opportunities",
+      "officeType": "agriculture",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "PMMSY High-Density Aquaculture: Biofloc, RAS, Cage Culture & Hatcheries (40%–60% Subsidy)",
+        "te": "PMMSY ఆధునిక చేపల సాగు: బయోఫ్లాక్, RAS, కేజ్ కల్చర్ & హ్యాచరీలకు 40%–60% సబ్సిడీ"
+      },
+      "summary": {
+        "en": "Set up water-saving intensive fish farming units under PMMSY in Telangana—including Small/Medium/Large Biofloc tanks (₹7.5L–₹50L), Recirculatory Aquaculture Systems (RAS), Reservoir Cage Culture units, and Freshwater Finfish/Scampi Hatcheries with 40% (General) or 60% (SC/ST/Women) subsidy.",
+        "te": "తెలంగాణలో తక్కువ నీటితో అధిక ఉత్పత్తినిచ్చే బయోఫ్లాక్ ట్యాంకులు (₹7.5L–₹50L), రీసర్క్యులేటరీ ఆక్వాకల్చర్ సిస్టమ్ (RAS), రిజర్వాయర్ కేజ్ కల్చర్ యూనిట్లు మరియు చేప/రొయ్య పిల్లల హ్యాచరీల ఏర్పాటుకు PMMSY కింద 40% (జనరల్) లేదా 60% (SC/ST/మహిళలు) సబ్సిడీ పొందండి."
+      },
+      "facts": {
+        "en": [
+          { "label": "Subsidy Rate", "value": "40% (General) / 60% (SC, ST & Women)" },
+          { "label": "Small Biofloc / RAS", "value": "₹7.50 Lakh unit cost (₹3L Gen / ₹4.5L SC-ST-Women)" },
+          { "label": "Large Biofloc / RAS", "value": "Up to ₹50 Lakh (Biofloc) / Commercial RAS tiers" },
+          { "label": "Nodal Portal", "value": "nfdp.dof.gov.in · tmatsya.telangana.gov.in" }
+        ],
+        "te": [
+          { "label": "సబ్సిడీ రేటు", "value": "40% (జనరల్) / 60% (SC, ST & మహిళలు)" },
+          { "label": "చిన్న బయోఫ్లాక్ / RAS", "value": "₹7.50 లక్షల యూనిట్ ధర (₹3L జనరల్ / ₹4.5L SC-ST-మహిళలు)" },
+          { "label": "పెద్ద బయోఫ్లాక్ / RAS", "value": "₹50 లక్షల వరకు (బయోఫ్లాక్) / వాణిజ్య RAS శ్రేణులు" },
+          { "label": "నోడల్ పోర్టల్", "value": "nfdp.dof.gov.in · tmatsya.telangana.gov.in" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Who Can Apply: Fishermen, fish farmers, Fishermen Cooperative Societies (PFCS/DFCS), SHGs, FPOs, rural youth, and aquaculture entrepreneurs in Telangana.",
+          "Site & Water Lease Requirements: Own or ≥7–10 year registered leased non-flood-prone land with 3-phase power/backup aeration for Biofloc, RAS, and Hatcheries; valid State Fisheries / Irrigation Dept. reservoir leasing clearance for Reservoir Cage Culture.",
+          "Technical Norms: Small Biofloc requires 7 tanks (4m diameter, 1.2–1.5m height); Medium/Large RAS requires 6 tanks (≥30 m³) or 8 tanks (≥90 m³) with bio-filtration; hatcheries require broodstock ponds and FRP circular spawning pools.",
+          "Required Documents: Aadhaar, NFDP & tMatsya ID, Caste/Women Proof (for 60% subsidy), Land Ownership or Registered Lease Deed, Soil & Water Quality Test Report, DPR with machinery quotations, and Bank Loan Sanction / Margin Proof."
+        ],
+        "te": [
+          "అర్హులు: తెలంగాణలోని మత్స్యకారులు, చేపల రైతులు, మత్స్యకార సహకార సంఘాలు (PFCS/DFCS), SHGలు, FPOలు, గ్రామీణ యువత మరియు ఆక్వా పారిశ్రామికవేత్తలు.",
+          "స్థలం & లీజు నిబంధనలు: బయోఫ్లాక్, RAS, హ్యాచరీలకు వరద ముప్పు లేని సొంత లేదా ≥7–10 ఏళ్ల రిజిస్టర్డ్ లీజు భూమితో 3-ఫేజ్ విద్యుత్/ఏరేషన్ సదుపాయం ఉండాలి; రిజర్వాయర్ కేజ్ కల్చర్‌కు మత్స్య/నీటిపారుదల శాఖ నుండి చెల్లుబాటు అయ్యే లీజు అనుమతి తప్పనిసరి.",
+          "సాంకేతిక ప్రమాణాలు: చిన్న బయోఫ్లాక్‌లో 7 ట్యాంకులు (4 మీ. వ్యాసం, 1.2–1.5 మీ. ఎత్తు); మధ్యస్థ/పెద్ద RAS లో బయో-ఫిల్టర్లతో 6 ట్యాంకులు (≥30 m³) లేదా 8 ట్యాంకులు (≥90 m³); హ్యాచరీలకు బ్రూడ్‌స్టాక్ చెరువులు & FRP స్పానింగ్ పూల్స్ ఉండాలి.",
+          "అవసరమైన పత్రాలు: ఆధార్, NFDP & tMatsya ID, కుల/మహిళా ధృవీకరణ పత్రం (60% సబ్సిడీకి), భూమి/రిజిస్టర్డ్ లీజు పత్రం, మట్టి & నీటి పరీక్ష నివేదిక, కొటేషన్లతో DPR మరియు బ్యాంకు రుణ/నిధుల హామీ పత్రం."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Register on NFDP (nfdp.dof.gov.in) and tMatsya (tmatsya.telangana.gov.in) and get soil/water quality tested at your District Fisheries Laboratory.",
+          "Prepare a bankable DPR with civil and equipment quotations matching PMMSY technical specs (Biofloc, RAS, Reservoir Cages, or Hatchery) and apply via the District Fisheries Officer (DFO) during the district PMMSY call.",
+          "District Level Committee (DLC) and State Level Approval Committee (SLAC) inspect the site and issue the formal Sanction / Work Order.",
+          "Complete tank/cage/hatchery installation, arrange bank loan or equity for the balance share, and undergo geo-tagged physical verification by DFO engineers for phase-wise DBT subsidy release."
+        ],
+        "te": [
+          "NFDP (nfdp.dof.gov.in) మరియు tMatsya (tmatsya.telangana.gov.in) లో నమోదు చేసుకుని జిల్లా మత్స్య ప్రయోగశాలలో మట్టి & నీటి నాణ్యత పరీక్ష చేయించండి.",
+          "PMMSY సాంకేతిక ప్రమాణాలకు అనుగుణంగా కొటేషన్లతో కూడిన బ్యాంకబుల్ DPR సిద్ధం చేసి, జిల్లా PMMSY ప్రకటన సమయంలో జిల్లా మత్స్య అధికారి (DFO) కు దరఖాస్తు చేయండి.",
+          "జిల్లా స్థాయి కమిటీ (DLC) & రాష్ట్ర స్థాయి కమిటీ (SLAC) స్థలాన్ని పరిశీలించి అధికారిక మంజూరు / వర్క్ ఆర్డర్ జారీ చేస్తాయి.",
+          "బ్యాంకు రుణం లేదా సొంత వాటాతో ట్యాంకులు/కేజ్‌లు/హ్యాచరీని నిర్మించిన తర్వాత DFO ఇంజనీర్ల జియో-ట్యాగ్ తనిఖీ అనంతరం దశలవారీగా సబ్సిడీ DBT ద్వారా జమ అవుతుంది."
+        ]
+      },
+      "fees": {
+        "en": "₹0 government application fee. PMMSY subsidizes 40% (General) or 60% (SC, ST & Women) of approved benchmark unit cost; the remaining 60% or 40% is met via beneficiary equity and/or scheduled bank loan.",
+        "te": "ప్రభుత్వ దరఖాస్తు ఫీజు ₹0. ఆమోదిత బెంచ్‌మార్క్ యూనిట్ వ్యయంలో జనరల్ కేటగిరీకి 40%, SC/ST/మహిళలకు 60% సబ్సిడీ లభిస్తుంది; మిగిలిన 60% లేదా 40% లబ్ధిదారు వాటా / బ్యాంకు రుణం ద్వారా భరించాలి."
+      },
+      "howToPay": {
+        "en": "No fee payable to apply. Beneficiary share is paid directly to equipment/civil vendors or financed via a bank term loan (eligible for KCC working capital / Agriculture Infrastructure Fund interest subvention where applicable); PMMSY subsidy releases via PFMS/DBT.",
+        "te": "దరఖాస్తుకు ఫీజు చెల్లించాల్సిన అవసరం లేదు. లబ్ధిదారు వాటాను నేరుగా పరికరాలు/సివిల్ వెండర్లకు లేదా బ్యాంకు టర్మ్ లోన్ ద్వారా చెల్లించాలి (అర్హత ఉంటే AIF వడ్డీ రాయితీ/KCC తో అనుసంధానం చేసుకోవచ్చు); సబ్సిడీ PFMS/DBT ద్వారా విడుదలవుతుంది."
+      },
+      "whereToAvail": {
+        "en": "Online at nfdp.dof.gov.in, tmatsya.telangana.gov.in, and fisheries.telangana.gov.in; physically at your District Fisheries Officer (DFO) office, Collectorate IDOC, or NFDB (Rajendranagar, Hyderabad) for technical DPR guidance.",
+        "te": "ఆన్‌లైన్‌లో nfdp.dof.gov.in, tmatsya.telangana.gov.in మరియు fisheries.telangana.gov.in లో; నేరుగా జిల్లా మత్స్య అధికారి (DFO) కార్యాలయం, కలెక్టరేట్ IDOC లేదా సాంకేతిక సలహాల కోసం NFDB (రాజేంద్రనగర్, హైదరాబాద్) లో సంప్రదించవచ్చు."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["PMMSY Aquaculture System", "Benchmark Unit Cost", "Subsidy (40% Gen / 60% SC-ST-Women)"],
+          "te": ["PMMSY ఆక్వాకల్చర్ విధానం", "బెంచ్‌మార్క్ యూనిట్ వ్యయం", "సబ్సిడీ (40% జనరల్ / 60% SC-ST-మహిళలు)"]
+        },
+        "rows": {
+          "en": [
+            ["Small Biofloc Unit (7 tanks, 4m dia)", "₹7.50 Lakh", "₹3.00 Lakh (Gen) / ₹4.50 Lakh (SC/ST/Women)"],
+            ["Medium / Large Biofloc Units (25–50 tanks)", "₹18.00 Lakh – ₹50.00 Lakh", "40% (Gen) / 60% (SC/ST/Women) of approved DPR"],
+            ["Small RAS Unit (1 tank / backyard intensive)", "₹7.50 Lakh", "₹3.00 Lakh (Gen) / ₹4.50 Lakh (SC/ST/Women)"],
+            ["Medium / Large Commercial RAS (6-tank / 8-tank)", "Per PMMSY DPR norms (up to ₹20L–₹50L)", "40% (Gen) / 60% (SC/ST/Women)"],
+            ["Reservoir Cage Culture & Finfish/Scampi Hatcheries", "Per PMMSY reservoir/hatchery cost norm", "40% (Gen) / 60% (SC/ST/Women)"]
+          ],
+          "te": [
+            ["చిన్న బయోఫ్లాక్ యూనిట్ (7 ట్యాంకులు, 4 మీ. వ్యాసం)", "₹7.50 లక్షలు", "₹3.00 లక్షలు (జనరల్) / ₹4.50 లక్షలు (SC/ST/మహిళలు)"],
+            ["మధ్యస్థ / పెద్ద బయోఫ్లాక్ యూనిట్లు (25–50 ట్యాంకులు)", "₹18.00 లక్షలు – ₹50.00 లక్షలు", "ఆమోదిత DPR లో 40% (జనరల్) / 60% (SC/ST/మహిళలు)"],
+            ["చిన్న RAS యూనిట్ (1 ట్యాంక్ / ఇంటిగ్రేటెడ్)", "₹7.50 లక్షలు", "₹3.00 లక్షలు (జనరల్) / ₹4.50 లక్షలు (SC/ST/మహిళలు)"],
+            ["మధ్యస్థ / పెద్ద వాణిజ్య RAS (6-ట్యాంక్ / 8-ట్యాంక్)", "PMMSY DPR నిబంధనల ప్రకారం (₹20L–₹50L)", "40% (జనరల్) / 60% (SC/ST/మహిళలు)"],
+            ["రిజర్వాయర్ కేజ్ కల్చర్ & చేప/రొయ్య హ్యాచరీలు", "PMMSY రిజర్వాయర్/హ్యాచరీ నిబంధనల ప్రకారం", "40% (జనరల్) / 60% (SC/ST/మహిళలు)"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "High-density Biofloc and RAS systems fail quickly during power cuts—always include an inverter/DG backup aeration system in your DPR and get a Telangana Fisheries Lab water-salinity/ammonia test before stocking seed.",
+        "te": "విద్యుత్ అంతరాయం కలిగితే బయోఫ్లాక్ & RAS లోని చేపలు త్వరగా నష్టపోతాయి—కాబట్టి మీ DPR లో తప్పనిసరిగా జనరేటర్/ఇన్వర్టర్ బ్యాకప్ ఏరేషన్ చేర్చుకోండి మరియు ముందే నీటి పరీక్ష చేయించండి."
+      },
+      "sources": [
+        {
+          "type": "national",
+          "title": { "en": "Department of Fisheries (GoI) — PMMSY Biofloc, RAS, Cage & Hatchery Guidelines", "te": "కేంద్ర మత్స్య శాఖ — PMMSY బయోఫ్లాక్, RAS, కేజ్ కల్చర్ & హ్యాచరీ మార్గదర్శకాలు" },
+          "url": "https://dof.gov.in/pmmsy",
+          "goRef": "PMMSY Operational Guidelines (MoFAHD, Govt. of India — Inland Aquaculture & Intensive Farming)",
+          "verify": { "en": "Verify tank dimensions, unit costs, and 40%/60% subsidy norms for Biofloc, RAS, Cage Culture, and Hatcheries.", "te": "బయోఫ్లాక్, RAS, కేజ్ కల్చర్ & హ్యాచరీల ట్యాంక్ కొలతలు, యూనిట్ వ్యయాలు & 40%/60% సబ్సిడీ వివరాలు చూడండి." }
+        },
+        {
+          "type": "portal",
+          "title": { "en": "Telangana tMatsya Portal — Fisheries Schemes & Hatchery/Cage Tracking", "te": "తెలంగాణ tMatsya పోర్టల్ — మత్స్య పథకాలు & ట్రాకింగ్" },
+          "url": "https://tmatsya.telangana.gov.in",
+          "goRef": "Telangana Fisheries Information Management System (tMatsya)",
+          "verify": { "en": "Track Telangana PMMSY aquaculture approvals, reservoir leasing, and seed stocking status.", "te": "తెలంగాణ PMMSY ఆక్వాకల్చర్ మంజూరులు, రిజర్వాయర్ లీజు & చేప పిల్లల స్థితి చూడండి." }
+        },
+        {
+          "type": "portal",
+          "title": { "en": "National Fisheries Development Board (NFDB), Hyderabad", "te": "నేషనల్ ఫిషరీస్ డెవలప్‌మెంట్ బోర్డ్ (NFDB), హైదరాబాద్" },
+          "url": "https://nfdb.gov.in",
+          "goRef": "NFDB Technical Compendium for Biofloc, RAS & Reservoir Cage Culture",
+          "verify": { "en": "Download standard technical DPR models for Biofloc, RAS, and Reservoir Cages.", "te": "బయోఫ్లాక్, RAS & రిజర్వాయర్ కేజ్ కల్చర్ ప్రామాణిక DPR మోడళ్లను డౌన్‌లోడ్ చేసుకోండి." }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "pmmsy-fish-transport-cold-chain",
+      "deptId": "animal-husbandry",
+      "kind": "opportunity",
+      "opportunitySector": "fisheries-livestock",
+      "category": "opportunities-schemes",
+      "subcategoryId": "pmmsy-aquaculture-opportunities",
+      "officeType": "agriculture",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "PMMSY Fish Transport Vehicles, Mopeds & Cold-Chain Kiosks (40%–60% Subsidy)",
+        "te": "PMMSY చేపల రవాణా వాహనాలు, మోపెడ్లు & కోల్డ్-చైన్ కియోస్క్‌లకు 40%–60% సబ్సిడీ"
+      },
+      "summary": {
+        "en": "Buy Refrigerated Fish Trucks (₹25L), Insulated Fish Vehicles (₹20L), 3-Wheelers/E-Rickshaws with Ice Boxes (₹3L), or Motorcycles with Ice Boxes (₹0.75L) under PMMSY with 40% General or 60% SC/ST/Women capital subsidy to reduce post-harvest fish spoilage.",
+        "te": "చేపలు పాడవకుండా త్వరగా మార్కెట్‌కు చేర్చడానికి PMMSY కింద రిఫ్రిజిరేటెడ్ ట్రక్కులు (₹25L), ఇన్సులేటెడ్ వాహనాలు (₹20L), ఐస్ బాక్స్‌తో 3-వీలర్/ఇ-రిక్షా (₹3L) లేదా మోటార్‌సైకిల్ (₹0.75L) కొనుగోలుపై జనరల్‌కు 40%, SC/ST/మహిళలకు 60% సబ్సిడీ లభిస్తుంది."
+      },
+      "facts": {
+        "en": [
+          { "label": "PMMSY Subsidy", "value": "40% (General) / 60% (SC, ST & Women)" },
+          { "label": "Insulated / Reefer Truck", "value": "₹20L Insulated (₹8L–₹12L aid) · ₹25L Reefer (₹10L–₹15L aid)" },
+          { "label": "2-Wheeler / 3-Wheeler", "value": "₹0.75L Motorcycle · ₹3.00L 3-Wheeler/E-Rickshaw" },
+          { "label": "Apply Mode", "value": "nfdp.dof.gov.in & District Fisheries Officer (DFO)" }
+        ],
+        "te": [
+          { "label": "PMMSY సబ్సిడీ", "value": "40% (జనరల్) / 60% (SC, ST & మహిళలు)" },
+          { "label": "ఇన్సులేటెడ్ / రీఫర్ ట్రక్", "value": "₹20L ఇన్సులేటెడ్ (₹8L–₹12L సాయo) · ₹25L రీఫర్ (₹10L–₹15L)" },
+          { "label": "2-వీలర్ / 3-వీలర్", "value": "₹0.75L మోటార్‌సైకిల్ · ₹3.00L ఆటో/ఇ-రిక్షా" },
+          { "label": "దరఖాస్తు విధానం", "value": "nfdp.dof.gov.in & జిల్లా మత్స్య అధికారి (DFO)" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Eligible Beneficiaries: Registered active fishers, fish vendors (especially women fish vendors), Primary/District Fishermen Cooperative Societies (PFCS/DFCS), SHGs, FPOs, and fisheries entrepreneurs in Telangana.",
+          "Driving & Trade Readiness: Applicant (or nominated driver) must hold a valid Driving Licence for the vehicle class (2-wheeler, 3-wheeler, or LMV/Transport) and demonstrate fish trade/supply linkage.",
+          "Vehicle Standards: Vehicles must be fitted with food-grade insulated boxes or certified refrigeration units as per PMMSY/NFDB cold-chain specifications and registered in the beneficiary's name (no transfer during lock-in period).",
+          "Required Documents: Aadhaar, Fisheries ID / PFCS Membership Card, Valid Driving Licence, Caste Certificate (for 60% SC/ST subsidy), Authorized Dealer Proforma Invoice, Bank Loan Sanction / Margin Proof, and NFDP ID."
+        ],
+        "te": [
+          "అర్హులు: తెలంగాణకు చెందిన నమోదిత క్రియాశీల మత్స్యకారులు, చేపల విక్రేతలు (ముఖ్యంగా మత్స్యకార మహిళలు), PFCS/DFCS సహకార సంఘాలు, SHGలు, FPOలు మరియు మత్స్య వ్యాపారులు.",
+          "డ్రైవింగ్ & వ్యాపార అర్హత: దరఖాస్తుదారు (లేదా నియమిత డ్రైవర్) వద్ద సంబంధిత వాహన శ్రేణికి చెల్లుబాటు అయ్యే డ్రైవింగ్ లైసెన్స్ మరియు చేపల వ్యాపార ఆధారం ఉండాలి.",
+          "వాహన ప్రమాణాలు: PMMSY/NFDB ప్రమాణాల ప్రకారం ఫుడ్-గ్రేడ్ ఇన్సులేటెడ్ ఐస్ బాక్స్ లేదా రిఫ్రిజిరేషన్ యూనిట్ కలిగి ఉండి, లబ్ధిదారు పేరుమీదే వాహన రిజిస్ట్రేషన్ జరగాలి (లాక్-ఇన్ కాలంలో విక్రయించకూడదు).",
+          "అవసరమైన పత్రాలు: ఆధార్, ఫిషరీస్ ID / PFCS సభ్యత్వ కార్డు, డ్రైవింగ్ లైసెన్స్, కుల ధృవీకరణ పత్రం (60% సబ్సిడీకి), డీలర్ ప్రొఫార్మా ఇన్‌వాయిస్, బ్యాంకు లోన్/వాటా పత్రం మరియు NFDP ID."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Register on NFDP (nfdp.dof.gov.in) and tMatsya (tmatsya.telangana.gov.in) and obtain proforma quotations from authorized automobile/cold-chain body builders.",
+          "Submit your PMMSY transport/kiosk application with Driving Licence, PFCS ID, and bank financing consent to your District Fisheries Officer (DFO) when district targets are notified.",
+          "After District Level Committee (DLC) and SLAC approval, receive the official Work Order / Purchase Sanction from the DFO.",
+          "Purchase and register the vehicle with the insulated/refrigerated body through your bank loan or margin share, produce it for DFO physical & chassis verification, and receive the 40%–60% subsidy via DBT."
+        ],
+        "te": [
+          "NFDP (nfdp.dof.gov.in) మరియు tMatsya (tmatsya.telangana.gov.in) లో నమోదు చేసుకుని, అధీకృత వాహన/కోల్డ్-చైన్ డీలర్ల నుండి ప్రొఫార్మా కొటేషన్లు తీసుకోండి.",
+          "జిల్లా PMMSY లక్ష్యాల ప్రకటన సమయంలో డ్రైవింగ్ లైసెన్స్, PFCS ID & బ్యాంకు అనుమతి పత్రంతో జిల్లా మత్స్య అధికారి (DFO) కు దరఖాస్తు సమర్పించండి.",
+          "జిల్లా కమిటీ (DLC) & రాష్ట్ర కమిటీ (SLAC) ఆమోదం తర్వాత DFO నుండి అధికారిక కొనుగోలు మంజూరు ఉత్తర్వు పొందండి.",
+          "బ్యాంకు రుణం/సొంత వాటాతో వాహనాన్ని కొనుగోలు చేసి ఇన్సులేటెడ్/రీఫర్ బాడీతో రిజిస్ట్రేషన్ చేయించండి; DFO భౌతిక/చాసిస్ తనిఖీ అనంతరం 40%–60% సబ్సిడీ DBT ద్వారా జమ అవుతుంది."
+        ]
+      },
+      "fees": {
+        "en": "₹0 government application fee. PMMSY grants 40% (General) or 60% (SC, ST & Women) subsidy up to the approved unit cost ceiling (e.g., ₹25L Reefer Truck, ₹20L Insulated Vehicle, ₹3L Three-wheeler, ₹0.75L Two-wheeler); statutory RTA registration, insurance, and life-tax are borne by the owner.",
+        "te": "ప్రభుత్వ దరఖాస్తు ఫీజు ₹0. ఆమోదిత యూనిట్ ధర వరకు (₹25L రీఫర్ ట్రక్, ₹20L ఇన్సులేటెడ్, ₹3L ఆటో, ₹0.75L బైక్) జనరల్‌కు 40%, SC/ST/మహిళలకు 60% సబ్సిడీ లభిస్తుంది; RTA రిజిస్ట్రేషన్, బీమా & లైఫ్-ట్యాక్స్ ఖర్చులు యజమాని భరించాలి."
+      },
+      "howToPay": {
+        "en": "No fee payable to apply. Beneficiary contribution (40% or 60%) is paid to the vehicle dealer via bank term loan or own funds; RTA registration fees are paid online on tgtransport.gov.in; PMMSY subsidy is released via DBT to the beneficiary/loan account.",
+        "te": "దరఖాస్తుకు ఫీజు లేదు. లబ్ధిదారు వాటా (40% లేదా 60%) బ్యాంకు రుణం లేదా సొంత నిధుల ద్వారా డీలర్‌కు చెల్లించాలి; RTA రిజిస్ట్రేషన్ రుసుములు tgtransport.gov.in లో చెల్లించాలి; సబ్సిడీ DBT ద్వారా బ్యాంకు/లోన్ ఖాతాలో జమ అవుతుంది."
+      },
+      "whereToAvail": {
+        "en": "Online at nfdp.dof.gov.in, fisheries.telangana.gov.in, and tmatsya.telangana.gov.in; physically at your District Fisheries Officer (DFO) office, Mandal Fisheries Development Officer (FDO), or Primary Fishermen Cooperative Society.",
+        "te": "ఆన్‌లైన్‌లో nfdp.dof.gov.in, fisheries.telangana.gov.in మరియు tmatsya.telangana.gov.in లో; నేరుగా జిల్లా మత్స్య అధికారి (DFO) కార్యాలయం, మండల FDO లేదా ప్రాథమిక మత్స్యకార సహకార సంఘం వద్ద పొందవచ్చు."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Transport / Cold-Chain Unit", "PMMSY Ceiling Cost", "Subsidy (40% Gen / 60% SC-ST-Women)"],
+          "te": ["రవాణా / కోల్డ్-చైన్ యూనిట్", "PMMSY గరిష్ట యూనిట్ వ్యయం", "సబ్సిడీ (40% జనరల్ / 60% SC-ST-మహిళలు)"]
+        },
+        "rows": {
+          "en": [
+            ["Motorcycle with Ice Box", "₹0.75 Lakh", "₹30,000 (Gen) / ₹45,000 (SC/ST/Women)"],
+            ["Three-Wheeler / E-Rickshaw with Ice Box", "₹3.00 Lakh", "₹1.20 Lakh (Gen) / ₹1.80 Lakh (SC/ST/Women)"],
+            ["Insulated Fish Transport Vehicle", "₹20.00 Lakh", "₹8.00 Lakh (Gen) / ₹12.00 Lakh (SC/ST/Women)"],
+            ["Refrigerated Fish Transport Truck", "₹25.00 Lakh", "₹10.00 Lakh (Gen) / ₹15.00 Lakh (SC/ST/Women)"]
+          ],
+          "te": [
+            ["ఐస్ బాక్స్‌తో మోటార్‌సైకిల్", "₹0.75 లక్షలు", "₹30,000 (జనరల్) / ₹45,000 (SC/ST/మహిళలు)"],
+            ["ఐస్ బాక్స్‌తో 3-వీలర్ / ఇ-రిక్షా", "₹3.00 లక్షలు", "₹1.20 లక్షలు (జనరల్) / ₹1.80 లక్షలు (SC/ST/మహిళలు)"],
+            ["ఇన్సులేటెడ్ చేపల రవాణా వాహనం", "₹20.00 లక్షలు", "₹8.00 లక్షలు (జనరల్) / ₹12.00 లక్షలు (SC/ST/మహిళలు)"],
+            ["రిఫ్రిజిరేటెడ్ చేపల రవాణా ట్రక్కు", "₹25.00 లక్షలు", "₹10.00 లక్షలు (జనరల్) / ₹15.00 లక్షలు (SC/ST/మహిళలు)"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "For 2-wheelers and 3-wheelers, both traditional fishers and Telangana state Integrated Fisheries Development Scheme (IFDS) beneficiaries can also check state-level subsidized moped drives via the DFO—ensure you do not duplicate claims for the same asset.",
+        "te": "2-వీలర్లు & 3-వీలర్ల కోసం కేంద్ర PMMSY తో పాటు రాష్ట్ర IFDS మత్స్య వాహన పంపిణీ డ్రైవ్‌లను కూడా DFO వద్ద తనిఖీ చేయండి—ఒకే వాహనానికి రెండు పథకాలలో సబ్సిడీ రాదు."
+      },
+      "sources": [
+        {
+          "type": "national",
+          "title": { "en": "Department of Fisheries (GoI) — PMMSY Post-Harvest & Cold Chain Infrastructure", "te": "కేంద్ర మత్స్య శాఖ — PMMSY కోల్డ్ చైన్ & రవాణా వాహనాల నిబంధనలు" },
+          "url": "https://dof.gov.in/pmmsy",
+          "goRef": "PMMSY Operational Guidelines — Post-Harvest & Cold Chain Transport Components",
+          "verify": { "en": "Verify unit cost ceilings (₹0.75L to ₹25L) and 40%/60% subsidy slabs for fish transport vehicles.", "te": "చేపల రవాణా వాహనాల యూనిట్ ధరలు (₹0.75L నుండి ₹25L) మరియు 40%/60% సబ్సిడీ వివరాలు నిర్ధారించుకోండి." }
+        },
+        {
+          "type": "portal",
+          "title": { "en": "Telangana Department of Fisheries — IFDS & PMMSY Implementation", "te": "తెలంగాణ మత్స్య శాఖ — IFDS & PMMSY అమలు పోర్టల్" },
+          "url": "https://fisheries.telangana.gov.in",
+          "goRef": "Telangana Integrated Fisheries Development Scheme (IFDS) & PMMSY Notifications",
+          "verify": { "en": "Check district vehicle quota announcements and PFCS member eligibility.", "te": "జిల్లా వాహన కోటా ప్రకటనలు & PFCS సభ్యుల అర్హత వివరాలను తనిఖీ చేయండి." }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "nlm-livestock-entrepreneurship-subsidy",
+      "deptId": "animal-husbandry",
+      "kind": "opportunity",
+      "opportunitySector": "fisheries-livestock",
+      "category": "opportunities-schemes",
+      "subcategoryId": "livestock-entrepreneurship",
+      "officeType": "agriculture",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "National Livestock Mission (NLM): 50% Capital Subsidy Up to ₹50 Lakh (Sheep, Goat, Poultry & Fodder)",
+        "te": "జాతీయ పశుసంపద మిషన్ (NLM): గొర్రెలు, మేకలు, కోళ్లు & పశుగ్రాస యూనిట్లకు ₹50 లక్షల వరకు 50% సబ్సిడీ"
+      },
+      "summary": {
+        "en": "Launch commercial Sheep/Goat Breeding Farms (up to ₹50L subsidy), Rural Poultry Parent Breeding/Hatcheries (up to ₹25L subsidy), Piggery Breeding Units (up to ₹30L subsidy), or Fodder/Silage/TMR Plants (up to ₹50L subsidy) with a 50% one-time back-ended capital subsidy under NLM-EDP.",
+        "te": "NLM-EDP కింద వాణిజ్య గొర్రెలు/మేకల పెంపకం ఫారాలు (₹50L వరకు సబ్సిడీ), గ్రామీణ కోళ్ల పేరెంట్ బ్రీడింగ్/హ్యాచరీలు (₹25L వరకు), పందుల పెంపకం (₹30L వరకు) లేదా సైలేజ్/TMR పశుగ్రాస యూనిట్లపై 50% బ్యాక్-ఎండెడ్ మూలధన సబ్సిడీ పొందండి."
+      },
+      "facts": {
+        "en": [
+          { "label": "Capital Subsidy", "value": "50% Back-Ended Subsidy (10% min. promoter share)" },
+          { "label": "Sheep / Goat Max Grant", "value": "Up to ₹50 Lakh (500F + 25M unit) · ₹10L (100+5)" },
+          { "label": "Poultry & Fodder Max", "value": "Up to ₹25L (Poultry) · ₹50L (Silage/TMR Fodder)" },
+          { "label": "Apply Portal", "value": "nlm.udyamimitra.in (DAHD / SIDBI)" }
+        ],
+        "te": [
+          { "label": "మూలధన సబ్సిడీ", "value": "50% బ్యాక్-ఎండెడ్ సబ్సిడీ (కనీసం 10% వాటా)" },
+          { "label": "గొర్రెలు / మేకల గరిష్ట సాయం", "value": "₹50 లక్షల వరకు (500+25) · ₹10L (100+5)" },
+          { "label": "కోళ్లు & పశుగ్రాసం గరిష్టం", "value": "₹25L (కోళ్ల హ్యాచరీ) · ₹50L (సైలేజ్/TMR ప్లాంట్)" },
+          { "label": "దరఖాస్తు పోర్టల్", "value": "nlm.udyamimitra.in (DAHD / SIDBI)" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Eligible Entities: Individual entrepreneurs, Farmer Producer Organizations (FPOs), Self-Help Groups (SHGs), Joint Liability Groups (JLGs), Livestock Cooperatives, and Section 8 Companies.",
+          "Land & Bank Credit: Must own or hold a registered long-term lease on unencumbered agricultural/non-agricultural land matching the unit size; securing a bank term loan (minimum 40%–50% project cost, with minimum 10% promoter equity) is mandatory unless self-financed per active guidelines.",
+          "Technical Readiness: Applicant should possess formal livestock training or demonstrated farming experience and obtain technical vetting from the Telangana Animal Husbandry Department (State Implementing Agency).",
+          "Required Documents: Aadhaar, PAN, Land Ownership / Registered Lease Deed, Detailed Project Report (DPR) in NLM format, Training/Experience Certificate, Last 6 months Bank Statement, and Bank Consent / Sanction Letter."
+        ],
+        "te": [
+          "అర్హులు: వ్యక్తిగత పారిశ్రామికవేత్తలు, FPOలు, స్వయం సహాయక సంఘాలు (SHGలు), JLGలు, పశుపోషక సహకార సంఘాలు మరియు సెక్షన్ 8 కంపెనీలు.",
+          "భూమి & బ్యాంకు రుణం: యూనిట్ విస్తీర్ణానికి సరిపడా సొంత లేదా దీర్ఘకాలిక రిజిస్టర్డ్ లీజు భూమి ఉండాలి; కనీసం 10% ప్రమోటర్ వాటాతో పాటు షెడ్యూల్డ్ బ్యాంకు నుండి టర్మ్ లోన్ మంజూరు తప్పనిసరి.",
+          "సాంకేతిక అర్హత: పశుపోషణలో శిక్షణ లేదా అనుభవం ఉండాలి మరియు తెలంగాణ పశుసంవర్ధక శాఖ (రాష్ట్ర అమలు సంస్థ) ద్వారా సాంకేతిక పరిశీలన పొందాలి.",
+          "అవసరమైన పత్రాలు: ఆధార్, పాన్, భూమి/లీజు పత్రాలు, NLM ఫార్మాట్‌లో DPR, శిక్షణ/అనుభవ పత్రం, 6 నెలల బ్యాంకు స్టేట్‌మెంట్ మరియు బ్యాంకు లోన్ మంజూరు పత్రం."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Check active sector intake windows on the official NLM portal (nlm.udyamimitra.in) and DAHD website (dahd.gov.in), as specific sub-components open/close periodically per Ministry circulars.",
+          "Register on nlm.udyamimitra.in, upload your DPR, land/lease documents, and KYC, and select a participating Scheduled Commercial or Cooperative Bank branch in Telangana.",
+          "After the bank appraises and sanctions the term loan, the proposal goes to the Telangana State Implementing Agency (Directorate of Animal Husbandry, VAHD) and the Central DAHD Project Approval Committee (PAC) for subsidy approval.",
+          "Upon PAC sanction, 50% of the eligible subsidy (first installment upon bank loan disbursement, balance after completion and physical/geo-tagged verification) is credited to the lending bank to offset your term loan."
+        ],
+        "te": [
+          "కేంద్ర పశుసంవర్ధక శాఖ తరచుగా విభాగాలవారీగా దరఖాస్తు విండోలను సవరిస్తుంది కాబట్టి, ముందుగా nlm.udyamimitra.in మరియు dahd.gov.in లో క్రియాశీల నోటిఫికేషన్లు తనిఖీ చేయండి.",
+          "nlm.udyamimitra.in లో నమోదు చేసుకుని DPR, భూమి/లీజు పత్రాలు & KYC అప్‌లోడ్ చేసి తెలంగాణలోని భాగస్వామ్య బ్యాంకు శాఖను ఎంచుకోండి.",
+          "బ్యాంకు ప్రాజెక్ట్‌ను పరిశీలించి టర్మ్ లోన్ మంజూరు చేసిన తర్వాత, తెలంగాణ పశుసంవర్ధక శాఖ డైరెక్టరేట్ (VAHD) మరియు కేంద్ర DAHD ఆమోద కమిటీ (PAC) సబ్సిడీకి అనుమతిస్తాయి.",
+          "PAC మంజూరు తర్వాత 50% మూలధన సబ్సిడీ రెండు విడతల్లో (రుణ విడుదల & నిర్మాణ పూర్తి తర్వాత భౌతిక తనిఖీపై) నేరుగా మీ బ్యాంకు లోన్ ఖాతాలో జమ అవుతుంది."
+        ]
+      },
+      "fees": {
+        "en": "₹0 government portal application fee on nlm.udyamimitra.in. Scheme provides 50% back-ended capital subsidy up to ₹50 Lakh (sheep/goat & fodder), ₹25 Lakh (rural poultry), and ₹30 Lakh (piggery); standard bank loan processing/stamp charges apply.",
+        "te": "nlm.udyamimitra.in పోర్టల్‌లో దరఖాస్తు ఫీజు ₹0. గొర్రెలు/మేకలు & పశుగ్రాస ప్లాంట్లకు ₹50 లక్షల వరకు, గ్రామీణ కోళ్లకు ₹25 లక్షల వరకు, పందుల ఫారాలకు ₹30 లక్షల వరకు 50% బ్యాక్-ఎండెడ్ సబ్సిడీ లభిస్తుంది; బ్యాంకు రుణ ప్రాసెసింగ్ ఛార్జీలు వర్తిస్తాయి."
+      },
+      "howToPay": {
+        "en": "No application fee payable to DAHD or VAHD. Promoter margin (minimum 10% of project cost) is deposited into the lending bank project account; the 50% government subsidy is transferred via SIDBI directly to the bank's subsidy reserve fund account.",
+        "te": "DAHD లేదా VAHDకు దరఖాస్తు ఫీజు చెల్లించాల్సిన అవసరం లేదు. ప్రమోటర్ వాటా (కనీసం 10%) బ్యాంకు ప్రాజెక్ట్ ఖాతాలో జమ చేయాలి; 50% ప్రభుత్వ సబ్సిడీ SIDBI ద్వారా నేరుగా బ్యాంకు సబ్సిడీ రిజర్వ్ ఖాతాకు చేరుతుంది."
+      },
+      "whereToAvail": {
+        "en": "Online at dahd.gov.in and nlm.udyamimitra.in; physically at your District Joint Director (Animal Husbandry) office, vahd.telangana.gov.in contact centres, and any Scheduled Commercial Bank / Regional Rural Bank (TGB) / Cooperative Bank branch in Telangana.",
+        "te": "ఆన్‌లైన్‌లో dahd.gov.in మరియు nlm.udyamimitra.in లో; నేరుగా జిల్లా జాయింట్ డైరెక్టర్ (పశుసంవర్ధక) కార్యాలయం, vahd.telangana.gov.in కేంద్రాలు మరియు తెలంగాణలోని షెడ్యూల్డ్ కమర్షియల్ / గ్రామీణ బ్యాంకు (TGB) / సహకార బ్యాంకు శాఖల్లో పొందవచ్చు."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["NLM-EDP Sub-Component", "Scale / Unit Size", "50% Capital Subsidy Cap"],
+          "te": ["NLM-EDP ఉప-విభాగం", "యూనిట్ సామర్థ్యం", "50% మూలధన సబ్సిడీ గరిష్ట పరిమితి"]
+        },
+        "rows": {
+          "en": [
+            ["Sheep / Goat Breeding Farm (Tier 1)", "100 Females + 5 Males", "Up to ₹10.00 Lakh (50% of ₹20L project)"],
+            ["Sheep / Goat Breeding Farm (Tier 2–5)", "200+10 up to 500 Females + 25 Males", "Up to ₹20.00 Lakh – ₹50.00 Lakh"],
+            ["Rural Poultry Entrepreneurship (Breeder & Hatchery)", "1,000+ Parent Layer Birds + Hatchery", "Up to ₹25.00 Lakh (50% of ₹50L project)"],
+            ["Piggery Breeding Farm", "50 Sows + 5 Boars / 100 Sows + 10 Boars", "Up to ₹15.00 Lakh / ₹30.00 Lakh"],
+            ["Fodder Value Addition (Silage / TMR / Hay / Seed)", "Commercial Fodder / Silage / TMR Plant", "Up to ₹50.00 Lakh (50% of ₹1 Cr project)"]
+          ],
+          "te": [
+            ["గొర్రెలు / మేకల బ్రీడింగ్ ఫారం (శ్రేణి 1)", "100 ఆడ + 5 మగ జీవాలు", "₹10.00 లక్షల వరకు (₹20L ప్రాజెక్టులో 50%)"],
+            ["గొర్రెలు / మేకల బ్రీడింగ్ ఫారం (శ్రేణి 2–5)", "200+10 నుండి 500 ఆడ + 25 మగ జీవాలు", "₹20.00 లక్షలు – ₹50.00 లక్షల వరకు"],
+            ["గ్రామీణ కోళ్ల పెంపకం (బ్రీడర్ & హ్యాచరీ)", "1,000+ పేరెంట్ కోళ్లు + హ్యాచరీ", "₹25.00 లక్షల వరకు (₹50L ప్రాజెక్టులో 50%)"],
+            ["పందుల బ్రీడింగ్ ఫారం", "50 ఆడ + 5 మగ / 100 ఆడ + 10 మగ", "₹15.00 లక్షలు / ₹30.00 లక్షల వరకు"],
+            ["పశుగ్రాస విలువ ఆధారిత ప్లాంట్ (సైలేజ్/TMR)", "వాణిజ్య సైలేజ్ / TMR / విత్తన ప్రాసెసింగ్", "₹50.00 లక్షల వరకు (₹1 కోటి ప్రాజెక్టులో 50%)"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Check live intake status on nlm.udyamimitra.in before paying consultants for DPRs—DAHD occasionally pauses new sheep/goat applications when annual state quotas fill up, while Fodder/Silage and Poultry windows remain active.",
+        "te": "DPR తయారీకి కన్సల్టెంట్లకు డబ్బు చెల్లించే ముందే nlm.udyamimitra.in లో మీ విభాగం దరఖాస్తులు తెరిచి ఉన్నాయో లేదో చూసుకోండి—వార్షిక కోటా నిండితే గొర్రెలు/మేకల దరఖాస్తులు తాత్కాలికంగా నిలిపివేయబడతాయి, కానీ పశుగ్రాసం/కోళ్ల విండోలు తెరిచి ఉంటాయి."
+      },
+      "sources": [
+        {
+          "type": "national",
+          "title": { "en": "Department of Animal Husbandry & Dairying (DAHD) — National Livestock Mission Guidelines", "te": "కేంద్ర పశుసంవర్ధక & పాడి శాఖ (DAHD) — జాతీయ పశుసంపద మిషన్ మార్గదర్శకాలు" },
+          "url": "https://dahd.gov.in/schemes/programmes/national_livestock_mission",
+          "goRef": "Realigned National Livestock Mission (NLM-EDP) Operational Guidelines (DAHD, MoFAHD)",
+          "verify": { "en": "Verify unit sizes, 50% subsidy caps (₹10L to ₹50L), and active sub-component circulars.", "te": "యూనిట్ పరిమాణాలు, 50% సబ్సిడీ పరిమితులు (₹10L నుండి ₹50L) & తాజా సర్క్యులర్లను నిర్ధారించుకోండి." }
+        },
+        {
+          "type": "portal",
+          "title": { "en": "Telangana Veterinary & Animal Husbandry Department (VAHD)", "te": "తెలంగాణ పశుసంవర్ధక శాఖ (VAHD)" },
+          "url": "https://vahd.telangana.gov.in",
+          "goRef": "Telangana State Implementing Agency (SIA) for NLM Technical Verification",
+          "verify": { "en": "Contact District Joint Director (AH) offices for Telangana NLM physical vetting and training.", "te": "తెలంగాణ NLM సాంకేతిక తనిఖీ & శిక్షణ కోసం జిల్లా జాయింట్ డైరెక్టర్ (AH) వివరాలను చూడండి." }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "dairy-entrepreneurship-ahidf-npdd",
+      "deptId": "animal-husbandry",
+      "kind": "opportunity",
+      "opportunitySector": "fisheries-livestock",
+      "category": "opportunities-schemes",
+      "subcategoryId": "dairy-processing-entrepreneurship",
+      "officeType": "agriculture",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "Dairy Entrepreneurship, Bulk Milk Coolers & Processing Subsidies (AHIDF & NPDD)",
+        "te": "డెయిరీ ఎంటర్‌ప్రెన్యూర్‌షిప్, బల్క్ మిల్క్ కూలర్లు & పాల ప్రాసెసింగ్ రాయితీలు (AHIDF & NPDD)"
+      },
+      "summary": {
+        "en": "Finance dairy processing plants, paneer/ghee/curd value-addition units, Bulk Milk Coolers (BMCs), and cattle feed mills with up to 90% bank term loans, 3% annual interest subvention for 8 years, and 25% MSME credit guarantee under AHIDF (subsuming DIDF), plus village AMCUs/BMCs under NPDD & Vijaya Dairy.",
+        "te": "పాల ప్రాసెసింగ్ ప్లాంట్లు, పనీర్/నెయ్యి/పెరుగు యూనిట్లు, బల్క్ మిల్క్ కూలర్లు (BMC) & పశువుల దాణా మిల్లుల కోసం AHIDF (DIDF సమ్మిళితం) కింద 90% బ్యాంకు రుణం, 8 ఏళ్ల పాటు 3% వడ్డీ రాయితీ & 25% క్రెడిట్ గ్యారంటీ, అలాగే NPDD/విజయ డెయిరీ ద్వారా గ్రామీణ AMCU/BMC సహాయం పొందండి."
+      },
+      "facts": {
+        "en": [
+          { "label": "AHIDF Interest Subsidy", "value": "3% p.a. Interest Subvention (up to 8 years)" },
+          { "label": "Bank Loan & Guarantee", "value": "Up to 90% Term Loan + 25% MSME Credit Guarantee" },
+          { "label": "Village Dairy Infra", "value": "NPDD grants for Cooperative BMCs, AMCUs & Milk Testing" },
+          { "label": "Nodal Agencies", "value": "DAHD (dahd.gov.in) · NDDB · TSDDCF Vijaya Dairy" }
+        ],
+        "te": [
+          { "label": "AHIDF వడ్డీ రాయితీ", "value": "సంవత్సరానికి 3% వడ్డీ సబ్సిడీ (8 ఏళ్ల వరకు)" },
+          { "label": "బ్యాంకు రుణం & గ్యారంటీ", "value": "90% వరకు టర్మ్ లోన్ + 25% MSME క్రెడిట్ గ్యారంటీ" },
+          { "label": "గ్రామీణ డెయిరీ వసతి", "value": "సహకార సంఘాల BMCలు, AMCUలకు NPDD గ్రాంట్లు" },
+          { "label": "నోడల్ సంస్థలు", "value": "DAHD (dahd.gov.in) · NDDB · TSDDCF విజయ డెయిరీ" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "AHIDF Beneficiaries: Individual entrepreneurs, MSMEs, Private Companies, Farmer Producer Organizations (FPOs), Dairy Cooperatives, and Section 8 Companies setting up dairy processing, chilling, breed multiplication, or animal feed plants.",
+          "NPDD Beneficiaries: Village-level Dairy Cooperative Societies (VDCS) and District Milk Unions (such as TSDDCF Vijaya Dairy, Karimnagar, Nalgonda-Rangareddy, and Mulkanoor unions) seeking Bulk Milk Coolers (1,000–5,000 L), Automatic Milk Collection Units (AMCUs), and cold-chain testing labs.",
+          "Margin & Mini-Dairy Note: Under AHIDF, promoter margin is 10% (Micro/Small MSMEs), 15% (Medium MSMEs), or up to 25% (others); individual small dairy farmers seeking 2–10 milch animals or milking machines/chaff cutters use bank/KCC loans, TSDDCF co-op subsidies, or State milch-animal schemes.",
+          "Required Documents: Aadhaar/PAN/Entity Registration, DPR with machinery quotes, FSSAI/PCB Consent (for processing plants), Land/Lease Deed, 3-year Financials (existing entities), and Bank Term Loan Consent."
+        ],
+        "te": [
+          "AHIDF అర్హులు: పాల ప్రాసెసింగ్, చిల్లింగ్, బ్రీడ్ మల్టిప్లికేషన్ లేదా దాణా ప్లాంట్లు పెట్టే వ్యక్తిగత పారిశ్రామికవేత్తలు, MSMEలు, ప్రైవేట్ కంపెనీలు, FPOలు, డెయిరీ సహకార సంఘాలు మరియు సెక్షన్ 8 కంపెనీలు.",
+          "NPDD అర్హులు: బల్క్ మిల్క్ కూలర్లు (1,000–5,000 లీ.), ఆటోమేటిక్ మిల్క్ కలెక్షన్ యూనిట్లు (AMCU) & నాణ్యత పరీక్ష ల్యాబ్‌ల కోసం గ్రామీణ పాల సహకార సంఘాలు & జిల్లా డెయిరీ యూనిట్లు (TSDDCF విజయ డెయిరీ, కరీంనగర్, నల్గొండ, ముల్కనూరు).",
+          "మార్జిన్ & మినీ డెయిరీ గమనిక: AHIDF లో 10% (సూక్ష్మ/చిన్న MSMEలు), 15% (మధ్యస్థ) లేదా 25% (ఇతరులు) మార్జిన్ ఉండాలి; 2–10 పాడి పశువులు లేదా మిల్కింగ్ మిషన్లు/చాఫ్ కట్టర్లు కోరే రైతులు KCC రుణాలు, TSDDCF సహకార సబ్సిడీ లేదా రాష్ట్ర పాడి పథకాలను వినియోగించుకోవచ్చు.",
+          "అవసరమైన పత్రాలు: ఆధార్/పాన్/సంస్థ రిజిస్ట్రేషన్, యంత్ర కొటేషన్లతో DPR, FSSAI/PCB అనుమతి (ప్రాసెసింగ్ ప్లాంట్లకు), భూమి/లీజు పత్రం, 3 ఏళ్ల ఆడిట్ నివేదికలు (పాత సంస్థలకు) మరియు బ్యాంకు లోన్ సమ్మతి."
+        ]
+      },
+      "steps": {
+        "en": [
+          "For private/FPO dairy processing, chilling, or cattle feed plants under AHIDF: prepare a DPR and apply online on the Udyami Mitra AHIDF portal (ahidf.udyamimitra.in / nlm.udyamimitra.in), selecting your Telangana bank branch.",
+          "The bank appraises the project and sanctions up to 90% term loan (with up to 2 years moratorium and up to 25% NABSanrakshan Credit Guarantee for eligible MSMEs).",
+          "DAHD approves the 3% annual interest subvention, which is transferred directly to your lending bank for up to 8 years to reduce your EMI interest burden.",
+          "For village Bulk Milk Coolers (BMCs), AMCUs, milking machines, or fodder choppers under NPDD / TSDDCF: submit a cooperative resolution through your Village Dairy Cooperative Society to the District Deputy Director, Vijaya Dairy (TSDDCF) or District Animal Husbandry Officer."
+        ],
+        "te": [
+          "ప్రైవేట్/FPO డెయిరీ ప్రాసెసింగ్, చిల్లింగ్ లేదా దాణా ప్లాంట్ల కోసం AHIDF కింద DPR సిద్ధం చేసి ఉద్యమి మిత్ర పోర్టల్ (ahidf.udyamimitra.in) లో తెలంగాణ బ్యాంకు శాఖను ఎంచుకుని ఆన్‌లైన్ దరఖాస్తు చేయండి.",
+          "బ్యాంకు ప్రాజెక్ట్‌ను మదింపు చేసి 90% వరకు టర్మ్ లోన్ మంజూరు చేస్తుంది (అర్హత గల MSMEలకు 2 ఏళ్ల మారటోరియం & 25% NABSanrakshan క్రెడిట్ గ్యారంటీ లభిస్తుంది).",
+          "DAHD ఆమోదించిన 3% వార్షిక వడ్డీ రాయితీ 8 ఏళ్ల పాటు నేరుగా మీ బ్యాంకు ఖాతాకు విడుదలై మీ వడ్డీ భారాన్ని తగ్గిస్తుంది.",
+          "గ్రామీణ బల్క్ మిల్క్ కూలర్లు (BMC), AMCUలు, మిల్కింగ్ యంత్రాల కోసం మీ పాల సహకార సంఘం తీర్మానంతో జిల్లా విజయ డెయిరీ (TSDDCF) డిప్యూటీ డైరెక్టర్ లేదా జిల్లా పశుసంవర్ధక అధికారికి దరఖాస్తు చేయండి."
+        ]
+      },
+      "fees": {
+        "en": "₹0 government application fee for AHIDF or NPDD proposals. AHIDF provides 3% p.a. interest subvention on term loans (up to 90% financing) for 8 years; standard bank processing fees, stamp duty, and FSSAI/PCB statutory licence fees apply.",
+        "te": "AHIDF లేదా NPDD ప్రతిపాదనలకు ప్రభుత్వ దరఖాస్తు ఫీజు ₹0. AHIDF లో 90% వరకు టర్మ్ లోన్‌పై 8 ఏళ్ల పాటు ఏటా 3% వడ్డీ రాయితీ లభిస్తుంది; సాధారణ బ్యాంకు ప్రాసెసింగ్ ఛార్జీలు, స్టాంప్ డ్యూటీ & FSSAI/PCB లైసెన్స్ ఫీజులు వర్తిస్తాయి."
+      },
+      "howToPay": {
+        "en": "No application fee payable to DAHD or TSDDCF. Promoter margin (10%–25%) is deposited with the lending bank; interest subvention is credited directly by DAHD to the lending bank account, and borrowers repay reduced net EMIs directly to the bank.",
+        "te": "DAHD లేదా TSDDCF కు దరఖాస్తు ఫీజు చెల్లించాల్సిన అవసరం లేదు. ప్రమోటర్ మార్జిన్ (10%–25%) బ్యాంకులో డిపాజిట్ చేయాలి; 3% వడ్డీ రాయితీ నేరుగా బ్యాంకుకు చేరుతుంది, తగ్గిన నికర EMI లను రుణగ్రహీత బ్యాంకుకు చెల్లించాలి."
+      },
+      "whereToAvail": {
+        "en": "Online at dahd.gov.in (AHIDF & NPDD portals); physically at Scheduled Commercial / Cooperative Bank branches, District Deputy Director (TSDDCF Vijaya Dairy) office, District Industries Centre (for PMFME/MSME convergence), and District Animal Husbandry Office (vahd.telangana.gov.in).",
+        "te": "ఆన్‌లైన్‌లో dahd.gov.in లో; నేరుగా షెడ్యూల్డ్/సహకార బ్యాంకు శాఖలు, జిల్లా విజయ డెయిరీ (TSDDCF) డిప్యూటీ డైరెక్టర్ కార్యాలయం, జిల్లా పరిశ్రమల కేంద్రం (PMFME/MSME అనుసంధానం) మరియు జిల్లా పశుసంవర్ధక కార్యాలయంలో (vahd.telangana.gov.in) పొందవచ్చు."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Dairy Scheme / Component", "Financial Support / Rate", "Eligible Applicant & Notes"],
+          "te": ["డెయిరీ పథకం / విభాగం", "ఆర్థిక సహాయం / రాయితీ రేటు", "అర్హులు & వివరాలు"]
+        },
+        "rows": {
+          "en": [
+            ["AHIDF Dairy Processing & Value-Addition Plant (subsumes DIDF)", "Up to 90% Term Loan + 3% Interest Subvention (8 yrs)", "Individuals, MSMEs, FPOs, Dairy Co-ops, Companies"],
+            ["AHIDF Cattle Feed / Mineral Mixture Plant & Breed Farm", "3% Interest Subvention + 25% MSME Credit Guarantee", "10% margin (Micro/Small) · 15% (Medium) · 25% (Others)"],
+            ["NPDD Village Bulk Milk Coolers (BMCs) & AMCUs", "Central/State Grant via NDDB & State Milk Federations", "TSDDCF Vijaya Dairy & District Cooperative Milk Unions"],
+            ["Milking Machines, Chaff Cutters & Mini Dairy Units", "50%–75% Co-op / State Subsidy (annual quota) or Bank Loan", "Registered dairy co-op members / KCC Animal Husbandry holders"]
+          ],
+          "te": [
+            ["AHIDF పాల ప్రాసెసింగ్ & విలువ ఆధారిత ప్లాంట్ (DIDF సమ్మిళితం)", "90% టర్మ్ లోన్ + 3% వడ్డీ రాయితీ (8 ఏళ్లు)", "వ్యక్తులు, MSMEలు, FPOలు, డెయిరీ సహకార సంఘాలు, కంపెనీలు"],
+            ["AHIDF పశువుల దాణా / మినరల్ మిక్స్ & బ్రీడ్ ఫారాలు", "3% వడ్డీ రాయితీ + 25% MSME క్రెడిట్ గ్యారంటీ", "10% మార్జిన్ (సూక్ష్మ/చిన్న) · 15% (మధ్యస్థ) · 25% (ఇతరులు)"],
+            ["NPDD గ్రామీణ బల్క్ మిల్క్ కూలర్లు (BMC) & AMCUలు", "NDDB & రాష్ట్ర మిల్క్ ఫెడరేషన్ల ద్వారా గ్రాంట్", "TSDDCF విజయ డెయిరీ & జిల్లా పాల సహకార యూనిట్లు"],
+            ["మిల్కింగ్ యంత్రాలు, చాఫ్ కట్టర్లు & మినీ డెయిరీ యూనిట్లు", "50%–75% సహకార/రాష్ట్ర సబ్సిడీ లేదా బ్యాంకు రుణం", "నమోదిత డెయిరీ సంఘ సభ్యులు / KCC పశుసంవర్ధక ఖాతాదారులు"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Note that the older Dairy Entrepreneurship Development Scheme (DEDS) and standalone DIDF have been subsumed into AHIDF and NPDD—micro dairy product entrepreneurs (paneer, khoa, flavoured milk) can also check 35% credit-linked capital subsidy (up to ₹10 Lakh) under PMFME via the Industries/TSDDCF channel.",
+        "te": "పాత DEDS & DIDF పథకాలు ఇప్పుడు AHIDF మరియు NPDD లో విలీనం చేయబడ్డాయి—పనీర్, ఖోవా, ఫ్లేవర్డ్ మిల్క్ వంటి చిన్న డెయిరీ ఉత్పత్తుల యూనిట్లు PMFME ద్వారా ₹10 లక్షల వరకు 35% సబ్సిడీకి కూడా అర్హులు."
+      },
+      "sources": [
+        {
+          "type": "national",
+          "title": { "en": "Department of Animal Husbandry & Dairying (DAHD) — AHIDF & NPDD Official Guidelines", "te": "కేంద్ర పశుసంవర్ధక & పాడి శాఖ (DAHD) — AHIDF & NPDD అధికారిక మార్గదర్శకాలు" },
+          "url": "https://dahd.gov.in/ahidf",
+          "goRef": "Realigned Animal Husbandry Infrastructure Development Fund (AHIDF — subsuming DIDF) & NPDD Guidelines",
+          "verify": { "en": "Verify 3% interest subvention (8 years), 90% loan coverage, 25% MSME credit guarantee, and NPDD cold-chain support.", "te": "8 ఏళ్ల 3% వడ్డీ రాయితీ, 90% రుణ కవరేజ్, 25% MSME క్రెడిట్ గ్యారంటీ & NPDD కోల్డ్-చైన్ వివరాలను నిర్ధారించుకోండి." }
+        },
+        {
+          "type": "portal",
+          "title": { "en": "Telangana Veterinary & Animal Husbandry Department (VAHD — Dairy Wing)", "te": "తెలంగాణ పశుసంవర్ధక & పాడి పరిశ్రమ శాఖ (VAHD)" },
+          "url": "https://vahd.telangana.gov.in",
+          "goRef": "TSDDCF Vijaya Dairy & Telangana State Dairy Cooperative Development Circulars",
+          "verify": { "en": "Check District TSDDCF Vijaya Dairy union contacts for BMC/AMCU and dairy society linkages.", "te": "BMC/AMCU & పాల సహకార సంఘాల అనుసంధానం కోసం జిల్లా విజయ డెయిరీ అధికారుల వివరాలు చూడండి." }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "kcc-animal-husbandry-fisheries",
+      "deptId": "animal-husbandry",
+      "kind": "welfare",
+      "opportunitySector": "fisheries-livestock",
+      "category": "land-agriculture",
+      "subcategoryId": "livestock-credit-insurance",
+      "officeType": "agriculture",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "Kisan Credit Card (KCC) for Animal Husbandry, Dairy & Fisheries (4% Effective Interest)",
+        "te": "పశుసంవర్ధక, పాడి & మత్స్య రంగాల కోసం కిసాన్ క్రెడిట్ కార్డు (KCC — 4% నికర వడ్డీ)"
+      },
+      "summary": {
+        "en": "Get revolving working-capital credit up to ₹2 Lakh (standalone) or ₹3 Lakh (combined with crop KCC) at an effective 4% annual interest rate with 3% Prompt Repayment Incentive (PRI) under MISS—covering cattle feed, poultry inputs, veterinary costs, fish/prawn seed, ice, and pond maintenance.",
+        "te": "పశువుల దాణా, కోళ్ల మేత, పశువైద్య ఖర్చులు, చేప/రొయ్య పిల్లలు, ఐస్ & చెరువు నిర్వహణ కోసం ₹2 లక్షల వరకు (ప్రత్యేకంగా) లేదా పంట KCC తో కలిపి ₹3 లక్షల వరకు రివాల్వింగ్ వర్కింగ్ క్యాపిటల్ రుణం; సకాలంలో చెల్లిస్తే 3% PRI తో కేవలం 4% నికర వడ్డీ వర్తిస్తుంది."
+      },
+      "facts": {
+        "en": [
+          { "label": "Credit Limit", "value": "Up to ₹2 Lakh (Allied only) · ₹3 Lakh (Combined MISS cap)" },
+          { "label": "Effective Interest", "value": "4% p.a. (7% base rate minus 3% Prompt Repayment Incentive)" },
+          { "label": "Collateral-Free Limit", "value": "Up to ₹1.60L–₹2.00L (per RBI collateral-free KCC norms)" },
+          { "label": "Apply Mode", "value": "Bank Branch / JanSamarth / DFO or Vet Officer Camp" }
+        ],
+        "te": [
+          { "label": "రుణ పరిమితి", "value": "₹2 లక్షల వరకు (అనుబంధ రంగాలు) · ₹3 లక్షలు (ఉమ్మడి MISS)" },
+          { "label": "నికర వడ్డీ రేటు", "value": "సంవత్సరానికి 4% (7% వడ్డీలో 3% సకాలపు చెల్లింపు రాయితీ)" },
+          { "label": "హామీ లేని రుణం", "value": "₹1.60L–₹2.00L వరకు (RBI కొలేటరల్-రహిత నిబంధనలు)" },
+          { "label": "దరఖాస్తు విధానం", "value": "బ్యాంకు శాఖ / జన్‌సమర్థ్ / DFO లేదా వెట్ క్యాంప్" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Animal Husbandry Farmers: Individual or joint dairy farmers, sheep/goat rearers, poultry farmers, and pig rearers who own, lease, or manage livestock/sheds in Telangana (land ownership is NOT mandatory if shedding/stock is verified).",
+          "Fishers & Fish Farmers: Active inland fishers, fish/prawn pond farmers, SHGs, JLGs, and members of registered Primary Fishermen Cooperative Societies (PFCS) holding valid Fisheries ID or pond lease/ownership rights.",
+          "Age & Repayment Eligibility: Adults aged 18–75 years (with co-borrower if >60 years) with clean bank credit history; 3% Prompt Repayment Incentive applies only if repaid within 1 year of drawal.",
+          "Required Documents: Aadhaar Card, PAN (if limit >₹50,000), Bank Passbook, Passport Photos, Herd/Shed or Pond/PFCS Certificate verified by Mandal Veterinary Officer or Fisheries Development Officer (FDO)."
+        ],
+        "te": [
+          "పశుపోషక రైతులు: తెలంగాణలో పాడి పశువులు, గొర్రెలు/మేకలు, కోళ్లు లేదా పందులను పెంచే రైతులు (షెడ్ & పశువుల ధృవీకరణ ఉంటే సొంత వ్యవసాయ భూమి లేకున్నా అర్హులు).",
+          "మత్స్యకారులు & ఆక్వా రైతులు: క్రియాశీల మత్స్యకారులు, చేపలు/రొయ్యల చెరువు రైతులు, SHGలు, JLGలు మరియు చెల్లుబాటు అయ్యే ఫిషరీస్ ID లేదా చెరువు లీజు ఉన్న PFCS సహకార సంఘ సభ్యులు.",
+          "వయసు & చెల్లింపు నియమం: 18–75 ఏళ్ల వయసు ఉండాలి (60+ ఏళ్లకు సహ-రుణగ్రహీత అవసరం); డ్రా చేసిన 1 ఏడాదిలోపు అసలు చెల్లిస్తేనే 3% PRI రాయితీ వర్తిస్తుంది.",
+          "అవసరమైన పత్రాలు: ఆధార్, పాన్ (>₹50,000 రుణానికి), బ్యాంకు పాస్‌బుక్, ఫోటోలు మరియు మండల పశువైద్య అధికారి లేదా FDO ధృవీకరించిన పశువుల/చెరువు/PFCS సర్టిఫికెట్."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Obtain an animal holding / milk pourer certificate (from Mandal Veterinary Officer or Vijaya Dairy Society) or fisher/pond lease verification (from Mandal FDO / PFCS).",
+          "Apply online via the National Portal for Credit-Linked Schemes (jansamarth.in) or submit the simplified KCC-AH/Fisheries form at your nearest Public Sector Bank, Regional Rural Bank (Telangana Grameena Bank), Cooperative Bank (DCCB/PACS), or Small Finance Bank.",
+          "The bank verifies KYC, Scale of Finance fixed by the District Level Technical Committee (DLTC), and asset presence at your farm/pond within 14 days.",
+          "Receive your RuPay KCC card and revolving cash-credit limit; withdraw working capital as needed and repay/rotate within 12 months to lock in the 4% effective interest rate."
+        ],
+        "te": [
+          "మండల పశువైద్య అధికారి / విజయ డెయిరీ సంఘం నుండి పశువుల/పాల సరఫరా ధృవీకరణ లేదా మండల FDO / PFCS నుండి మత్స్య/చెరువు లీజు ధృవీకరణ పత్రం తీసుకోండి.",
+          "జన్‌సమర్థ్ పోర్టల్ (jansamarth.in) ద్వారా ఆన్‌లైన్‌లో లేదా సమీపంలోని ప్రభుత్వ బ్యాంకు, తెలంగాణ గ్రామీణ బ్యాంకు (TGB), DCCB/PACS సహకార బ్యాంకులో KCC-పశుసంవర్ధక/మత్స్య ఫారం సమర్పించండి.",
+          "జిల్లా సాంకేతిక కమిటీ (DLTC) స్కేల్ ఆఫ్ ఫైనాన్స్ ఆధారంగా బ్యాంకు 14 రోజుల్లో KYC & యూనిట్ తనిఖీ పూర్తి చేస్తుంది.",
+          "రూపే KCC కార్డు & రివాల్వింగ్ క్రెడిట్ లిమిట్ పొంది అవసరమైనప్పుడు వాడుకోండి; 12 నెలల్లోపు తిరిగి చెల్లిస్తే కేవలం 4% నికర వడ్డీ మాత్రమే వర్తిస్తుంది."
+        ]
+      },
+      "fees": {
+        "en": "₹0 government application fee. Interest rate is 7% p.a. (4% effective after 3% Prompt Repayment Incentive under MISS up to ₹2L standalone / ₹3L combined cap). Banks waive processing/inspection charges on small priority-sector KCC limits per RBI norms.",
+        "te": "ప్రభుత్వ దరఖాస్తు ఫీజు ₹0. వడ్డీ రేటు ఏటా 7% (MISS కింద ₹2L ప్రత్యేక / ₹3L ఉమ్మడి పరిమితి వరకు 3% సకాలపు చెల్లింపు రాయితీ పోను నికర వడ్డీ 4%). RBI నిబంధనల ప్రకారం చిన్న KCC రుణాలపై ప్రాసెసింగ్ ఛార్జీలు ఉండవు."
+      },
+      "howToPay": {
+        "en": "No upfront fee payable. Interest and principal are repaid directly into your KCC cash-credit account at the lending bank branch, through UPI/NEFT, or via BC/PACS counters within 1 year of each drawal to earn the 3% Prompt Repayment Incentive.",
+        "te": "ముందస్తు ఫీజు చెల్లించనవసరం లేదు. 3% PRI రాయితీ పొందడానికి డ్రా చేసిన 1 ఏడాదిలోపు వడ్డీ & అసలును నేరుగా బ్యాంకు శాఖ, UPI/NEFT లేదా PACS/BC కౌంటర్ ద్వారా మీ KCC ఖాతాలో జమ చేయాలి."
+      },
+      "whereToAvail": {
+        "en": "Online via jansamarth.in and official bank portals; physically at any Commercial Bank, Telangana Grameena Bank (TGB), DCCB / PACS branch, and through weekly KCC saturation camps held by Mandal Veterinary Officers (vahd.telangana.gov.in) and District Fisheries Officers (fisheries.telangana.gov.in).",
+        "te": "ఆన్‌లైన్‌లో jansamarth.in మరియు బ్యాంకు పోర్టళ్లలో; నేరుగా వాణిజ్య బ్యాంకు, తెలంగాణ గ్రామీణ బ్యాంకు (TGB), DCCB/PACS శాఖలు మరియు మండల పశువైద్య (vahd.telangana.gov.in) / మత్స్య అధికారి (fisheries.telangana.gov.in) KCC క్యాంపుల్లో పొందవచ్చు."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["KCC Allied Feature", "Approved Limit / Rate", "Condition / Benefit"],
+          "te": ["KCC అనుబంధ విభాగం", "ఆమోదిత పరిమితి / రేటు", "నిబంధన / ప్రయోజనం"]
+        },
+        "rows": {
+          "en": [
+            ["Standalone KCC (Animal Husbandry / Fisheries)", "Up to ₹2.00 Lakh", "No agricultural land required if herd/pond is verified"],
+            ["Combined KCC (Crop + Animal Husbandry/Fisheries)", "Up to ₹3.00 Lakh overall cap", "Eligible for MISS interest subvention across combined limit"],
+            ["Base Interest & Prompt Repayment Incentive", "7% p.a. minus 3% PRI = 4% net", "Must repay/rotate working capital within 12 months"],
+            ["Collateral-Free Priority Lending", "Up to ₹1.60 Lakh – ₹2.00 Lakh", "Per RBI KCC collateral waiver guidelines (no land mortgage)"]
+          ],
+          "te": [
+            ["ప్రత్యేక KCC (పశుసంవర్ధక / మత్స్య)", "₹2.00 లక్షల వరకు", "పశువులు/చెరువు ధృవీకరణ ఉంటే సాగు భూమి అవసరం లేదు"],
+            ["ఉమ్మడి KCC (పంట + పశుసంవర్ధక/మత్స్య)", "మొత్తం ₹3.00 లక్షల గరిష్ట పరిమితి", "ఉమ్మడి పరిమితిపై MISS వడ్డీ రాయితీ వర్తిస్తుంది"],
+            ["ప్రాథమిక వడ్డీ & సకాలపు చెల్లింపు రాయితీ", "ఏటా 7% లో 3% PRI మినహాయింపు = 4%", "12 నెలల్లోపు తిరిగి చెల్లించి రెన్యువల్ చేయాలి"],
+            ["హామీ లేని ప్రాధాన్యత రుణం", "₹1.60 లక్షలు – ₹2.00 లక్షల వరకు", "RBI నిబంధనల ప్రకారం భూమి తనఖా అవసరం లేదు"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Even landless dairy farmers and PFCS fishermen qualify for KCC up to ₹2 Lakh without mortgaging land—attach your Vijaya Dairy milk-pour passbook or PFCS Fisheries ID card when submitting the bank form to prevent wrongful rejection.",
+        "te": "భూమి లేని పాడి రైతులు & PFCS మత్స్యకారులు కూడా భూమి తనఖా లేకుండా ₹2 లక్షల వరకు KCC పొందవచ్చు—బ్యాంకు తిరస్కరించకుండా విజయ డెయిరీ పాల కార్డు లేదా PFCS ఫిషరీస్ ID ను తప్పకుండా జత చేయండి."
+      },
+      "sources": [
+        {
+          "type": "national",
+          "title": { "en": "Department of Fisheries & DAHD — KCC Extension to Animal Husbandry & Fisheries Guidelines", "te": "కేంద్ర మత్స్య & పశుసంవర్ధక శాఖ — KCC పశుసంవర్ధక & మత్స్య విస్తరణ మార్గదర్శకాలు" },
+          "url": "https://dof.gov.in/kcc",
+          "goRef": "RBI Circular on KCC for Animal Husbandry & Fisheries + Modified Interest Subvention Scheme (MISS)",
+          "verify": { "en": "Verify ₹2L/₹3L credit caps, 7% base rate, 3% PRI (4% net), and DLTC Scale of Finance rules.", "te": "₹2L/₹3L రుణ పరిమితులు, 7% వడ్డీ, 3% PRI (4% నికర రేటు) & DLTC స్కేల్ ఆఫ్ ఫైనాన్స్ నియమాలను చూడండి." }
+        },
+        {
+          "type": "portal",
+          "title": { "en": "Telangana Animal Husbandry & Fisheries Departments (VAHD & Fisheries)", "te": "తెలంగాణ పశుసంవర్ధక & మత్స్య శాఖలు" },
+          "url": "https://vahd.telangana.gov.in",
+          "goRef": "State KCC Saturation Drive Circulars for Dairy & Livestock Farmers",
+          "verify": { "en": "Check Mandal Veterinary Officer asset verification support for KCC camps.", "te": "KCC క్యాంపుల కోసం మండల పశువైద్య అధికారి ధృవీకరణ వివరాలను చూడండి." }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "nlm-livestock-insurance-telangana",
+      "deptId": "animal-husbandry",
+      "kind": "welfare",
+      "opportunitySector": null,
+      "category": "land-agriculture",
+      "subcategoryId": "livestock-credit-insurance",
+      "officeType": "agriculture",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "Telangana Subsidized Livestock Insurance Scheme (85% Govt Premium Subsidy)",
+        "te": "తెలంగాణ సబ్సిడీ పశువుల బీమా పథకం (85% ప్రభుత్వ ప్రీమియం రాయితీ)"
+      },
+      "summary": {
+        "en": "Insure ear-tagged cows, buffaloes, sheep, goats, and pigs against death from disease, natural calamities, or accidents at just 15% farmer premium share (with 85% subsidized by Central and State Governments under the restructured NLM Livestock Insurance Scheme) up to 5 cattle units per household.",
+        "te": "పునర్వ్యవస్థీకరించిన NLM పశువుల బీమా పథకం కింద చెవి పోగు వేసిన ఆవులు, గేదెలు, గొర్రెలు, మేకలు మరియు పందులకు వ్యాధులు, ప్రకృతి వైపరీత్యాలు లేదా ప్రమాద మరణాల నుండి రక్షణకు కేవలం 15% రైతు వాటాతో (మిగిలిన 85% కేంద్ర/రాష్ట్ర సబ్సిడీ) కుటుంబానికి 5 యూనిట్ల వరకు బీమా చేయించుకోండి."
+      },
+      "facts": {
+        "en": [
+          { "label": "Farmer Premium Share", "value": "15% Uniform Farmer Share (85% Govt Subsidy)" },
+          { "label": "Household Coverage Cap", "value": "Up to 5 Cattle Units (1 cow/buffalo or 10 sheep/goats = 1 unit)" },
+          { "label": "Mandatory Tag", "value": "Free 12-Digit Bharat Pashudhan (INAPH) Ear-Tag" },
+          { "label": "Where to Enrol", "value": "Mandal Veterinary Dispensary / vahd.telangana.gov.in" }
+        ],
+        "te": [
+          { "label": "రైతు ప్రీమియం వాటా", "value": "15% ఏకరీతి రైతు వాటా (85% ప్రభుత్వ సబ్సిడీ)" },
+          { "label": "కుటుంబ బీమా పరిమితి", "value": "5 పశు యూనిట్ల వరకు (1 ఆవు/గేదె లేదా 10 గొర్రెలు/మేకలు = 1 యూనిట్)" },
+          { "label": "తప్పనిసరి ట్యాగ్", "value": "ఉచిత 12 అంకెల భారత్ పశుధన్ (INAPH) చెవి పోగు" },
+          { "label": "నమోదు కేంద్రం", "value": "మండల పశువైద్య ఆసుపత్రి / vahd.telangana.gov.in" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "All Livestock Farmers: Every dairy farmer, shepherd, goat rearer, and piggery farmer in Telangana (both loanee and non-loanee) can insure indigenous, crossbred, and exotic milch cattle, buffaloes, sheep, goats, and pigs.",
+          "Unit Limit: Subsidized premium applies up to 5 cattle units per beneficiary household (1 large milch animal = 1 unit; 10 small ruminants like sheep/goats/pigs = 1 unit, i.e., up to 50 sheep/goats).",
+          "Mandatory Identification & Health Check: Each animal must be examined by the local Government Veterinary Assistant Surgeon (VAS) for valuation and fitted with a free 12-digit Bharat Pashudhan ear-tag before policy issuance.",
+          "Required Documents: Aadhaar Card, Bank Passbook (for claim settlement), Animal Ownership & Valuation Certificate signed by VAS, 12-digit Ear-Tag photo with owner, and 15% Premium Receipt."
+        ],
+        "te": [
+          "అన్ని పశుపోషక రైతులు: తెలంగాణలోని ప్రతి పాడి రైతు, గొర్రెలు/మేకలు/పందుల పెంపకందారు (బ్యాంకు రుణం ఉన్నా లేకున్నా) తమ దేశవాళీ, సంకరజాతి పాడి పశువులు & జీవాలకు బీమా చేయించుకోవచ్చు.",
+          "యూనిట్ పరిమితి: కుటుంబానికి గరిష్టంగా 5 పశు యూనిట్ల వరకు సబ్సిడీ వర్తిస్తుంది (1 పెద్ద పాడి పశువు = 1 యూనిట్; 10 గొర్రెలు/మేకలు/పందులు = 1 యూనిట్, అనగా 50 జీవాల వరకు).",
+          "తప్పనిసరి గుర్తింపు & పరీక్ష: పాలసీ జారీకి ముందే ప్రభుత్వ పశువైద్యుడు (VAS) పశువు విలువను నిర్ధారించి ఉచిత 12 అంకెల భారత్ పశుధన్ చెవి పోగు వేయాలి.",
+          "అవసరమైన పత్రాలు: ఆధార్, బ్యాంకు పాస్‌బుక్, VAS సంతకం చేసిన పశువు విలువ ధృవీకరణ పత్రం, చెవి పోగుతో యజమాని ఫోటో మరియు 15% ప్రీమియం చెల్లింపు రసీదు."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Take your cattle, buffaloes, sheep, or goats to the nearest Mandal Veterinary Dispensary (or request a village camp) for free 12-digit Bharat Pashudhan ear-tagging and veterinary health-cum-valuation certification.",
+          "Submit the NLM Livestock Insurance enrollment form through your Mandal Veterinary Officer (during Telangana State Livestock Insurance Corporation / NLM enrollment cycles) and pay only the 15% farmer share of the premium.",
+          "Receive the official insurance policy bond showing the 12-digit ear-tag number, insured sum (market value), and 1-year or 3-year coverage period.",
+          "If an insured animal dies due to disease, snakebite, accident, or natural calamity, do NOT remove the ear-tag—notify the VAS and insurer within 24 hours for post-mortem, tag verification, and 100% sum-insured bank payout."
+        ],
+        "te": [
+          "మీ ఆవులు, గేదెలు, గొర్రెలు లేదా మేకలను సమీప మండల పశువైద్య ఆసుపత్రికి తీసుకెళ్లి (లేదా గ్రామ క్యాంపులో) ఉచిత 12 అంకెల భారత్ పశుధన్ చెవి పోగు & ఆరోగ్య-విలువ ధృవీకరణ పొందండి.",
+          "రాష్ట్ర/NLM బీమా నమోదు సమయంలో మండల పశువైద్య అధికారి ద్వారా దరఖాస్తు ఫారం నింపి కేవలం 15% రైతు ప్రీమియం వాటాను చెల్లించండి.",
+          "12 అంకెల చెవి పోగు నంబర్, బీమా విలువ & 1 లేదా 3 ఏళ్ల కాలపరిమితి ఉన్న అధికారిక బీమా పాలసీ బాండ్‌ను తీసుకోండి.",
+          "బీమా చేసిన పశువు వ్యాధి, పాముకాటు, ప్రమాదం లేదా ప్రకృతి వైపరీత్యంతో మరణిస్తే చెవి పోగు తీయకుండా 24 గంటల్లో VAS కు & బీమా సంస్థకు తెలిపి పోస్ట్‌మార్టం ద్వారా పూర్తి బీమా సొమ్మును పొందండి."
+        ]
+      },
+      "fees": {
+        "en": "₹0 application or ear-tagging fee. Under the restructured NLM Livestock Insurance framework, the farmer pays a uniform 15% share of the actuarial insurance premium (the remaining 85% is subsidized by Central and State Governments); earlier state sheep/goat schemes also subsidize ~75%–85% of premiums.",
+        "te": "దరఖాస్తు లేదా చెవి పోగు ట్యాగింగ్ ఫీజు ₹0. పునర్వ్యవస్థీకరించిన NLM పశువుల బీమా నిబంధనల ప్రకారం రైతు ప్రీమియంలో కేవలం 15% వాటా మాత్రమే చెల్లించాలి (మిగిలిన 85% కేంద్ర/రాష్ట్ర ప్రభుత్వాలు భరిస్తాయి)."
+      },
+      "howToPay": {
+        "en": "Pay only the 15% beneficiary premium share via the Mandal Veterinary Officer's official insurance receipt, authorized insurer UPI/e-payment link, or bank debit (for KCC/loanee animals); the 85% government subsidy is remitted directly to the empanelled insurance company.",
+        "te": "15% రైతు వాటా ప్రీమియంను మండల పశువైద్య అధికారి అధికారిక రసీదు, బీమా సంస్థ UPI/ఆన్‌లైన్ లింక్ లేదా బ్యాంకు డెబిట్ (రుణగ్రహీతలకు) ద్వారా చెల్లించండి; 85% ప్రభుత్వ సబ్సిడీ నేరుగా బీమా సంస్థకు వెళ్తుంది."
+      },
+      "whereToAvail": {
+        "en": "Online guidelines at vahd.telangana.gov.in and dahd.gov.in; physically at every Mandal Veterinary Dispensary, Village Veterinary Sub-Centre, Area Veterinary Hospital, and Telangana Sheep & Goat Development Cooperative Federation (TSGDCF) district unit.",
+        "te": "ఆన్‌లైన్ మార్గదర్శకాల కోసం vahd.telangana.gov.in మరియు dahd.gov.in; నేరుగా ప్రతి మండల పశువైద్య ఆసుపత్రి, గ్రామ పశువైద్య ఉపకేంద్రం మరియు జిల్లా గొర్రెలు & మేకల అభివృద్ధి సమాఖ్య (TSGDCF) కార్యాలయంలో పొందవచ్చు."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Livestock Insurance Parameter", "Coverage / Subsidy Rule", "Key Terms"],
+          "te": ["పశువుల బీమా అంశం", "కవరేజ్ / సబ్సిడీ నియమం", "ముఖ్య షరతులు"]
+        },
+        "rows": {
+          "en": [
+            ["Restructured NLM Premium Share", "15% Farmer Share / 85% Govt Subsidy", "Uniform across categories; 1-year or 3-year policy"],
+            ["Large Animals (Cows / Buffaloes)", "1 Animal = 1 Cattle Unit (max 5 units/family)", "Insured up to VAS-certified market value"],
+            ["Small Ruminants (Sheep / Goats / Pigs)", "10 Animals = 1 Cattle Unit (max 50 animals)", "Covers accidental, disease & calamity mortality"],
+            ["Mandatory Policy Identification", "12-Digit Bharat Pashudhan Ear-Tag (₹0)", "Claims rejected if ear-tag is missing before post-mortem"]
+          ],
+          "te": [
+            ["పునర్వ్యవస్థీకరించిన NLM ప్రీమియం వాటా", "15% రైతు వాటా / 85% ప్రభుత్వ సబ్సిడీ", "అన్ని వర్గాలకు ఏకరీతి రేటు; 1 లేదా 3 ఏళ్ల పాలసీ"],
+            ["పెద్ద పశువులు (ఆవులు / గేదెలు)", "1 పశువు = 1 యూనిట్ (కుటుంబానికి గరిష్టంగా 5)", "VAS నిర్ధారించిన మార్కెట్ విలువ మేరకు బీమా"],
+            ["చిన్న జీవాలు (గొర్రెలు / మేకలు / పందులు)", "10 జీవాలు = 1 యూనిట్ (గరిష్టంగా 50 జీవాలు)", "ప్రమాదం, వ్యాధి & విపత్తు మరణాలకు కవర్"],
+            ["తప్పనిసరి గుర్తింపు", "12 అంకెల భారత్ పశుధన్ చెవి పోగు (₹0)", "పోస్ట్‌మార్టం ముందు చెవి పోగు లేకుంటే క్లెయిమ్ రాదు"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Always take a clear close-up photo of the 12-digit ear-tag next to your animal and keep the policy copy safe on your phone; if an animal drops its plastic ear-tag while grazing, get it re-tagged and endorsed on the policy immediately by the VAS.",
+        "te": "పశువు చెవి పోగు (12 అంకెలు) స్పష్టంగా కనిపించేలా ఫోటో తీసి పాలసీ కాపీని ఫోన్‌లో భద్రపరుచుకోండి; మేత సమయంలో చెవి పోగు ఊడిపోతే వెంటనే VAS వద్ద మళ్లీ ట్యాగ్ వేయించి పాలసీలో నమోదు చేయించండి."
+      },
+      "sources": [
+        {
+          "type": "national",
+          "title": { "en": "DAHD — Restructured Livestock Insurance Scheme under National Livestock Mission (NLM)", "te": "కేంద్ర పశుసంవర్ధక శాఖ (DAHD) — జాతీయ పశుసంపద మిషన్ పశువుల బీమా పథకం" },
+          "url": "https://dahd.gov.in/schemes/programmes/national_livestock_mission",
+          "goRef": "DAHD Revised NLM Livestock Insurance Guidelines (85% Govt Subsidy / 15% Beneficiary Share)",
+          "verify": { "en": "Verify the 15% uniform farmer premium share, 5-cattle-unit household limit, and Bharat Pashudhan ear-tagging norms.", "te": "15% రైతు ప్రీమియం వాటా, కుటుంబానికి 5 యూనిట్ల పరిమితి & భారత్ పశుధన్ చెవి పోగు నిబంధనలు చూడండి." }
+        },
+        {
+          "type": "portal",
+          "title": { "en": "Telangana Veterinary & Animal Husbandry Department (VAHD)", "te": "తెలంగాణ పశుసంవర్ధక శాఖ (VAHD)" },
+          "url": "https://vahd.telangana.gov.in",
+          "goRef": "Telangana AHDD&F Dept. & TSGDCF Livestock Insurance Implementation Circulars",
+          "verify": { "en": "Check district Veterinary Dispensary schedules for ear-tagging and NLM insurance enrollment.", "te": "చెవి పోగు ట్యాగింగ్ & పశువుల బీమా నమోదు కోసం జిల్లా పశువైద్య కేంద్రాల వివరాలను చూడండి." }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "fishermen-cooperative-membership-tmatsya",
+      "deptId": "animal-husbandry",
+      "kind": "service",
+      "opportunitySector": null,
+      "category": "land-agriculture",
+      "subcategoryId": "fisheries-cooperatives-leasing",
+      "officeType": "agriculture",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "Fishermen Cooperative Society (PFCS/FWCS) Membership & Tank Lease Rights (tMatsya)",
+        "te": "మత్స్యకార సహకార సంఘం (PFCS/FWCS) సభ్యత్వం & చెరువు లీజు హక్కులు (tMatsya)"
+      },
+      "summary": {
+        "en": "Enrol in a Primary Fishermen or Fisherwomen Cooperative Society (PFCS/FWCS) or register a new society via tMatsya (tmatsya.telangana.gov.in) under the Telangana Cooperative Societies Act, 1964 to obtain your Fisheries ID card, preferential village tank fishing lease rights, free seed stocking, and ₹5 Lakh accident cover.",
+        "te": "తెలంగాణ సహకార సంఘాల చట్టం, 1964 ప్రకారం tMatsya (tmatsya.telangana.gov.in) ద్వారా ప్రాథమిక మత్స్యకార లేదా మహిళా సహకార సంఘంలో (PFCS/FWCS) సభ్యత్వం పొంది ఫిషరీస్ ID కార్డు, గ్రామ చెరువుల వేట లీజు హక్కులు, ఉచిత చేప పిల్లలు & ₹5 లక్షల ప్రమాద బీమాను పొందండి."
+      },
+      "facts": {
+        "en": [
+          { "label": "Portal / System", "value": "tmatsya.telangana.gov.in (FIFO Digital Tracking)" },
+          { "label": "Minimum Age", "value": "18+ Years (Traditional / Active Fisher Skill Test)" },
+          { "label": "Governing Act", "value": "Telangana Cooperative Societies Act, 1964 & G.O.Ms.No. 6" },
+          { "label": "Unlocked Benefits", "value": "Tank Lease Rights + Free Fish Seed + ₹5L Insurance" }
+        ],
+        "te": [
+          { "label": "పోర్టల్ / విధానం", "value": "tmatsya.telangana.gov.in (FIFO డిజిటల్ ట్రాకింగ్)" },
+          { "label": "కనీస వయసు", "value": "18+ ఏళ్లు (సంప్రదాయ మత్స్య / వేట నైపుణ్య పరీక్ష)" },
+          { "label": "వర్తించే చట్టం", "value": "తెలంగాణ సహకార సంఘాల చట్టం, 1964 & G.O.Ms.No. 6" },
+          { "label": "పొందే ప్రయోజనాలు", "value": "చెరువు లీజు హక్కులు + ఉచిత చేప పిల్లలు + ₹5L బీమా" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Residency & Age: Permanent resident of the Gram Panchayat / Municipality area where the water body is situated, aged 18 years or above, with no disqualifying membership in another active fishing society.",
+          "Community & Skill Norm: Active traditional fishermen / fisherwomen community members (such as Mudiraj, Gangaputra, Bestha, Tenugu, Mutharasi, Gundlabestha, etc., per Telangana G.O.Ms.No. 6 guidelines) who pass the mandatory swimming & net-casting skill verification test.",
+          "Tank Viability Norm: Admission of new members or registration of a new PFCS/FWCS is subject to water-spread area (hectare per member) viability norms set by the Telangana Department of Fisheries.",
+          "Required Documents: Aadhaar Card, Local Residence Proof (Voter ID/Ration Card), Caste/Community Certificate, 2 Passport Photos, Bank Passbook, and Society Admission Resolution / Form."
+        ],
+        "te": [
+          "నివాసం & వయసు: చెరువు ఉన్న గ్రామ పంచాయతీ/మున్సిపాలిటీ శాశ్వత నివాసి అయి ఉండి, 18 ఏళ్లు నిండి ఉండాలి మరియు మరే ఇతర మత్స్య సంఘంలో సభ్యత్వం ఉండకూడదు.",
+          "కుల & నైపుణ్య నిబంధన: తెలంగాణ G.O.Ms.No. 6 ప్రకారం సంప్రదాయ మత్స్యకార కులాలకు (ముదిరాజ్, గంగపుత్ర, బెస్త, తెనుగు, ముతరాసి మొ.) చెంది ఈత & వల విసరడం నైపుణ్య పరీక్షలో ఉత్తీర్ణత సాధించాలి.",
+          "చెరువు విస్తీర్ణ నియమం: కొత్త సభ్యుల చేరిక లేదా కొత్త సంఘం నమోదు అనేది మత్స్య శాఖ నిర్దేశించిన చెరువు నీటి విస్తీర్ణ (హెక్టారుకు సభ్యుల సంఖ్య) పరిమితికి లోబడి ఉంటుంది.",
+          "అవసరమైన పత్రాలు: ఆధార్ కార్డు, స్థానిక నివాస ధృవీకరణ (ఓటర్/రేషన్ కార్డు), కుల ధృవీకరణ పత్రం, 2 పాస్‌పోర్ట్ ఫోటోలు, బ్యాంకు పాస్‌బుక్ మరియు సంఘం తీర్మాన/దరఖాస్తు పత్రం."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Apply in writing to the Managing Committee of your village Primary Fishermen / Fisherwomen Cooperative Society (PFCS/FWCS) OR submit a member/society registration request online on tMatsya (tmatsya.telangana.gov.in).",
+          "If forming a new society or seeking admission under Cooperative Act provisions, the Mandal Fisheries Development Officer (FDO) checks tank water-spread viability and schedules the 3-member committee swimming and net-casting skill test.",
+          "Upon passing verification and society approval, pay the nominal statutory share capital and admission fee specified in the society's registered bylaws.",
+          "Receive your digital Fisheries Member ID Card on tMatsya/NFDB—unlocking annual tank fishing lease shares, 100% free fish/prawn seed stocking, ₹5 Lakh Group Accident Insurance, and PMMSY/IFDS subsidy eligibility."
+        ],
+        "te": [
+          "మీ గ్రామ ప్రాథమిక మత్స్యకార/మహిళా సహకార సంఘం (PFCS/FWCS) కార్యవర్గానికి లిఖితపూర్వకంగా దరఖాస్తు చేయండి లేదా tMatsya పోర్టల్ (tmatsya.telangana.gov.in) లో ఆన్‌లైన్ సభ్యత్వ నమోదు ప్రారంభించండి.",
+          "మండల మత్స్య అభివృద్ధి అధికారి (FDO) చెరువు విస్తీర్ణ అర్హతను పరిశీలించి, త్రిసభ్య కమిటీ ఆధ్వర్యంలో ఈత & వల విసరడం నైపుణ్య పరీక్ష నిర్వహిస్తారు.",
+          "తనిఖీ & సంఘం ఆమోదం తర్వాత సంఘం బైలాస్ ప్రకారం నిర్ణయించిన నామమాత్రపు షేర్ క్యాపిటల్ & ప్రవేశ రుసుము చెల్లించండి.",
+          "tMatsya/NFDB లో మీ డిజిటల్ ఫిషరీస్ మెంబర్ ID కార్డును పొందండి—దీని ద్వారా చెరువు వేట లీజు వాటా, 100% ఉచిత చేప పిల్లలు, ₹5 లక్షల ప్రమాద బీమా & PMMSY/IFDS సబ్సిడీలకు అర్హత లభిస్తుంది."
+        ]
+      },
+      "fees": {
+        "en": "₹0 portal application fee on tMatsya. Admission into an existing PFCS/FWCS requires only nominal bylaw share capital & admission fee (typically ₹10–₹110 per registered cooperative bylaws); new society registration and annual tank lease rentals follow Telangana Cooperative Societies Act / Fisheries Dept. water-spread tariff.",
+        "te": "tMatsya పోర్టల్‌లో దరఖాస్తు ఫీజు ₹0. ప్రస్తుత PFCS/FWCS లో చేరడానికి సంఘం బైలాస్ ప్రకారం నామమాత్రపు షేర్ క్యాపిటల్ & ప్రవేశ రుసుము (సాధారణంగా ₹10–₹110) మాత్రమే ఉంటుంది; కొత్త సంఘం నమోదు & వార్షిక చెరువు లీజు అద్దె తెలంగాణ సహకార చట్టం & మత్స్య శాఖ రేట్ల ప్రకారం ఉంటాయి."
+      },
+      "howToPay": {
+        "en": "No online portal fee payable on tMatsya. Statutory cooperative share capital / admission fee is paid to the PFCS/FWCS against an official numbered receipt; tank lease rentals are deposited by the society via IFMIS Cyber Treasury e-Challan (treasury.telangana.gov.in) or Gram Panchayat/Irrigation account.",
+        "te": "tMatsya లో ఆన్‌లైన్ ఫీజు చెల్లించనవసరం లేదు. చట్టబద్ధ షేర్ క్యాపిటల్/ప్రవేశ రుసుమును PFCS/FWCS వద్ద అధికారిక రసీదుతో చెల్లించాలి; చెరువు లీజు అద్దెను సంఘం IFMIS సైబర్ ట్రెజరీ ఇ-చలాన్ (treasury.telangana.gov.in) లేదా పంచాయతీ ఖాతాలో జమ చేస్తుంది."
+      },
+      "whereToAvail": {
+        "en": "Online at tmatsya.telangana.gov.in and fisheries.telangana.gov.in; physically at your village Primary Fishermen/Fisherwomen Cooperative Society (PFCS/FWCS), Mandal Fisheries Development Officer (FDO), and District Fisheries Officer (DFO — Functional Registrar of Fishermen Cooperatives).",
+        "te": "ఆన్‌లైన్‌లో tmatsya.telangana.gov.in మరియు fisheries.telangana.gov.in లో; నేరుగా గ్రామ ప్రాథమిక మత్స్యకార సహకార సంఘం (PFCS/FWCS), మండల FDO మరియు జిల్లా మత్స్య అధికారి (DFO — సహకార సంఘాల ఫంక్షనల్ రిజిస్ట్రార్) కార్యాలయంలో పొందవచ్చు."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["PFCS / tMatsya Service", "Fee / Norm", "Authority & Timeline"],
+          "te": ["PFCS / tMatsya సేవ", "ఫీజు / నిబంధన", "అధికారి & గడువు"]
+        },
+        "rows": {
+          "en": [
+            ["tMatsya Individual / Society Online Registration", "₹0 (FIFO transparent queue)", "DFO / Mandal FDO verification"],
+            ["PFCS / FWCS Member Share Capital & Admission", "Nominal per Bylaws (typ. ₹10–₹110)", "PFCS Managing Committee / DFO"],
+            ["Skill Test (Swimming & Net-Casting)", "₹0 (Mandatory 3-member panel check)", "Mandal FDO + Revenue + Police/Society"],
+            ["Village Tank Fishing Lease Allotment", "Preferential allotment to local PFCS", "Gram Panchayat / Irrigation + DFO"]
+          ],
+          "te": [
+            ["tMatsya వ్యక్తిగత / సంఘం ఆన్‌లైన్ నమోదు", "₹0 (FIFO పారదర్శక క్యూ)", "DFO / మండల FDO తనిఖీ"],
+            ["PFCS / FWCS సభ్యత్వ షేర్ క్యాపిటల్", "బైలాస్ ప్రకారం నామమాత్రం (₹10–₹110)", "PFCS కార్యవర్గం / DFO"],
+            ["నైపుణ్య పరీక్ష (ఈత & వల విసరడం)", "₹0 (త్రిసభ్య కమిటీ తనిఖీ తప్పనిసరి)", "మండల FDO + రెవెన్యూ + పోలీస్/సంఘం"],
+            ["గ్రామ చెరువు చేపల వేట లీజు కేటాయింపు", "స్థానిక PFCS కు తొలి ప్రాధాన్యత", "గ్రామ పంచాయతీ / నీటిపారుదల + DFO"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "If an existing PFCS refuses to accept your membership application despite tank availability, you can appeal directly to the District Fisheries Officer (who acts as Functional Registrar under the 1964 Cooperative Act) or submit an online grievance via tMatsya FIFO tracking.",
+        "te": "చెరువు విస్తీర్ణం ఉన్నా స్థానిక PFCS మీ సభ్యత్వ దరఖాస్తును స్వీకరించకపోతే, 1964 సహకార చట్టం కింద ఫంక్షనల్ రిజిస్ట్రార్ అయిన జిల్లా మత్స్య అధికారి (DFO) కు నేరుగా అప్పీల్ చేయవచ్చు లేదా tMatsya FIFO లో ఫిర్యాదు నమోదు చేయవచ్చు."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": { "en": "Telangana tMatsya Portal — Fishermen & Society Registration (FIFO System)", "te": "తెలంగాణ tMatsya పోర్టల్ — మత్స్యకారులు & సహకార సంఘాల నమోదు" },
+          "url": "https://tmatsya.telangana.gov.in",
+          "goRef": "Telangana Dept. of Fisheries Web-Based Information Management System (tMatsya)",
+          "verify": { "en": "Register Individuals, Groups, PFCS/FWCS, and DFCS, and track application status in FIFO queue.", "te": "వ్యక్తులు, గ్రూపులు, PFCS/FWCS & DFCS నమోదు మరియు FIFO స్థితిని తనిఖీ చేయండి." }
+        },
+        {
+          "type": "act",
+          "title": { "en": "Telangana Cooperative Societies Act, 1964 & Fisheries Leasing Policy (G.O.Ms.No. 6)", "te": "తెలంగాణ సహకార సంఘాల చట్టం, 1964 & చెరువుల లీజు విధానం (G.O.Ms.No. 6)" },
+          "url": "https://goir.telangana.gov.in",
+          "goRef": "Telangana Cooperative Societies Act, 1964 (Act 7 of 1964) & AHDD&F G.O.Ms.No. 6 (PFCS Membership & Tank Viability)",
+          "verify": { "en": "Verify PFCS member eligibility, swimming/net-casting skill test rules, and tank water-spread area norms.", "te": "PFCS సభ్యత్వ అర్హత, ఈత/వల పరీక్ష నియమాలు & చెరువు విస్తీర్ణ నిబంధనలను పరిశీలించండి." }
+        },
+        {
+          "type": "portal",
+          "title": { "en": "Telangana Department of Fisheries Official Portal", "te": "తెలంగాణ మత్స్య శాఖ అధికారిక పోర్టల్" },
+          "url": "https://fisheries.telangana.gov.in",
+          "goRef": "Department of Fisheries, Govt. of Telangana — Cooperative & Welfare Wing",
+          "verify": { "en": "Access district DFO directories, PFCS bylaws guidance, and annual seed stocking dashboards.", "te": "జిల్లా DFO వివరాలు, సహకార సంఘాల మార్గదర్శకాలు & చేప పిల్లల డాష్‌బోర్డులను చూడండి." }
+        }
+      ],
+      "related": []
+    }
+  ]
+}

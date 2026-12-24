@@ -1,0 +1,990 @@
+{
+  "deptId": "energy",
+  "deptNum": "10",
+  "deptName": {
+    "en": "Energy Department (TGSPDCL, TGNPDCL & TGREDCO)",
+    "te": "ఇంధన శాఖ (TGSPDCL, TGNPDCL & TGREDCO)"
+  },
+  "portal": "https://energy.telangana.gov.in",
+  "helpline": "1912 (24×7 Power) · 1800-425-0028 (TGNPDCL)",
+  "officialOverview": {
+    "en": "The Telangana Energy Department oversees electricity distribution through TGSPDCL (southern and central districts) and TGNPDCL (northern districts), electrical safety licensing through the Chief Electrical Inspector to Government (CEIG), and renewable energy, energy conservation, and EV charging infrastructure through TGREDCO. Citizens can access domestic welfare like 200 units free power under Gruha Jyothi, 24×7 free farm power and free transformer replacement, rooftop solar subsidies, commercial EV charging station permits, PM-KUSUM solar farm income schemes, and electrical contractor or wireman licences.",
+    "te": "తెలంగాణ ఇంధన శాఖ రాష్ట్రంలోని దక్షిణ, మధ్య జిల్లాలకు TGSPDCL ద్వారా మరియు ఉత్తర జిల్లాలకు TGNPDCL ద్వారా విద్యుత్ సరఫరాను, CEIG ద్వారా విద్యుత్ భద్రతా లైసెన్సులను, మరియు TGREDCO ద్వారా పునరుత్పాదక ఇంధనం, ఇంధన పొదుపు, EV ఛార్జింగ్ స్టేషన్ల మౌలిక వసతులను నిర్వహిస్తుంది. గృహ జ్యోతి 200 యూనిట్ల ఉచిత విద్యుత్, రైతులకు 24×7 ఉచిత వ్యవసాయ విద్యుత్ మరియు ఉచిత ట్రాన్స్‌ఫార్మర్ మార్పిడి, రూఫ్‌టాప్ సోలార్ సబ్సిడీలు, కమర్షియల్ EV ఛార్జింగ్ స్టేషన్ అనుమతులు, PM-KUSUM సోలార్ ఆదాయ పథకాలు, అలాగే ఎలక్ట్రికల్ కాంట్రాక్టర్, వైర్‌మ్యాన్ లైసెన్సులను పౌరులు పొందవచ్చు."
+  },
+  "existingUpgrades": {
+    "gruha-jyothi": {
+      "kind": "welfare",
+      "fees": {
+        "en": "₹0 (Free) — 100% subsidy for domestic electricity consumption up to 200 units per month (zero bill); standard slab tariff applies to full consumption if monthly usage exceeds 200 units.",
+        "te": "₹0 (ఉచితం) — నెలకు 200 యూనిట్ల వరకు గృహ విద్యుత్ వినియోగానికి 100% రాయితీ (జీరో బిల్లు); నెలకు 200 యూనిట్లు దాటితే మొత్తం వినియోగానికి సాధారణ టారిఫ్ చార్జీలు వర్తిస్తాయి."
+      },
+      "howToPay": {
+        "en": "No payment required when consumption is within 200 units/month (state subsidy reimbursed directly to TGSPDCL/TGNPDCL). If usage exceeds 200 units, pay via TGSPDCL/TGNPDCL portal, T-Wallet, UPI, MeeSeva, or authorized bill counters.",
+        "te": "నెలకు 200 యూనిట్ల లోపు వినియోగానికి ఎటువంటి చెల్లింపు అవసరం లేదు (ప్రభుత్వం నేరుగా TGSPDCL/TGNPDCL కు రాయితీని చెల్లిస్తుంది). 200 యూనిట్లు దాటితే TGSPDCL/TGNPDCL పోర్టల్, T-Wallet, UPI, మీసేవ లేదా బిల్ కౌంటర్లలో చెల్లించాలి."
+      },
+      "whereToAvail": {
+        "en": "Apply/verify through Praja Palana Municipal Ward Offices, Gram Sabhas, Mandal Praja Parishad Offices (MPDO), or link Ration Card & Aadhaar at your local TGSPDCL / TGNPDCL Customer Service Centre (CSC) / Section Office.",
+        "te": "ప్రజా పాలన మున్సిపల్ వార్డు కార్యాలయాలు, గ్రామ సభలు, మండల ప్రజా పరిషత్ కార్యాలయాలు (MPDO) లేదా మీ స్థానిక TGSPDCL / TGNPDCL కస్టమర్ సర్వీస్ సెంటర్ (CSC) / సెక్షన్ ఆఫీసులో రేషన్ కార్డు మరియు ఆధార్ లింక్ చేసి పొందవచ్చు."
+      },
+      "goRef": "G.O.Ms.No. 7, Energy (Power.I) Department dated 26.02.2024 & G.O.Ms.No. 6 dated 16.02.2024"
+    },
+    "pm-surya-ghar-solar": {
+      "kind": "welfare",
+      "fees": {
+        "en": "Central Financial Assistance (subsidy): ₹30,000 for 1 kW, ₹60,000 for 2 kW, and ₹78,000 maximum for 3 kW and above. Standard LT net-metering application fee is ₹2,500 (waived for eligible residential promotional windows up to 10 kWp per DISCOM circulars).",
+        "te": "కేంద్ర ఆర్థిక సహాయం (సబ్సిడీ): 1 kW కు ₹30,000, 2 kW కు ₹60,000, మరియు 3 kW ఆపై సామర్థ్యానికి గరిష్టంగా ₹78,000. సాధారణ LT నెట్-మీటరింగ్ దరఖాస్తు ఫీజు ₹2,500 (DISCOM సర్క్యులర్ల ప్రకారం 10 kWp వరకు నివాస ప్రోత్సాహక కాలంలో మినహాయింపు ఉంటుంది)."
+      },
+      "howToPay": {
+        "en": "₹0 portal registration fee on pmsuryaghar.gov.in; subsidy is credited directly to the consumer's bank account via DBT after commissioning. Any applicable DISCOM net-meter/inspection charge is paid online through the TGSPDCL/TGNPDCL consumer portal via UPI, Netbanking, or Debit/Credit Card.",
+        "te": "pmsuryaghar.gov.in పోర్టల్‌లో రిజిస్ట్రేషన్ ఫీజు ₹0; ప్లాంట్ కమిషనింగ్ తర్వాత సబ్సిడీ నేరుగా DBT ద్వారా వినియోగదారుని బ్యాంకు ఖాతాలో జమ అవుతుంది. వర్తించే DISCOM నెట్-మీటర్/తనిఖీ ఫీజులను TGSPDCL/TGNPDCL పోర్టల్‌లో UPI, నెట్‌బ్యాంకింగ్ లేదా కార్డు ద్వారా ఆన్‌లైన్‌లో చెల్లించాలి."
+      },
+      "whereToAvail": {
+        "en": "National Portal: https://pmsuryaghar.gov.in, coordinated locally with TGSPDCL (https://www.tgsouthernpower.org), TGNPDCL (https://tgnpdcl.com), and TGREDCO (https://tgredco.telangana.gov.in) empanelled vendors and local DISCOM Sub-Division / Section Offices.",
+        "te": "జాతీయ పోర్టల్: https://pmsuryaghar.gov.in ద్వారా మరియు స్థానికంగా TGSPDCL (https://www.tgsouthernpower.org), TGNPDCL (https://tgnpdcl.com), TGREDCO (https://tgredco.telangana.gov.in) ఎంపానెల్డ్ వెండర్లు మరియు DISCOM సబ్-డివిజన్ / సెక్షన్ కార్యాలయాల ద్వారా పొందవచ్చు."
+      },
+      "goRef": "PM Surya Ghar: Muft Bijli Yojana (MNRE Guidelines 2024) & TGERC Regulation No. 1 of 2025"
+    },
+    "new-electricity-connection": {
+      "kind": "service",
+      "fees": {
+        "en": "Minimum sanctioned load rules: 2 kW for Single-Phase and 5 kW for Three-Phase. Upfront charges (application fee + development charges + security deposit): approx. ₹2,825 for Domestic Single Phase (2 kW, registered deed; ~₹3,625 notary), ₹7,025 for Domestic Three Phase (5 kW), ₹4,045 for Commercial Single Phase (2 kW), and ₹10,050 for Commercial Three Phase (5 kW), plus MeeSeva service charge if applied via MeeSeva.",
+        "te": "కనీస లోడ్ నియమాలు: సింగిల్ ఫేజ్‌కు 2 kW మరియు త్రీ ఫేజ్‌కు 5 kW. ప్రాథమిక చార్జీలు (దరఖాస్తు ఫీజు + డెవలప్‌మెంట్ చార్జీలు + సెక్యూరిటీ డిపాజిట్): డొమెస్టిక్ సింగిల్ ఫేజ్ (2 kW) కు సుమారు ₹2,825 (నోటరీ అయితే ~₹3,625), డొమెస్టిక్ త్రీ ఫేజ్ (5 kW) కు ₹7,025, కమర్షియల్ సింగిల్ ఫేజ్ (2 kW) కు ₹4,045, కమర్షియల్ త్రీ ఫేజ్ (5 kW) కు ₹10,050 (మీసేవ ద్వారా అయితే అదనపు సేవా రుసుము)."
+      },
+      "howToPay": {
+        "en": "Pay dynamically generated estimation challan online via TGSPDCL/TGNPDCL Consumer Portal (UPI, Netbanking, Debit/Credit Card), T-Wallet, TG-iPASS (for industrial/commercial), or by Cash/UPI/Card at MeeSeva Centres and DISCOM Customer Service Centres (CSC).",
+        "te": "ఆన్‌లైన్‌లో రూపొందించబడిన అంచనా చలానాను TGSPDCL/TGNPDCL పోర్టల్‌లో UPI, నెట్‌బ్యాంకింగ్, డెబిట్/క్రెడిట్ కార్డు ద్వారా, T-Wallet, TG-iPASS (పరిశ్రమల కోసం), లేదా మీసేవ / DISCOM కస్టమర్ సర్వీస్ సెంటర్ (CSC) లలో నగదు/UPI/కార్డు ద్వారా చెల్లించవచ్చు."
+      },
+      "whereToAvail": {
+        "en": "Online via TGSPDCL (https://www.tgsouthernpower.org), TGNPDCL (https://tgnpdcl.com), or TG-iPASS (for commercial/industrial); offline/assisted at any Telangana MeeSeva Centre or local DISCOM Customer Service Centre (CSC) / ADE Section Office.",
+        "te": "ఆన్‌లైన్‌లో TGSPDCL (https://www.tgsouthernpower.org), TGNPDCL (https://tgnpdcl.com) లేదా TG-iPASS పోర్టల్ ద్వారా; ఆఫ్‌లైన్‌లో తెలంగాణలోని ఏదైనా మీసేవ కేంద్రం లేదా స్థానిక DISCOM కస్టమర్ సర్వీస్ సెంటర్ (CSC) / ADE సెక్షన్ కార్యాలయంలో పొందవచ్చు."
+      },
+      "goRef": "Electricity Act 2003 (Section 43) & TGERC Standards of Performance / TGSPDCL & TGNPDCL Schedule of Charges"
+    },
+    "electricity-meter-title-transfer": {
+      "kind": "service",
+      "fees": {
+        "en": "LT statutory application/processing fee is ₹25 + 18% GST (₹29.50), plus ₹100 non-judicial stamp paper for the Indemnity Bond and MeeSeva user charge (approx. ₹35–₹45 if filed at MeeSeva). All pending consumption arrears on the connection must be cleared before transfer.",
+        "te": "LT నామమాత్రపు దరఖాస్తు ఫీజు ₹25 + 18% GST (₹29.50), అలాగే ఇండెమ్నిటీ బాండ్ కోసం ₹100 నాన్-జుడీషియల్ స్టాంప్ పేపర్ మరియు మీసేవ యూజర్ చార్జీ (మీసేవలో దరఖాస్తు చేస్తే సుమారు ₹35–₹45). పేరు మార్పిడికి ముందు పాత విద్యుత్ బకాయిలన్నీ పూర్తిగా చెల్లించి ఉండాలి."
+      },
+      "howToPay": {
+        "en": "Pay application fee and any pending arrears online through the TGSPDCL/TGNPDCL Consumer Portal (UPI, Netbanking, Card), T-Wallet, or via Cash/UPI/Card at MeeSeva Centres and DISCOM Customer Service Centres (CSC).",
+        "te": "దరఖాస్తు ఫీజు మరియు పాత బకాయిలను TGSPDCL/TGNPDCL పోర్టల్‌లో UPI, నెట్‌బ్యాంకింగ్, కార్డు ద్వారా, T-Wallet లేదా మీసేవ / DISCOM కస్టమర్ సర్వీస్ సెంటర్ (CSC) లలో నగదు/UPI/కార్డు ద్వారా చెల్లించవచ్చు."
+      },
+      "whereToAvail": {
+        "en": "Online via TGSPDCL (https://www.tgsouthernpower.org) or TGNPDCL (https://tgnpdcl.com) under 'Existing Services / Title Transfer', or in person at MeeSeva Centres and the jurisdictional DISCOM Customer Service Centre (CSC) / ERO Office.",
+        "te": "ఆన్‌లైన్‌లో TGSPDCL (https://www.tgsouthernpower.org) లేదా TGNPDCL (https://tgnpdcl.com) లో 'Title Transfer' విభాగంలో లేదా మీసేవ కేంద్రాలు మరియు స్థానిక DISCOM కస్టమర్ సర్వీస్ సెంటర్ (CSC) / ERO కార్యాలయంలో పొందవచ్చు."
+      },
+      "goRef": "TGERC General Terms and Conditions of Supply (GTCS) — Clause 5 (Transfer of Service Connection)"
+    },
+    "electricity-bill-outage-1912": {
+      "kind": "service",
+      "fees": {
+        "en": "₹0 (Free) to file outage complaints on 1912, lodge billing/meter disputes, or escalate to CGRF and Vidyut Ombudsman. Bill payments carry ₹0 extra charge on DISCOM UPI/Netbanking/T-Wallet (standard RBI/PG charges may apply on certain credit cards). Disputed meter testing carries a nominal refundable test fee if the meter is found faulty.",
+        "te": "1912 లో విద్యుత్ అంతరాయం ఫిర్యాదు చేయడానికి, బిల్లు వివాదాలు నమోదు చేయడానికి మరియు CGRF / విద్యుత్ అంబుడ్స్‌మన్‌కు అప్పీల్ చేయడానికి ₹0 (ఉచితం). DISCOM పోర్టల్‌లో UPI/నెట్‌బ్యాంకింగ్/T-Wallet ద్వారా బిల్లు చెల్లింపునకు అదనపు చార్జీ లేదు (మీటర్ పరీక్షకు నామమాత్రపు ఫీజు వర్తిస్తుంది, మీటర్ లోపం ఉంటే వాపసు ఇస్తారు)."
+      },
+      "howToPay": {
+        "en": "Pay monthly bills via TGSPDCL/TGNPDCL official portals and mobile apps (UPI, Netbanking, Cards), T-Wallet, MeeSeva Centres, Bill Desk / BBPS apps, or DISCOM ERO Cash/UPI counters. No fee for 1912, CGRF, or Vidyut Ombudsman appeals.",
+        "te": "నెలవారీ బిల్లులను TGSPDCL/TGNPDCL అధికారిక వెబ్‌సైట్లు మరియు మొబైల్ యాప్‌లు (UPI, నెట్‌బ్యాంకింగ్, కార్డులు), T-Wallet, మీసేవ కేంద్రాలు, BBPS యాప్‌లు లేదా ERO కౌంటర్లలో చెల్లించవచ్చు. 1912, CGRF మరియు విద్యుత్ అంబుడ్స్‌మన్ ఫిర్యాదులకు ఎటువంటి ఫీజు లేదు."
+      },
+      "whereToAvail": {
+        "en": "24×7 Toll-Free Helpline 1912 or 1800-425-0028 (TGNPDCL); Online portals https://www.tgsouthernpower.org, https://tgnpdcl.com; Escalation at CGRF (https://webportal.tgsouthernpower.org/CGRF/) and Telangana Vidyut Ombudsman (https://tgvidyutombudsman.org).",
+        "te": "24×7 టోల్-ఫ్రీ హెల్ప్‌లైన్ 1912 లేదా 1800-425-0028 (TGNPDCL); ఆన్‌లైన్ పోర్టల్స్ https://www.tgsouthernpower.org, https://tgnpdcl.com; తదుపరి అప్పీల్ కోసం CGRF (https://webportal.tgsouthernpower.org/CGRF/) మరియు తెలంగాణ విద్యుత్ అంబుడ్స్‌మన్ (https://tgvidyutombudsman.org) వద్ద పొందవచ్చు."
+      },
+      "goRef": "Electricity Act 2003 (Section 42(5)–(7)) & TGERC Consumer Grievance Redressal Forum and Vidyut Ombudsman Regulations"
+    }
+  },
+  "items": [
+    {
+      "id": "pm-kusum-solar-power-plants-component-a",
+      "deptId": "energy",
+      "kind": "opportunity",
+      "opportunitySector": "farming-agri",
+      "category": "opportunities-schemes",
+      "subcategoryId": "solar-power-generation",
+      "officeType": "agriculture",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "PM-KUSUM Component-A: Farmer Decentralized Solar Power Plants (Earn via 25-Year DISCOM PPA)",
+        "te": "PM-KUSUM కాంపోనెంట్-A: రైతు వికేంద్రీకృత సౌర విద్యుత్ ప్లాంట్లు (25 ఏళ్ల PPA ద్వారా ఆదాయం)"
+      },
+      "summary": {
+        "en": "Individual farmers, farmer producer organizations (FPOs), cooperatives, panchayats, or developers can set up 500 kW to 2 MW grid-connected solar plants on barren or agricultural land within 5 km of a 33/11 kV substation and sell power to TGSPDCL/TGNPDCL under a 25-year Power Purchase Agreement (PPA) at TGERC's ₹3.13/kWh tariff.",
+        "te": "రైతులు, FPOలు, సహకార సంఘాలు, పంచాయతీలు లేదా డెవలపర్లు 33/11 kV సబ్‌స్టేషన్‌కు 5 కి.మీ. పరిధిలోని బీడు లేదా వ్యవసాయ భూమిలో 500 kW నుండి 2 MW వరకు సోలార్ పవర్ ప్లాంట్లు ఏర్పాటు చేసి, 25 ఏళ్ల PPA ఒప్పందంతో TGERC నిర్ణయించిన యూనిట్‌కు ₹3.13 చొప్పున TGSPDCL/TGNPDCL కు విద్యుత్ అమ్మి ఆదాయం పొందవచ్చు."
+      },
+      "facts": {
+        "en": [
+          { "label": "Plant Capacity", "value": "500 kW to 2 MW per project (within 5 km of 33/11 kV substation)" },
+          { "label": "Power Sale Tariff", "value": "₹3.13/kWh TGERC levelized tariff under 25-year PPA + 50% net SGST & 100% duty exemption" },
+          { "label": "Apply Mode", "value": "Online via TGREDCO EoI / Single-Window Portal" },
+          { "label": "Nodal Agency", "value": "TGREDCO · PBI ₹0.40/kWh to DISCOM for first 5 years" }
+        ],
+        "te": [
+          { "label": "ప్లాంట్ సామర్థ్యం", "value": "ప్రాజెక్టుకు 500 kW నుండి 2 MW (33/11 kV సబ్‌స్టేషన్‌కు 5 కి.మీ. లోపు)" },
+          { "label": "విద్యుత్ విక్రయ ధర", "value": "25 ఏళ్ల PPA కింద యూనిట్‌కు ₹3.13 TGERC టారిఫ్ + 50% నెట్ SGST & 100% డ్యూటీ మినహాయింపు" },
+          { "label": "దరఖాస్తు విధానం", "value": "TGREDCO EoI / సింగిల్-విండో పోర్టల్ ద్వారా ఆన్‌లైన్" },
+          { "label": "నోడల్ ఏజెన్సీ", "value": "TGREDCO · మొదటి 5 ఏళ్లు DISCOM కు ₹0.40/యూనిట్ PBI ప్రోత్సాహకం" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Individual farmers, groups of farmers, cooperatives, Panchayats, FPOs, or Water User Associations (WUAs) owning barren, fallow, or agricultural land in Telangana.",
+          "Farmers unable to invest capital directly may lease their land to a selected Solar Power Generator (SPG) / developer for steady annual lease income.",
+          "Proposed land must be within 5 km radius of an existing 33/11 kV TGSPDCL or TGNPDCL substation with sufficient evacuation capacity.",
+          "Required documents: Land ownership passbook / Dharani / Bhu Bharati record, Aadhaar & PAN, bank details, substation proximity certificate, and lease agreement (if developer-operated)."
+        ],
+        "te": [
+          "తెలంగాణలో బీడు, సాగుకు పనికిరాని లేదా వ్యవసాయ భూమి కలిగి ఉన్న వ్యక్తిగత రైతులు, రైతు సంఘాలు, సహకార సంఘాలు, పంచాయతీలు, FPOలు లేదా నీటి వినియోగదారుల సంఘాలు (WUA) అర్హులు.",
+          "స్వయంగా పెట్టుబడి పెట్టలేని రైతులు తమ భూమిని సోలార్ పవర్ డెవలపర్లకు లీజుకు ఇచ్చి స్థిరమైన వార్షిక లీజు ఆదాయం పొందవచ్చు.",
+          "ప్రతిపాదిత భూమి TGSPDCL లేదా TGNPDCL యొక్క 33/11 kV సబ్‌స్టేషన్‌కు 5 కి.మీ. వ్యాసార్థంలో ఉండాలి మరియు గ్రిడ్ సామర్థ్యం అందుబాటులో ఉండాలి.",
+          "అవసరమైన పత్రాలు: భూమి పట్టాదారు పాస్‌బుక్ / ధరణి (భూ భారతి) రికార్డు, ఆధార్ మరియు పాన్ కార్డు, బ్యాంకు ఖాతా వివరాలు, సబ్‌స్టేషన్ దూర ధృవీకరణ, మరియు లీజు ఒప్పందం (డెవలపర్ అయితే)."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Step 1: Check substation-wise available solar capacity notified by TGREDCO / TGSPDCL / TGNPDCL on the TGREDCO portal and respond to the active Expression of Interest (EoI).",
+          "Step 2: Register online on the TGREDCO portal, upload land records, substation distance details, and project proposal (500 kW to 2 MW).",
+          "Step 3: Pay applicable TGREDCO processing/registration fee and submit earnest money / performance bank guarantee as specified in the EoI.",
+          "Step 4: Obtain Letter of Award (LoA), sign the 25-year PPA with TGSPDCL or TGNPDCL, commission the plant, and receive monthly payments for injected solar units."
+        ],
+        "te": [
+          "దశ 1: TGREDCO పోర్టల్‌లో TGREDCO / TGSPDCL / TGNPDCL ప్రకటించిన సబ్‌స్టేషన్ వారీ సోలార్ సామర్థ్యం మరియు యాక్టివ్ EoI నోటిఫికేషన్‌ను పరిశీలించండి.",
+          "దశ 2: TGREDCO పోర్టల్‌లో ఆన్‌లైన్‌లో నమోదు చేసుకుని, భూమి పత్రాలు, సబ్‌స్టేషన్ దూరం వివరాలు మరియు 500 kW–2 MW ప్రాజెక్ట్ ప్రతిపాదనను అప్‌లోడ్ చేయండి.",
+          "దశ 3: EoI నిబంధనల ప్రకారం TGREDCO ప్రాసెసింగ్ ఫీజు మరియు పనితీరు బ్యాంక్ గ్యారెంటీ (PBG) సమర్పించండి.",
+          "దశ 4: లెటర్ ఆఫ్ అవార్డ్ (LoA) పొంది, TGSPDCL లేదా TGNPDCL తో 25 ఏళ్ల PPA పై సంతకం చేసి, ప్లాంట్ ప్రారంభించిన తర్వాత నెలవారీ విద్యుత్ అమ్మకం ఆదాయం పొందండి."
+        ]
+      },
+      "fees": {
+        "en": "No upfront capital subsidy under Component-A (revenue is earned via 25-year PPA at TGERC ₹3.13/kWh tariff). TGREDCO EoI application/processing fees and Performance Bank Guarantee (PBG) apply per active tender notification; Telangana Clean & Green Energy Policy 2025 grants 50% net SGST reimbursement on COD, 100% electricity duty exemption, and stamp duty/NOC waivers.",
+        "te": "కాంపోనెంట్-A కింద నేరుగా మూలధన సబ్సిడీ ఉండదు (TGERC ₹3.13/యూనిట్ టారిఫ్‌తో 25 ఏళ్ల PPA ద్వారా ఆదాయం లభిస్తుంది). TGREDCO EoI దరఖాస్తు/ప్రాసెసింగ్ ఫీజులు మరియు బ్యాంక్ గ్యారెంటీ టెండర్ నిబంధనల ప్రకారం వర్తిస్తాయి; తెలంగాణ క్లీన్ అండ్ గ్రీన్ ఎనర్జీ పాలసీ 2025 కింద 50% నెట్ SGST రీయింబర్స్‌మెంట్, 100% విద్యుత్ సుంకం మినహాయింపు మరియు స్టాంప్ డ్యూటీ మినహాయింపు లభిస్తాయి."
+      },
+      "howToPay": {
+        "en": "Remit TGREDCO EoI processing fees via Online Payment Gateway (NEFT/RTGS/Netbanking) or Demand Draft as notified in the TGREDCO EoI document; DISCOM pays monthly solar energy bills directly to the plant owner's bank account via RTGS/NEFT.",
+        "te": "TGREDCO EoI ప్రాసెసింగ్ ఫీజులను TGREDCO నోటిఫికేషన్ ప్రకారం ఆన్‌లైన్ పేమెంట్ గేట్‌వే (NEFT/RTGS/నెట్‌బ్యాంకింగ్) లేదా డిమాండ్ డ్రాఫ్ట్ ద్వారా చెల్లించాలి; DISCOM నెలవారీ విద్యుత్ బిల్లులను నేరుగా ప్లాంట్ యజమాని బ్యాంకు ఖాతాకు RTGS/NEFT ద్వారా జమ చేస్తుంది."
+      },
+      "whereToAvail": {
+        "en": "Online: https://tgredco.telangana.gov.in and https://pmkusum.mnre.gov.in; Offline coordination: TGREDCO Head Office (Basheerbagh, Hyderabad), District TGREDCO Offices, and TGSPDCL / TGNPDCL Circle Offices.",
+        "te": "ఆన్‌లైన్: https://tgredco.telangana.gov.in మరియు https://pmkusum.mnre.gov.in; ఆఫ్‌లైన్ సంప్రదింపులు: TGREDCO ప్రధాన కార్యాలయం (బషీర్‌బాగ్, హైదరాబాద్), జిల్లా TGREDCO కార్యాలయాలు మరియు TGSPDCL / TGNPDCL సర్కిల్ కార్యాలయాలు."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Parameter", "Rate / Incentive", "Notes / Limit"],
+          "te": ["అంశం", "రేటు / ప్రోత్సాహకం", "వివరాలు / పరిమితి"]
+        },
+        "rows": {
+          "en": [
+            ["Plant Capacity Range", "500 kW – 2 MW", "Within 5 km of 33/11 kV substation"],
+            ["PPA Tariff (TGERC)", "₹3.13 / kWh", "25-year guaranteed purchase by DISCOM"],
+            ["DISCOM PBI Incentive", "₹0.40 / kWh", "Paid to DISCOM by MNRE for first 5 years"],
+            ["State Policy Incentives", "50% Net SGST + 100% Duty Waiver", "Under Telangana Clean & Green Energy Policy 2025"]
+          ],
+          "te": [
+            ["ప్లాంట్ సామర్థ్యం పరిధి", "500 kW – 2 MW", "33/11 kV సబ్‌స్టేషన్‌కు 5 కి.మీ. లోపు"],
+            ["PPA టారిఫ్ (TGERC)", "₹3.13 / యూనిట్", "DISCOM ద్వారా 25 ఏళ్ల కొనుగోలు ఒప్పందం"],
+            ["DISCOM PBI ప్రోత్సాహకం", "₹0.40 / యూనిట్", "మొదటి 5 ఏళ్లు MNRE ద్వారా DISCOM కు"],
+            ["రాష్ట్ర పాలసీ ప్రోత్సాహకాలు", "50% నెట్ SGST + 100% డ్యూటీ మినహాయింపు", "తెలంగాణ క్లీన్ & గ్రీన్ ఎనర్జీ పాలసీ 2025 కింద"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Verify spare transformer capacity at your nearest 33/11 kV substation before finalizing land; farmers who lack capital can earn zero-risk annual lease income by partnering with a developer while retaining land ownership.",
+        "te": "భూమిని ఖరారు చేసే ముందు సమీప 33/11 kV సబ్‌స్టేషన్‌లో ఖాళీ సామర్థ్యం ఉందో లేదో సరిచూసుకోండి; పెట్టుబడి లేని రైతులు భూమి యాజమాన్యాన్ని నిలుపుకుంటూ డెవలపర్‌కు లీజుకు ఇచ్చి స్థిర ఆదాయం పొందవచ్చు."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": { "en": "TGREDCO — PM-KUSUM Component-A State Nodal Agency", "te": "TGREDCO — PM-KUSUM కాంపోనెంట్-A రాష్ట్ర నోడల్ ఏజెన్సీ" },
+          "url": "https://tgredco.telangana.gov.in",
+          "goRef": "G.O.Ms.No. 2, Energy (Power.I) Dept dated 11.01.2025 (Clean & Green Energy Policy) & TGERC Levelized Tariff Order",
+          "verify": { "en": "Check active Component-A EoIs, substation capacity lists, and state solar incentives.", "te": "కాంపోనెంట్-A EoIలు, సబ్‌స్టేషన్ సామర్థ్య జాబితాలు మరియు రాష్ట్ర ప్రోత్సాహకాలను పరిశీలించండి." }
+        },
+        {
+          "type": "national",
+          "title": { "en": "MNRE PM-KUSUM National Portal", "te": "MNRE PM-KUSUM జాతీయ పోర్టల్" },
+          "url": "https://pmkusum.mnre.gov.in",
+          "goRef": "MNRE PM-KUSUM Operational Guidelines (Components A, B & C)",
+          "verify": { "en": "Verify national scheme guidelines, capacity caps, and PBI rules.", "te": "జాతీయ పథకం మార్గదర్శకాలు మరియు సామర్థ్య పరిమితులను నిర్ధారించుకోండి." }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "pm-kusum-solar-agricultural-pumps",
+      "deptId": "energy",
+      "kind": "opportunity",
+      "opportunitySector": "farming-agri",
+      "category": "land-agriculture",
+      "subcategoryId": "solar-agri-pumps",
+      "officeType": "agriculture",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "PM-KUSUM Components B & C: Subsidized Solar Agricultural Pumps & Surplus Power Sale",
+        "te": "PM-KUSUM కాంపోనెంట్స్ B & C: రాయితీపై సౌర వ్యవసాయ పంపులు & అదనపు విద్యుత్ అమ్మకం"
+      },
+      "summary": {
+        "en": "Farmers can install standalone solar water pumps up to 7.5 HP (Component-B) or solarize existing grid-connected agri pumps (Component-C) with 60% combined subsidy (30% Central + 30% State share), financing the remaining 40% via bank loans and earning extra income by feeding surplus solar power to the grid under Component-C.",
+        "te": "రైతులు 7.5 HP వరకు స్వతంత్ర సౌర నీటి పంపులను (కాంపోనెంట్-B) ఏర్పాటు చేసుకోవచ్చు లేదా ఇప్పటికే ఉన్న గ్రిడ్-కనెక్టెడ్ వ్యవసాయ పంపులను సౌరశక్తితో అనుసంధానించవచ్చు (కాంపోనెంట్-C). దీనికి 60% మొత్తం సబ్సిడీ (30% కేంద్ర + 30% రాష్ట్ర వాటా) లభిస్తుంది; మిగిలిన 40% బ్యాంకు రుణం ద్వారా పొందవచ్చు మరియు కాంపోనెంట్-C లో అదనపు విద్యుత్‌ను గ్రిడ్‌కు అమ్మి ఆదాయం పొందవచ్చు."
+      },
+      "facts": {
+        "en": [
+          { "label": "Combined Subsidy", "value": "60% of benchmark cost (30% MNRE Central CFA + 30% State Share)" },
+          { "label": "Pump Capacity", "value": "Up to 7.5 HP (Component-B standalone; Component-C grid solarization)" },
+          { "label": "Farmer Contribution", "value": "40% (10% upfront + up to 30% via priority sector agricultural bank loan)" },
+          { "label": "Apply Mode", "value": "Online via TGREDCO / PM-KUSUM Portal" }
+        ],
+        "te": [
+          { "label": "మొత్తం సబ్సిడీ", "value": "బెంచ్‌మార్క్ వ్యయంలో 60% (30% కేంద్ర CFA + 30% రాష్ట్ర ప్రభుత్వ వాటా)" },
+          { "label": "పంపు సామర్థ్యం", "value": "7.5 HP వరకు (కాంపోనెంట్-B స్వతంత్ర పంపు; కాంపోనెంట్-C గ్రిడ్ సోలరైజేషన్)" },
+          { "label": "రైతు వాటా", "value": "40% (10% ప్రాథమిక వాటా + 30% వరకు వ్యవసాయ బ్యాంకు రుణ సౌకర్యం)" },
+          { "label": "దరఖాస్తు విధానం", "value": "TGREDCO / PM-KUSUM పోర్టల్ ద్వారా ఆన్‌లైన్" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Individual farmers, groups of farmers, FPOs, cooperatives, and Water User Associations in Telangana with cultivable agricultural land.",
+          "Component-B targets off-grid / diesel-pump irrigation areas without grid supply; Component-C targets existing grid-connected agricultural pump sets (or feeder-level solarization).",
+          "Priority given to small and marginal farmers, micro-irrigation (drip/sprinkler) users, and SC/ST farmers per MNRE/TGREDCO allocation.",
+          "Required documents: Aadhaar Card, Pattadar Passbook / land record, bank passbook, passport photo, and existing agri service number (for Component-C)."
+        ],
+        "te": [
+          "తెలంగాణలో సాగు భూమి కలిగిన వ్యక్తిగత రైతులు, రైతు సంఘాలు, FPOలు, సహకార సంఘాలు మరియు నీటి వినియోగదారుల సంఘాలు అర్హులు.",
+          "విద్యుత్ గ్రిడ్ లేని లేదా డీజిల్ పంపులు వాడే ప్రాంతాలకు కాంపోనెంట్-B; ఇప్పటికే గ్రిడ్ వ్యవసాయ కనెక్షన్ ఉన్నవారికి (లేదా ఫీడర్ స్థాయిలో) కాంపోనెంట్-C వర్తిస్తుంది.",
+          "చిన్న, సన్నకారు రైతులు, బిందు/తుంపర సేద్యం (డ్రిప్/స్ప్రింక్లర్) వాడేవారికి మరియు SC/ST రైతులకు ప్రాధాన్యత ఉంటుంది.",
+          "అవసరమైన పత్రాలు: ఆధార్ కార్డు, పట్టాదారు పాస్‌బుక్ / భూమి రికార్డు, బ్యాంకు పాస్‌బుక్, ఫోటో మరియు ఇప్పటికే ఉన్న వ్యవసాయ విద్యుత్ సర్వీస్ నంబర్ (కాంపోనెంట్-C కోసం)."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Step 1: Register on the TGREDCO portal or PM-KUSUM beneficiary registration link during the active state allocation window.",
+          "Step 2: Select pump capacity (e.g., 3 HP, 5 HP, or 7.5 HP DC/AC) and upload land passbook, Aadhaar, and bank details.",
+          "Step 3: Upon selection and feasibility check by TGREDCO/DISCOM, deposit the farmer beneficiary share (or sanction letter for the 30% bank loan component) and pick an empanelled vendor.",
+          "Step 4: Vendor installs and commissions the solar pump; TGREDCO verifies geo-tagged commissioning and releases the 60% subsidy directly to the empanelled installer."
+        ],
+        "te": [
+          "దశ 1: రాష్ట్ర కేటాయింపు విండో సమయంలో TGREDCO పోర్టల్ లేదా PM-KUSUM లబ్ధిదారుల రిజిస్ట్రేషన్ లింక్ ద్వారా దరఖాస్తు చేయండి.",
+          "దశ 2: అవసరమైన పంపు సామర్థ్యం (3 HP, 5 HP లేదా 7.5 HP) ఎంచుకుని భూమి పాస్‌బుక్, ఆధార్, బ్యాంకు వివరాలు అప్‌లోడ్ చేయండి.",
+          "దశ 3: TGREDCO/DISCOM తనిఖీ మరియు ఎంపిక తర్వాత, రైతు వాటాను (లేదా 30% బ్యాంకు రుణ మంజూరు పత్రాన్ని) జమ చేసి ఎంపానెల్డ్ వెండర్‌ను ఎంచుకోండి.",
+          "దశ 4: వెండర్ సోలార్ పంపును బిగించిన తర్వాత TGREDCO జియో-ట్యాగ్ తనిఖీ చేసి 60% సబ్సిడీని నేరుగా వెండర్‌కు విడుదల చేస్తుంది."
+        ]
+      },
+      "fees": {
+        "en": "₹0 portal application fee; farmers receive 60% subsidy (30% Central CFA + 30% State share) on MNRE benchmark cost and pay only the remaining 40% beneficiary share (typically 10% upfront + 30% bank loan). Under Feeder-Level Solarization (FLS) in Component-C, farmers receive free daytime solar power with zero capital investment.",
+        "te": "పోర్టల్ దరఖాస్తు ఫీజు ₹0; MNRE బెంచ్‌మార్క్ వ్యయంపై 60% సబ్సిడీ (30% కేంద్ర + 30% రాష్ట్ర వాటా) లభిస్తుంది మరియు రైతు మిగిలిన 40% వాటా (సాధారణంగా 10% నగదు + 30% బ్యాంకు రుణం) చెల్లించాలి. కాంపోనెంట్-C లోని ఫీడర్-స్థాయి సోలరైజేషన్ (FLS) కింద రైతుకు ఎటువంటి పెట్టుబడి లేకుండా పగటిపూట ఉచిత సౌర విద్యుత్ అందుతుంది."
+      },
+      "howToPay": {
+        "en": "Pay the farmer beneficiary share online through the TGREDCO designated payment link / RTGS/NEFT to the TGREDCO escrow account, or via sanctioned priority-sector agricultural loan from nationalized/rural banks. Never pay cash to middlemen.",
+        "te": "రైతు వాటాను TGREDCO నిర్దేశించిన ఆన్‌లైన్ పేమెంట్ లింక్ లేదా RTGS/NEFT ద్వారా TGREDCO ఖాతాలో చెల్లించాలి, లేదా బ్యాంకు వ్యవసాయ రుణం ద్వారా సమకూర్చుకోవాలి. దళారులకు నగదు ఇవ్వవద్దు."
+      },
+      "whereToAvail": {
+        "en": "Online: https://tgredco.telangana.gov.in and https://pmkusum.mnre.gov.in; Offline support: District TGREDCO Office, Mandal Agriculture Office (MAO) / Rythu Vedika, and local TGSPDCL/TGNPDCL Section Office.",
+        "te": "ఆన్‌లైన్: https://tgredco.telangana.gov.in మరియు https://pmkusum.mnre.gov.in; ఆఫ్‌లైన్ సహాయం: జిల్లా TGREDCO కార్యాలయం, మండల వ్యవసాయ కార్యాలయం (MAO) / రైతు వేదిక మరియు స్థానిక TGSPDCL/TGNPDCL సెక్షన్ కార్యాలయం."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Component", "Subsidy Split", "Farmer Share & Benefit"],
+          "te": ["విభాగం", "సబ్సిడీ విభజన", "రైతు వాటా & ప్రయోజనం"]
+        },
+        "rows": {
+          "en": [
+            ["Component-B (Standalone Pump up to 7.5 HP)", "30% MNRE + 30% State (60% Total)", "40% Farmer share (loan-assisted); daytime reliable pumping"],
+            ["Component-C (Individual Pump Solarization)", "30% MNRE + State support", "Up to 40% share; sell surplus power to DISCOM"],
+            ["Component-C (Feeder-Level Solarization)", "30% MNRE + State/DISCOM", "₹0 farmer cost; assured daytime agricultural supply"]
+          ],
+          "te": [
+            ["కాంపోనెంట్-B (7.5 HP వరకు స్వతంత్ర పంపు)", "30% MNRE + 30% రాష్ట్రం (మొత్తం 60%)", "40% రైతు వాటా (రుణ సహాయం); పగటిపూట నమ్మకమైన నీటిపారుదల"],
+            ["కాంపోనెంట్-C (వ్యక్తిగత పంపు సోలరైజేషన్)", "30% MNRE + రాష్ట్ర సహాయం", "40% వరకు వాటా; అదనపు విద్యుత్‌ను DISCOM కు అమ్మవచ్చు"],
+            ["కాంపోనెంట్-C (ఫీడర్-స్థాయి సోలరైజేషన్)", "30% MNRE + రాష్ట్రం/DISCOM", "రైతుకు ₹0 ఖర్చు; పగటిపూట నిరంతర వ్యవసాయ విద్యుత్"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Beware of fake PM-KUSUM websites asking for registration fees or upfront deposits into personal accounts; apply only through official tgredco.telangana.gov.in or pmkusum.mnre.gov.in links.",
+        "te": "నకిలీ PM-KUSUM వెబ్‌సైట్లు రిజిస్ట్రేషన్ ఫీజుల పేరుతో వ్యక్తిగత ఖాతాలకు డబ్బులు అడిగితే మోసపోకండి; కేవలం tgredco.telangana.gov.in లేదా pmkusum.mnre.gov.in అధికారిక లింకుల ద్వారా మాత్రమే దరఖాస్తు చేయండి."
+      },
+      "sources": [
+        {
+          "type": "national",
+          "title": { "en": "PM-KUSUM National Scheme Portal — MNRE", "te": "PM-KUSUM జాతీయ పథకం పోర్టల్ — MNRE" },
+          "url": "https://pmkusum.mnre.gov.in",
+          "goRef": "MNRE PM-KUSUM Guidelines (Components B & C Subsidy Matrix)",
+          "verify": { "en": "Verify benchmark pump prices, CFA percentage, and state implementing agency list.", "te": "పంపు బెంచ్‌మార్క్ ధరలు, CFA శాతం మరియు రాష్ట్ర అమలు సంస్థను నిర్ధారించుకోండి." }
+        },
+        {
+          "type": "portal",
+          "title": { "en": "TGREDCO — Telangana Renewable Energy Development Corporation", "te": "TGREDCO — తెలంగాణ పునరుత్పాదక ఇంధన అభివృద్ధి సంస్థ" },
+          "url": "https://tgredco.telangana.gov.in",
+          "goRef": "Telangana State Nodal Agency Implementation Circulars (TGREDCO)",
+          "verify": { "en": "Check state pump allocation notices and empanelled vendor lists.", "te": "రాష్ట్ర పంపు కేటాయింపు నోటీసులు మరియు ఎంపానెల్డ్ వెండర్ల జాబితాను చూడండి." }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "ev-charging-station-commercial-setup",
+      "deptId": "energy",
+      "kind": "opportunity",
+      "opportunitySector": "green-energy",
+      "category": "business-commerce",
+      "subcategoryId": "ev-charging-business",
+      "officeType": "labour-business",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "Public EV Charging Station Commercial Setup & Telangana EV Tariff Incentives",
+        "te": "పబ్లిక్ EV ఛార్జింగ్ స్టేషన్ వ్యాపార ఏర్పాటు & తెలంగాణ EV టారిఫ్ ప్రోత్సాహకాలు"
+      },
+      "summary": {
+        "en": "Entrepreneurs, petrol pumps, malls, RWAs, and commercial landowners can establish public Electric Vehicle (EV) charging stations through TGREDCO's single-window clearance with dedicated TGERC LT-IX / HT-IX tariffs (~₹6.00/kWh), enhanced LT contract load up to 150 kW, optional Green Tariff, and PM E-DRIVE / state EV policy facilitation.",
+        "te": "వ్యాపారులు, పెట్రోల్ బంకులు, మాల్స్, RWAలు మరియు వాణిజ్య భూ యజమానులు TGREDCO సింగిల్-విండో అనుమతితో పబ్లిక్ ఎలక్ట్రిక్ వాహన (EV) ఛార్జింగ్ స్టేషన్లను ఏర్పాటు చేసుకోవచ్చు. దీనికి TGERC LT-IX / HT-IX ప్రత్యేక టారిఫ్ (సుమారు ₹6.00/యూనిట్), 150 kW వరకు LT లోడ్ పరిమితి, గ్రీన్ టారిఫ్ ఆప్షన్ మరియు PM E-DRIVE / రాష్ట్ర EV పాలసీ ప్రోత్సాహకాలు అందుబాటులో ఉన్నాయి."
+      },
+      "facts": {
+        "en": [
+          { "label": "Dedicated EV Tariff", "value": "₹6.00/kWh (LT-IX) with enhanced LT load cap up to 150 kW; Green Tariff +₹0.66/kWh optional" },
+          { "label": "Licensing Rule", "value": "De-licensed activity under Electricity Act 2003 — no generation/distribution licence needed" },
+          { "label": "Apply Mode", "value": "Online via TGREDCO Single-Window & TGSPDCL/TGNPDCL Portal" },
+          { "label": "Nodal Agency", "value": "TGREDCO · Upstream infrastructure grants via PM E-DRIVE EoIs" }
+        ],
+        "te": [
+          { "label": "ప్రత్యేక EV టారిఫ్", "value": "₹6.00/యూనిట్ (LT-IX), 150 kW వరకు LT లోడ్; ఐచ్ఛిక గ్రీన్ టారిఫ్ +₹0.66/యూనిట్" },
+          { "label": "లైసెన్సు నియమం", "value": "విద్యుత్ చట్టం 2003 ప్రకారం డీ-లైసెన్స్‌డ్ — ప్రత్యేక డిస్ట్రిబ్యూషన్ లైసెన్సు అవసరం లేదు" },
+          { "label": "దరఖాస్తు విధానం", "value": "TGREDCO సింగిల్-విండో మరియు TGSPDCL/TGNPDCL పోర్టల్ ద్వారా ఆన్‌లైన్" },
+          { "label": "నోడల్ ఏజెన్సీ", "value": "TGREDCO · PM E-DRIVE EoI ద్వారా మౌలిక సదుపాయాల గ్రాంట్లు" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Any individual, MSME, company, cooperative, RWA, fuel retail outlet, or fleet operator with owned or leased commercial/roadside land (clear entry/exit bay for vehicles).",
+          "Technical compliance with Ministry of Power (MoP) / CEA safety standards for EV charging equipment and earthing.",
+          "Must apply for a separate EV charging meter connection under TGERC LT-IX (up to 150 kW) or HT-IX category to avail the concessional EV tariff.",
+          "Required documents: Land/lease deed, PAN/GST/Company registration, charger specifications (BIS/ARAI certified), site layout plan, and CEIG safety inspection (for >650V/HT installations)."
+        ],
+        "te": [
+          "వాహనాల ప్రవేశ/నిష్క్రమణకు అనువైన సొంత లేదా లీజు వాణిజ్య/రహదారి ప్రక్క స్థలం ఉన్న వ్యక్తులు, MSMEలు, కంపెనీలు, RWAలు, పెట్రోల్ బంకులు లేదా ఫ్లీట్ ఆపరేటర్లు అర్హులు.",
+          "విద్యుత్ మంత్రిత్వ శాఖ (MoP) / CEA భద్రతా ప్రమాణాలకు అనుగుణమైన EV ఛార్జింగ్ పరికరాలు మరియు ఎర్తింగ్ ఉండాలి.",
+          "రాయితీ EV టారిఫ్ పొందడానికి TGERC LT-IX (150 kW వరకు) లేదా HT-IX కేటగిరీ కింద ప్రత్యేక మీటర్ కనెక్షన్ తీసుకోవాలి.",
+          "అవసరమైన పత్రాలు: భూమి/లీజు పత్రం, పాన్/GST/సంస్థ రిజిస్ట్రేషన్, ఛార్జర్ వివరాలు (BIS/ARAI సర్టిఫైడ్), సైట్ లేఅవుట్ ప్లాన్, మరియు HT కనెక్షన్‌లకు CEIG భద్రతా అనుమతి."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Step 1: Register on the TGREDCO EV Charging Single-Window Portal and submit site coordinates, proposed charger types (AC Type-2 / DC CCS2), and load requirement (up to 150 kW LT or HT).",
+          "Step 2: Apply simultaneously for a new LT-IX / HT-IX EV service connection with TGSPDCL or TGNPDCL (or respond to active TGREDCO PM E-DRIVE public land EoIs for subsidized sites).",
+          "Step 3: Pay DISCOM new connection estimation charges (and CEIG inspection fee via IFMIS Cyber Treasury if HT transformer/DG is installed).",
+          "Step 4: Complete charger installation, pass DISCOM/CEIG safety inspection, energize the meter, and register the station on TGREDCO's public EV charger directory."
+        ],
+        "te": [
+          "దశ 1: TGREDCO EV ఛార్జింగ్ సింగిల్-విండో పోర్టల్‌లో నమోదు చేసుకుని, స్థలం వివరాలు, ఛార్జర్ రకాలు (AC Type-2 / DC CCS2) మరియు లోడ్ అవసరాన్ని (150 kW LT లేదా HT) సమర్పించండి.",
+          "దశ 2: TGSPDCL లేదా TGNPDCL లో కొత్త LT-IX / HT-IX EV సర్వీస్ కనెక్షన్ కోసం దరఖాస్తు చేయండి (లేదా సబ్సిడీ సైట్ల కోసం TGREDCO PM E-DRIVE EoI లో పాల్గొనండి).",
+          "దశ 3: DISCOM అంచనా కనెక్షన్ చార్జీలను (మరియు HT ట్రాన్స్‌ఫార్మర్ ఉంటే IFMIS సైబర్ ట్రెజరీ ద్వారా CEIG తనిఖీ ఫీజును) చెల్లించండి.",
+          "దశ 4: ఛార్జర్ల ఏర్పాటు పూర్తి చేసి, DISCOM/CEIG భద్రతా తనిఖీ తర్వాత మీటర్ ఆన్ చేసి, TGREDCO పబ్లిక్ EV డైరెక్టరీలో స్టేషన్‌ను నమోదు చేయండి."
+        ]
+      },
+      "fees": {
+        "en": "TGREDCO single-window registration is free/nominal per EoI; DISCOM LT-IX / HT-IX connection fees, security deposit, and service line/transformer costs apply as per actual TGERC load estimate. Operating tariff is ₹6.00/kWh (LT-IX) with Time-of-Day incentives on HT-IX and optional +₹0.66/kWh Green Tariff; PM E-DRIVE central subsidies cover up to 80%–100% of upstream power infrastructure costs for notified public/government locations.",
+        "te": "TGREDCO సింగిల్-విండో రిజిస్ట్రేషన్ ఉచితం/నామమాత్రం; DISCOM LT-IX / HT-IX కనెక్షన్ ఫీజులు, సెక్యూరిటీ డిపాజిట్ మరియు లైన్/ట్రాన్స్‌ఫార్మర్ ఖర్చులు TGERC అంచనా ప్రకారం వర్తిస్తాయి. విద్యుత్ టారిఫ్ ₹6.00/యూనిట్ (LT-IX), HT-IX కు ToD రాయితీలు మరియు +₹0.66/యూనిట్ గ్రీన్ టారిఫ్ ఆప్షన్ ఉంది; ఎంపిక చేసిన పబ్లిక్ స్థలాలకు PM E-DRIVE కింద 80%–100% అప్‌స్ట్రీమ్ మౌలిక వసతుల సబ్సిడీ లభిస్తుంది."
+      },
+      "howToPay": {
+        "en": "Pay DISCOM new connection estimation and monthly LT-IX/HT-IX energy bills online via TGSPDCL/TGNPDCL portals (UPI, Netbanking, NEFT/RTGS); pay any HT CEIG inspection fees through IFMIS Telangana Cyber Treasury e-Challan.",
+        "te": "DISCOM కనెక్షన్ అంచనా చార్జీలు మరియు నెలవారీ LT-IX/HT-IX బిల్లులను TGSPDCL/TGNPDCL పోర్టల్స్‌లో UPI/నెట్‌బ్యాంకింగ్/NEFT ద్వారా చెల్లించాలి; HT CEIG తనిఖీ ఫీజులను IFMIS తెలంగాణ సైబర్ ట్రెజరీ e-Challan ద్వారా చెల్లించాలి."
+      },
+      "whereToAvail": {
+        "en": "Online: https://tgredco.telangana.gov.in, https://www.tgsouthernpower.org, and https://tgnpdcl.com; Offline: TGREDCO Head Office (Hyderabad) and jurisdictional TGSPDCL/TGNPDCL ADE/DE Operations Offices.",
+        "te": "ఆన్‌లైన్: https://tgredco.telangana.gov.in, https://www.tgsouthernpower.org మరియు https://tgnpdcl.com; ఆఫ్‌లైన్: TGREDCO ప్రధాన కార్యాలయం (హైదరాబాద్) మరియు సంబంధిత TGSPDCL/TGNPDCL ADE/DE కార్యాలయాలు."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Tariff / Policy Item", "Rate / Limit", "Details"],
+          "te": ["టారిఫ్ / పాలసీ అంశం", "రేటు / పరిమితి", "వివరాలు"]
+        },
+        "rows": {
+          "en": [
+            ["LT-IX EV Charging Tariff", "₹6.00 / kWh", "Contracted load allowed up to 150 kW under LT"],
+            ["HT-IX EV Charging Tariff", "₹6.00 / kWh + ToD", "Off-peak night rebates & peak surcharges apply"],
+            ["Green Energy Tariff Add-on", "+₹0.66 / kWh", "Optional 100% renewable power supply certification"],
+            ["State EV Policy Tax Waiver", "100% Road Tax & Reg. Exemption", "Under G.O.Ms.No. 12 (2020) & G.O.Ms.No. 41 EV Policy"]
+          ],
+          "te": [
+            ["LT-IX EV ఛార్జింగ్ టారిఫ్", "₹6.00 / యూనిట్", "LT కింద 150 kW వరకు కాంట్రాక్ట్ లోడ్ అనుమతి"],
+            ["HT-IX EV ఛార్జింగ్ టారిఫ్", "₹6.00 / యూనిట్ + ToD", "రాత్రిపూట ఆఫ్-పీక్ రాయితీలు వర్తిస్తాయి"],
+            ["గ్రీన్ ఎనర్జీ టారిఫ్ అదనం", "+₹0.66 / యూనిట్", "ఐచ్ఛిక 100% పునరుత్పాదక విద్యుత్ సర్టిఫికేషన్"],
+            ["రాష్ట్ర EV పన్ను మినహాయింపు", "100% రోడ్ ట్యాక్స్ & రిజిస్ట్రేషన్ మినహాయింపు", "G.O.Ms.No. 12 (2020) & G.O.Ms.No. 41 EV పాలసీ కింద"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Always apply under the dedicated LT-IX/HT-IX EV category instead of regular LT-II Commercial tariff to save significantly on fixed demand charges and per-unit electricity rates.",
+        "te": "సాధారణ LT-II కమర్షియల్ టారిఫ్‌కు బదులుగా ప్రత్యేక LT-IX/HT-IX EV కేటగిరీలో కనెక్షన్ తీసుకోవడం వల్ల ఫిక్స్‌డ్ డిమాండ్ చార్జీలు మరియు యూనిట్ ధరపై భారీగా ఆదా చేయవచ్చు."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": { "en": "TGREDCO — EV Charging Infrastructure Nodal Agency", "te": "TGREDCO — EV ఛార్జింగ్ మౌలిక సదుపాయాల నోడల్ ఏజెన్సీ" },
+          "url": "https://tgredco.telangana.gov.in",
+          "goRef": "G.O.Ms.No. 12, Energy Dept dated 29.10.2020 (Telangana EV & Energy Storage Policy 2020–2030) & G.O.Ms.No. 41",
+          "verify": { "en": "Verify public charging EoIs, single-window clearances, and EV policy incentives.", "te": "పబ్లిక్ ఛార్జింగ్ EoIలు, సింగిల్-విండో అనుమతులు మరియు EV పాలసీ ప్రోత్సాహకాలను చూడండి." }
+        },
+        {
+          "type": "portal",
+          "title": { "en": "TGERC — Telangana Electricity Regulatory Commission", "te": "TGERC — తెలంగాణ విద్యుత్ నియంత్రణ మండలి" },
+          "url": "https://tgerc.telangana.gov.in",
+          "goRef": "TGERC Retail Supply Tariff Order (LT-IX & HT-IX EV Charging Station Categories)",
+          "verify": { "en": "Verify current LT-IX/HT-IX EV energy tariff, ToD slots, and green tariff rates.", "te": "ప్రస్తుత LT-IX/HT-IX EV టారిఫ్, ToD స్లాట్లు మరియు గ్రీన్ టారిఫ్ రేట్లను నిర్ధారించుకోండి." }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "rooftop-solar-net-metering-gnm-vnm",
+      "deptId": "energy",
+      "kind": "service",
+      "opportunitySector": "green-energy",
+      "category": "utilities-civic",
+      "subcategoryId": "rooftop-solar-metering",
+      "officeType": "meeseva",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "Rooftop Solar Net Metering, Group Net Metering (GNM) & Virtual Net Metering (VNM)",
+        "te": "రూఫ్‌టాప్ సోలార్ నెట్ మీటరింగ్, గ్రూప్ నెట్ మీటరింగ్ (GNM) & వర్చువల్ నెట్ మీటరింగ్ (VNM)"
+      },
+      "summary": {
+        "en": "Under TGERC Regulation No. 1 of 2025 (effective 15 Nov 2025), residential, apartment/RWA, institutional, and commercial consumers can connect rooftop solar plants from 1 kWp to 500 kWp under Net Metering, or 10 kWp to 100 kWp under Group Net Metering (GNM) and Virtual Net Metering (VNM) to share solar credits across multiple meters.",
+        "te": "TGERC నియంత్రణ నం. 1/2025 (15 నవంబర్ 2025 నుండి అమలు) ప్రకారం గృహాలు, అపార్ట్‌మెంట్లు/RWAలు, సంస్థలు మరియు వాణిజ్య వినియోగదారులు 1 kWp నుండి 500 kWp వరకు నెట్ మీటరింగ్ లేదా 10 kWp నుండి 100 kWp వరకు గ్రూప్ నెట్ మీటరింగ్ (GNM) మరియు వర్చువల్ నెట్ మీటరింగ్ (VNM) ద్వారా సోలార్ క్రెడిట్లను బహుళ మీటర్ల మధ్య పంచుకోవచ్చు."
+      },
+      "facts": {
+        "en": [
+          { "label": "Processing Fee", "value": "₹2,500 (LT) · ₹15,000 (HT) · Up to 10 kWp exempt from technical feasibility study" },
+          { "label": "Capacity Caps", "value": "1–500 kWp Regular (100% load Home/Govt; 80% Commercial) · 10–100 kWp GNM/VNM" },
+          { "label": "Apply Mode", "value": "Online via TGSPDCL / TGNPDCL Solar Net Metering Portal" },
+          { "label": "Settlement Cycle", "value": "Monthly billing cycle credit settlement per TGERC Regulation 1 of 2025" }
+        ],
+        "te": [
+          { "label": "ప్రాసెసింగ్ ఫీజు", "value": "₹2,500 (LT) · ₹15,000 (HT) · 10 kWp వరకు సాంకేతిక ఫీజిబిలిటీ తనిఖీ మినహాయింపు" },
+          { "label": "సామర్థ్య పరిమితులు", "value": "1–500 kWp సాధారణ (గృహ/ప్రభుత్వ 100%; వాణిజ్య 80%) · 10–100 kWp GNM/VNM" },
+          { "label": "దరఖాస్తు విధానం", "value": "TGSPDCL / TGNPDCL సోలార్ నెట్ మీటరింగ్ పోర్టల్ ద్వారా ఆన్‌లైన్" },
+          { "label": "సెటిల్‌మెంట్ చక్రం", "value": "TGERC నియంత్రణ 1/2025 ప్రకారం ప్రతి నెలవారీ బిల్లింగ్ సైకిల్‌లో క్రెడిట్ సర్దుబాటు" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Active LT or HT electricity consumer of TGSPDCL or TGNPDCL with zero pending electricity bill arrears.",
+          "Regular Net Metering: up to 100% of sanctioned load for Domestic/Government buildings and up to 80% of Contracted Maximum Demand (CMD) for Commercial/Industrial consumers (max 500 kWp; single phase up to 5 kWp).",
+          "GNM & VNM: 10 kWp to <100 kWp systems for RWAs, gated communities, housing societies, or multi-meter consumers under the same distribution transformer and DISCOM (each participating meter ≥1 kWp load).",
+          "Required documents: Latest paid electricity bill, Aadhaar/PAN, RWA resolution & member allocation ratio (for GNM/VNM), single-line diagram, and CEIG approval (if >10 kWp / HT as applicable)."
+        ],
+        "te": [
+          "TGSPDCL లేదా TGNPDCL లో బకాయిలు లేని యాక్టివ్ LT లేదా HT విద్యుత్ వినియోగదారులు అర్హులు.",
+          "సాధారణ నెట్ మీటరింగ్: గృహ/ప్రభుత్వ భవనాలకు మంజూరు లోడ్‌లో 100% వరకు మరియు వాణిజ్య/పరిశ్రమలకు CMD లో 80% వరకు (గరిష్టంగా 500 kWp; సింగిల్ ఫేజ్ 5 kWp వరకు).",
+          "GNM & VNM: ఒకే డిస్ట్రిబ్యూషన్ ట్రాన్స్‌ఫార్మర్ మరియు DISCOM పరిధిలోని RWAలు, అపార్ట్‌మెంట్లు లేదా బహుళ మీటర్ వినియోగదారులకు 10 kWp నుండి 100 kWp లోపు ప్లాంట్లు (ప్రతి సభ్యుని మీటర్ కనీసం ≥1 kWp లోడ్ ఉండాలి).",
+          "అవసరమైన పత్రాలు: తాజా చెల్లించిన కరెంట్ బిల్లు, ఆధార్/పాన్, RWA తీర్మానం & క్రెడిట్ వాటా పట్టిక (GNM/VNM కోసం), సింగిల్-లైన్ డయాగ్రామ్, మరియు వర్తించే పక్షంలో CEIG అనుమతి."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Step 1: Log in to the TGSPDCL or TGNPDCL online rooftop solar net-metering portal using your Unique Service Number (USN) / SCNO.",
+          "Step 2: Choose Net Metering, Group Net Metering (GNM), or Virtual Net Metering (VNM), enter proposed kWp capacity, and upload participating service numbers/ratios (for GNM/VNM).",
+          "Step 3: Pay the applicable application processing fee (₹2,500 for LT or ₹15,000 for HT; systems ≤10 kWp skip feasibility wait).",
+          "Step 4: Install the compliant solar plant, submit completion report & net-metering agreement, complete DISCOM bi-directional meter testing/installation, and start monthly solar credit adjustments."
+        ],
+        "te": [
+          "దశ 1: మీ యూనిక్ సర్వీస్ నంబర్ (USN) / SCNO తో TGSPDCL లేదా TGNPDCL ఆన్‌లైన్ రూఫ్‌టాప్ సోలార్ నెట్-మీటరింగ్ పోర్టల్‌లో లాగిన్ అవ్వండి.",
+          "దశ 2: నెట్ మీటరింగ్, GNM లేదా VNM ఎంపిక చేసుకుని, kWp సామర్థ్యం మరియు GNM/VNM అయితే భాగస్వామ్య మీటర్ నంబర్లు/వాటాలను నమోదు చేయండి.",
+          "దశ 3: వర్తించే ప్రాసెసింగ్ ఫీజును (LT కి ₹2,500 లేదా HT కి ₹15,000) చెల్లించండి (10 kWp లోపు వాటికి ఫీజిబిలిటీ మినహాయింపు ఉంటుంది).",
+          "దశ 4: సోలార్ ప్లాంట్ ఏర్పాటు తర్వాత కంప్లీషన్ రిపోర్ట్ & నెట్-మీటరింగ్ ఒప్పందాన్ని సమర్పించి, DISCOM బై-డైరెక్షనల్ మీటర్ పరీక్ష అనంతరం నెలవారీ బిల్లు క్రెడిట్లు పొందండి."
+        ]
+      },
+      "fees": {
+        "en": "Statutory Net Metering application fee is ₹2,500 for LT connections and ₹15,000 for HT connections (promotional residential fee waivers apply when notified by DISCOMs), plus actual cost of bi-directional/net meter and CT/PT testing if procured separately.",
+        "te": "చట్టబద్ధమైన నెట్ మీటరింగ్ దరఖాస్తు ఫీజు LT కనెక్షన్లకు ₹2,500 మరియు HT కనెక్షన్లకు ₹15,000 (DISCOM నోటిఫికేషన్ ప్రకారం గృహ వినియోగదారులకు ప్రత్యేక మినహాయింపులు ఉంటాయి), అదనంగా బై-డైరెక్షనల్ మీటర్ మరియు పరీక్షా చార్జీలు వర్తిస్తాయి."
+      },
+      "howToPay": {
+        "en": "Pay application and meter testing charges online directly on the TGSPDCL or TGNPDCL Consumer Portal via UPI, Netbanking, or Debit/Credit Card.",
+        "te": "దరఖాస్తు మరియు మీటర్ పరీక్ష ఫీజులను TGSPDCL లేదా TGNPDCL కన్స్యూమర్ పోర్టల్‌లో UPI, నెట్‌బ్యాంకింగ్ లేదా డెబిట్/క్రెడిట్ కార్డు ద్వారా నేరుగా ఆన్‌లైన్‌లో చెల్లించాలి."
+      },
+      "whereToAvail": {
+        "en": "Online: TGSPDCL (https://www.tgsouthernpower.org) and TGNPDCL (https://tgnpdcl.com) Net Metering Portals; Offline verification: Jurisdictional DISCOM ADE / DE (Operations) / MRT Testing Wing.",
+        "te": "ఆన్‌లైన్: TGSPDCL (https://www.tgsouthernpower.org) మరియు TGNPDCL (https://tgnpdcl.com) నెట్ మీటరింగ్ పోర్టల్స్; ఆఫ్‌లైన్ తనిఖీ: స్థానిక DISCOM ADE / DE (ఆపరేషన్స్) / MRT విభాగం."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Metering Mode", "Capacity & Eligibility", "Fee & Settlement"],
+          "te": ["మీటరింగ్ విధానం", "సామర్థ్యం & అర్హత", "ఫీజు & సెటిల్‌మెంట్"]
+        },
+        "rows": {
+          "en": [
+            ["Regular LT Net Metering", "1 kWp – 500 kWp (5 kWp max 1-Phase)", "₹2,500 LT fee · ≤10 kWp exempt from feasibility study"],
+            ["Regular HT Net Metering", "Up to 500 kWp (80% CMD Commercial)", "₹15,000 HT fee · Monthly credit settlement"],
+            ["Group / Virtual Net Metering (GNM / VNM)", "10 kWp to <100 kWp (RWAs / multi-meter)", "Same DTR & DISCOM · Min 1 kWp per member meter"]
+          ],
+          "te": [
+            ["సాధారణ LT నెట్ మీటరింగ్", "1 kWp – 500 kWp (సింగిల్ ఫేజ్ 5 kWp వరకు)", "₹2,500 LT ఫీజు · ≤10 kWp కు ఫీజిబిలిటీ మినహాయింపు"],
+            ["సాధారణ HT నెట్ మీటరింగ్", "500 kWp వరకు (వాణిజ్య CMD లో 80%)", "₹15,000 HT ఫీజు · నెలవారీ క్రెడిట్ సర్దుబాటు"],
+            ["గ్రూప్ / వర్చువల్ నెట్ మీటరింగ్ (GNM / VNM)", "10 kWp – 100 kWp లోపు (RWAలు / బహుళ మీటర్లు)", "ఒకే DTR & DISCOM · సభ్యుని మీటర్ కనీసం 1 kWp"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Clear all pending electricity arrears before submitting your application, and ensure your apartment RWA defines fixed percentage credit shares across common-area and flat meters under GNM/VNM.",
+        "te": "దరఖాస్తు చేసే ముందు పెండింగ్ విద్యుత్ బకాయిలను పూర్తిగా చెల్లించండి; అపార్ట్‌మెంట్ RWAలు GNM/VNM కింద కామన్ ఏరియా మరియు ఫ్లాట్ల మీటర్ల మధ్య స్పష్టమైన శాతం వాటాను నిర్ణయించుకోవాలి."
+      },
+      "sources": [
+        {
+          "type": "act",
+          "title": { "en": "TGERC (Rooftop Solar PV Grid Interactive Systems) Regulation, 2025 (Reg. No. 1 of 2025)", "te": "TGERC రూఫ్‌టాప్ సోలార్ PV గ్రిడ్ ఇంటరాక్టివ్ సిస్టమ్స్ నియంత్రణ 2025 (నెం. 1/2025)" },
+          "url": "https://tgerc.telangana.gov.in",
+          "goRef": "TGERC Regulation No. 1 of 2025 (Effective 15.11.2025, superseding Regulation 6 of 2016)",
+          "verify": { "en": "Verify GNM/VNM rules, 500 kWp cap, and monthly billing settlement provisions.", "te": "GNM/VNM నిబంధనలు, 500 kWp పరిమితి మరియు నెలవారీ బిల్లింగ్ నియమాలను నిర్ధారించుకోండి." }
+        },
+        {
+          "type": "portal",
+          "title": { "en": "TGSPDCL & TGNPDCL Rooftop Solar Portals", "te": "TGSPDCL & TGNPDCL రూఫ్‌టాప్ సోలార్ పోర్టల్స్" },
+          "url": "https://www.tgsouthernpower.org",
+          "goRef": "TGSPDCL / TGNPDCL Rooftop Solar Net Metering Guidelines",
+          "verify": { "en": "Apply online for LT/HT Net Metering, GNM, or VNM and track meter installation.", "te": "LT/HT నెట్ మీటరింగ్, GNM లేదా VNM కోసం ఆన్‌లైన్‌లో దరఖాస్తు చేసి స్థితిని ట్రాక్ చేయండి." }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "free-agricultural-power-transformer-replacement",
+      "deptId": "energy",
+      "kind": "welfare",
+      "opportunitySector": null,
+      "category": "land-agriculture",
+      "subcategoryId": "free-farm-power",
+      "officeType": "agriculture",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "24×7 Free Agricultural 3-Phase Power & Free Distribution Transformer (DTR) Replacement",
+        "te": "రైతులకు 24×7 ఉచిత 3-ఫేజ్ వ్యవసాయ విద్యుత్ & ఉచిత ట్రాన్స్‌ఫార్మర్ (DTR) మార్పిడి"
+      },
+      "summary": {
+        "en": "Telangana farmers receive 24×7 free 3-phase electricity for authorized agricultural borewell/pump connections, plus completely free repair, transport, and replacement of burnt or failed agricultural Distribution Transformers (DTRs) through 1912 and DISCOM portals.",
+        "te": "తెలంగాణ రైతులకు అనుమతి పొందిన వ్యవసాయ బోరుబావి/పంపు కనెక్షన్లకు 24×7 ఉచిత 3-ఫేజ్ విద్యుత్ అందుతుంది. కాలిపోయిన లేదా చెడిపోయిన వ్యవసాయ డిస్ట్రిబ్యూషన్ ట్రాన్స్‌ఫార్మర్ల (DTR) మరమ్మత్తు, రవాణా మరియు మార్పిడి 1912 మరియు DISCOM పోర్టల్స్ ద్వారా పూర్తిగా ఉచితంగా చేయబడుతుంది."
+      },
+      "facts": {
+        "en": [
+          { "label": "Power & DTR Repair Fee", "value": "₹0 (Free) — Free 24×7 agri supply & zero fee for burnt DTR repair/transport" },
+          { "label": "Helpline", "value": "1912 (24×7 Toll-Free) · 1800-425-0028 (TGNPDCL)" },
+          { "label": "Apply Mode", "value": "1912 Call / Online DTR Failure Portal / DISCOM Section Office" },
+          { "label": "Tracking", "value": "Instant complaint ticket ID via 1912 or DISCOM app" }
+        ],
+        "te": [
+          { "label": "విద్యుత్ & DTR మరమ్మత్తు ఫీజు", "value": "₹0 (ఉచితం) — 24×7 ఉచిత విద్యుత్ & కాలిపోయిన ట్రాన్స్‌ఫార్మర్ మార్పిడి/రవాణా ఉచితం" },
+          { "label": "హెల్ప్‌లైన్", "value": "1912 (24×7 టోల్-ఫ్రీ) · 1800-425-0028 (TGNPDCL)" },
+          { "label": "దరఖాస్తు విధానం", "value": "1912 కాల్ / ఆన్‌లైన్ DTR ఫెయిల్యూర్ పోర్టల్ / DISCOM సెక్షన్ ఆఫీసు" },
+          { "label": "ట్రాకింగ్", "value": "1912 లేదా DISCOM యాప్ ద్వారా తక్షణ ఫిర్యాదు ట్రాకింగ్ ID" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "All farmers in Telangana holding an authorized agricultural electricity service connection (Category LT-V Agriculture).",
+          "For a new agricultural 3-phase connection: farmer must own cultivable agricultural land with a borewell/open well and apply through the jurisdictional DISCOM.",
+          "For free DTR replacement: any failed, burnt, or oil-leaking agricultural distribution transformer serving authorized LT-V connections.",
+          "Required details/documents: Agricultural Service Connection Number / USN, registered mobile number, village/substation name, and (for new connection) Pattadar Passbook & Aadhaar."
+        ],
+        "te": [
+          "తెలంగాణలో అనుమతి పొందిన వ్యవసాయ విద్యుత్ సర్వీస్ కనెక్షన్ (LT-V అగ్రికల్చర్) ఉన్న రైతులందరూ అర్హులు.",
+          "కొత్త 3-ఫేజ్ వ్యవసాయ కనెక్షన్ కోసం: రైతు పేరుపై సాగు భూమి, బోరుబావి/బావి కలిగి ఉండి సంబంధిత DISCOM లో దరఖాస్తు చేయాలి.",
+          "ఉచిత DTR మార్పిడి కోసం: LT-V కనెక్షన్లకు సరఫరా చేసే ఏదైనా కాలిపోయిన, చెడిపోయిన లేదా ఆయిల్ లీక్ అవుతున్న ట్రాన్స్‌ఫార్మర్.",
+          "అవసరమైన వివరాలు/పత్రాలు: వ్యవసాయ సర్వీస్ నంబర్ / USN, రిజిస్టర్డ్ మొబైల్ నంబర్, గ్రామం/సబ్‌స్టేషన్ పేరు, మరియు (కొత్త కనెక్షన్ అయితే) పట్టాదారు పాస్‌బుక్ & ఆధార్."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Step 1 (DTR Failure): Call 1912 immediately or log into the TGSPDCL/TGNPDCL online grievance portal and select 'DTR - Failure' using your Agricultural Service Number.",
+          "Step 2: Record the complaint ticket ID; DISCOM field staff verify the burnt transformer and raise a replacement indent at the Rolling Stock / Transformer Repair Centre.",
+          "Step 3: DISCOM arranges free transport and installation of the repaired/new DTR without any charge to farmers.",
+          "Step 4 (New Agri Connection): Submit online/offline application at MeeSeva or DISCOM CSC with Pattadar Passbook and Aadhaar; pay only statutory service-line/estimate charges as notified."
+        ],
+        "te": [
+          "దశ 1 (DTR వైఫల్యం): వెంటనే 1912 కు కాల్ చేయండి లేదా TGSPDCL/TGNPDCL ఆన్‌లైన్ ఫిర్యాదు పోర్టల్‌లో మీ వ్యవసాయ సర్వీస్ నంబర్‌తో 'DTR - Failure' ఎంచుకుని నమోదు చేయండి.",
+          "దశ 2: ఫిర్యాదు టికెట్ ID ని భద్రపరుచుకోండి; DISCOM సిబ్బంది ట్రాన్స్‌ఫార్మర్‌ను పరిశీలించి రిపేర్/రోలింగ్ స్టాక్ సెంటర్ నుండి మార్పిడికి ఆమోదం తెలుపుతారు.",
+          "దశ 3: రైతులకు ఎటువంటి ఖర్చు లేకుండా DISCOM ఉచిత రవాణా మరియు కొత్త/మరమ్మత్తు చేసిన ట్రాన్స్‌ఫార్మర్‌ను బిగిస్తుంది.",
+          "దశ 4 (కొత్త కనెక్షన్): పట్టాదారు పాస్‌బుక్ మరియు ఆధార్‌తో మీసేవ లేదా DISCOM CSC లో దరఖాస్తు చేసి చట్టబద్ధమైన లైన్ అంచనా చార్జీలను మాత్రమే చెల్లించండి."
+        ]
+      },
+      "fees": {
+        "en": "₹0 (Free) for 24×7 agricultural electricity usage and ₹0 for burnt agricultural DTR repair, loading, transport, and re-installation. DISCOMs strictly prohibit field staff or middlemen from collecting tractor/transport or repair fees from farmers.",
+        "te": "24×7 వ్యవసాయ విద్యుత్ వినియోగానికి ₹0 (ఉచితం) మరియు కాలిపోయిన వ్యవసాయ ట్రాన్స్‌ఫార్మర్ మరమ్మత్తు, లోడింగ్, రవాణా మరియు తిరిగి బిగించడానికి ₹0. ట్రాక్టర్/రవాణా లేదా మరమ్మత్తు పేరుతో సిబ్బంది లేదా దళారులు డబ్బులు వసూలు చేయడం పూర్తిగా నిషేధం."
+      },
+      "howToPay": {
+        "en": "No payment required for free agricultural power consumption or DTR failure replacement (100% state-subsidized). For new agricultural service connections only, pay authorized statutory estimation charges via MeeSeva, TGSPDCL/TGNPDCL portal, or DISCOM CSC.",
+        "te": "ఉచిత వ్యవసాయ విద్యుత్ మరియు కాలిపోయిన DTR మార్పిడికి ఎటువంటి చెల్లింపు అవసరం లేదు (100% ప్రభుత్వ రాయితీ). కేవలం కొత్త వ్యవసాయ కనెక్షన్ అంచనా చార్జీలను మాత్రమే మీసేవ, DISCOM పోర్టల్ లేదా CSC వద్ద చెల్లించాలి."
+      },
+      "whereToAvail": {
+        "en": "24×7 Helpline: 1912 or 1800-425-0028; Online: https://www.tgsouthernpower.org and https://tgnpdcl.com (and DISCOM mobile apps); Offline: Local DISCOM Lineman / AE Section Office and MeeSeva Centres (for new connections).",
+        "te": "24×7 హెల్ప్‌లైన్: 1912 లేదా 1800-425-0028; ఆన్‌లైన్: https://www.tgsouthernpower.org మరియు https://tgnpdcl.com (మొబైల్ యాప్‌లు); ఆఫ్‌లైన్: స్థానిక DISCOM లైన్‌మ్యాన్ / AE సెక్షన్ కార్యాలయం మరియు మీసేవ కేంద్రాలు (కొత్త కనెక్షన్ల కోసం)."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Service", "Cost to Farmer", "Channel / SLA"],
+          "te": ["సేవ", "రైతుకు అయ్యే ఖర్చు", "విధానం / గడువు"]
+        },
+        "rows": {
+          "en": [
+            ["24×7 Agricultural 3-Phase Supply (LT-V)", "₹0 / unit", "100% Government of Telangana subsidy"],
+            ["Burnt Agricultural DTR Replacement", "₹0 (Free transport & repair)", "Register via 1912 / DISCOM DTR-Failure portal"],
+            ["Illegal Bribe / Transport Demand Complaint", "₹0 (Strict action)", "Report immediately to 1912 or DISCOM Vigilance"]
+          ],
+          "te": [
+            ["24×7 ఉచిత 3-ఫేజ్ వ్యవసాయ విద్యుత్ (LT-V)", "₹0 / యూనిట్", "తెలంగాణ ప్రభుత్వం ద్వారా 100% రాయితీ"],
+            ["కాలిపోయిన వ్యవసాయ DTR మార్పిడి", "₹0 (రవాణా & మరమ్మత్తు ఉచితం)", "1912 / DISCOM DTR-ఫెయిల్యూర్ పోర్టల్ ద్వారా నమోదు"],
+            ["అక్రమ డబ్బు / రవాణా వసూలు ఫిర్యాదు", "₹0 (కఠిన చర్యలు)", "వెంటనే 1912 లేదా DISCOM విజిలెన్స్‌కు ఫిర్యాదు చేయండి"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Always register DTR failures on 1912 so you get a tracked ticket ID—never pay unofficial transport or 'winding' money to private middlemen, as DISCOM provides free replacement and transport.",
+        "te": "DTR కాలిపోయినప్పుడు ఎప్పుడూ 1912 కు కాల్ చేసి టికెట్ ID పొందండి; ట్రాన్స్‌ఫార్మర్ రవాణా లేదా వైండింగ్ పేరుతో ఎవరికీ అనధికారికంగా డబ్బులు చెల్లించవద్దు."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": { "en": "TGSPDCL — Consumer Grievance & DTR Failure Portal", "te": "TGSPDCL — వినియోగదారుల ఫిర్యాదులు & DTR వైఫల్యం పోర్టల్" },
+          "url": "https://www.tgsouthernpower.org",
+          "goRef": "TGERC LT-V Agricultural Free Power Tariff & DISCOM Transformer Replacement Policy",
+          "verify": { "en": "Log DTR failure complaints online and track restoration status.", "te": "ఆన్‌లైన్‌లో DTR వైఫల్య ఫిర్యాదులను నమోదు చేసి పునరుద్ధరణ స్థితిని చూడండి." }
+        },
+        {
+          "type": "portal",
+          "title": { "en": "TGNPDCL — Northern Power Distribution Company Portal", "te": "TGNPDCL — ఉత్తర తెలంగాణ విద్యుత్ పంపిణీ సంస్థ పోర్టల్" },
+          "url": "https://tgnpdcl.com",
+          "goRef": "Government of Telangana 24×7 Free Agricultural Power Subsidy Framework",
+          "verify": { "en": "Access TGNPDCL complaint tracking, toll-free helpline 1800-425-0028, and agri services.", "te": "TGNPDCL ఫిర్యాదు ట్రాకింగ్, 1800-425-0028 హెల్ప్‌లైన్ మరియు వ్యవసాయ సేవలను పొందండి." }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "ceig-electrical-contractor-wireman-licence",
+      "deptId": "energy",
+      "kind": "opportunity",
+      "opportunitySector": "youth-skills",
+      "category": "employment-labour",
+      "subcategoryId": "electrical-licensing",
+      "officeType": "labour-business",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "CEIG Electrical Contractor Licence (Grade A & B), Supervisor Certificate & Wireman Permit",
+        "te": "CEIG ఎలక్ట్రికల్ కాంట్రాక్టర్ లైసెన్సు (గ్రేడ్ A & B), సూపర్‌వైజర్ సర్టిఫికేట్ & వైర్‌మ్యాన్ పర్మిట్"
+      },
+      "summary": {
+        "en": "Electricians, ITI/diploma/engineering graduates, and contracting firms can obtain official Wireman Permits, Electrical Supervisor Competency Certificates, and Grade A or Grade B Electrical Contractor Licences online through the Telangana CEIG & Licensing Board portal to legally execute domestic, commercial, and HV government/private electrical contracts.",
+        "te": "ఎలక్ట్రీషియన్లు, ITI/డిప్లొమా/ఇంజనీరింగ్ అభ్యర్థులు మరియు కాంట్రాక్టర్లు తెలంగాణ CEIG & లైసెన్సింగ్ బోర్డు పోర్టల్ ద్వారా ఆన్‌లైన్‌లో వైర్‌మ్యాన్ పర్మిట్, ఎలక్ట్రికల్ సూపర్‌వైజర్ సర్టిఫికేట్ మరియు గ్రేడ్ A లేదా గ్రేడ్ B ఎలక్ట్రికల్ కాంట్రాక్టర్ లైసెన్సులు పొంది గృహ, వాణిజ్య మరియు HV విద్యుత్ పనులు చట్టబద్ధంగా చేపట్టవచ్చు."
+      },
+      "facts": {
+        "en": [
+          { "label": "Licence Fees", "value": "Grade B ~₹2,000–₹3,000 · Grade A ~₹5,000–₹12,000+ · Wireman/Supervisor Exam ~₹1,100" },
+          { "label": "Validity", "value": "Initial 2 years; subsequent renewals for 3-year blocks online" },
+          { "label": "Apply Mode", "value": "Online via CEIG Portal (tsceig.cgg.gov.in)" },
+          { "label": "Payment Channel", "value": "IFMIS Telangana Cyber Treasury e-Challan" }
+        ],
+        "te": [
+          { "label": "లైసెన్సు ఫీజులు", "value": "గ్రేడ్ B ~₹2,000–₹3,000 · గ్రేడ్ A ~₹5,000–₹12,000+ · వైర్‌మ్యాన్/సూపర్‌వైజర్ పరీక్ష ~₹1,100" },
+          { "label": "చెల్లుబాటు", "value": "మొదట 2 ఏళ్లు; ఆపై 3 ఏళ్ల బ్లాక్‌లుగా ఆన్‌లైన్ రెన్యూవల్" },
+          { "label": "దరఖాస్తు విధానం", "value": "CEIG పోర్టల్ (tsceig.cgg.gov.in) ద్వారా ఆన్‌లైన్" },
+          { "label": "చెల్లింపు విధానం", "value": "IFMIS తెలంగాణ సైబర్ ట్రెజరీ e-Challan" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Wireman Permit: ITI Electrician/Wireman pass or prescribed practical wiring experience + qualifying SBTET Telangana competency exam.",
+          "Supervisor Competency Certificate: Diploma/Degree in Electrical Engineering with prescribed field experience or passing the Licensing Board competency exam.",
+          "Contractor Licence (Grade B for LV/MV; Grade A for HV/EHV 11 kV–132 kV+): Applicant/firm must employ a valid Permit Wireman and Supervisor Certificate holder plus own calibrated testing instruments (Megger, Earth Tester).",
+          "Required documents: Aadhaar, PAN, educational/ITI certificates, SBTET competency result, supervisor/wireman consent & permits, instrument calibration receipts, and IFMIS Cyber Treasury challan."
+        ],
+        "te": [
+          "వైర్‌మ్యాన్ పర్మిట్: ITI ఎలక్ట్రీషియన్/వైర్‌మ్యాన్ ఉత్తీర్ణత లేదా నిర్దేశిత అనుభవంతో పాటు SBTET తెలంగాణ అర్హత పరీక్ష ఉత్తీర్ణత ఉండాలి.",
+          "సూపర్‌వైజర్ సర్టిఫికేట్: ఎలక్ట్రికల్ ఇంజనీరింగ్‌లో డిప్లొమా/డిగ్రీ మరియు నిర్దేశిత అనుభవం లేదా లైసెన్సింగ్ బోర్డు పరీక్ష ఉత్తీర్ణత ఉండాలి.",
+          "కాంట్రాక్టర్ లైసెన్సు (LV/MV కోసం గ్రేడ్ B; 11 kV–132 kV+ కోసం గ్రేడ్ A): లైసెన్స్‌డ్ వైర్‌మ్యాన్ మరియు సూపర్‌వైజర్ నియామకంతో పాటు టెస్టింగ్ పరికరాలు (మెగ్గర్, ఎర్త్ టెస్టర్) కలిగి ఉండాలి.",
+          "అవసరమైన పత్రాలు: ఆధార్, పాన్, విద్యా/ITI సర్టిఫికేట్లు, SBTET ఫలితాలు, సూపర్‌వైజర్/వైర్‌మ్యాన్ అంగీకార పత్రాలు, పరికరాల క్యాలిబ్రేషన్ బిల్లులు మరియు IFMIS సైబర్ ట్రెజరీ చలాన్."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Step 1: Generate an IFMIS Cyber Treasury e-Challan on ifmis.telangana.gov.in under the Chief Electrical Inspectorate Head of Account for the chosen permit or contractor grade.",
+          "Step 2: Register and log in on https://tsceig.cgg.gov.in/login.do under Electrical Licensing Board services (Fresh Grant or Renewal).",
+          "Step 3: Fill in applicant/firm particulars, attach supervisor/wireman permit numbers, upload educational/experience certificates, instrument calibration records, and the paid Cyber Treasury receipt.",
+          "Step 4: Complete CEIG/Licensing Board scrutiny (and interview/verification if applicable) and download the digitally signed Electrical Contractor Licence or Wireman Permit."
+        ],
+        "te": [
+          "దశ 1: ifmis.telangana.gov.in లో చీఫ్ ఎలక్ట్రికల్ ఇన్‌స్పెక్టరేట్ హెడ్ ఆఫ్ అకౌంట్ కింద సంబంధిత పర్మిట్ లేదా కాంట్రాక్టర్ గ్రేడ్ కోసం IFMIS సైబర్ ట్రెజరీ e-Challan చెల్లించండి.",
+          "దశ 2: https://tsceig.cgg.gov.in/login.do పోర్టల్‌లో లాగిన్ అయి ఎలక్ట్రికల్ లైసెన్సింగ్ బోర్డు సేవలను (కొత్త దరఖాస్తు లేదా రెన్యూవల్) ఎంచుకోండి.",
+          "దశ 3: దరఖాస్తుదారు/సంస్థ వివరాలు, సూపర్‌వైజర్/వైర్‌మ్యాన్ పర్మిట్ నంబర్లు, విద్యా/అనుభవ పత్రాలు, పరికరాల క్యాలిబ్రేషన్ రికార్డులు మరియు సైబర్ ట్రెజరీ రసీదును అప్‌లోడ్ చేయండి.",
+          "దశ 4: CEIG/లైసెన్సింగ్ బోర్డు పరిశీలన పూర్తయిన తర్వాత డిజిటల్ సంతకంతో కూడిన కాంట్రాక్టర్ లైసెన్సు లేదా వైర్‌మ్యాన్ పర్మిట్‌ను డౌన్‌లోడ్ చేసుకోండి."
+        ]
+      },
+      "fees": {
+        "en": "Statutory fees vary by tier: Wireman/Supervisor competency exam ~₹1,100; Grade B Contractor Licence ~₹2,000–₹3,000; Grade A Contractor Licence ~₹5,000 to ₹12,000+ depending on voltage level (11 kV / 33 kV / 132 kV & above). Late renewal attracts prescribed penalty slabs.",
+        "te": "చట్టబద్ధమైన ఫీజులు స్థాయిని బట్టి మారతాయి: వైర్‌మ్యాన్/సూపర్‌వైజర్ పరీక్ష ~₹1,100; గ్రేడ్ B కాంట్రాక్టర్ లైసెన్సు ~₹2,000–₹3,000; గ్రేడ్ A కాంట్రాక్టర్ లైసెన్సు వోల్టేజ్ స్థాయిని బట్టి (11 kV / 33 kV / 132 kV ఆపై) ~₹5,000 నుండి ₹12,000+ వరకు ఉంటుంది. ఆలస్యపు రెన్యూవల్‌కు అదనపు జరిమానా వర్తిస్తుంది."
+      },
+      "howToPay": {
+        "en": "Pay exclusively via Telangana IFMIS Cyber Treasury e-Challan (https://ifmis.telangana.gov.in) using Netbanking, UPI, or Debit/Credit Card under the Chief Electrical Inspectorate Head of Account, and upload the Cyber Treasury challan number on tsceig.cgg.gov.in.",
+        "te": "తెలంగాణ IFMIS సైబర్ ట్రెజరీ e-Challan (https://ifmis.telangana.gov.in) ద్వారా నెట్‌బ్యాంకింగ్, UPI లేదా కార్డు ఉపయోగించి చీఫ్ ఎలక్ట్రికల్ ఇన్‌స్పెక్టరేట్ హెడ్ ఆఫ్ అకౌంట్‌లో చెల్లించి, ఆ చలాన్ నంబర్‌ను tsceig.cgg.gov.in లో నమోదు చేయాలి."
+      },
+      "whereToAvail": {
+        "en": "Online: https://tsceig.cgg.gov.in/login.do and https://ifmis.telangana.gov.in; Offline office: Office of the Chief Electrical Inspector to Government (CEIG) & Telangana State Electrical Licensing Board, Khairatabad / Mint Compound, Hyderabad, and Regional Electrical Inspector Offices.",
+        "te": "ఆన్‌లైన్: https://tsceig.cgg.gov.in/login.do మరియు https://ifmis.telangana.gov.in; ఆఫ్‌లైన్ కార్యాలయం: చీఫ్ ఎలక్ట్రికల్ ఇన్‌స్పెక్టర్ (CEIG) & తెలంగాణ రాష్ట్ర ఎలక్ట్రికల్ లైసెన్సింగ్ బోర్డు కార్యాలయం, హైదరాబాద్ మరియు ప్రాంతీయ ఎలక్ట్రికల్ ఇన్‌స్పెక్టర్ కార్యాలయాలు."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Licence / Permit Type", "Typical Statutory Fee", "Scope & Validity"],
+          "te": ["లైసెన్సు / పర్మిట్ రకం", "చట్టబద్ధమైన ఫీజు", "పరిధి & చెల్లుబాటు"]
+        },
+        "rows": {
+          "en": [
+            ["Wireman / Supervisor Competency Exam", "~₹1,100", "Required before permit/certificate grant (via SBTET/Board)"],
+            ["Electrical Contractor Licence — Grade B", "~₹2,000 – ₹3,000", "Low & Medium Voltage works · 2-yr initial / 3-yr renewal"],
+            ["Electrical Contractor Licence — Grade A", "~₹5,000 – ₹12,000+", "11 kV, 33 kV, 132 kV & EHV works · 2-yr initial / 3-yr renewal"]
+          ],
+          "te": [
+            ["వైర్‌మ్యాన్ / సూపర్‌వైజర్ అర్హత పరీక్ష", "~₹1,100", "పర్మిట్/సర్టిఫికేట్ పొందడానికి తప్పనిసరి (SBTET/బోర్డు ద్వారా)"],
+            ["ఎలక్ట్రికల్ కాంట్రాక్టర్ లైసెన్సు — గ్రేడ్ B", "~₹2,000 – ₹3,000", "లో & మీడియం వోల్టేజ్ పనులు · మొదట 2 ఏళ్లు / రెన్యూవల్ 3 ఏళ్లు"],
+            ["ఎలక్ట్రికల్ కాంట్రాక్టర్ లైసెన్సు — గ్రేడ్ A", "~₹5,000 – ₹12,000+", "11 kV, 33 kV, 132 kV & EHV పనులు · మొదట 2 ఏళ్లు / రెన్యూవల్ 3 ఏళ్లు"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Apply for licence renewal at least 30 days before expiry on tsceig.cgg.gov.in to avoid late-fee penalties or lapsed-licence re-application, and verify that your supervisor/wireman permits are not simultaneously tagged to another contractor.",
+        "te": "ఆలస్యపు జరిమానా లేదా లైసెన్సు రద్దు కాకుండా ఉండాలంటే గడువు ముగియడానికి కనీసం 30 రోజుల ముందు tsceig.cgg.gov.in లో రెన్యూవల్ దరఖాస్తు చేయండి; మీ సూపర్‌వైజర్/వైర్‌మ్యాన్ పర్మిట్లు వేరే కాంట్రాక్టర్ వద్ద ట్యాగ్ అయి లేవని నిర్ధారించుకోండి."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": { "en": "Telangana CEIG & Electrical Licensing Board Online Portal", "te": "తెలంగాణ CEIG & ఎలక్ట్రికల్ లైసెన్సింగ్ బోర్డు ఆన్‌లైన్ పోర్టల్" },
+          "url": "https://tsceig.cgg.gov.in/login.do",
+          "goRef": "Telangana State Electrical Licensing Regulations & CEA (Measures relating to Safety and Electric Supply) Regulations",
+          "verify": { "en": "Submit online fresh/renewal applications for Contractor Licences, Supervisor Certificates, and Wireman Permits.", "te": "కాంట్రాక్టర్ లైసెన్సులు, సూపర్‌వైజర్ సర్టిఫికేట్లు మరియు వైర్‌మ్యాన్ పర్మిట్ల కోసం ఆన్‌లైన్‌లో దరఖాస్తు చేయండి." }
+        },
+        {
+          "type": "portal",
+          "title": { "en": "Telangana IFMIS Cyber Treasury (Statutory Fee Challan)", "te": "తెలంగాణ IFMIS సైబర్ ట్రెజరీ (చట్టబద్ధమైన ఫీజు చలాన్)" },
+          "url": "https://ifmis.telangana.gov.in",
+          "goRef": "Government of Telangana Cyber Treasury Head of Account — Chief Electrical Inspectorate",
+          "verify": { "en": "Generate and verify e-Challans for CEIG licensing and inspection fees.", "te": "CEIG లైసెన్సింగ్ మరియు తనిఖీ ఫీజుల కోసం e-Challan రూపొందించి సరిచూసుకోండి." }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "ceig-lift-dg-set-hv-safety-approval",
+      "deptId": "energy",
+      "kind": "service",
+      "opportunitySector": null,
+      "category": "housing-property",
+      "subcategoryId": "electrical-lift-safety",
+      "officeType": "labour-business",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "CEIG High-Rise Lift/Escalator, DG Set & HV/MV Installation Safety Approval",
+        "te": "CEIG హై-రైజ్ లిఫ్ట్/ఎస్కలేటర్, DG సెట్ & HV/MV విద్యుత్ భద్రతా అనుమతి"
+      },
+      "summary": {
+        "en": "Apartment complexes, commercial towers, hospitals, and industries must obtain mandatory CEIG drawing approval, initial safety energization clearance (Form D), and periodic safety inspections for installations above 650V, Diesel Generator (DG) sets, transformers, and passenger/goods lifts and escalators.",
+        "te": "అపార్ట్‌మెంట్ సముదాయాలు, వాణిజ్య భవనాలు, ఆసుపత్రులు మరియు పరిశ్రమలలో 650V దాటిన విద్యుత్ వ్యవస్థలు, డీజిల్ జనరేటర్ (DG) సెట్లు, ట్రాన్స్‌ఫార్మర్లు మరియు ప్యాసింజర్/గూడ్స్ లిఫ్టులు, ఎస్కలేటర్ల కోసం CEIG నుండి డ్రాయింగ్ అనుమతి, ప్రారంభ భద్రతా సర్టిఫికేట్ (ఫారమ్ D) మరియు కాలానుగుణ తనిఖీలు తప్పనిసరి."
+      },
+      "facts": {
+        "en": [
+          { "label": "Inspection Fees", "value": "Dynamic by kVA/voltage & lift floors (approx. ₹2,500 to ₹7,200+ per unit)" },
+          { "label": "Mandatory For", "value": ">650V HT/MV installations, DG sets, transformers, lifts & escalators" },
+          { "label": "Apply Mode", "value": "Online via CEIG Portal (tsceig.cgg.gov.in)" },
+          { "label": "Payment Channel", "value": "IFMIS Telangana Cyber Treasury e-Challan" }
+        ],
+        "te": [
+          { "label": "తనిఖీ ఫీజులు", "value": "kVA/వోల్టేజ్ మరియు లిఫ్ట్ అంతస్తుల ఆధారంగా (సుమారు ₹2,500 నుండి ₹7,200+ వరకు)" },
+          { "label": "ఎవరికి తప్పనిసరి", "value": ">650V HT/MV ఇన్‌స్టాలేషన్లు, DG సెట్లు, ట్రాన్స్‌ఫార్మర్లు, లిఫ్టులు & ఎస్కలేటర్లు" },
+          { "label": "దరఖాస్తు విధానం", "value": "CEIG పోర్టల్ (tsceig.cgg.gov.in) ద్వారా ఆన్‌లైన్" },
+          { "label": "చెల్లింపు విధానం", "value": "IFMIS తెలంగాణ సైబర్ ట్రెజరీ e-Challan" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Owners, builders, RWAs, hospitals, malls, and industries installing or operating electrical equipment exceeding 650V (transformers, HT switchgear), captive/standby DG sets, or lifts/escalators in Telangana.",
+          "Installation work must be executed only through a CEIG-licensed Electrical Contractor (Grade A for HV/EHV) or authorized lift manufacturer.",
+          "Periodic safety re-inspection is mandatory (annually or at prescribed intervals under CEA Safety Regulations) to keep safety certificates valid.",
+          "Required documents: Single-Line Diagram & layout drawings, licensed contractor completion & test reports (earth resistance, Megger), equipment test certificates, and IFMIS Cyber Treasury challan."
+        ],
+        "te": [
+          "తెలంగాణలో 650V కంటే ఎక్కువ సామర్థ్యం గల విద్యుత్ వ్యవస్థలు (ట్రాన్స్‌ఫార్మర్లు, HT స్విచ్‌గేర్), DG సెట్లు, లేదా లిఫ్టులు/ఎస్కలేటర్లు ఏర్పాటు చేసే భవన యజమానులు, బిల్డర్లు, RWAలు, ఆసుపత్రులు, మాల్స్ మరియు పరిశ్రమలు.",
+          "విద్యుత్ పనులను CEIG లైసెన్స్ పొందిన ఎలక్ట్రికల్ కాంట్రాక్టర్ (HV/EHV కోసం గ్రేడ్ A) లేదా అధీకృత లిఫ్ట్ తయారీదారు ద్వారానే చేయించాలి.",
+          "భద్రతా సర్టిఫికేట్ చెల్లుబాటులో ఉండటానికి CEA భద్రతా నిబంధనల ప్రకారం నిర్ణీత కాలానికి (వార్షిక/కాలానుగుణ) రీ-ఇన్‌స్పెక్షన్ తప్పనిసరి.",
+          "అవసరమైన పత్రాలు: సింగిల్-లైన్ డయాగ్రామ్ & లేఅవుట్ డ్రాయింగ్‌లు, కాంట్రాక్టర్ కంప్లీషన్ & టెస్ట్ రిపోర్టులు (ఎర్త్ రెసిస్టెన్స్, మెగ్గర్), పరికరాల టెస్ట్ సర్టిఫికేట్లు మరియు IFMIS సైబర్ ట్రెజరీ చలాన్."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Step 1: Submit electrical layout/installation drawings (or lift erection drawings) online via https://tsceig.cgg.gov.in/login.do through your licensed contractor before installation.",
+          "Step 2: After CEIG drawing approval and physical completion, upload contractor test reports and generate the statutory inspection fee schedule on the portal.",
+          "Step 3: Pay the calculated inspection fee online via IFMIS Telangana Cyber Treasury (https://ifmis.telangana.gov.in) and enter the challan details.",
+          "Step 4: Facilitate physical inspection by the jurisdictional Electrical Inspector / Deputy Electrical Inspector and download the online Safety / Energization Approval Certificate to submit to TGSPDCL/TGNPDCL."
+        ],
+        "te": [
+          "దశ 1: ఇన్‌స్టాలేషన్‌కు ముందే మీ లైసెన్స్‌డ్ కాంట్రాక్టర్ ద్వారా https://tsceig.cgg.gov.in/login.do లో ఎలక్ట్రికల్/లిఫ్ట్ డ్రాయింగ్‌లను ఆన్‌లైన్‌లో సమర్పించండి.",
+          "దశ 2: CEIG డ్రాయింగ్ అనుమతి మరియు పని పూర్తయిన తర్వాత, కాంట్రాక్టర్ టెస్ట్ రిపోర్టులను అప్‌లోడ్ చేసి పోర్టల్‌లో తనిఖీ ఫీజు వివరాలను పొందండి.",
+          "దశ 3: IFMIS తెలంగాణ సైబర్ ట్రెజరీ (https://ifmis.telangana.gov.in) ద్వారా లెక్కించిన తనిఖీ ఫీజును ఆన్‌లైన్‌లో చెల్లించి చలాన్ వివరాలను నమోదు చేయండి.",
+          "దశ 4: సంబంధిత ఎలక్ట్రికల్ ఇన్‌స్పెక్టర్ భౌతిక తనిఖీ పూర్తయిన తర్వాత ఆన్‌లైన్ భద్రతా / ఎనర్జైజేషన్ అనుమతి సర్టిఫికేట్‌ను డౌన్‌లోడ్ చేసుకుని TGSPDCL/TGNPDCL కు సమర్పించండి."
+        ]
+      },
+      "fees": {
+        "en": "Inspection fees are automatically computed by CEIG based on voltage tier, transformer/DG set kVA rating, or lift floors/building type (typically ₹2,500 to ₹7,200+ for standard MV/HV/DG installations, higher for EHV substations). Periodic inspection fees apply per inspection cycle.",
+        "te": "వోల్టేజ్ స్థాయి, ట్రాన్స్‌ఫార్మర్/DG సెట్ kVA సామర్థ్యం లేదా లిఫ్ట్ అంతస్తుల ఆధారంగా CEIG తనిఖీ ఫీజులను ఆటోమేటిక్‌గా లెక్కిస్తుంది (సాధారణ MV/HV/DG వ్యవస్థలకు సుమారు ₹2,500 నుండి ₹7,200+, EHV సబ్‌స్టేషన్లకు ఎక్కువ). కాలానుగుణ తనిఖీలకు నిర్ణీత ఫీజు వర్తిస్తుంది."
+      },
+      "howToPay": {
+        "en": "Pay exclusively through Telangana IFMIS Cyber Treasury e-Challan (https://ifmis.telangana.gov.in) via Netbanking, UPI, or Card under the Electrical Inspectorate Head of Account; upload the challan on tsceig.cgg.gov.in.",
+        "te": "తెలంగాణ IFMIS సైబర్ ట్రెజరీ e-Challan (https://ifmis.telangana.gov.in) ద్వారా నెట్‌బ్యాంకింగ్, UPI లేదా కార్డు ఉపయోగించి ఎలక్ట్రికల్ ఇన్‌స్పెక్టరేట్ హెడ్ ఆఫ్ అకౌంట్‌లో చెల్లించి, tsceig.cgg.gov.in లో అప్‌లోడ్ చేయాలి."
+      },
+      "whereToAvail": {
+        "en": "Online: https://tsceig.cgg.gov.in/login.do and https://ifmis.telangana.gov.in (also linked with TG-iPASS for industrial clearances); Offline: Office of the Chief Electrical Inspector to Government (CEIG), Hyderabad & District/Regional Electrical Inspectorates.",
+        "te": "ఆన్‌లైన్: https://tsceig.cgg.gov.in/login.do మరియు https://ifmis.telangana.gov.in (పరిశ్రమల అనుమతుల కోసం TG-iPASS తో అనుసంధానించబడింది); ఆఫ్‌లైన్: CEIG కార్యాలయం, హైదరాబాద్ మరియు జిల్లా/ప్రాంతీయ ఎలక్ట్రికల్ ఇన్‌స్పెక్టర్ కార్యాలయాలు."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Equipment / Inspection", "Typical Fee Basis", "Regulatory Mandate"],
+          "te": ["పరికరం / తనిఖీ", "ఫీజు ఆధారం", "చట్టబద్ధ నిబంధన"]
+        },
+        "rows": {
+          "en": [
+            ["HV/MV Transformers & Switchgear (>650V)", "₹2,500 – ₹7,200+ (kVA/voltage slab)", "CEA Safety Regulations 30 & 43 (Initial & Periodic)"],
+            ["Captive / Standby DG Sets", "Based on kVA capacity & voltage", "Mandatory drawing + energization clearance"],
+            ["Lifts & Escalators (High-Rise / Commercial)", "Per unit & floor count slab", "Initial erection approval + annual safety renewal"]
+          ],
+          "te": [
+            ["HV/MV ట్రాన్స్‌ఫార్మర్లు & స్విచ్‌గేర్ (>650V)", "₹2,500 – ₹7,200+ (kVA/వోల్టేజ్ స్లాబ్)", "CEA భద్రతా నిబంధనలు 30 & 43 (ప్రారంభ & కాలానుగుణ)"],
+            ["క్యాప్టివ్ / స్టాండ్‌బై DG సెట్లు", "kVA సామర్థ్యం & వోల్టేజ్ ఆధారం", "తప్పనిసరి డ్రాయింగ్ + ఎనర్జైజేషన్ అనుమతి"],
+            ["లిఫ్టులు & ఎస్కలేటర్లు (హై-రైజ్ / వాణిజ్య)", "యూనిట్ & అంతస్తుల సంఖ్య ఆధారం", "ప్రారంభ అనుమతి + వార్షిక భద్రతా రెన్యూవల్"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "TGSPDCL and TGNPDCL will not release HT or high-load power supply without CEIG energization clearance; always hire a Grade-A licensed electrical contractor for transformer/DG installations.",
+        "te": "CEIG ఎనర్జైజేషన్ అనుమతి లేకుండా TGSPDCL మరియు TGNPDCL సంస్థలు HT లేదా హై-లోడ్ విద్యుత్ సరఫరాను విడుదల చేయవు; ట్రాన్స్‌ఫార్మర్/DG పనులకు తప్పనిసరిగా గ్రేడ్-A లైసెన్స్‌డ్ కాంట్రాక్టర్‌ను నియమించుకోండి."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": { "en": "Chief Electrical Inspector to Government (CEIG) Telangana Portal", "te": "చీఫ్ ఎలక్ట్రికల్ ఇన్‌స్పెక్టర్ (CEIG) తెలంగాణ పోర్టల్" },
+          "url": "https://tsceig.cgg.gov.in/login.do",
+          "goRef": "CEA (Measures relating to Safety and Electric Supply) Regulations — Reg. 30 & 43",
+          "verify": { "en": "Apply for drawing approval, energization clearance, and lift/DG periodic inspections.", "te": "డ్రాయింగ్ అనుమతి, ఎనర్జైజేషన్ క్లియరెన్స్ మరియు లిఫ్ట్/DG కాలానుగుణ తనిఖీల కోసం దరఖాస్తు చేయండి." }
+        },
+        {
+          "type": "portal",
+          "title": { "en": "Energy Department — Government of Telangana", "te": "ఇంధన శాఖ — తెలంగాణ ప్రభుత్వం" },
+          "url": "https://energy.telangana.gov.in",
+          "goRef": "Telangana Electrical Inspectorate Safety & Statutory Inspection Orders",
+          "verify": { "en": "Access official Energy Department notifications and safety directorate links.", "te": "ఇంధన శాఖ అధికారిక ప్రకటనలు మరియు భద్రతా విభాగ లింకులను పరిశీలించండి." }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "tgredco-solar-water-heater-biomass-energy-conservation",
+      "deptId": "energy",
+      "kind": "opportunity",
+      "opportunitySector": "green-energy",
+      "category": "environment-water",
+      "subcategoryId": "clean-energy-conservation",
+      "officeType": "labour-business",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "TGREDCO Clean Energy, Biomass/CBG Plants, Solar Water Heating & Energy Conservation",
+        "te": "TGREDCO క్లీన్ ఎనర్జీ, బయోమాస్/CBG ప్లాంట్లు, సోలార్ వాటర్ హీటర్ & ఇంధన పొదుపు కార్యక్రమాలు"
+      },
+      "summary": {
+        "en": "Under the Telangana Clean and Green Energy Policy 2025 (G.O.Ms.No. 2) and BEE State Designated Agency mandate, TGREDCO facilitates capital incentives and single-window approvals for Biomass, Compressed Bio-Gas (CBG) and Waste-to-Energy projects, promotes Solar Water Heating Systems (SWHS) for hostels/hospitals/homes, and supports industrial/building ECBC energy conservation audits.",
+        "te": "తెలంగాణ క్లీన్ అండ్ గ్రీన్ ఎనర్జీ పాలసీ 2025 (G.O.Ms.No. 2) మరియు BEE రాష్ట్ర ఏజెన్సీ బాధ్యతల కింద TGREDCO బయోమాస్, కంప్రెస్డ్ బయో-గ్యాస్ (CBG), వ్యర్థాల నుండి విద్యుత్ ప్రాజెక్టులకు ప్రోత్సాహకాలు మరియు సింగిల్-విండో అనుమతులను అందిస్తుంది. హాస్టళ్లు/ఆసుపత్రులు/గృహాలకు సోలార్ వాటర్ హీటింగ్ (SWHS) మరియు భవనాల ECBC ఇంధన పొదుపు ఆడిట్లకు సహకరిస్తుంది."
+      },
+      "facts": {
+        "en": [
+          { "label": "Policy Backing", "value": "Telangana Clean & Green Energy Policy 2025 (G.O.Ms.No. 2 dated 11.01.2025)" },
+          { "label": "Covered Sectors", "value": "Biomass, CBG, Waste-to-Energy, Solar Water Heaters & ECBC Buildings" },
+          { "label": "Apply Mode", "value": "Online via TGREDCO Portal & TG-iPASS (for industrial units)" },
+          { "label": "Role of TGREDCO", "value": "State Nodal Agency (MNRE) & State Designated Agency (BEE)" }
+        ],
+        "te": [
+          { "label": "పాలసీ ఆధారం", "value": "తెలంగాణ క్లీన్ & గ్రీన్ ఎనర్జీ పాలసీ 2025 (G.O.Ms.No. 2 తేదీ 11.01.2025)" },
+          { "label": "పరిధిలోని రంగాలు", "value": "బయోమాస్, CBG, వేస్ట్-టు-ఎనర్జీ, సోలార్ వాటర్ హీటర్లు & ECBC భవనాలు" },
+          { "label": "దరఖాస్తు విధానం", "value": "TGREDCO పోర్టల్ & TG-iPASS (పరిశ్రమలకు) ద్వారా ఆన్‌లైన్" },
+          { "label": "TGREDCO పాత్ర", "value": "రాష్ట్ర నోడల్ ఏజెన్సీ (MNRE) & రాష్ట్ర నియమిత ఏజెన్సీ (BEE)" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Biomass / CBG / Waste-to-Energy Entrepreneurs: Registered companies, FPOs, cooperatives, or agro-residue MSMEs setting up plants in Telangana under G.O.Ms.No. 2 (2025).",
+          "Solar Water Heating (SWHS): Residential buildings, hostels, hotels, hospitals, and commercial complexes complying with Telangana building bye-laws / ECBC norms and using BIS-approved collectors.",
+          "Energy Conservation (ECBC / BEE): Commercial buildings with connected load ≥100 kW or contract demand ≥120 kVA (ECBC compliance) and Designated Consumers (DCs) under BEE PAT/energy audit schemes.",
+          "Required documents: Detailed Project Report (DPR), land/factory registration, feedstock/biomass availability tie-up (for bio-energy), BIS/MNRE product specs, and ECBC compliance certificate (for new large buildings)."
+        ],
+        "te": [
+          "బయోమాస్ / CBG / వేస్ట్-టు-ఎనర్జీ వ్యాపారులు: G.O.Ms.No. 2 (2025) కింద తెలంగాణలో ప్లాంట్లు ఏర్పాటు చేసే సంస్థలు, FPOలు, సహకార సంఘాలు లేదా అగ్రో-వేస్ట్ MSMEలు.",
+          "సోలార్ వాటర్ హీటింగ్ (SWHS): తెలంగాణ బిల్డింగ్ నిబంధనలు / ECBC ప్రకారం BIS ఆమోదిత కలెక్టర్లతో ఏర్పాటు చేసే నివాస భవనాలు, హాస్టళ్లు, హోటళ్లు మరియు ఆసుపత్రులు.",
+          "ఇంధన పొదుపు (ECBC / BEE): ≥100 kW లోడ్ లేదా ≥120 kVA కాంట్రాక్ట్ డిమాండ్ ఉన్న వాణిజ్య భవనాలు (ECBC) మరియు BEE ఇంధన ఆడిట్ పరిశ్రమలు.",
+          "అవసరమైన పత్రాలు: ప్రాజెక్ట్ నివేదిక (DPR), భూమి/పరిశ్రమ రిజిస్ట్రేషన్, బయోమాస్ ముడిసరుకు ఒప్పందం, BIS/MNRE ఉత్పత్తి వివరాలు మరియు ECBC ధృవీకరణ పత్రం."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Step 1: Review active clean energy project registration guidelines, capital incentive schedules (such as CBG/biomass incentives), and empanelled SWHS/ECBC vendor lists on https://tgredco.telangana.gov.in.",
+          "Step 2: Register the Biomass/CBG/Waste-to-Energy project through TGREDCO or TG-iPASS with DPR, land records, and grid/gas-offtake details.",
+          "Step 3: For ECBC building compliance or SWHS installations, engage a TGREDCO/BEE-empanelled Energy Auditor or BIS-certified solar thermal vendor.",
+          "Step 4: Submit commissioning verification / audit reports to TGREDCO to claim applicable state policy incentives (duty exemptions, SGST/capital reimbursements) or ECBC occupancy clearance."
+        ],
+        "te": [
+          "దశ 1: https://tgredco.telangana.gov.in లో క్లీన్ ఎనర్జీ ప్రాజెక్ట్ నమోదు నియమాలు, CBG/బయోమాస్ ప్రోత్సాహకాలు మరియు ఎంపానెల్డ్ SWHS/ECBC జాబితాలను పరిశీలించండి.",
+          "దశ 2: బయోమాస్/CBG/వేస్ట్-టు-ఎనర్జీ ప్రాజెక్టులను DPR, భూమి పత్రాలు మరియు గ్రిడ్/గ్యాస్ ఆఫ్‌టేక్ వివరాలతో TGREDCO లేదా TG-iPASS ద్వారా నమోదు చేయండి.",
+          "దశ 3: ECBC భవన నిబంధనలు లేదా సోలార్ వాటర్ హీటర్ల కోసం TGREDCO/BEE ఎంపానెల్డ్ ఎనర్జీ ఆడిటర్ లేదా BIS-సర్టిఫైడ్ వెండర్‌ను సంప్రదించండి.",
+          "దశ 4: ప్లాంట్ ప్రారంభ ధృవీకరణ / ఆడిట్ నివేదికలను TGREDCO కు సమర్పించి రాష్ట్ర పాలసీ ప్రోత్సాహకాలు (డ్యూటీ మినహాయింపులు, SGST/మూలధన రీయింబర్స్‌మెంట్) లేదా ECBC అనుమతి పొందండి."
+        ]
+      },
+      "fees": {
+        "en": "TGREDCO facilitation/application fees vary by project capacity and EoI category (zero fee for general consumer energy-conservation awareness and SWHS vendor directory lookup). Clean & Green Energy Policy 2025 offers capital incentives for CBG plants, 50% net SGST reimbursement, and 100% electricity duty exemptions for eligible projects.",
+        "te": "ప్రాజెక్ట్ సామర్థ్యం మరియు EoI వర్గాన్ని బట్టి TGREDCO దరఖాస్తు ఫీజులు ఉంటాయి (సాధారణ వినియోగదారుల ఇంధన పొదుపు సమాచారం మరియు SWHS వెండర్ జాబితా పరిశీలన ఉచితం). క్లీన్ & గ్రీన్ ఎనర్జీ పాలసీ 2025 కింద అర్హత గల ప్రాజెక్టులకు CBG మూలధన ప్రోత్సాహకాలు, 50% నెట్ SGST రీయింబర్స్‌మెంట్ మరియు 100% విద్యుత్ సుంకం మినహాయింపు లభిస్తాయి."
+      },
+      "howToPay": {
+        "en": "Pay any notified TGREDCO project registration/processing fee via Online Payment Gateway / NEFT / RTGS or Demand Draft in favour of TGREDCO, Hyderabad as specified in the project notification.",
+        "te": "నోటిఫైడ్ TGREDCO ప్రాజెక్ట్ రిజిస్ట్రేషన్/ప్రాసెసింగ్ ఫీజులను ఆన్‌లైన్ పేమెంట్ గేట్‌వే / NEFT / RTGS లేదా TGREDCO, హైదరాబాద్ పేరిట డిమాండ్ డ్రాఫ్ట్ ద్వారా చెల్లించాలి."
+      },
+      "whereToAvail": {
+        "en": "Online: https://tgredco.telangana.gov.in and https://mnre.gov.in; Offline: TGREDCO Head Office (Basheerbagh, Hyderabad), District TGREDCO Offices, and Municipal/GHMC Town Planning Wing (for ECBC compliance).",
+        "te": "ఆన్‌లైన్: https://tgredco.telangana.gov.in మరియు https://mnre.gov.in; ఆఫ్‌లైన్: TGREDCO ప్రధాన కార్యాలయం (బషీర్‌బాగ్, హైదరాబాద్), జిల్లా TGREDCO కార్యాలయాలు మరియు మున్సిపల్/GHMC టౌన్ ప్లానింగ్ విభాగం (ECBC కోసం)."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Program / Incentive", "Norm / Benefit", "Governing Policy / Agency"],
+          "te": ["కార్యక్రమం / ప్రోత్సాహకం", "నియమం / ప్రయోజనం", "నిర్వహణ పాలసీ / సంస్థ"]
+        },
+        "rows": {
+          "en": [
+            ["Biomass, CBG & Waste-to-Energy", "Capital incentives + 50% Net SGST + Duty waiver", "Telangana Clean & Green Energy Policy 2025 (G.O.Ms.No. 2)"],
+            ["Solar Water Heating Systems (SWHS)", "Mandatory for hostels/hospitals/hotels; BIS specs", "TGREDCO / Municipal ECBC Building Bye-Laws"],
+            ["ECBC & Industrial Energy Audits", "Mandatory for ≥100 kW / ≥120 kVA buildings", "TGREDCO (State Designated Agency under BEE)"]
+          ],
+          "te": [
+            ["బయోమాస్, CBG & వేస్ట్-టు-ఎనర్జీ", "మూలధన ప్రోత్సాహకాలు + 50% నెట్ SGST + డ్యూటీ మినహాయింపు", "తెలంగాణ క్లీన్ & గ్రీన్ ఎనర్జీ పాలసీ 2025 (G.O.Ms.No. 2)"],
+            ["సోలార్ వాటర్ హీటింగ్ (SWHS)", "హాస్టళ్లు/ఆసుపత్రులు/హోటళ్లకు తప్పనిసరి; BIS ప్రమాణాలు", "TGREDCO / మున్సిపల్ ECBC బిల్డింగ్ నిబంధనలు"],
+            ["ECBC & పారిశ్రామిక ఇంధన ఆడిట్లు", "≥100 kW / ≥120 kVA వాణిజ్య భవనాలకు తప్పనిసరి", "TGREDCO (BEE రాష్ట్ర నియమిత ఏజెన్సీ)"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Before constructing a commercial building ≥100 kW load or setting up a biomass/CBG plant, register early with TGREDCO to lock in ECBC pre-approvals and G.O.Ms.No. 2 (2025) clean energy incentives.",
+        "te": "≥100 kW లోడ్ ఉన్న వాణిజ్య భవనం నిర్మించే ముందు లేదా బయోమాస్/CBG ప్లాంట్ పెట్టే ముందు TGREDCO వద్ద ముందస్తుగా నమోదు చేసుకుని ECBC అనుమతులు మరియు G.O.Ms.No. 2 (2025) ప్రోత్సాహకాలను పొందండి."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": { "en": "TGREDCO — Renewable Energy, Biomass & Energy Conservation", "te": "TGREDCO — పునరుత్పాదక ఇంధనం, బయోమాస్ & ఇంధన పొదుపు" },
+          "url": "https://tgredco.telangana.gov.in",
+          "goRef": "G.O.Ms.No. 2, Energy (Power.I) Department dated 11.01.2025 (Telangana Clean & Green Energy Policy)",
+          "verify": { "en": "Check clean energy policy incentives, ECBC guidelines, and biomass/CBG registration steps.", "te": "క్లీన్ ఎనర్జీ పాలసీ ప్రోత్సాహకాలు, ECBC మార్గదర్శకాలు మరియు బయోమాస్/CBG నమోదు వివరాలను చూడండి." }
+        },
+        {
+          "type": "national",
+          "title": { "en": "Ministry of New and Renewable Energy (MNRE)", "te": "కేంద్ర నూతన మరియు పునరుత్పాదక ఇంధన మంత్రిత్వ శాఖ (MNRE)" },
+          "url": "https://mnre.gov.in",
+          "goRef": "National Bioenergy Programme & Energy Conservation Act 2001 (BEE/ECBC)",
+          "verify": { "en": "Verify central bioenergy CFA rules and BIS solar thermal product standards.", "te": "కేంద్ర బయోఎనర్జీ CFA నిబంధనలు మరియు BIS సోలార్ థర్మల్ ప్రమాణాలను నిర్ధారించుకోండి." }
+        }
+      ],
+      "related": []
+    }
+  ]
+}

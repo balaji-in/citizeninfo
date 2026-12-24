@@ -1,0 +1,970 @@
+{
+  "deptId": "roads-buildings",
+  "deptNum": "28",
+  "deptName": {
+    "en": "Roads & Buildings (R&B) Department",
+    "te": "రోడ్లు & భవనాల శాఖ (R&B)"
+  },
+  "portal": "https://randb.telangana.gov.in",
+  "helpline": "T-RACSHA App · randb.telangana.gov.in",
+  "officialOverview": {
+    "en": "The Telangana Roads & Buildings (R&B) Department constructs and maintains State Highways, Major District Roads (MDRs), bridges, ROBs, and government buildings across all districts. Citizens and businesses can avail highway commercial access NOCs, telecom optical fibre Right-of-Way (RoW) permissions, road safety & bridge hazard reporting via T-RACSHA, Inspection Bungalow stays, and Quality Control/structural guidance—while civil contractors, SC/ST/Waddera/Sagara societies, and unemployed engineers can access Class V to Special Class registration, earmarked works up to ₹1 crore with EMD exemption, and e-Procurement/HAM road tenders.",
+    "te": "తెలంగాణ రోడ్లు & భవనాల శాఖ (R&B) రాష్ట్ర రహదారులు, ప్రధాన జిల్లా రహదారులు (MDR), వంతెనలు, ROBలు మరియు ప్రభుత్వ భవనాల నిర్మాణం & నిర్వహణను పర్యవేక్షిస్తుంది. పౌరులు & వ్యాపారులు హైవే కమర్షియల్ యాక్సెస్ NOCలు, టెలికాం OFC రైట్-ఆఫ్-వే (RoW) అనుమతులు, T-RACSHA ద్వారా రోడ్డు భద్రత/వంతెన ఫిర్యాదులు, R&B ఇన్‌స్పెక్షన్ బంగ్లా వసతి మరియు నాణ్యత నియంత్రణ మార్గదర్శకాలను పొందవచ్చు; అలాగే సివిల్ కాంట్రాక్టర్లు, SC/ST/వడ్డెర/సగర సంఘాలు & నిరుద్యోగ ఇంజనీర్లు క్లాస్ V నుండి స్పెషల్ క్లాస్ నమోదు, ₹1 కోటి వరకు రిజర్వ్డ్ పనులలో EMD మినహాయింపు మరియు ఇ-ప్రొక్యూర్‌మెంట్/HAM టెండర్ల అవకాశాలను పొందవచ్చు."
+  },
+  "existingUpgrades": {
+    "road-damage-tracsha": {
+      "kind": "service",
+      "fees": {
+        "en": "₹0 (100% Free) to report potholes, damaged road surfaces, waterlogging, or culvert issues via T-RACSHA or GHMC civic channels.",
+        "te": "T-RACSHA యాప్ లేదా GHMC పౌర వేదికల ద్వారా గుంతలు, దెబ్బతిన్న రోడ్లు, నీటి నిల్వ లేదా కల్వర్టు సమస్యలపై ఫిర్యాదు చేయడం ₹0 (100% ఉచితం)."
+      },
+      "howToPay": {
+        "en": "No payment required — road damage reporting and ticket tracking are completely free government services.",
+        "te": "ఎలాంటి చెల్లింపు అవసరం లేదు — రోడ్డు నష్టం ఫిర్యాదుల నమోదు మరియు స్థితి ట్రాకింగ్ పూర్తిగా ఉచిత ప్రభుత్వ సేవలు."
+      },
+      "whereToAvail": {
+        "en": "Via the T-RACSHA mobile app (Android/iOS) and R&B portal (randb.telangana.gov.in / roadbuild.telangana.gov.in) for State Highways/MDRs/ODRs; MyGHMC app or 040-2111 1111 for GHMC internal roads; or local R&B Executive Engineer offices.",
+        "te": "రాష్ట్ర రహదారులు/MDR/ODR రోడ్ల కోసం T-RACSHA మొబైల్ యాప్ (Android/iOS) మరియు R&B పోర్టల్ (randb.telangana.gov.in / roadbuild.telangana.gov.in); GHMC అంతర్గత రోడ్లకు MyGHMC యాప్ లేదా 040-2111 1111; లేదా స్థానిక R&B ఎగ్జిక్యూటివ్ ఇంజనీర్ కార్యాలయంలో పొందవచ్చు."
+      },
+      "goRef": "Telangana R&B T-RACSHA Citizen Road Monitoring Framework & State Highway Maintenance Charter"
+    }
+  },
+  "items": [
+    {
+      "id": "rb-highway-commercial-access-noc",
+      "deptId": "roads-buildings",
+      "kind": "service",
+      "opportunitySector": null,
+      "category": "business-commerce",
+      "subcategoryId": "highway-access-noc",
+      "officeType": "labour-business",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "Highway Commercial Access Permission & NOC (Petrol Bunks, Hotels & Warehouses)",
+        "te": "హైవే కమర్షియల్ యాక్సెస్ అనుమతి & NOC (పెట్రోల్ బంకులు, హోటళ్లు & గోదాములు)"
+      },
+      "summary": {
+        "en": "Statutory No Objection Certificate (NOC) and approach-road access approval for fuel stations, warehouses, resorts, factories, and commercial layouts abutting Telangana R&B State Highways / MDRs (via TG-iPASS / TG-bPASS / tsroads.gov.in) or National Highways (via MoRTH Rajmarg Pravesh).",
+        "te": "తెలంగాణ R&B రాష్ట్ర రహదారులు / MDRల వెంబడి పెట్రోల్ బంకులు, గోదాములు, హోటళ్లు, పరిశ్రమలు మరియు కమర్షియల్ లేఅవుట్ల కోసం తప్పనిసరి యాక్సెస్ అనుమతి & NOC (TG-iPASS / TG-bPASS / tsroads.gov.in ద్వారా; జాతీయ రహదారులైతే MoRTH రాజ్‌మార్గ్ ప్రవేశ్ పోర్టల్ ద్వారా)."
+      },
+      "facts": {
+        "en": [
+          { "label": "Fee / Subsidy", "value": "SH/MDR: G.O.Ms.No. 82 Road-Cut + 16.5% Centage; NH: ₹10k–₹2.5L + BG" },
+          { "label": "Benefit / Scope", "value": "Legal Highway Entry/Exit & Deceleration Lane Clearance" },
+          { "label": "Apply Mode", "value": "Online (TG-iPASS / TG-bPASS / Rajmarg Pravesh) + EE (R&B)" },
+          { "label": "Helpline / SLA", "value": "ENC (R&B) Errum Manzil · 30–60 Days Technical Scrutiny" }
+        ],
+        "te": [
+          { "label": "ఫీజు / రాయితీ", "value": "SH/MDR: G.O.Ms.No. 82 రోడ్-కట్ + 16.5% సెంటేజ్; NH: ₹10వే–₹2.5ల + BG" },
+          { "label": "ప్రయోజనం", "value": "చట్టబద్ధ హైవే ఎంట్రీ/ఎగ్జిట్ & యాక్సెస్ లేన్ క్లియరెన్స్" },
+          { "label": "దరఖాస్తు విధానం", "value": "ఆన్‌లైన్ (TG-iPASS / TG-bPASS / రాజ్‌మార్గ్ ప్రవేశ్) + EE (R&B)" },
+          { "label": "హెల్ప్‌లైన్ / గడువు", "value": "ENC (R&B) ఎర్రమంజిల్ · 30–60 రోజుల సాంకేతిక పరిశీలన" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Landowners, oil marketing company (OMC) dealers, logistics/warehouse operators, hoteliers, or layout developers whose site directly abuts a State Highway (SH), Major District Road (MDR), or National Highway (NH).",
+          "Site geometry must comply with Indian Roads Congress (IRC:12-2016 / MoRTH) norms for minimum frontage, plot depth, safe distance from intersections/curves/median gaps, acceleration/deceleration lanes, and storm-water drainage.",
+          "Commercial/industrial projects must hold NALA land-use conversion and local planning clearance (HMDA / DTCP / KUDA / Gram Panchayat).",
+          "Required documents: Registered title deed & NALA order, Survey/FMB sketch, detailed geometric layout & drainage plan signed by a qualified engineer, PESO/Fire/TSPCB/Traffic Police NOCs (for fuel stations), GSTIN, and undertaking to surrender road-widening strips if required."
+        ],
+        "te": [
+          "రాష్ట్ర రహదారి (SH), ప్రధాన జిల్లా రహదారి (MDR) లేదా జాతీయ రహదారి (NH) వెంబడి స్థలం కలిగిన భూయజమానులు, పెట్రోల్ బంక్ డీలర్లు, గోదాము/హోటల్ నిర్వాహకులు లేదా లేఅవుట్ డెవలపర్లు అర్హులు.",
+          "స్థలం IRC:12-2016 / MoRTH నిబంధనల ప్రకారం కనీస ఫ్రంటేజ్, లోతు, జంక్షన్లు/మలుపుల నుండి సురక్షిత దూరం, డీసెలరేషన్/యాక్సిలరేషన్ లేన్లు మరియు డ్రైనేజీ ప్రమాణాలకు అనుగుణంగా ఉండాలి.",
+          "కమర్షియల్/ఇండస్ట్రియల్ ప్రాజెక్టులకు NALA భూ వినియోగ మార్పిడి మరియు HMDA / DTCP / KUDA / గ్రామ పంచాయతీ అనుమతి ఉండాలి.",
+          "అవసరమైన పత్రాలు: రిజిస్టర్డ్ పట్టా/సేల్ డీడ్ & NALA ఉత్తర్వు, సర్వే స్కెచ్, ఇంజనీర్ సంతకంతో కూడిన జ్యామితి & డ్రైనేజీ ప్లాన్, PESO/అగ్నిమాపక/TSPCB/ట్రాఫిక్ పోలీస్ NOCలు (పెట్రోల్ బంకులకు), GSTIN మరియు అండర్‌టేకింగ్."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Step 1: Verify road jurisdiction—check whether the abutting road is under Telangana R&B (SH/MDR/ODR) or NHAI/MoRTH (National Highway).",
+          "Step 2: Apply online—submit industrial/warehouse access proposals on TG-iPASS (ipass.telangana.gov.in), urban commercial layouts on TG-bPASS (tgbpass.telangana.gov.in), or NH access applications on Rajmarg Pravesh (rajmargpravesh.morth.gov.in).",
+          "Step 3: Joint site inspection & scrutiny—the R&B Executive Engineer (EE) / Superintending Engineer (SE) inspects road width, sight distance, curve radius, and drainage gradient and issues provisional technical remarks.",
+          "Step 4: Fee payment & final NOC—remit applicable licence/road-cutting charges (plus 16.5% centage & 18% GST RCM where road cutting is involved) or Bank Guarantee, execute the licence agreement, and receive the signed R&B Access NOC."
+        ],
+        "te": [
+          "దశ 1: రహదారి పరిధిని నిర్ధారించండి — మీ స్థలానికి ఆనుకుని ఉన్న రోడ్డు తెలంగాణ R&B (SH/MDR/ODR) పరిధిలో ఉందా లేదా NHAI/MoRTH (జాతీయ రహదారి) పరిధిలో ఉందా తనిఖీ చేయండి.",
+          "దశ 2: ఆన్‌లైన్ దరఖాస్తు — పరిశ్రమలు/గోదాములకు TG-iPASS (ipass.telangana.gov.in), పట్టణ కమర్షియల్ ప్లాన్లకు TG-bPASS (tgbpass.telangana.gov.in), లేదా NH యాక్సెస్ కోసం రాజ్‌మార్గ్ ప్రవేశ్ (rajmargpravesh.morth.gov.in) పోర్టల్‌లో దరఖాస్తు చేయండి.",
+          "దశ 3: క్షేత్ర స్థాయి తనిఖీ — R&B ఎగ్జిక్యూటివ్ ఇంజనీర్ (EE) / సూపరింటెండింగ్ ఇంజనీర్ (SE) స్థలాన్ని పరిశీలించి రోడ్డు వెడల్పు, సైట్ డిస్టెన్స్ & డ్రైనేజీని తనిఖీ చేస్తారు.",
+          "దశ 4: ఫీజు చెల్లింపు & తుది NOC — వర్తించే లైసెన్స్/రోడ్-కటింగ్ ఛార్జీలు (16.5% సెంటేజ్ + 18% GST RCM) లేదా బ్యాంక్ గ్యారెంటీ చెల్లించి, ఒప్పందం పూర్తి చేసి తుది R&B యాక్సెస్ NOC పొందండి."
+        ]
+      },
+      "fees": {
+        "en": "State Highways/MDRs (R&B): If approach or utility work cuts into the road/berm, G.O.Ms.No. 82 rates apply (₹285/Rmt WBM/berm, ₹2,275/Rmt BT, ₹1,844/Rmt CC + 16.5% centage + 18% GST via RCM), alongside TG-iPASS / TG-bPASS scrutiny fees. National Highways (MoRTH benchmark): ₹10,000 processing fee, ₹20,000 provisional NOC fee, ₹2,50,000 one-time licence fee for fuel stations, and ₹2,50,000 Performance Bank Guarantee (BG).",
+        "te": "రాష్ట్ర రహదారులు/MDRలు (R&B): అప్రోచ్ లేదా యుటిలిటీ పని కోసం రోడ్డు/బెర్మ్ తవ్వితే G.O.Ms.No. 82 ధరలు (బెర్మ్/WBM ₹285/మీ., BT ₹2,275/మీ., CC ₹1,844/మీ. + 16.5% సెంటేజ్ + 18% GST RCM) మరియు TG-iPASS/TG-bPASS రుసుములు వర్తిస్తాయి. జాతీయ రహదారులు (MoRTH ప్రమాణం): ప్రాసెసింగ్ ఫీజు ₹10,000, ప్రొవిజనల్ NOC ₹20,000, వన్-టైమ్ లైసెన్స్ ఫీజు ₹2,50,000 మరియు ₹2,50,000 పెర్ఫార్మెన్స్ బ్యాంక్ గ్యారెంటీ (BG)."
+      },
+      "howToPay": {
+        "en": "IFMIS Cyber Treasury e-Challan (ifmis.telangana.gov.in) or TG-iPASS / TG-bPASS integrated online gateway (UPI, NetBanking, NEFT/RTGS) for State R&B charges; Bharatkosh / Rajmarg Pravesh online portal + Bank Guarantee in favour of Highway Administration for National Highways.",
+        "te": "రాష్ట్ర R&B ఛార్జీలకు IFMIS సైబర్ ట్రెజరీ ఇ-చలాన్ (ifmis.telangana.gov.in) లేదా TG-iPASS / TG-bPASS ఆన్‌లైన్ గేట్‌వే (UPI, నెట్‌బ్యాంకింగ్, NEFT/RTGS) ద్వారా; జాతీయ రహదారులకు రాజ్‌మార్గ్ ప్రవేశ్ పోర్టల్ / భారత్‌కోష్ మరియు బ్యాంక్ గ్యారెంటీ ద్వారా చెల్లించాలి."
+      },
+      "whereToAvail": {
+        "en": "Online at ipass.telangana.gov.in, tgbpass.telangana.gov.in, tsroads.gov.in, and rajmargpravesh.morth.gov.in; physical technical scrutiny at District R&B Executive Engineer (EE) / Superintending Engineer (SE) offices and Office of the Engineer-in-Chief (R&B), Errum Manzil, Hyderabad.",
+        "te": "ipass.telangana.gov.in, tgbpass.telangana.gov.in, tsroads.gov.in మరియు rajmargpravesh.morth.gov.in లో ఆన్‌లైన్‌లో; భౌతిక తనిఖీలు జిల్లా R&B EE / SE కార్యాలయాలు మరియు ENC (R&B) ప్రధాన కార్యాలయం, ఎర్రమంజిల్, హైదరాబాద్‌లో జరుగుతాయి."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Road / Fee Component", "Statutory Rate / Deposit", "Remarks / Applicability"],
+          "te": ["రహదారి / ఫీజు విభాగం", "అధికారిక ధర / డిపాజిట్", "వివరాలు / వర్తింపు"]
+        },
+        "rows": {
+          "en": [
+            ["R&B Berm / WBM Road Cutting", "₹285 / Rmt (+16.5% centage)", "G.O.Ms.No. 82 (TR&B); 18% GST under RCM"],
+            ["R&B Bituminous (BT) / CC Road Cutting", "₹2,275 (BT) / ₹1,844 (CC) per Rmt", "+16.5% centage & 18% GST (RCM)"],
+            ["MoRTH NH Processing + Provisional NOC", "₹10,000 + ₹20,000", "Via Rajmarg Pravesh for National Highways"],
+            ["MoRTH NH Fuel Station Licence & BG", "₹2,50,000 Fee + ₹2,50,000 BG", "One-time licence fee + Performance BG"]
+          ],
+          "te": [
+            ["R&B బెర్మ్ / WBM రోడ్ కటింగ్", "₹285 / మీ. (+16.5% సెంటేజ్)", "G.O.Ms.No. 82; 18% GST (RCM)"],
+            ["R&B తారు (BT) / CC రోడ్ కటింగ్", "₹2,275 (BT) / ₹1,844 (CC) / మీ.", "+16.5% సెంటేజ్ & 18% GST (RCM)"],
+            ["MoRTH NH ప్రాసెసింగ్ + ప్రొవిజనల్ NOC", "₹10,000 + ₹20,000", "జాతీయ రహదారులకు రాజ్‌మార్గ్ ప్రవేశ్ ద్వారా"],
+            ["MoRTH NH పెట్రోల్ బంక్ లైసెన్స్ & BG", "₹2,50,000 ఫీజు + ₹2,50,000 BG", "వన్-టైమ్ లైసెన్స్ ఫీజు + పెర్ఫార్మెన్స్ BG"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Never begin civil construction of an approach culvert or entry ramp before securing provisional NOC—unauthorised highway cuts invite demolition and penalties; also verify minimum intersection distance under IRC:12 before buying or leasing highway-facing land.",
+        "te": "ప్రొవిజనల్ NOC రాకముందే అప్రోచ్ కల్వర్టు లేదా ఎంట్రీ ర్యాంప్ నిర్మాణం ప్రారంభించకండి — అనుమతి లేని కటింగ్‌లపై కూల్చివేత & జరిమానాలు పడతాయి; హైవే పక్కన భూమి కొనే/లీజుకు తీసుకునే ముందే IRC:12 జంక్షన్ దూర నిబంధనలను పరిశీలించండి."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": { "en": "Telangana R&B Roads & RoW Portal (tsroads.gov.in / randb.telangana.gov.in)", "te": "తెలంగాణ R&B రోడ్లు & RoW పోర్టల్" },
+          "url": "https://randb.telangana.gov.in",
+          "goRef": "G.O.Ms.No. 82 TR&B (Roads-I) Dept., dt. 16-10-2018 & IRC:12-2016 Access Norms",
+          "verify": { "en": "Verify R&B road jurisdiction, Circle/Division contacts, and RoW/access procedures.", "te": "R&B రహదారి పరిధి, సర్కిల్/డివిజన్ వివరాలు మరియు RoW/యాక్సెస్ విధానాలను పరిశీలించవచ్చు." }
+        },
+        {
+          "type": "portal",
+          "title": { "en": "TG-iPASS Single-Window Portal (ipass.telangana.gov.in)", "te": "TG-iPASS సింగిల్-విండో పోర్టల్" },
+          "url": "https://ipass.telangana.gov.in",
+          "goRef": "Telangana State Industrial Project Approval & Self-Certification System Act, 2014",
+          "verify": { "en": "Submit industrial, warehouse, and commercial highway-access NOC applications online.", "te": "పరిశ్రమలు, గోదాములు & వాణిజ్య హైవే యాక్సెస్ NOC దరఖాస్తులను ఆన్‌లైన్‌లో సమర్పించవచ్చు." }
+        },
+        {
+          "type": "national",
+          "title": { "en": "MoRTH Rajmarg Pravesh Portal (National Highway Access NOC)", "te": "MoRTH రాజ్‌మార్గ్ ప్రవేశ్ పోర్టల్ (NH యాక్సెస్ NOC)" },
+          "url": "https://rajmargpravesh.morth.gov.in",
+          "goRef": "MoRTH Circular RW-NH-33032/01/2017-S&R(R) Access Guidelines",
+          "verify": { "en": "Apply and track fuel station, wayside amenity, and commercial access NOCs on National Highways.", "te": "జాతీయ రహదారులపై పెట్రోల్ బంకులు & వాణిజ్య యాక్సెస్ NOCల కోసం దరఖాస్తు చేసి ట్రాక్ చేయవచ్చు." }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "rb-telecom-ofc-utility-row-permission",
+      "deptId": "roads-buildings",
+      "kind": "service",
+      "opportunitySector": null,
+      "category": "utilities-civic",
+      "subcategoryId": "telecom-row-road-cutting",
+      "officeType": "labour-business",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "Telecom Optical Fibre Cable (OFC) & Utility Right-of-Way (RoW) Permissions",
+        "te": "టెలికాం ఆప్టికల్ ఫైబర్ కేబుల్ (OFC) & యుటిలిటీ రైట్-ఆఫ్-వే (RoW) అనుమతులు"
+      },
+      "summary": {
+        "en": "Online Right-of-Way (RoW) and road-cutting permission for laying underground or aerial Optical Fibre Cables (OFC), telecom poles, water/gas pipelines, and electric ducts along Telangana R&B roads at statutory G.O.Ms.No. 82 rates and Telecommunications RoW Rules 2024.",
+        "te": "తెలంగాణ R&B రహదారుల వెంబడి భూగర్భ/ఏరియల్ ఆప్టికల్ ఫైబర్ కేబుల్స్ (OFC), టెలికాం స్తంభాలు, పైప్‌లైన్లు & విద్యుత్ డక్టులు వేయడానికి G.O.Ms.No. 82 మరియు టెలికమ్యూనికేషన్స్ RoW రూల్స్ 2024 ప్రకారం ఆన్‌లైన్ రైట్-ఆఫ్-వే (RoW) అనుమతి."
+      },
+      "facts": {
+        "en": [
+          { "label": "Fee / Subsidy", "value": "₹50/Rmt (Micro Trench) to ₹2,275/Rmt (BT) + 16.5% Centage" },
+          { "label": "Benefit / Scope", "value": "Legal OFC / Pipeline Trenching, HDD & Utility RoW" },
+          { "label": "Apply Mode", "value": "Online (tsroads.gov.in / TG-iPASS EoDB RoW)" },
+          { "label": "Helpline / SLA", "value": "G.O.Ms.No. 82 & RoW Rules 2024 · Deemed/Time-Bound SLA" }
+        ],
+        "te": [
+          { "label": "ఫీజు / రాయితీ", "value": "₹50/మీ. (మైక్రో ట్రెంచ్) నుండి ₹2,275/మీ. (BT) + 16.5% సెంటేజ్" },
+          { "label": "ప్రయోజనం", "value": "చట్టబద్ధ OFC / పైప్‌లైన్ ట్రెంచింగ్, HDD & యుటిలిటీ RoW" },
+          { "label": "దరఖాస్తు విధానం", "value": "ఆన్‌లైన్ (tsroads.gov.in / TG-iPASS EoDB RoW)" },
+          { "label": "హెల్ప్‌లైన్ / గడువు", "value": "G.O.Ms.No. 82 & RoW రూల్స్ 2024 · నిర్ణీత కాలపరిమితి" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Licensed Telecom Service Providers (TSPs), Infrastructure Providers Category-I (IP-I), Internet Service Providers (ISPs), City Gas Distribution (CGD) agencies, power utilities, and government special projects (T-Fiber / BharatNet).",
+          "Must hold valid DoT / PNGRB / utility licence and active GSTIN (required for 18% GST Reverse Charge Mechanism compliance under G.O.Ms.No. 82).",
+          "Preferred deployment via Horizontal Directional Drilling (HDD) or Micro-Trenching (600 mm depth × 50 mm width) on berms/earthen formation to avoid damaging BT/CC carriageways.",
+          "Required documents: DoT/IP-I registration copy, GIS/strip route map with chainage & pit locations, cross-section drawing showing depth/alignment, GST certificate, and restoration indemnity."
+        ],
+        "te": [
+          "లైసెన్స్ పొందిన టెలికాం సర్వీస్ ప్రొవైడర్లు (TSP), IP-I సంస్థలు, ISPలు, సిటీ గ్యాస్ డిస్ట్రిబ్యూషన్ (CGD), విద్యుత్ సంస్థలు మరియు ప్రభుత్వ ప్రత్యేక ప్రాజెక్టులు (T-Fiber / BharatNet) అర్హులు.",
+          "చెల్లుబాటు అయ్యే DoT / PNGRB లైసెన్స్ మరియు G.O.Ms.No. 82 ప్రకారం 18% GST (RCM) కోసం యాక్టివ్ GSTIN తప్పనిసరి.",
+          "BT/CC రోడ్డు ఉపరితలానికి నష్టం కలగకుండా బెర్మ్/మట్టి భాగాలలో HDD లేదా మైక్రో-ట్రెంచింగ్ (600 మి.మీ. లోతు × 50 మి.మీ. వెడల్పు) విధానానికి ప్రాధాన్యత ఉంటుంది.",
+          "అవసరమైన పత్రాలు: DoT/IP-I రిజిస్ట్రేషన్ కాపీ, చైనేజ్ & పిట్ వివరాలతో రూట్ మ్యాప్, క్రాస్-సెక్షన్ డ్రాయింగ్, GST సర్టిఫికేట్ మరియు రోడ్ పునరుద్ధరణ అండర్‌టేకింగ్."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Step 1: Register and submit the route alignment proposal on the R&B EoDB Road-Cutting / RoW online portal (tsroads.gov.in) or TG-iPASS, uploading strip plans and chainage details.",
+          "Step 2: The concerned R&B Executive Engineer (EE) verifies existing utility corridors, bridge crossings, and road type (CC, BT, Footpath, WBM, or Beyond Toe).",
+          "Step 3: Online demand notice is generated as per G.O.Ms.No. 82 rates plus 16.5% centage (or exempt/capped terms for notified telecom special projects under Telecommunications RoW Rules 2024).",
+          "Step 4: Remit road-cutting charges via IFMIS e-Challan / online portal (and discharge 18% GST under RCM directly), obtain the digital RoW work order, complete laying within permitted hours, and get restoration certified."
+        ],
+        "te": [
+          "దశ 1: R&B EoDB రోడ్-కటింగ్ / RoW ఆన్‌లైన్ పోర్టల్ (tsroads.gov.in) లేదా TG-iPASS లో రూట్ అలైన్‌మెంట్, స్ట్రిప్ మ్యాప్ & చైనేజ్ వివరాలతో దరఖాస్తు సమర్పించండి.",
+          "దశ 2: సంబంధిత R&B ఎగ్జిక్యూటివ్ ఇంజనీర్ (EE) ఇప్పటికే ఉన్న యుటిలిటీలు, వంతెన క్రాసింగ్‌లు మరియు రోడ్డు రకాన్ని (CC, BT, ఫుట్‌పాత్, WBM) పరిశీలిస్తారు.",
+          "దశ 3: G.O.Ms.No. 82 రేట్లు + 16.5% సెంటేజ్ ప్రకారం (లేదా టెలికమ్యూనికేషన్స్ RoW రూల్స్ 2024 మినహాయింపుల ప్రకారం) ఆన్‌లైన్ డిమాండ్ నోటీసు జారీ అవుతుంది.",
+          "దశ 4: IFMIS ఇ-చలాన్ / ఆన్‌లైన్ ద్వారా ఛార్జీలు చెల్లించి (18% GST RCM తో సహా), డిజిటల్ RoW వర్క్ ఆర్డర్ పొంది, అనుమతించిన సమయంలో పనులు పూర్తి చేయాలి."
+        ]
+      },
+      "fees": {
+        "en": "Per G.O.Ms.No. 82 (TR&B, dt. 16-10-2018): Micro Trenching ₹50/Rmt; Beyond Toe ₹156/Rmt (Rural) & ₹195/Rmt (Urban); Berm/WBM ₹285/Rmt; Footpath ₹799/Rmt; CC Road ₹1,844/Rmt; BT Road ₹2,275/Rmt; HDD Pits (2m×1m×2m) ₹595/pit (berm/general), ₹10,737/pit (BT/CC outside ULB), or ₹11,571/pit (BT/CC inside GHMC/ULBs) — all plus 16.5% centage & 18% GST via RCM. Notified public telecom projects (e.g. BharatNet / T-Fiber) are exempt from RoW administrative fees/BGs under Telecommunications (RoW) Rules, 2024 & G.O.Ms.No. 17.",
+        "te": "G.O.Ms.No. 82 (16-10-2018) ప్రకారం: మైక్రో ట్రెంచింగ్ ₹50/మీ., రోడ్డు టో అవతల ₹156/మీ. (గ్రామీణ) & ₹195/మీ. (పట్టణ), బెర్మ్/WBM ₹285/మీ., ఫుట్‌పాత్ ₹799/మీ., CC రోడ్డు ₹1,844/మీ., BT రోడ్డు ₹2,275/మీ.; HDD పిట్ (2m×1m×2m) ₹595/పిట్ (సాధారణ), ₹10,737/పిట్ (ULB వెలుపల BT/CC), ₹11,571/పిట్ (GHMC/ULB లోపల BT/CC) — వీటికి అదనంగా 16.5% సెంటేజ్ + 18% GST (RCM). BharatNet / T-Fiber వంటి నోటిఫైడ్ ప్రాజెక్టులకు టెలికాం RoW రూల్స్ 2024 & G.O.Ms.No. 17 ప్రకారం ఫీజు మినహాయింపు ఉంటుంది."
+      },
+      "howToPay": {
+        "en": "Online via IFMIS Cyber Treasury e-Challan (ifmis.telangana.gov.in) or tsroads.gov.in / TG-iPASS gateway (NetBanking, NEFT/RTGS, UPI); 18% GST is paid directly by the applicant under Reverse Charge Mechanism (RCM) against their GSTIN.",
+        "te": "IFMIS సైబర్ ట్రెజరీ ఇ-చలాన్ (ifmis.telangana.gov.in) లేదా tsroads.gov.in / TG-iPASS పేమెంట్ గేట్‌వే (నెట్‌బ్యాంకింగ్, NEFT/RTGS, UPI) ద్వారా చెల్లించాలి; 18% GST ని దరఖాస్తుదారు తమ GSTIN పై నేరుగా రివర్స్ ఛార్జ్ మెకానిజం (RCM) ద్వారా చెల్లిస్తారు."
+      },
+      "whereToAvail": {
+        "en": "Online at tsroads.gov.in, randb.telangana.gov.in, and ipass.telangana.gov.in; technical verification and execution supervision at jurisdictional R&B Executive Engineer (EE) & Circle SE offices across Telangana.",
+        "te": "tsroads.gov.in, randb.telangana.gov.in మరియు ipass.telangana.gov.in లో ఆన్‌లైన్‌లో; క్షేత్ర స్థాయి పరిశీలన & పర్యవేక్షణ తెలంగాణ అంతటా సంబంధిత R&B ఎగ్జిక్యూటివ్ ఇంజనీర్ (EE) & సర్కిల్ SE కార్యాలయాలలో జరుగుతాయి."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Road / Trenching Category", "Base Charge (G.O.Ms.No. 82)", "Surcharge & Tax"],
+          "te": ["రోడ్డు / ట్రెంచింగ్ రకం", "ప్రాథమిక ధర (G.O.Ms.No. 82)", "అదనపు ఛార్జీ & పన్ను"]
+        },
+        "rows": {
+          "en": [
+            ["Micro Trench (600mm × 50mm on berm)", "₹50 / Rmt", "+16.5% Centage + 18% GST (RCM)"],
+            ["Beyond Toe (Rural / Urban)", "₹156 / ₹195 per Rmt", "+16.5% Centage + 18% GST (RCM)"],
+            ["Berm / WBM / Footpath", "₹285 (WBM) / ₹799 (Footpath) per Rmt", "+16.5% Centage + 18% GST (RCM)"],
+            ["CC Road / BT Road Open Cut", "₹1,844 (CC) / ₹2,275 (BT) per Rmt", "+16.5% Centage + 18% GST (RCM)"],
+            ["HDD Pit (2m×1m×2m) General / ULB BT-CC", "₹595 / ₹11,571 per pit", "₹10,737/pit beyond municipal limits"]
+          ],
+          "te": [
+            ["మైక్రో ట్రెంచ్ (బెర్మ్‌పై 600mm × 50mm)", "₹50 / మీ.", "+16.5% సెంటేజ్ + 18% GST (RCM)"],
+            ["టో అవతల (గ్రామీణ / పట్టణ)", "₹156 / ₹195 / మీ.", "+16.5% సెంటేజ్ + 18% GST (RCM)"],
+            ["బెర్మ్ / WBM / ఫుట్‌పాత్", "₹285 (WBM) / ₹799 (ఫుట్‌పాత్) / మీ.", "+16.5% సెంటేజ్ + 18% GST (RCM)"],
+            ["CC రోడ్డు / BT రోడ్డు కటింగ్", "₹1,844 (CC) / ₹2,275 (BT) / మీ.", "+16.5% సెంటేజ్ + 18% GST (RCM)"],
+            ["HDD పిట్ (2m×1m×2m) సాధారణ / ULB BT-CC", "₹595 / ₹11,571 / పిట్", "మున్సిపల్ వెలుపల ₹10,737/పిట్"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Opting for Micro-Trenching (₹50/Rmt) or HDD along earthen berms (₹595/pit) cuts road-cutting costs by over 95% compared to open-cutting BT roads (₹2,275/Rmt) and speeds up R&B approval.",
+        "te": "BT రోడ్లను నేరుగా తవ్వడం (₹2,275/మీ.) కంటే బెర్మ్‌లపై మైక్రో-ట్రెంచింగ్ (₹50/మీ.) లేదా HDD (₹595/పిట్) ఎంచుకుంటే వ్యయం 95% పైగా తగ్గడంతో పాటు R&B అనుమతి త్వరగా లభిస్తుంది."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": { "en": "Telangana R&B EoDB Road Cutting & RoW System (tsroads.gov.in)", "te": "తెలంగాణ R&B EoDB రోడ్ కటింగ్ & RoW వ్యవస్థ" },
+          "url": "https://tsroads.gov.in",
+          "goRef": "G.O.Ms.No. 82 TR&B (Roads-I) Dept., dt. 16-10-2018",
+          "verify": { "en": "Apply for online road-cutting & RoW permissions and calculate G.O.Ms.No. 82 restoration charges.", "te": "ఆన్‌లైన్ రోడ్-కటింగ్ & RoW అనుమతులకు దరఖాస్తు చేసి G.O.Ms.No. 82 ఛార్జీలను లెక్కించవచ్చు." }
+        },
+        {
+          "type": "portal",
+          "title": { "en": "Telangana ITE&C & T-Fiber RoW Framework", "te": "తెలంగాణ ITE&C & T-Fiber RoW మార్గదర్శకాలు" },
+          "url": "https://tfiber.telangana.gov.in",
+          "goRef": "Telecommunications (Right of Way) Rules, 2024 & G.O.Ms.No. 2 (ITE&C, 19-02-2021) / G.O.Ms.No. 17",
+          "verify": { "en": "Check state telecom RoW policies and special exemptions for BharatNet / T-Fiber rollout.", "te": "రాష్ట్ర టెలికాం RoW విధానాలు మరియు BharatNet / T-Fiber మినహాయింపులను పరిశీలించవచ్చు." }
+        },
+        {
+          "type": "portal",
+          "title": { "en": "Telangana GOIR Government Orders Archive", "te": "తెలంగాణ ప్రభుత్వ ఉత్తర్వుల (GOIR) పోర్టల్" },
+          "url": "https://goir.telangana.gov.in",
+          "goRef": "TR&B & ITE&C RoW / Road Cutting Orders",
+          "verify": { "en": "Download official G.O.Ms.No. copies issued by TR&B and ITE&C departments.", "te": "TR&B మరియు ITE&C శాఖలు జారీ చేసిన అధికారిక G.O. ప్రతులను డౌన్‌లోడ్ చేసుకోవచ్చు." }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "rb-inspection-bungalows-guest-house-booking",
+      "deptId": "roads-buildings",
+      "kind": "service",
+      "opportunitySector": null,
+      "category": "government-rural",
+      "subcategoryId": "inspection-bungalows-stays",
+      "officeType": "praja-palana",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "R&B Inspection Bungalows (IBs), Circuit Houses & Guest Houses Booking",
+        "te": "R&B ఇన్‌స్పెక్షన్ బంగ్లాలు (IB), సర్క్యూట్ హౌస్‌లు & అతిథి గృహాల బుకింగ్"
+      },
+      "summary": {
+        "en": "Official requisition and suite allotment procedure for Government Inspection Bungalows (IBs), Circuit Houses, and R&B Guest Houses across Telangana districts—prioritizing officers on official tour while permitting private/non-official stays subject to vacancy.",
+        "te": "తెలంగాణలోని అన్ని జిల్లాలలో R&B శాఖ నిర్వహించే ఇన్‌స్పెక్షన్ బంగ్లాలు (IB), సర్క్యూట్ హౌస్‌లు & అతిథి గృహాల కేటాయింపు విధానం — అధికారిక పర్యటనలలో ఉన్న అధికారులకు ప్రాధాన్యతతో పాటు గదులు ఖాళీగా ఉంటే పౌరుల/ప్రైవేటు వసతికి అనుమతి."
+      },
+      "facts": {
+        "en": [
+          { "label": "Fee / Subsidy", "value": "Nominal Daily Suite Tariff (Official Tour vs Non-Official Slab)" },
+          { "label": "Benefit / Scope", "value": "District HQ & Highway R&B Guest House Suite Allotment" },
+          { "label": "Apply Mode", "value": "Written Requisition to EE (R&B) / District Collectorate" },
+          { "label": "Helpline / SLA", "value": "District R&B Division Office · Subject to Availability" }
+        ],
+        "te": [
+          { "label": "ఫీజు / రాయితీ", "value": "నామమాత్రపు రోజువారీ గది అద్దె (అధికారిక vs ప్రైవేటు శ్లాబ్)" },
+          { "label": "ప్రయోజనం", "value": "జిల్లా కేంద్రాలు & రహదారుల వద్ద R&B అతిథి గృహ వసతి" },
+          { "label": "దరఖాస్తు విధానం", "value": "EE (R&B) / జిల్లా కలెక్టరేట్‌కు లిఖితపూర్వక అభ్యర్థన" },
+          { "label": "హెల్ప్‌లైన్ / గడువు", "value": "జిల్లా R&B డివిజన్ కార్యాలయం · గదుల లభ్యత ఆధారంగా" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "First priority: Elected representatives (MPs, MLAs, MLCs), judiciary, All-India Services, and State/Central Government officers on official duty/tour.",
+          "Second priority (subject to vacancy): Retired officials, visiting researchers, contractors/consultants on government project duty, and private citizens approved by the competent allotment authority.",
+          "There is NO public commercial self-booking portal for R&B IBs (unlike Telangana Tourism Haritha Hotels at tgtdc.in); T-RACSHA is strictly for road hazard reporting, not room booking.",
+          "Required documents: Written requisition mentioning arrival/departure dates & purpose of visit, official Tour Programme / Duty Order (for govt staff), and valid Photo ID (Aadhaar / Govt ID)."
+        ],
+        "te": [
+          "మొదటి ప్రాధాన్యత: ప్రజాప్రతినిధులు (MP, MLA, MLC), న్యాయమూర్తులు, అఖిల భారత సర్వీసులు మరియు అధికారిక పర్యటనలో ఉన్న రాష్ట్ర/కేంద్ర ప్రభుత్వ ఉద్యోగులు.",
+          "రెండవ ప్రాధాన్యత (ఖాళీలను బట్టి): రిటైర్డ్ అధికారులు, ప్రభుత్వ ప్రాజెక్ట్ పనిపై వచ్చే నిపుణులు మరియు సమర్థ అధికారి అనుమతి పొందిన సాధారణ పౌరులు.",
+          "R&B ఇన్‌స్పెక్షన్ బంగ్లాలకు ఆన్‌లైన్ పబ్లిక్ బుకింగ్ పోర్టల్ లేదు (పర్యాటక హోటళ్లకు మాత్రమే tgtdc.in ఉంది); T-RACSHA యాప్ రోడ్డు ఫిర్యాదులకు మాత్రమే, గదుల బుకింగ్ కోసం కాదు.",
+          "అవసరమైన పత్రాలు: రాక/నిష్క్రమణ తేదీలు & కారణంతో కూడిన లిఖితపూర్వక దరఖాస్తు, టూర్ ప్రోగ్రాం/డ్యూటీ ఆర్డర్ (ఉద్యోగులకు) మరియు గుర్తింపు కార్డు (ఆధార్ / ప్రభుత్వ ID)."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Step 1: Identify the local R&B Executive Engineer (EE) Division or District Collectorate Protocol Wing managing the target Inspection Bungalow / Circuit House (contact details via randb.telangana.gov.in).",
+          "Step 2: Submit a written requisition (or official email/letter) at least 3–7 days ahead stating visitor category, number of suites required, and dates.",
+          "Step 3: Obtain the written allotment slip from the EE (R&B) / SE (R&B) or District Protocol Officer (bookings remain subject to override if urgent VVIP/official duty arises).",
+          "Step 4: Present the allotment slip and ID proof to the IB Caretaker at check-in, sign the Occupancy Register, and pay the applicable daily suite rent against an official receipt."
+        ],
+        "te": [
+          "దశ 1: సంబంధిత ఇన్‌స్పెక్షన్ బంగ్లా లేదా సర్క్యూట్ హౌస్‌ను నిర్వహించే స్థానిక R&B ఎగ్జిక్యూటివ్ ఇంజనీర్ (EE) డివిజన్ లేదా జిల్లా కలెక్టరేట్ ప్రోటోకాల్ విభాగాన్ని గుర్తించండి (వివరాలు randb.telangana.gov.in లో ఉంటాయి).",
+          "దశ 2: కనీసం 3–7 రోజుల ముందుగానే సందర్శకుల కేటగిరీ, కావాల్సిన గదులు & తేదీలతో లిఖితపూర్వక అభ్యర్థన సమర్పించండి.",
+          "దశ 3: EE (R&B) / SE (R&B) లేదా జిల్లా ప్రోటోకాల్ అధికారి నుండి కేటాయింపు ఉత్తర్వు పొందండి (అత్యవసర VVIP/అధికారిక పర్యటనలు వస్తే మార్పులు ఉండవచ్చు).",
+          "దశ 4: చెక్-ఇన్ సమయంలో IB కేర్‌టేకర్‌కు కేటాయింపు పత్రం & ID చూపించి, ఆక్యుపెన్సీ రిజిస్టర్‌లో సంతకం చేసి, అధికారిక రసీదుతో నిర్ణీత అద్దె చెల్లించండి."
+        ]
+      },
+      "fees": {
+        "en": "No online booking fee. Daily suite occupancy tariff is governed by R&B Inspection Bungalow / Circuit House rules (concessional duty slab for government officials on tour; higher non-official/private slab for private guests plus AC/electricity charges where applicable), fixed per local R&B circular.",
+        "te": "ఆన్‌లైన్ బుకింగ్ ఫీజు లేదు. రోజువారీ గది అద్దె R&B ఇన్‌స్పెక్షన్ బంగ్లా / సర్క్యూట్ హౌస్ నిబంధనల ప్రకారం (అధికారిక పర్యటనలో ఉన్న ప్రభుత్వ ఉద్యోగులకు రాయితీ ధర; ప్రైవేటు అతిథులకు నాన్-అఫీషియల్ ధర + AC/విద్యుత్ ఛార్జీలు) వసూలు చేస్తారు."
+      },
+      "howToPay": {
+        "en": "Paid at check-out/check-in to the IB Caretaker against an official government receipt, or via IFMIS / Treasury challan at the controlling R&B Executive Engineer (EE) Division Office.",
+        "te": "IB కేర్‌టేకర్ వద్ద అధికారిక ప్రభుత్వ రసీదు పొంది నగదు రూపంలో, లేదా సంబంధిత R&B EE డివిజన్ కార్యాలయంలో IFMIS / ట్రెజరీ చలాన్ ద్వారా చెల్లించాలి."
+      },
+      "whereToAvail": {
+        "en": "Offline at District R&B Executive Engineer (EE) / Superintending Engineer (SE) offices and District Collectorate Protocol Wings; directory and office addresses listed at randb.telangana.gov.in and roadbuild.telangana.gov.in. For public tourist stays online, use TGTDC Haritha Hotels at tgtdc.in.",
+        "te": "జిల్లా R&B EE / SE కార్యాలయాలు మరియు జిల్లా కలెక్టరేట్ ప్రోటోకాల్ విభాగాలలో ఆఫ్‌లైన్‌లో పొందవచ్చు (చిరునామాలు randb.telangana.gov.in & roadbuild.telangana.gov.in లో ఉంటాయి). ఆన్‌లైన్ పర్యాటక హోటళ్ల కోసం tgtdc.in (హరిత హోటళ్లు) చూడండి."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Guest Category", "Allotment Priority", "Payment & Documentation"],
+          "te": ["అతిథి కేటగిరీ", "కేటాయింపు ప్రాధాన్యత", "చెల్లింపు & పత్రాలు"]
+        },
+        "rows": {
+          "en": [
+            ["MPs, MLAs, Judiciary & Govt Officers on Duty", "First Priority (Official Duty)", "Tour Order + Govt ID · Official Duty Tariff Receipt"],
+            ["Govt Officers on Private Visit / Retired Staff", "Second Priority (If Vacant)", "Written Request to EE (R&B) + ID · Non-Official Slab"],
+            ["Private Citizens / Project Consultants", "Discretionary (If Vacant)", "Prior EE (R&B) / Collectorate Approval + Aadhaar"],
+            ["General Public Online Tourists", "Use TGTDC Haritha Hotels", "Direct online booking at tgtdc.in"]
+          ],
+          "te": [
+            ["MP, MLA, న్యాయమూర్తులు & డ్యూటీ అధికారులు", "మొదటి ప్రాధాన్యత (అధికారిక పర్యటన)", "టూర్ ఆర్డర్ + ప్రభుత్వ ID · అధికారిక టారిఫ్ రసీదు"],
+            ["ప్రైవేటు పర్యటన ఉద్యోగులు / రిటైర్డ్ సిబ్బంది", "రెండవ ప్రాధాన్యత (ఖాళీని బట్టి)", "EE (R&B) కు అభ్యర్థన + ID · నాన్-అఫీషియల్ శ్లాబ్"],
+            ["సాధారణ పౌరులు / ప్రాజెక్ట్ కన్సల్టెంట్లు", "విచక్షణాధికారం (ఖాళీని బట్టి)", "EE (R&B) / కలెక్టరేట్ ముందస్తు అనుమతి + ఆధార్"],
+            ["సాధారణ పర్యాటకులు (ఆన్‌లైన్)", "TGTDC హరిత హోటళ్లను ఉపయోగించండి", "tgtdc.in లో నేరుగా ఆన్‌లైన్ బుకింగ్"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "R&B IBs are meant primarily for official tours—private stays can be cancelled at short notice if a VVIP/officer arrives. For guaranteed family or tourist accommodation in districts, book Telangana Tourism Haritha Hotels at tgtdc.in instead.",
+        "te": "R&B ఇన్‌స్పెక్షన్ బంగ్లాలు ప్రధానంగా ప్రభుత్వ అధికారిక పర్యటనల కోసమే — VVIPలు లేదా అధికారులు వస్తే ప్రైవేటు కేటాయింపులు రద్దయ్యే అవకాశం ఉంటుంది. కుటుంబ/పర్యాటక వసతి కోసం tgtdc.in లోని హరిత హోటళ్లను బుక్ చేసుకోవడం ఉత్తమం."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": { "en": "Telangana R&B Department Portal (randb.telangana.gov.in)", "te": "తెలంగాణ R&B శాఖ పోర్టల్" },
+          "url": "https://randb.telangana.gov.in",
+          "goRef": "Telangana PWD / R&B Inspection Bungalow Occupation & Maintenance Rules",
+          "verify": { "en": "Check R&B Circle/Division contacts and office directory for IB requisitions.", "te": "IB అభ్యర్థనల కోసం R&B సర్కిల్/డివిజన్ కార్యాలయాల చిరునామాలు & ఫోన్ నంబర్లను చూడవచ్చు." }
+        },
+        {
+          "type": "portal",
+          "title": { "en": "Telangana GOIR Portal (TR&B Department Orders)", "te": "తెలంగాణ ప్రభుత్వ ఉత్తర్వుల పోర్టల్ (GOIR)" },
+          "url": "https://goir.telangana.gov.in",
+          "goRef": "Transport, Roads & Buildings Dept. Guest House & Circuit House Circulars",
+          "verify": { "en": "Search state circulars on Circuit Houses, Guest Houses, and Inspection Bungalows.", "te": "సర్క్యూట్ హౌస్‌లు, అతిథి గృహాలు & IB లపై ప్రభుత్వ సర్క్యులర్లను శోధించవచ్చు." }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "rb-civil-contractor-registration-eprocurement",
+      "deptId": "roads-buildings",
+      "kind": "opportunity",
+      "opportunitySector": "msme-industry",
+      "category": "opportunities-schemes",
+      "subcategoryId": "civil-contractor-registration",
+      "officeType": "labour-business",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "R&B Civil Works Contractor Registration (Class V to Special Class) & e-Procurement",
+        "te": "R&B సివిల్ కాంట్రాక్టర్ నమోదు (క్లాస్ V నుండి స్పెషల్ క్లాస్) & ఇ-ప్రొక్యూర్‌మెంట్"
+      },
+      "summary": {
+        "en": "Official 5-year civil contractor enlistment across Class V (up to ₹50 lakh) through Class I (₹30 crore) and Special Class (unlimited) under G.O.Ms.No. 94 & G.O.Ms.No. 66, enabling entrepreneurs, engineers, and firms to bid on R&B road, bridge, and public building tenders via tender.telangana.gov.in.",
+        "te": "G.O.Ms.No. 94 & G.O.Ms.No. 66 ప్రకారం క్లాస్ V (₹50 లక్షల వరకు) నుండి క్లాస్ I (₹30 కోట్లు) మరియు స్పెషల్ క్లాస్ (అపరిమితం) వరకు 5 ఏళ్ల సివిల్ కాంట్రాక్టర్ రిజిస్ట్రేషన్ — దీని ద్వారా ఇంజనీర్లు & నిర్మాణ సంస్థలు tender.telangana.gov.in లో R&B రోడ్లు, వంతెనలు & భవన టెండర్లలో పాల్గొనవచ్చు."
+      },
+      "facts": {
+        "en": [
+          { "label": "Fee / Subsidy", "value": "₹5,000 (Class V/IV) to ₹30,000 (Special Class) · 5-Yr Validity" },
+          { "label": "Benefit / Scope", "value": "Bid on R&B Works from ₹50 Lakh to Unlimited Value" },
+          { "label": "Apply Mode", "value": "Commissioner of Tenders / R&B CE + tender.telangana.gov.in" },
+          { "label": "Helpline / SLA", "value": "G.O.Ms.No. 94 & G.O.Ms.No. 66 · Class-3 DSC Required" }
+        ],
+        "te": [
+          { "label": "ఫీజు / రాయితీ", "value": "₹5,000 (క్లాస్ V/IV) నుండి ₹30,000 (స్పెషల్) · 5 ఏళ్ల గడువు" },
+          { "label": "ప్రయోజనం", "value": "₹50 లక్షల నుండి అపరిమిత విలువ గల R&B పనులకు బిడ్డింగ్" },
+          { "label": "దరఖాస్తు విధానం", "value": "కమిషనరేట్ ఆఫ్ టెండర్స్ / R&B CE + tender.telangana.gov.in" },
+          { "label": "హెల్ప్‌లైన్ / గడువు", "value": "G.O.Ms.No. 94 & G.O.Ms.No. 66 · క్లాస్-3 DSC తప్పనిసరి" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Indian citizens, civil engineering graduates/diploma holders, proprietary firms, partnership firms, or companies registered in India (GSTIN registered in Telangana mandatory for works execution).",
+          "Must meet class-wise Scheduled Bank Solvency (₹5 lakh for Class V up to ₹6 crore for Special Class) and 10-year past civil work experience / CA-certified financial turnover as revised by G.O.Ms.No. 66.",
+          "Must employ qualified technical personnel (Graduate/Diploma Engineers) and hold or lease prescribed machinery/T&P for higher classes.",
+          "Required documents: Application with court-fee stamp, Bank Solvency Certificate, CA-certified turnover & ITR/Form 26AS, Telangana GST registration, PAN, experience certificates, technical staff affidavits, and Class-3 DSC (signing + encryption) for e-Procurement."
+        ],
+        "te": [
+          "భారతీయ పౌరులు, సివిల్ ఇంజనీరింగ్ గ్రాడ్యుయేట్లు/డిప్లొమా హోల్డర్లు, ప్రొప్రైటరీ/పార్ట్‌నర్‌షిప్ సంస్థలు లేదా కంపెనీలు అర్హులు (పనుల అమలుకు తెలంగాణ GST రిజిస్ట్రేషన్ తప్పనిసరి).",
+          "G.O.Ms.No. 66 ప్రకారం తరగతి వారీ బ్యాంక్ సాల్వెన్సీ (క్లాస్ V కు ₹5 లక్షల నుండి స్పెషల్ క్లాస్‌కు ₹6 కోట్ల వరకు) మరియు గత 10 ఏళ్ల సివిల్ పనుల అనుభవం / CA ధృవీకరించిన టర్నోవర్ ఉండాలి.",
+          "ఎగువ తరగతులకు అర్హులైన ఇంజనీరింగ్ సిబ్బంది & అవసరమైన యంత్రసామగ్రి (T&P) వివరాలు చూపాలి.",
+          "అవసరమైన పత్రాలు: కోర్ట్-ఫీజు స్టాంపుతో దరఖాస్తు, బ్యాంక్ సాల్వెన్సీ సర్టిఫికేట్, CA టర్నోవర్ & ITR/Form 26AS, తెలంగాణ GST, PAN, అనుభవ పత్రాలు, సిబ్బంది అఫిడవిట్లు మరియు ఇ-ప్రొక్యూర్‌మెంట్ కోసం క్లాస్-3 DSC."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Step 1: Choose your target contractor class (Class V to Special Class) based on bank solvency, turnover, and past civil execution credentials.",
+          "Step 2: Obtain a Scheduled Bank Solvency Certificate, CA-certified turnover statement, and remit the prescribed class-wise registration fee via Treasury/IFMIS challan or DD.",
+          "Step 3: Submit the registration application with enclosures to the competent registering authority (Commissioner of Tenders / Board of Chief Engineers / R&B Superintending or Executive Engineer as per class) to get the 5-year Registration Certificate.",
+          "Step 4: Register free on tender.telangana.gov.in (1-year portal account), map your Class-3 DSC & emSigner utility, upload your R&B registration certificate, and bid on live R&B tenders."
+        ],
+        "te": [
+          "దశ 1: మీ బ్యాంక్ సాల్వెన్సీ, టర్నోవర్ మరియు పని అనుభవం ఆధారంగా క్లాస్ V నుండి స్పెషల్ క్లాస్ వరకు తగిన తరగతిని ఎంచుకోండి.",
+          "దశ 2: షెడ్యూల్డ్ బ్యాంకు నుండి సాల్వెన్సీ సర్టిఫికేట్, CA టర్నోవర్ స్టేట్‌మెంట్ పొంది, తరగతి వారీ రిజిస్ట్రేషన్ ఫీజును IFMIS చలాన్ / DD ద్వారా చెల్లించండి.",
+          "దశ 3: సంబంధిత రిజిస్టరింగ్ అథారిటీ (కమిషనర్ ఆఫ్ టెండర్స్ / బోర్డ్ ఆఫ్ చీఫ్ ఇంజనీర్స్ / R&B SE లేదా EE) కు దరఖాస్తు సమర్పించి 5 ఏళ్ల రిజిస్ట్రేషన్ సర్టిఫికేట్ పొందండి.",
+          "దశ 4: tender.telangana.gov.in లో ఉచిత ఖాతా తెరిచి, క్లాస్-3 DSC & emSigner జతచేసి, R&B రిజిస్ట్రేషన్ పత్రం అప్‌లోడ్ చేసి లైవ్ టెండర్లలో బిడ్ దాఖలు చేయండి."
+        ]
+      },
+      "fees": {
+        "en": "Departmental Registration Fee (valid 5 years): Class V ₹5,000; Class IV ₹5,000; Class III ₹6,000; Class II ₹10,000; Class I ₹20,000; Special Class ₹30,000. Telangana e-Procurement portal account is free (1-year validity). Per G.O.Ms.No. 6, bid submission carries a 0.05% of ECV transaction fee (minimum ₹1,000), and successful L1 bidders pay 0.05% of ECV to the eCorpus fund.",
+        "te": "శాఖాపరమైన రిజిస్ట్రేషన్ ఫీజు (5 ఏళ్ల గడువు): క్లాస్ V ₹5,000; క్లాస్ IV ₹5,000; క్లాస్ III ₹6,000; క్లాస్ II ₹10,000; క్లాస్ I ₹20,000; స్పెషల్ క్లాస్ ₹30,000. tender.telangana.gov.in లో పోర్టల్ ఖాతా ఉచితం (1 ఏడాది గడువు). G.O.Ms.No. 6 ప్రకారం బిడ్ దాఖలుకు ECV లో 0.05% (కనీసం ₹1,000) ట్రాన్సాక్షన్ ఫీజు మరియు L1 విజేతకు 0.05% ఇ-కార్పస్ ఫండ్ వర్తిస్తుంది."
+      },
+      "howToPay": {
+        "en": "Registration fee paid via IFMIS Cyber Treasury e-Challan (ifmis.telangana.gov.in) or Demand Draft; e-Procurement transaction fee, eCorpus fund, and Earnest Money Deposit (EMD) paid online via NEFT/RTGS, NetBanking, or Bank Guarantee inside tender.telangana.gov.in.",
+        "te": "రిజిస్ట్రేషన్ ఫీజును IFMIS సైబర్ ట్రెజరీ ఇ-చలాన్ (ifmis.telangana.gov.in) లేదా డిమాండ్ డ్రాఫ్ట్ ద్వారా; ఇ-ప్రొక్యూర్‌మెంట్ ట్రాన్సాక్షన్ ఫీజు, ఇ-కార్పస్ ఫండ్ & EMD ను tender.telangana.gov.in లో NEFT/RTGS, నెట్‌బ్యాంకింగ్ లేదా బ్యాంక్ గ్యారెంటీ ద్వారా చెల్లించాలి."
+      },
+      "whereToAvail": {
+        "en": "Online tender bidding at tender.telangana.gov.in and departmental details at randb.telangana.gov.in; physical registration scrutiny at Commissionerate of Tenders / ENC (R&B) Errum Manzil, Hyderabad and R&B Circle SE / Division EE Offices.",
+        "te": "ఆన్‌లైన్ బిడ్డింగ్ tender.telangana.gov.in లో మరియు శాఖా వివరాలు randb.telangana.gov.in లో; భౌతిక రిజిస్ట్రేషన్ పరిశీలన కమిషనరేట్ ఆఫ్ టెండర్స్ / ENC (R&B) ఎర్రమంజిల్, హైదరాబాద్ మరియు R&B సర్కిల్ SE / డివిజన్ EE కార్యాలయాలలో జరుగుతుంది."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Contractor Class", "Tendering Limit", "Min Solvency & Reg. Fee"],
+          "te": ["కాంట్రాక్టర్ తరగతి", "టెండరింగ్ పరిమితి", "కనీస సాల్వెన్సీ & ఫీజు"]
+        },
+        "rows": {
+          "en": [
+            ["Class-V", "Up to ₹50 Lakh", "Solvency ₹5 Lakh · Fee ₹5,000"],
+            ["Class-IV", "Up to ₹1 Crore", "Solvency ₹10 Lakh · Fee ₹5,000"],
+            ["Class-III", "Up to ₹4 Crore", "Solvency ₹40 Lakh · Fee ₹6,000"],
+            ["Class-II", "Up to ₹10 Crore", "Solvency ₹1 Crore · Fee ₹10,000"],
+            ["Class-I", "Up to ₹30 Crore", "Solvency ₹3 Crore · Fee ₹20,000"],
+            ["Special Class", "Any Amount (Unlimited)", "Solvency ₹6 Crore · Fee ₹30,000"]
+          ],
+          "te": [
+            ["క్లాస్-V", "₹50 లక్షల వరకు", "సాల్వెన్సీ ₹5 లక్షలు · ఫీజు ₹5,000"],
+            ["క్లాస్-IV", "₹1 కోటి వరకు", "సాల్వెన్సీ ₹10 లక్షలు · ఫీజు ₹5,000"],
+            ["క్లాస్-III", "₹4 కోట్ల వరకు", "సాల్వెన్సీ ₹40 లక్షలు · ఫీజు ₹6,000"],
+            ["క్లాస్-II", "₹10 కోట్ల వరకు", "సాల్వెన్సీ ₹1 కోటి · ఫీజు ₹10,000"],
+            ["క్లాస్-I", "₹30 కోట్ల వరకు", "సాల్వెన్సీ ₹3 కోట్లు · ఫీజు ₹20,000"],
+            ["స్పెషల్ క్లాస్", "అపరిమిత విలువ", "సాల్వెన్సీ ₹6 కోట్లు · ఫీజు ₹30,000"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Check whether you qualify for SC/ST/Waddera/Sagara or Unemployed Engineer relaxations under G.O.Ms.No. 29 & 59 before paying full EMD—and always renew your Class-3 DSC and e-Procurement portal profile 15 days before tender closing.",
+        "te": "పూర్తి EMD చెల్లించే ముందు మీరు G.O.Ms.No. 29 & 59 కింద SC/ST/వడ్డెర/సగర లేదా నిరుద్యోగ ఇంజనీర్ మినహాయింపులకు అర్హులో లేదో తనిఖీ చేయండి; టెండర్ గడువుకు 15 రోజుల ముందే క్లాస్-3 DSC & పోర్టల్ ప్రొఫైల్ పునరుద్ధరించండి."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": { "en": "Telangana State e-Procurement Portal (tender.telangana.gov.in)", "te": "తెలంగాణ రాష్ట్ర ఇ-ప్రొక్యూర్‌మెంట్ పోర్టల్" },
+          "url": "https://tender.telangana.gov.in",
+          "goRef": "G.O.Ms.No. 94 (I&CAD, 01-07-2003), G.O.Ms.No. 66 (20-04-2015) & G.O.Ms.No. 6",
+          "verify": { "en": "Register contractor account, browse live R&B tenders, and download NIT/BOQ documents.", "te": "కాంట్రాక్టర్ ఖాతా నమోదు చేసి లైవ్ R&B టెండర్లు & NIT/BOQ పత్రాలను డౌన్‌లోడ్ చేసుకోవచ్చు." }
+        },
+        {
+          "type": "portal",
+          "title": { "en": "Telangana R&B Department Portal", "te": "తెలంగాణ R&B శాఖ పోర్టల్" },
+          "url": "https://randb.telangana.gov.in",
+          "goRef": "Board of Chief Engineers Unified Contractor Registration Rules",
+          "verify": { "en": "Verify R&B circle/division tender notices and engineering guidelines.", "te": "R&B సర్కిల్/డివిజన్ టెండర్ నోటీసులు & ఇంజనీరింగ్ మార్గదర్శకాలను చూడవచ్చు." }
+        },
+        {
+          "type": "portal",
+          "title": { "en": "Telangana IFMIS Cyber Treasury Portal", "te": "తెలంగాణ IFMIS సైబర్ ట్రెజరీ పోర్టల్" },
+          "url": "https://ifmis.telangana.gov.in",
+          "goRef": "Govt. Receipt Challan Framework",
+          "verify": { "en": "Generate e-Challans for contractor registration and departmental fee remittances.", "te": "కాంట్రాక్టర్ రిజిస్ట్రేషన్ & శాఖాపరమైన ఫీజుల కోసం ఇ-చలాన్లు రూపొందించవచ్చు." }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "rb-sc-st-waddera-engineer-reserved-works",
+      "deptId": "roads-buildings",
+      "kind": "opportunity",
+      "opportunitySector": "msme-industry",
+      "category": "opportunities-schemes",
+      "subcategoryId": "reserved-civil-works",
+      "officeType": "labour-business",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "Earmarked R&B Works (Up to ₹1 Cr) & EMD Exemption for SC/ST, Waddera/Sagara & Engineers",
+        "te": "SC/ST, వడ్డెర/సగర & నిరుద్యోగ ఇంజనీర్లకు ₹1 కోటి వరకు రిజర్వ్డ్ R&B పనులు & EMD మినహాయింపు"
+      },
+      "summary": {
+        "en": "Preferential public works entrepreneurship scheme under G.O.Ms.No. 29 (2017) & G.O.Ms.No. 59 (2018) reserving earmarked R&B civil contracts up to ₹1 crore for SC, ST, Waddera, and Sagara (Uppara) individuals, firms, and Labour Contract Cooperative Societies—with upfront EMD exemption and relaxed turnover norms.",
+        "te": "G.O.Ms.No. 29 (2017) & G.O.Ms.No. 59 (2018) కింద SC, ST, వడ్డెర మరియు సగర (ఉప్పర) వ్యక్తులు, సంస్థలు & లేబర్ కాంట్రాక్ట్ సహకార సంఘాలకు ₹1 కోటి వరకు రిజర్వ్ చేసిన R&B సివిల్ పనులు, ముందస్తు EMD మినహాయింపు మరియు సడలించిన టర్నోవర్ నిబంధనల అవకాశం."
+      },
+      "facts": {
+        "en": [
+          { "label": "Fee / Subsidy", "value": "₹0 Upfront EMD (Recovered Progressively from RA Bills)" },
+          { "label": "Benefit / Scope", "value": "Earmarked Civil Works up to ₹1 Crore + Relaxed Norms" },
+          { "label": "Apply Mode", "value": "Online (tender.telangana.gov.in) + Tahsildar Certificate" },
+          { "label": "Helpline / SLA", "value": "G.O.Ms.No. 29 & G.O.Ms.No. 59 · Priority RA Bill Clearance" }
+        ],
+        "te": [
+          { "label": "ఫీజు / రాయితీ", "value": "ముందస్తు EMD ₹0 (రన్నింగ్ బిల్లుల నుండి క్రమంగా వసూలు)" },
+          { "label": "ప్రయోజనం", "value": "₹1 కోటి వరకు రిజర్వ్డ్ సివిల్ పనులు + సడలించిన అర్హతలు" },
+          { "label": "దరఖాస్తు విధానం", "value": "ఆన్‌లైన్ (tender.telangana.gov.in) + తహశీల్దార్ కుల ధృవీకరణ" },
+          { "label": "హెల్ప్‌లైన్ / గడువు", "value": "G.O.Ms.No. 29 & G.O.Ms.No. 59 · బిల్లుల ప్రాధాన్యత క్లియరెన్స్" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Individuals, proprietary firms, or partnership/company entities 100% owned/promoted by members of SC, ST, Waddera, or Sagara (Uppara) communities in Telangana, or registered Labour Contract Cooperative Societies (LCCS) of these communities.",
+          "For Unemployed Engineer concessions: Civil Engineering degree/diploma holders certified as unemployed by the District Collector / Mandal Tahsildar.",
+          "Must hold valid caste/bonafide certificate issued by a Revenue Officer not below Tahsildar rank (on/after policy date), society registration & latest audit report (for LCCS), and appropriate Telangana contractor registration.",
+          "Required documents: Tahsildar Caste/Bonafide or Unemployed Certificate, Contractor Registration Certificate, Telangana GSTIN, PAN, and Society Bye-laws/Audit Report (if LCCS)."
+        ],
+        "te": [
+          "తెలంగాణకు చెందిన SC, ST, వడ్డెర లేదా సగర (ఉప్పర) వర్గాల వ్యక్తులు, 100% వారి యాజమాన్యంలోని సంస్థలు లేదా ఈ వర్గాల రిజిస్టర్డ్ లేబర్ కాంట్రాక్ట్ సహకార సంఘాలు (LCCS) అర్హులు.",
+          "నిరుద్యోగ ఇంజనీర్ల రాయితీలకు: జిల్లా కలెక్టర్ / మండల తహశీల్దార్ ధృవీకరించిన నిరుద్యోగ సివిల్ ఇంజనీరింగ్ డిగ్రీ/డిప్లొమా పత్రం ఉండాలి.",
+          "తహశీల్దార్ స్థాయికి తగ్గని రెవెన్యూ అధికారి జారీ చేసిన కుల/బోనఫైడ్ సర్టిఫికేట్, సంఘం రిజిస్ట్రేషన్ & ఆడిట్ రిపోర్ట్ (LCCS కు) మరియు చెల్లుబాటు అయ్యే కాంట్రాక్టర్ రిజిస్ట్రేషన్ అవసరం.",
+          "అవసరమైన పత్రాలు: తహశీల్దార్ కుల/నిరుద్యోగ ధృవీకరణ పత్రం, కాంట్రాక్టర్ రిజిస్ట్రేషన్, తెలంగాణ GSTIN, PAN మరియు సొసైటీ ఆడిట్ రిపోర్ట్."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Step 1: Obtain an updated SC / ST / Waddera / Sagara caste certificate (or District Collector / Tahsildar unemployed engineer certificate) and ensure your LCCS or firm is 100% community-owned.",
+          "Step 2: Complete civil contractor registration (Class V/IV or Society registration) with R&B / engineering authorities and create an account on tender.telangana.gov.in.",
+          "Step 3: Filter earmarked / reserved tenders (up to ₹1 crore) published by R&B Circles/Divisions under G.O.Ms.No. 29 / G.O.Ms.No. 59 on tender.telangana.gov.in.",
+          "Step 4: Upload your valid caste/society/unemployed certificate in the EMD-exemption slot on e-Procurement, submit your price bid using Class-3 DSC, and execute the work upon award (with progressive EMD recovery from RA bills)."
+        ],
+        "te": [
+          "దశ 1: తహశీల్దార్ నుండి తాజా SC / ST / వడ్డెర / సగర కుల ధృవీకరణ పత్రం (లేదా నిరుద్యోగ ఇంజనీర్ సర్టిఫికేట్) పొంది, సంస్థ/సొసైటీ 100% అర్హత గల సభ్యులదే అని నిర్ధారించుకోండి.",
+          "దశ 2: R&B / ఇంజనీరింగ్ విభాగంలో క్లాస్ V/IV లేదా సొసైటీ కాంట్రాక్టర్ నమోదు పూర్తి చేసి tender.telangana.gov.in లో ఖాతా తెరవండి.",
+          "దశ 3: tender.telangana.gov.in లో G.O.Ms.No. 29 / G.O.Ms.No. 59 కింద R&B సర్కిళ్లు/డివిజన్లు ప్రచురించిన ₹1 కోటి లోపు రిజర్వ్డ్ టెండర్లను గుర్తించండి.",
+          "దశ 4: ఇ-ప్రొక్యూర్‌మెంట్‌లో EMD మినహాయింపు విభాగంలో కుల/సొసైటీ సర్టిఫికేట్ అప్‌లోడ్ చేసి, క్లాస్-3 DSC తో బిడ్ సమర్పించండి (పని దక్కిన తర్వాత రన్నింగ్ బిల్లుల నుండి EMD క్రమంగా రికవరీ అవుతుంది)."
+        ]
+      },
+      "fees": {
+        "en": "₹0 upfront Earnest Money Deposit (EMD) at the time of bidding on earmarked works up to ₹1 crore (instead, equivalent security/EMD is recovered progressively from Running Account bills per G.O.Ms.No. 29 & 59); standard departmental registration fee (₹5,000 for Class V/IV) and e-Procurement transaction fee apply.",
+        "te": "₹1 కోటి వరకు రిజర్వ్ చేసిన పనులపై బిడ్డింగ్ సమయంలో ₹0 ముందస్తు EMD (బదులుగా G.O.Ms.No. 29 & 59 ప్రకారం రన్నింగ్ అకౌంట్ బిల్లుల నుండి క్రమంగా మినహాయిస్తారు); సాధారణ రిజిస్ట్రేషన్ ఫీజు (క్లాస్ V/IV కు ₹5,000) & ఇ-ప్రొక్యూర్‌మెంట్ ట్రాన్సాక్షన్ ఫీజు వర్తిస్తాయి."
+      },
+      "howToPay": {
+        "en": "No upfront EMD payment needed on qualifying reserved tenders (upload valid Tahsildar certificate / LCCS proof); e-Procurement transaction fee and registration fees paid via IFMIS e-Challan / tender.telangana.gov.in online gateway.",
+        "te": "అర్హత గల రిజర్వ్డ్ టెండర్లలో ముందస్తు EMD చెల్లింపు అవసరం లేదు (తహశీల్దార్ సర్టిఫికేట్ / LCCS పత్రం అప్‌లోడ్ చేయాలి); ట్రాన్సాక్షన్ & రిజిస్ట్రేషన్ ఫీజులు IFMIS చలాన్ / tender.telangana.gov.in ద్వారా చెల్లించాలి."
+      },
+      "whereToAvail": {
+        "en": "Online tender bidding at tender.telangana.gov.in; caste/unemployed certificates via MeeSeva / Tahsildar / District Collectorate; contractor enlistment & tender helpdesks at R&B Division EE & Circle SE offices.",
+        "te": "ఆన్‌లైన్ బిడ్డింగ్ tender.telangana.gov.in లో; కుల/నిరుద్యోగ పత్రాలు మీసేవ / తహశీల్దార్ / కలెక్టరేట్ ద్వారా; కాంట్రాక్టర్ నమోదు & టెండర్ సహాయం R&B డివిజన్ EE & సర్కిల్ SE కార్యాలయాలలో లభిస్తాయి."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Beneficiary Category", "Earmarked Work Ceiling", "Key Concession (G.O.Ms.No. 29 & 59)"],
+          "te": ["లబ్ధిదారుల వర్గం", "రిజర్వ్డ్ పనుల పరిమితి", "ప్రధాన రాయితీ (G.O.Ms.No. 29 & 59)"]
+        },
+        "rows": {
+          "en": [
+            ["SC / ST Individuals & 100% Owned Firms", "Up to ₹1 Crore", "Earmarked quota + ₹0 upfront EMD + relaxed turnover"],
+            ["Waddera & Sagara (Uppara) Contractors", "Up to ₹1 Crore", "Earmarked quota + ₹0 upfront EMD + relaxed capacity"],
+            ["SC/ST/Waddera/Sagara LCCS Societies", "Up to ₹1 Crore", "EMD exemption + priority RA bill clearance"],
+            ["Certified Unemployed Civil Engineers", "Class V / IV / Earmarked Pools", "Upfront concessions subject to Collector/Tahsildar certificate"]
+          ],
+          "te": [
+            ["SC / ST వ్యక్తులు & 100% యాజమాన్య సంస్థలు", "₹1 కోటి వరకు", "ప్రత్యేక కోటా + ₹0 ముందస్తు EMD + టర్నోవర్ సడలింపు"],
+            ["వడ్డెర & సగర (ఉప్పర) కాంట్రాక్టర్లు", "₹1 కోటి వరకు", "ప్రత్యేక కోటా + ₹0 ముందస్తు EMD + బిడ్ కెపాసిటీ సడలింపు"],
+            ["SC/ST/వడ్డెర/సగర LCCS సంఘాలు", "₹1 కోటి వరకు", "EMD మినహాయింపు + రన్నింగ్ బిల్లుల ప్రాధాన్యత క్లియరెన్స్"],
+            ["ధృవీకరించబడిన నిరుద్యోగ సివిల్ ఇంజనీర్లు", "క్లాస్ V / IV / రిజర్వ్డ్ పనులు", "కలెక్టర్/తహశీల్దార్ సర్టిఫికేట్ ఆధారంగా రాయితీలు"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Ensure your Tahsildar caste certificate and partnership deed clearly prove 100% ownership by eligible community members—partial non-eligible partners disqualify the firm from G.O.Ms.No. 59 EMD exemption.",
+        "te": "మీ తహశీల్దార్ కుల ధృవీకరణ పత్రం & భాగస్వామ్య ఒప్పందంలో 100% యాజమాన్యం అర్హత గల వర్గాలదేనని స్పష్టంగా ఉండాలి — ఇతర భాగస్వాములు ఉంటే G.O.Ms.No. 59 EMD మినహాయింపు వర్తించదు."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": { "en": "Telangana GOIR (G.O.Ms.No. 29 & G.O.Ms.No. 59)", "te": "తెలంగాణ GOIR (G.O.Ms.No. 29 & G.O.Ms.No. 59)" },
+          "url": "https://goir.telangana.gov.in",
+          "goRef": "G.O.Ms.No. 29 (dt. 26-05-2017) & G.O.Ms.No. 59 (dt. 21-05-2018)",
+          "verify": { "en": "Verify earmarking percentages, EMD exemption rules, and progressive RA bill recovery terms.", "te": "రిజర్వేషన్ శాతం, EMD మినహాయింపు నిబంధనలు & RA బిల్లుల రికవరీ వివరాలను సరిచూడవచ్చు." }
+        },
+        {
+          "type": "portal",
+          "title": { "en": "Telangana e-Procurement Reserved Tenders", "te": "తెలంగాణ ఇ-ప్రొక్యూర్‌మెంట్ రిజర్వ్డ్ టెండర్లు" },
+          "url": "https://tender.telangana.gov.in",
+          "goRef": "R&B Earmarked Civil Works Tenders",
+          "verify": { "en": "Search live R&B tenders tagged for SC, ST, Waddera, and Sagara contractors.", "te": "SC, ST, వడ్డెర & సగర కాంట్రాక్టర్లకు కేటాయించిన లైవ్ R&B టెండర్లను శోధించవచ్చు." }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "rb-road-safety-blackspots-bridge-rob-grievance",
+      "deptId": "roads-buildings",
+      "kind": "service",
+      "opportunitySector": null,
+      "category": "transport-driving",
+      "subcategoryId": "road-safety-blackspots-rob",
+      "officeType": "praja-palana",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "Road Safety Blackspot Reporting, Signage & Bridge / ROB Structural Grievances",
+        "te": "రోడ్డు భద్రత బ్లాక్‌స్పాట్ ఫిర్యాదులు, సైనేజీ & వంతెన / ROB నిర్మాణ లోపాల నివేదన"
+      },
+      "summary": {
+        "en": "Free citizen grievance and hazard-alert channel for reporting accident-prone road blackspots, blind curves, missing crash barriers or signage, unsafe culverts/bridges, and Railway Over Bridge (ROB) / RUB defects on Telangana State Highways and MDRs to R&B Engineering & Road Safety Wings.",
+        "te": "తెలంగాణ రాష్ట్ర రహదారులు & MDRలపై ప్రమాదకర బ్లాక్‌స్పాట్లు, అంధ మలుపులు, క్రాష్ బ్యారియర్లు/సైనేజీ లోపాలు, దెబ్బతిన్న వంతెనలు మరియు రైల్వే ఓవర్ బ్రిడ్జ్ (ROB) / RUB సమస్యలపై R&B ఇంజనీరింగ్ & రోడ్డు భద్రతా విభాగాలకు ఉచితంగా ఫిర్యాదు చేసే సేవ."
+      },
+      "facts": {
+        "en": [
+          { "label": "Fee / Subsidy", "value": "₹0 (100% Free Citizen Safety Service)" },
+          { "label": "Benefit / Scope", "value": "Blackspot Mitigation, Guardrails, Signage & Bridge/ROB Repair" },
+          { "label": "Apply Mode", "value": "T-RACSHA App / Collectorate Road Safety / R&B EE" },
+          { "label": "Helpline / SLA", "value": "112 (Emergency) · 040-23450624 · 24×7 Ticket Tracking" }
+        ],
+        "te": [
+          { "label": "ఫీజు / రాయితీ", "value": "₹0 (100% ఉచిత పౌర భద్రతా సేవ)" },
+          { "label": "ప్రయోజనం", "value": "బ్లాక్‌స్పాట్ సవరణ, గార్డ్‌రెయిల్స్, సైనేజీ & వంతెన/ROB మరమ్మతులు" },
+          { "label": "దరఖాస్తు విధానం", "value": "T-RACSHA యాప్ / కలెక్టరేట్ రోడ్ సేఫ్టీ / R&B EE" },
+          { "label": "హెల్ప్‌లైన్ / గడువు", "value": "112 (అత్యవసరం) · 040-23450624 · 24×7 టికెట్ ట్రాకింగ్" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Any commuter, citizen, resident welfare association, school/college representative, or commercial driver travelling on Telangana State Highways, MDRs, ODRs, bridges, or ROB/RUB approaches.",
+          "Covers structural/safety hazards distinct from routine potholes: recurring accident blackspots, broken bridge parapets/expansion joints, unlit junctions, missing rumble strips, submerged causeways, and ROB approach settlement.",
+          "For immediate active road blocks, live bridge collapse risk, or highway accidents, alert Emergency 112 / Traffic Police simultaneously.",
+          "Required details: Geo-tagged photo or short video via T-RACSHA, exact highway/landmark/km-stone location, and brief safety hazard description."
+        ],
+        "te": [
+          "తెలంగాణ రాష్ట్ర రహదారులు, MDRలు, ODRలు, వంతెనలు లేదా ROB/RUB లపై ప్రయాణించే ఏ పౌరుడైనా, నివాస సంక్షేమ సంఘం లేదా డ్రైవర్ ఫిర్యాదు చేయవచ్చు.",
+          "సాధారణ గుంతలకే కాకుండా ప్రమాదకర బ్లాక్‌స్పాట్లు, విరిగిన వంతెన రెయిలింగ్‌లు/ఎక్స్‌పాన్షన్ జాయింట్లు, వీధి దీపాలు లేని జంక్షన్లు, రంబుల్ స్ట్రిప్స్ లోపాలు & ROB అప్రోచ్ కుంగుబాటు సమస్యలను నివేదించవచ్చు.",
+          "వంతెన కూలిపోయే ప్రమాదం లేదా తక్షణ రోడ్డు ప్రమాద పరిస్థితులలో వెంటనే అత్యవసర నంబర్ 112 / ట్రాఫిక్ పోలీసులకు సమాచారం ఇవ్వాలి.",
+          "అవసరమైన వివరాలు: T-RACSHA ద్వారా జియో-ట్యాగ్ చేసిన ఫోటో లేదా వీడియో, ఖచ్చితమైన హైవే/కి.మీ. రాయి/ల్యాండ్‌మార్క్ వివరాలు మరియు సమస్య వివరణ."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Step 1: Capture clear photos/video of the blackspot, damaged bridge railing, missing signage, or ROB drainage/expansion fault from a safe spot off the carriageway.",
+          "Step 2: Open the T-RACSHA mobile app (Android/iOS), enable GPS auto-location, select hazard category (damaged bridge / blackspot / road sign / roadblock), and submit the ticket in under 10 seconds.",
+          "Step 3: Note the generated ticket ID to track field inspection and engineering rectification by the jurisdictional R&B Assistant/Deputy/Executive Engineer.",
+          "Step 4: For chronic blackspots or stalled ROB/bridge safety works, submit a formal representation to the District Road Safety Committee (Chaired by District Collector) during Monday Prajavani or write to ENC (R&B) Road Safety Wing."
+        ],
+        "te": [
+          "దశ 1: రోడ్డుపై ట్రాఫిక్‌కు దూరంగా సురక్షిత ప్రాంతంలో నిలబడి బ్లాక్‌స్పాట్, దెబ్బతిన్న వంతెన రెయిలింగ్, సైనేజీ లోపం లేదా ROB సమస్య ఫోటో/వీడియో తీయండి.",
+          "దశ 2: T-RACSHA మొబైల్ యాప్ (Android/iOS) తెరిచి, GPS లొకేషన్ ఆన్ చేసి, సంబంధిత సమస్య విభాగాన్ని (వంతెన నష్టం / బ్లాక్‌స్పాట్ / రోడ్ సైన్) ఎంచుకుని టికెట్ సమర్పించండి.",
+          "దశ 3: జారీ అయిన టికెట్ ID ద్వారా స్థానిక R&B AE/DEE/EE స్థాయిలో తనిఖీ & మరమ్మతు పురోగతిని ట్రాక్ చేయండి.",
+          "దశ 4: దీర్ఘకాలిక బ్లాక్‌స్పాట్లు లేదా నిలిచిపోయిన ROB/వంతెన భద్రతా పనుల కోసం సోమవారం ప్రజావాణిలో జిల్లా రోడ్డు భద్రతా కమిటీ (కలెక్టర్) లేదా ENC (R&B) రోడ్ సేఫ్టీ విభాగానికి వినతిపత్రం ఇవ్వండి."
+        ]
+      },
+      "fees": {
+        "en": "₹0 (100% Free) — Citizen road safety, blackspot reporting, and bridge/ROB hazard grievance redressal carry zero fees.",
+        "te": "₹0 (100% ఉచితం) — రోడ్డు భద్రత, బ్లాక్‌స్పాట్ నివేదన మరియు వంతెన/ROB లోపాల ఫిర్యాదులకు ఎలాంటి ఫీజు లేదు."
+      },
+      "howToPay": {
+        "en": "No payment required — completely free public safety service.",
+        "te": "ఎలాంటి చెల్లింపు అవసరం లేదు — పూర్తిగా ఉచిత ప్రజా భద్రతా సేవ."
+      },
+      "whereToAvail": {
+        "en": "T-RACSHA Mobile App (Google Play / Apple App Store), R&B Department (randb.telangana.gov.in / roadbuild.telangana.gov.in), State Emergency Helpline 112 & Control Room (040-23450624 / 23450735), Transport Citizen Helpline (040-23370081/83/84), and District Collectorate / R&B EE Offices.",
+        "te": "T-RACSHA మొబైల్ యాప్, R&B పోర్టల్ (randb.telangana.gov.in / roadbuild.telangana.gov.in), రాష్ట్ర అత్యవసర హెల్ప్‌లైన్ 112 & కంట్రోల్ రూమ్ (040-23450624 / 23450735), ట్రాన్స్‌పోర్ట్ హెల్ప్‌లైన్ (040-23370081/83/84) మరియు జిల్లా కలెక్టరేట్ / R&B EE కార్యాలయాలలో పొందవచ్చు."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Hazard / Infrastructure Type", "Responsible Authority", "Reporting Channel & Fee"],
+          "te": ["సమస్య / మౌలిక సదుపాయం రకం", "బాధ్యత వహించే విభాగం", "ఫిర్యాదు వేదిక & ఫీజు"]
+        },
+        "rows": {
+          "en": [
+            ["State Highway / MDR Blackspots & Signage", "R&B Road Safety Wing & District EE", "T-RACSHA App / Collectorate Prajavani · ₹0"],
+            ["Bridge Parapets, Culverts & ROB/RUB Approaches", "R&B Bridges / ROB Wing (+ Railways for Span)", "T-RACSHA App / ENC (R&B) Errum Manzil · ₹0"],
+            ["Live Structural Collapse / Flooded Causeway", "Police, NDRF/SDRF & R&B Control Room", "Dial 112 / 040-23450624 (24×7) · ₹0"],
+            ["National Highway Blackspots", "NHAI / MoRTH Regional Office", "NHAI 1033 / Rajmargyatra App · ₹0"]
+          ],
+          "te": [
+            ["రాష్ట్ర రహదారి / MDR బ్లాక్‌స్పాట్లు & సైనేజీ", "R&B రోడ్ సేఫ్టీ విభాగం & జిల్లా EE", "T-RACSHA యాప్ / కలెక్టరేట్ ప్రజావాణి · ₹0"],
+            ["వంతెన రెయిలింగ్‌లు, కల్వర్టులు & ROB/RUB అప్రోచ్", "R&B బ్రిడ్జెస్/ROB విభాగం (+ రైల్వేలు)", "T-RACSHA యాప్ / ENC (R&B) ఎర్రమంజిల్ · ₹0"],
+            ["వంతెన ప్రమాదం / వరద నీటిలో మునిగిన కాజ్‌వే", "పోలీస్, SDRF & R&B కంట్రోల్ రూమ్", "డయల్ 112 / 040-23450624 (24×7) · ₹0"],
+            ["జాతీయ రహదారి బ్లాక్‌స్పాట్లు", "NHAI / MoRTH ప్రాంతీయ కార్యాలయం", "NHAI 1033 / రాజ్‌మార్గ్‌యాత్ర యాప్ · ₹0"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Always capture a clear wide-angle photo showing both the defect (e.g., broken bridge guardrail or missing curve chevron) and a nearby road milestone/landmark so R&B engineers can pinpoint the exact chainage immediately.",
+        "te": "లోపంతో పాటు (ఉదా: విరిగిన వంతెన గార్డ్‌రెయిల్ లేదా లేని మలుపు సూచిక) దగ్గరలోని కిలోమీటర్ రాయి లేదా ల్యాండ్‌మార్క్ కనిపించేలా వైడ్-యాంగిల్ ఫోటో తీస్తే R&B ఇంజనీర్లు ఖచ్చితమైన ప్రదేశాన్ని త్వరగా గుర్తించగలరు."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": { "en": "Telangana R&B Department & T-RACSHA Initiative", "te": "తెలంగాణ R&B శాఖ & T-RACSHA కార్యక్రమం" },
+          "url": "https://randb.telangana.gov.in",
+          "goRef": "TR&B Road Safety & T-RACSHA Citizen Hazard Reporting Charter",
+          "verify": { "en": "Access official R&B wings, road safety contacts, and T-RACSHA hazard reporting guidelines.", "te": "అధికారిక R&B విభాగాలు, రోడ్ సేఫ్టీ సంప్రదింపులు & T-RACSHA మార్గదర్శకాలను చూడవచ్చు." }
+        },
+        {
+          "type": "portal",
+          "title": { "en": "Government of Telangana Official Portal", "te": "తెలంగాణ ప్రభుత్వ అధికారిక పోర్టల్" },
+          "url": "https://www.telangana.gov.in",
+          "goRef": "Telangana State Emergency & Citizen Grievance Framework",
+          "verify": { "en": "Verify state department directories, district portals, and emergency control room contacts.", "te": "రాష్ట్ర శాఖల డైరెక్టరీ, జిల్లా పోర్టళ్లు & అత్యవసర కంట్రోల్ రూమ్ నంబర్లను సరిచూడవచ్చు." }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "rb-building-structural-stability-qc-testing",
+      "deptId": "roads-buildings",
+      "kind": "service",
+      "opportunitySector": null,
+      "category": "housing-property",
+      "subcategoryId": "structural-stability-qc-testing",
+      "officeType": "labour-business",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "Public Building Structural Stability Assessment & R&B Quality Control (QC) Testing",
+        "te": "ప్రభుత్వ భవనాల నిర్మాణ దృఢత్వ ధృవీకరణ & R&B నాణ్యత నియంత్రణ (QC) పరీక్షలు"
+      },
+      "summary": {
+        "en": "Official framework for structural soundness audits of government/institutional buildings by the R&B Buildings Wing, alongside construction material testing (concrete cubes, steel UTM, bitumen, aggregates & NDT) at the R&B Central QC Laboratory (Uppal) and District QC units under the Common Schedule of Rates (SoR).",
+        "te": "R&B భవనాల విభాగం ద్వారా ప్రభుత్వ/సంస్థాగత భవనాల స్ట్రక్చరల్ స్టెబిలిటీ (దృఢత్వ) పరిశీలన మరియు ఉప్పల్‌లోని R&B సెంట్రల్ QC ల్యాబ్ & జిల్లా QC యూనిట్లలో కామన్ షెడ్యూల్ ఆఫ్ రేట్స్ (SoR) ప్రకారం నిర్మాణ సామగ్రి పరీక్షల (కాంక్రీట్ క్యూబ్స్, స్టీల్ UTM, బిటుమెన్, అగ్రిగేట్స్ & NDT) వివరాలు."
+      },
+      "facts": {
+        "en": [
+          { "label": "Fee / Subsidy", "value": "Govt Depts: Departmental / SoR Rates · Private: Chartered Engineer" },
+          { "label": "Benefit / Scope", "value": "Building Safety Audits & BIS/IRC Lab Material Certification" },
+          { "label": "Apply Mode", "value": "R&B CE (Buildings) / Central QC Lab Uppal / District QC" },
+          { "label": "Helpline / SLA", "value": "Board of Chief Engineers Common SoR · BIS Standards" }
+        ],
+        "te": [
+          { "label": "ఫీజు / రాయితీ", "value": "ప్రభుత్వ శాఖలకు: శాఖాపరమైన / SoR రేట్లు · ప్రైవేటు: చార్టర్డ్ ఇంజనీర్" },
+          { "label": "ప్రయోజనం", "value": "భవన భద్రతా తనిఖీలు & BIS/IRC ప్రయోగశాల నాణ్యత పరీక్షలు" },
+          { "label": "దరఖాస్తు విధానం", "value": "R&B CE (భవనాలు) / సెంట్రల్ QC ల్యాబ్ ఉప్పల్ / జిల్లా QC" },
+          { "label": "హెల్ప్‌లైన్ / గడువు", "value": "బోర్డ్ ఆఫ్ చీఫ్ ఇంజనీర్స్ కామన్ SoR · BIS ప్రమాణాలు" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Government departments, public schools/colleges, hospitals, Collectorates, and state institutions seeking structural stability certificates, dilapidation/condemnation reports, or material quality audits for public buildings.",
+          "R&B / Engineering contractors executing state works required to test concrete cubes, steel reinforcement, aggregates, soil CBR, and bituminous mixes per tender BIS/IRC clauses.",
+          "Important distinction for private/commercial buildings: Private owners seeking structural stability certificates for municipal/HMDA occupancy, school recognition, or factory licences must engage a registered/chartered private Structural Engineer under Telangana Building Rules (R&B evaluates government/public buildings).",
+          "Required documents: Official departmental requisition from Head of Office / Executing EE, building age/drawings, sample test tags (witnessed by site engineer), and payment/adjustment voucher where applicable."
+        ],
+        "te": [
+          "ప్రభుత్వ భవనాలకు నిర్మాణ దృఢత్వ ధృవీకరణ పత్రాలు, పాత భవనాల కూల్చివేత/అన్-ఫిట్ నివేదికలు లేదా మెటీరియల్ నాణ్యత తనిఖీలు కోరే ప్రభుత్వ శాఖలు, పాఠశాలలు, ఆసుపత్రులు & సంస్థలు అర్హులు.",
+          "టెండర్ నిబంధనల ప్రకారం కాంక్రీట్ క్యూబ్స్, స్టీల్, కంకర, మట్టి CBR & బిటుమెన్ పరీక్షలు చేయించాల్సిన R&B / ప్రభుత్వ కాంట్రాక్టర్లు.",
+          "ప్రైవేటు భవనాలకు ముఖ్య గమనిక: మున్సిపల్/HMDA ఆక్యుపెన్సీ, పాఠశాల గుర్తింపు లేదా ఫ్యాక్టరీ లైసెన్స్ కోసం ప్రైవేటు భవన యజమానులు రిజిస్టర్డ్/చార్టర్డ్ ప్రైవేటు స్ట్రక్చరల్ ఇంజనీర్ నుండి సర్టిఫికేట్ పొందాలి (R&B కేవలం ప్రభుత్వ భవనాలనే పరిశీలిస్తుంది).",
+          "అవసరమైన పత్రాలు: సంబంధిత శాఖాధికారి/EE అభ్యర్థన లేఖ, భవన వివరాలు/డ్రాయింగ్లు మరియు సైట్ ఇంజనీర్ ధృవీకరించిన సాంపిల్ ట్యాగ్‌లు."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Step 1: For government/institutional buildings showing cracks, distress, or requiring fitness certification, the custodian department sends an official requisition to the jurisdictional R&B Executive Engineer (Buildings) / CE (Buildings).",
+          "Step 2: R&B Buildings & Quality Control engineers conduct visual inspection and Non-Destructive Testing (NDT) such as Schmidt Rebound Hammer, ultrasonic pulse velocity, or core extraction.",
+          "Step 3: For construction material testing (cement, concrete cubes, steel UTM tensile/elongation, soil CBR, aggregate grading, bitumen extraction), submit sealed samples through the supervising engineer to the Central QC Lab (Uppal, Hyderabad) or District QC Sub-division.",
+          "Step 4: Receive the formal Structural Soundness / Condemnation Certificate or QC Lab Test Report benchmarked against BIS standards and the Board of Chief Engineers Common SoR."
+        ],
+        "te": [
+          "దశ 1: పగుళ్లు లేదా బలహీనత కనిపించిన ప్రభుత్వ/సంస్థాగత భవనాల ఫిట్‌నెస్ ధృవీకరణ కోసం సంబంధిత శాఖ స్థానిక R&B ఎగ్జిక్యూటివ్ ఇంజనీర్ (భవనాలు) / CE (భవనాలు) కు అధికారిక లేఖ పంపాలి.",
+          "దశ 2: R&B భవనాలు & నాణ్యత నియంత్రణ ఇంజనీర్లు భవనాన్ని పరిశీలించి ష్మిత్ రీబౌండ్ హామర్ (NDT), కోర్ శాంప్లింగ్ వంటి సాంకేతిక పరీక్షలు నిర్వహిస్తారు.",
+          "దశ 3: సిమెంట్, కాంక్రీట్ క్యూబ్స్, స్టీల్ UTM, మట్టి CBR, అగ్రిగేట్స్ మరియు బిటుమెన్ పరీక్షల కోసం ఇంజనీర్ సంతకం చేసిన సీల్డ్ శాంపిల్స్‌ను సెంట్రల్ QC ల్యాబ్ (ఉప్పల్, హైదరాబాద్) లేదా జిల్లా QC సబ్-డివిజన్‌కు పంపాలి.",
+          "దశ 4: BIS ప్రమాణాలు మరియు బోర్డ్ ఆఫ్ చీఫ్ ఇంజనీర్స్ కామన్ SoR ప్రకారం స్ట్రక్చరల్ సౌండ్‌నెస్ / కండెమ్నేషన్ సర్టిఫికేట్ లేదా QC ల్యాబ్ టెస్ట్ రిపోర్ట్ పొందండి."
+        ]
+      },
+      "fees": {
+        "en": "For government buildings, structural safety audits are handled departmentally or via Third-Party Quality Control (TPQC) agencies paid as an ECV percentage; material testing rates follow the Board of Chief Engineers Common Schedule of Rates (SoR) Part-III (contractors bear routine field/lab testing costs under contract terms). Private buildings pay negotiated fees directly to registered/chartered structural engineers.",
+        "te": "ప్రభుత్వ భవనాల స్ట్రక్చరల్ తనిఖీలు శాఖాపరంగా లేదా ECV లో నిర్ణీత శాతంతో TPQC ఏజెన్సీల ద్వారా నిర్వహిస్తారు; మెటీరియల్ పరీక్షా ధరలు బోర్డ్ ఆఫ్ చీఫ్ ఇంజనీర్స్ కామన్ SoR పార్ట్-III ప్రకారం ఉంటాయి (టెండర్ నిబంధనల మేరకు కాంట్రాక్టర్లు భరిస్తారు). ప్రైవేటు భవనాలకు చార్టర్డ్ ఇంజనీర్ ఫీజులు వర్తిస్తాయి."
+      },
+      "howToPay": {
+        "en": "Departmental book-adjustment / IFMIS Treasury Challan (ifmis.telangana.gov.in) for R&B QC Lab testing of public works; private structural engineer fees are paid directly to the licensed consultant.",
+        "te": "ప్రభుత్వ పనుల R&B QC ల్యాబ్ పరీక్షలకు శాఖాపరమైన సర్దుబాటు లేదా IFMIS ట్రెజరీ చలాన్ (ifmis.telangana.gov.in) ద్వారా; ప్రైవేటు స్ట్రక్చరల్ ఇంజనీర్ ఫీజులు నేరుగా లైసెన్స్ పొందిన కన్సల్టెంట్‌కు చెల్లించాలి."
+      },
+      "whereToAvail": {
+        "en": "Central Quality Control Laboratory (R&B), Uppal, Hyderabad; District R&B Quality Control Sub-divisions & CE (Buildings) Wing, Errum Manzil, Hyderabad (randb.telangana.gov.in); Common SoR manuals at irrigation.telangana.gov.in.",
+        "te": "సెంట్రల్ క్వాలిటీ కంట్రోల్ ల్యాబొరేటరీ (R&B), ఉప్పల్, హైదరాబాద్; జిల్లా R&B QC సబ్-డివిజన్లు & CE (భవనాలు) విభాగం, ఎర్రమంజిల్, హైదరాబాద్ (randb.telangana.gov.in); కామన్ SoR మాన్యువల్స్ irrigation.telangana.gov.in లో లభిస్తాయి."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Service / Lab Wing", "Tests / Scope Covered", "Governing Standard"],
+          "te": ["సేవ / ప్రయోగశాల విభాగం", "నిర్వహించే పరీక్షలు / పరిధి", "ప్రమాణం / నిబంధన"]
+        },
+        "rows": {
+          "en": [
+            ["R&B Buildings Structural Audit", "Soundness, distress & condemnation inspection of govt buildings", "R&B Buildings Wing & BIS Codes"],
+            ["Concrete & Cement QC Lab", "Cube crushing strength, NDT Schmidt Hammer, core testing", "Board of Chief Engineers Common SoR"],
+            ["Steel & Aggregates / Soil Lab", "UTM tensile/elongation, sieve grading, soil CBR", "BIS / IRC & Central QC Lab Uppal"],
+            ["Private Commercial / School Building", "Structural stability certificate for ULB/HMDA/licensing", "Registered Chartered Structural Engineer"]
+          ],
+          "te": [
+            ["R&B భవనాల స్ట్రక్చరల్ ఆడిట్", "ప్రభుత్వ భవనాల దృఢత్వం & కండెమ్నేషన్ తనిఖీ", "R&B భవనాల విభాగం & BIS కోడ్‌లు"],
+            ["కాంక్రీట్ & సిమెంట్ QC ల్యాబ్", "క్యూబ్ క్రషింగ్ బలం, NDT ష్మిత్ హామర్, కోర్ టెస్టింగ్", "బోర్డ్ ఆఫ్ చీఫ్ ఇంజనీర్స్ కామన్ SoR"],
+            ["స్టీల్ & కంకర / మట్టి ల్యాబ్", "UTM టెన్సైల్/ఇలాంగేషన్, గ్రేడింగ్, మట్టి CBR", "BIS / IRC & సెంట్రల్ QC ల్యాబ్ ఉప్పల్"],
+            ["ప్రైవేటు వాణిజ్య / పాఠశాల భవనాలు", "ULB/HMDA/లైసెన్సింగ్ కోసం స్టెబిలిటీ సర్టిఫికేట్", "రిజిస్టర్డ్ చార్టర్డ్ స్ట్రక్చరల్ ఇంజనీర్"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Private citizens and school/hospital owners often lose time applying to R&B for private building stability certificates—R&B only certifies government/public structures; private buildings must use an empanelled/chartered Structural Engineer registered with HMDA/GHMC/ULBs.",
+        "te": "ప్రైవేటు భవన యజమానులు లేదా పాఠశాల/ఆసుపత్రి నిర్వాహకులు స్ట్రక్చరల్ స్టెబిలిటీ సర్టిఫికేట్ కోసం R&B కు దరఖాస్తు చేసి సమయం వృథా చేసుకోకండి — R&B ప్రభుత్వ భవనాలనే ధృవీకరిస్తుంది; ప్రైవేటు భవనాలకు HMDA/GHMC/ULB వద్ద నమోదైన చార్టర్డ్ స్ట్రక్చరల్ ఇంజనీర్ సేవలు తీసుకోవాలి."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": { "en": "Telangana R&B Buildings & Quality Control Wings", "te": "తెలంగాణ R&B భవనాలు & నాణ్యత నియంత్రణ విభాగాలు" },
+          "url": "https://randb.telangana.gov.in",
+          "goRef": "R&B Quality Control Manual & Public Buildings Maintenance Charter",
+          "verify": { "en": "Verify CE (Buildings) and Quality Control Circle contacts across Telangana.", "te": "తెలంగాణ అంతటా CE (భవనాలు) & QC సర్కిల్ కార్యాలయాల వివరాలను సరిచూడవచ్చు." }
+        },
+        {
+          "type": "portal",
+          "title": { "en": "Board of Chief Engineers Common Schedule of Rates (SoR)", "te": "బోర్డ్ ఆఫ్ చీఫ్ ఇంజనీర్స్ కామన్ షెడ్యూల్ ఆఫ్ రేట్స్ (SoR)" },
+          "url": "https://irrigation.telangana.gov.in",
+          "goRef": "Telangana Common SoR (Part-III Building Works) & Standard Data",
+          "verify": { "en": "Access official annual Common SoR volumes and material testing specifications.", "te": "అధికారిక వార్షిక కామన్ SoR మరియు మెటీరియల్ టెస్టింగ్ ప్రమాణాలను చూడవచ్చు." }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "rb-ham-annuity-road-maintenance-opportunities",
+      "deptId": "roads-buildings",
+      "kind": "opportunity",
+      "opportunitySector": "msme-industry",
+      "category": "opportunities-schemes",
+      "subcategoryId": "ham-road-om-contracts",
+      "officeType": "labour-business",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "R&B Hybrid Annuity Model (HAM) Highways, O&M Tenders & Highway Enterprise Opportunities",
+        "te": "R&B హైబ్రిడ్ యాన్యుటీ మోడల్ (HAM) రహదారులు, O&M టెండర్లు & హైవే వ్యాపార అవకాశాలు"
+      },
+      "summary": {
+        "en": "Large-scale infrastructure and enterprise opportunities on Telangana State Highways and district corridors—including Hybrid Annuity Model (HAM) road widening & 15-year O&M packages (40% construction grant + 60% secured semi-annual annuities), periodic R&B road maintenance contracts, and highway-facing EV/fuel/wayside amenity setups.",
+        "te": "తెలంగాణ రాష్ట్ర రహదారులు & జిల్లా కారిడార్లలో భారీ మౌలిక సదుపాయాలు & వ్యాపార అవకాశాలు — హైబ్రిడ్ యాన్యుటీ మోడల్ (HAM) రోడ్డు విస్తరణ & 15 ఏళ్ల O&M ప్యాకేజీలు (40% నిర్మాణ గ్రాంట్ + 60% సురక్షిత యాన్యుటీ చెల్లింపులు), సాధారణ R&B రోడ్ మెయింటెనెన్స్ టెండర్లు మరియు హైవే వేసైడ్ అమెనిటీస్/EV/ఫ్యూయల్ అవకాశాలు."
+      },
+      "facts": {
+        "en": [
+          { "label": "Fee / Subsidy", "value": "HAM: 40% Govt Construction Grant + 60% Escrow-Backed Annuities" },
+          { "label": "Benefit / Scope", "value": "15-Yr O&M Revenue, Road Repairs & Highway Wayside Ventures" },
+          { "label": "Apply Mode", "value": "Online (tender.telangana.gov.in / ipass.telangana.gov.in)" },
+          { "label": "Helpline / SLA", "value": "R&B PPP / HAM Cell · RFP-Driven Bid Timelines" }
+        ],
+        "te": [
+          { "label": "ఫీజు / రాయితీ", "value": "HAM: 40% ప్రభుత్వ నిర్మాణ గ్రాంట్ + 60% ఎస్క్రో సురక్షిత యాన్యుటీలు" },
+          { "label": "ప్రయోజనం", "value": "15 ఏళ్ల O&M ఆదాయం, రోడ్డు మరమ్మతులు & హైవే వేసైడ్ వ్యాపారాలు" },
+          { "label": "దరఖాస్తు విధానం", "value": "ఆన్‌లైన్ (tender.telangana.gov.in / ipass.telangana.gov.in)" },
+          { "label": "హెల్ప్‌లైన్ / గడువు", "value": "R&B PPP / HAM సెల్ · RFP టెండర్ షెడ్యూల్ ప్రకారం" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "For HAM & major O&M road packages: Registered infrastructure developers, Special Class / Class-I civil contractors, or consortiums meeting RFP net-worth, technical highway-length, and bank financing criteria.",
+          "For routine/periodic R&B maintenance & pothole-rectification tenders: Valid Telangana R&B registered contractors (Class V to Class I based on package value).",
+          "For Highway Wayside Amenities / EV Charging / Fuel Retail entrepreneurs: Landowners or lessees with IRC:12 compliant frontage along R&B corridors applying via TG-iPASS & R&B Access NOC.",
+          "Required documents: R&B Contractor Registration / Incorporation Certificate, audited financial net-worth & bank tie-up letters (for HAM), GSTIN, Class-3 DSC, and Bid Security / EMD."
+        ],
+        "te": [
+          "HAM & ప్రధాన O&M రోడ్డు ప్యాకేజీలకు: RFP లో పేర్కొన్న నెట్-వర్త్, హైవే నిర్మాణ అనుభవం & బ్యాంక్ ఫైనాన్సింగ్ అర్హతలు కలిగిన స్పెషల్ క్లాస్ / క్లాస్-I కాంట్రాక్టర్లు, కన్సార్టియంలు లేదా డెవలపర్లు అర్హులు.",
+          "సాధారణ R&B రోడ్డు నిర్వహణ & మరమ్మతు టెండర్లకు: ప్యాకేజీ విలువ ఆధారంగా క్లాస్ V నుండి క్లాస్ I వరకు నమోదైన తెలంగాణ R&B కాంట్రాక్టర్లు.",
+          "హైవే వేసైడ్ అమెనిటీస్ / EV ఛార్జింగ్ / ఫ్యూయల్ అవుట్‌లెట్లకు: R&B రహదారుల వెంబడి IRC:12 ప్రమాణాల ప్రకారం స్థలం కలిగి TG-iPASS & R&B యాక్సెస్ NOC పొందిన వ్యాపారులు.",
+          "అవసరమైన పత్రాలు: R&B రిజిస్ట్రేషన్ / కంపెనీ నమోదు పత్రం, ఆడిట్ చేసిన నెట్-వర్త్ & బ్యాంక్ లెటర్లు (HAM కు), GSTIN, క్లాస్-3 DSC మరియు EMD."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Step 1: Monitor active R&B HAM, periodic maintenance, and bridge/ROB packages on tender.telangana.gov.in using department filter 'Roads & Buildings'.",
+          "Step 2: Download the RFP/NIT and BOQ, attend pre-bid meetings at ENC (R&B) PPP/HAM Cell (Errum Manzil) to clarify escrow/payment security & technical tolerances.",
+          "Step 3: Upload technical qualification, financial net-worth, and price bids with Class-3 DSC on tender.telangana.gov.in before the submission deadline.",
+          "Step 4: For highway-side commercial/EV/wayside ventures, submit combined project & highway access proposals through TG-iPASS (ipass.telangana.gov.in) for single-window clearance."
+        ],
+        "te": [
+          "దశ 1: tender.telangana.gov.in లో 'Roads & Buildings' విభాగం కింద లైవ్ HAM, రోడ్ మెయింటెనెన్స్ మరియు వంతెన/ROB టెండర్లను పరిశీలించండి.",
+          "దశ 2: RFP/NIT & BOQ డౌన్‌లోడ్ చేసుకుని, ఎర్రమంజిల్‌లోని ENC (R&B) PPP/HAM సెల్ వద్ద ప్రీ-బిడ్ సమావేశాలకు హాజరై ఎస్క్రో & చెల్లింపు భద్రత నిబంధనలను తెలుసుకోండి.",
+          "దశ 3: గడువు లోపు క్లాస్-3 DSC ద్వారా tender.telangana.gov.in లో సాంకేతిక అర్హత, నెట్-వర్త్ మరియు ప్రైస్ బిడ్లను అప్‌లోడ్ చేయండి.",
+          "దశ 4: హైవే పక్కన వేసైడ్ అమెనిటీస్/EV/వాణిజ్య ప్రాజెక్టుల కోసం TG-iPASS (ipass.telangana.gov.in) ద్వారా సింగిల్-విండో క్లియరెన్స్‌కు దరఖాస్తు చేయండి."
+        ]
+      },
+      "fees": {
+        "en": "No fee to browse RFPs. Bid submission on tender.telangana.gov.in attracts 0.05% of ECV transaction fee (minimum ₹1,000), RFP/Bid Security (EMD) as specified per package, and 0.05% eCorpus fund for L1 awardees. Under HAM, 40% of project cost is paid as construction grant and 60% via semi-annual annuities + O&M payments.",
+        "te": "RFPలను చూడటానికి ఫీజు లేదు. tender.telangana.gov.in లో బిడ్ సమర్పణకు ECV లో 0.05% ట్రాన్సాక్షన్ ఫీజు (కనీసం ₹1,000), టెండర్ EMD మరియు L1 విజేతకు 0.05% ఇ-కార్పస్ ఫండ్ వర్తిస్తాయి. HAM కింద ప్రాజెక్ట్ వ్యయంలో 40% నిర్మాణ గ్రాంట్‌గా, 60% అర్ధ-వార్షిక యాన్యుటీలు & O&M చెల్లింపులుగా లభిస్తాయి."
+      },
+      "howToPay": {
+        "en": "Bid transaction fee, eCorpus fund, and EMD / Performance Security paid online via NEFT/RTGS, NetBanking, or Bank Guarantee on tender.telangana.gov.in; TG-iPASS clearances paid online via integrated gateway.",
+        "te": "బిడ్ ట్రాన్సాక్షన్ ఫీజు, ఇ-కార్పస్ ఫండ్ & EMD / బ్యాంక్ గ్యారెంటీలను tender.telangana.gov.in లో NEFT/RTGS, నెట్‌బ్యాంకింగ్ లేదా BG ద్వారా చెల్లించాలి; TG-iPASS అనుమతుల ఫీజులు ఆన్‌లైన్ గేట్‌వే ద్వారా చెల్లించాలి."
+      },
+      "whereToAvail": {
+        "en": "Online at tender.telangana.gov.in, randb.telangana.gov.in, and ipass.telangana.gov.in; physical bid conferences and PPP/HAM coordination at Engineer-in-Chief (R&B) Office, Errum Manzil, Hyderabad.",
+        "te": "tender.telangana.gov.in, randb.telangana.gov.in మరియు ipass.telangana.gov.in లో ఆన్‌లైన్‌లో; ప్రీ-బిడ్ సమావేశాలు & PPP/HAM సమన్వయం ENC (R&B) కార్యాలయం, ఎర్రమంజిల్, హైదరాబాద్‌లో జరుగుతాయి."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Opportunity Track", "Financial Structure", "Target Participants"],
+          "te": ["అవకాశ విభాగం", "ఆర్థిక విధానం", "లక్ష్యిత వర్గాలు"]
+        },
+        "rows": {
+          "en": [
+            ["State Highway / Rural HAM Corridors", "40% Construction Grant + 60% Annuity (15-Yr O&M)", "Special Class / Consortium Infra Developers"],
+            ["Periodic R&B Road Maintenance Tenders", "BOQ Item-Rate / Percentage Contracts", "Class V to Class I Registered Contractors"],
+            ["Highway Wayside / EV / Fuel Corridors", "Private Capex + R&B Access NOC (TG-iPASS)", "Highway Landowners, Fuel & EV Operators"]
+          ],
+          "te": [
+            ["రాష్ట్ర రహదారి / గ్రామీణ HAM కారిడార్లు", "40% నిర్మాణ గ్రాంట్ + 60% యాన్యుటీ (15 ఏళ్ల O&M)", "స్పెషల్ క్లాస్ / కన్సార్టియం ఇన్‌ఫ్రా సంస్థలు"],
+            ["సాధారణ R&B రోడ్డు మరమ్మతు టెండర్లు", "BOQ ఐటెమ్-రేట్ / పర్సంటేజ్ కాంట్రాక్టులు", "క్లాస్ V నుండి క్లాస్ I నమోదిత కాంట్రాక్టర్లు"],
+            ["హైవే వేసైడ్ / EV / ఫ్యూయల్ కారిడార్లు", "ప్రైవేటు పెట్టుబడి + R&B యాక్సెస్ NOC", "హైవే భూయజమానులు, ఫ్యూయల్ & EV ఆపరేటర్లు"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Mid-sized Class III–V contractors who cannot bid directly on large HAM packages can participate as sub-contractors for culverts, earthwork, drainage, and routine O&M packages—register your firm profile and keep GST/EPF/ESIC compliance current.",
+        "te": "పెద్ద HAM ప్యాకేజీలకు నేరుగా బిడ్ చేయలేని క్లాస్ III–V కాంట్రాక్టర్లు కల్వర్టులు, ఎర్త్‌వర్క్, డ్రైనేజీ & O&M సబ్-కాంట్రాక్ట్ పనులలో పాల్గొనవచ్చు — మీ GST, EPF & ESIC రికార్డులను ఎప్పటికప్పుడు సిద్ధంగా ఉంచుకోండి."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": { "en": "Telangana e-Procurement Portal (HAM & R&B Tenders)", "te": "తెలంగాణ ఇ-ప్రొక్యూర్‌మెంట్ పోర్టల్ (HAM & R&B టెండర్లు)" },
+          "url": "https://tender.telangana.gov.in",
+          "goRef": "Telangana R&B HAM / PPP & O&M Tender Guidelines",
+          "verify": { "en": "Browse active HAM, annuity, and periodic R&B road maintenance RFPs.", "te": "లైవ్ HAM, యాన్యుటీ & సాధారణ R&B రోడ్ మెయింటెనెన్స్ RFPలను చూడవచ్చు." }
+        },
+        {
+          "type": "portal",
+          "title": { "en": "Telangana R&B Department Portal", "te": "తెలంగాణ R&B శాఖ పోర్టల్" },
+          "url": "https://randb.telangana.gov.in",
+          "goRef": "TR&B Core Road Network & HAM Project Framework",
+          "verify": { "en": "Check R&B highway wing updates, HAM corridor notifications, and division contacts.", "te": "R&B హైవే విభాగ వివరాలు, HAM కారిడార్ సమాచారం & డివిజన్ చిరునామాలు చూడవచ్చు." }
+        },
+        {
+          "type": "portal",
+          "title": { "en": "TG-iPASS Single-Window Enterprise Portal", "te": "TG-iPASS సింగిల్-విండో వ్యాపార పోర్టల్" },
+          "url": "https://ipass.telangana.gov.in",
+          "goRef": "TG-iPASS Commercial & Industrial Clearance Framework",
+          "verify": { "en": "Apply for highway-adjacent commercial, logistics, and wayside amenity clearances.", "te": "హైవే పక్కన వాణిజ్య, లాజిస్టిక్స్ & వేసైడ్ అమెనిటీ అనుమతులకు దరఖాస్తు చేయవచ్చు." }
+        }
+      ],
+      "related": []
+    }
+  ]
+}

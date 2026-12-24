@@ -1,0 +1,919 @@
+{
+  "deptId": "irrigation",
+  "deptNum": "30",
+  "deptName": {
+    "en": "Irrigation & CAD (incl. Ground Water Department)",
+    "te": "నీటిపారుదల & భూగర్భ జల శాఖ (I&CAD)"
+  },
+  "portal": "https://irrigation.telangana.gov.in",
+  "helpline": "1100 (MeeSeva WALTA) · irrigation.telangana.gov.in",
+  "officialOverview": {
+    "en": "The Telangana Irrigation & Command Area Development (I&CAD) Department and Ground Water Department manage major, medium, and minor irrigation reservoirs, canals, tanks, and state groundwater governance. Citizens and businesses can obtain WALTA borewell permissions, commercial/industrial groundwater NOCs, layout and bridge FTL/buffer zone clearances, and live reservoir/canal/flood bulletins on TWRIS & IDSS. Farmers and entrepreneurs can also access free fertile tank silt (Ooru Mitti), Water User Association (WUA) management and O&M grants, check dam or lift-irrigation petitions, and civil contractor registration across Class-V to Special Class.",
+    "te": "తెలంగాణ నీటిపారుదల & కమాండ్ ఏరియా డెవలప్‌మెంట్ (I&CAD) మరియు భూగర్భ జల శాఖలు రాష్ట్రంలోని ప్రధాన, మధ్యతరహా, చిన్న నీటిపారుదల జలాశయాలు, కాలువలు, చెరువులు మరియు భూగర్భ జల నియంత్రణను నిర్వహిస్తాయి. పౌరులు మరియు వ్యాపారాలు WALTA బోరుబావి అనుమతులు, వాణిజ్య/పారిశ్రామిక భూగర్భ జల NOCలు, లేఅవుట్ & వంతెనల FTL/బఫర్ జోన్ క్లియరెన్సులు మరియు TWRIS & IDSS ద్వారా లైవ్ జలాశయ/కాలువ/వరద బులెటిన్‌లను పొందవచ్చు. రైతులు మరియు కాంట్రాక్టర్లు ఉచిత చెరువు మట్టి (ఊరు మట్టి), నీటి వినియోగదారుల సంఘాల (WUA) నిర్వహణ & O&M గ్రాంట్లు, చెక్ డ్యామ్/లిఫ్ట్ ఇరిగేషన్ వినతులు మరియు క్లాస్-V నుండి స్పెషల్ క్లాస్ వరకు సివిల్ కాంట్రాక్టర్ రిజిస్ట్రేషన్ సేవలను కూడా పొందవచ్చు."
+  },
+  "existingUpgrades": {
+    "walta-borewell-permission": {
+      "kind": "service",
+      "fees": {
+        "en": "Statutory WALTA Form-2 application fee is ₹100 plus MeeSeva portal service/user charge (₹62–₹80 depending on service category & printouts); departmental hydrogeological/VES feasibility survey fees apply separately if requested from the District Ground Water Office. Individual domestic and agricultural wells are exempt from commercial groundwater abstraction charges under G.O.Ms.No. 15 (27.05.2023).",
+        "te": "చట్టబద్ధ WALTA ఫారం-2 దరఖాస్తు ఫీజు ₹100 మరియు మీసేవ పోర్టల్ యూజర్ ఛార్జీ (₹62–₹80); జిల్లా భూగర్భ జల కార్యాలయం ద్వారా హైడ్రోజియాలజికల్/VES సర్వే కోరితే అదనపు సర్వే ఫీజు వర్తిస్తుంది. G.O.Ms.No. 15 (27.05.2023) ప్రకారం వ్యక్తిగత గృహ మరియు వ్యవసాయ బోర్లకు వాణిజ్య భూగర్భ జల అబ్‌స్ట్రాక్షన్ ఛార్జీల నుండి మినహాయింపు ఉంటుంది."
+      },
+      "howToPay": {
+        "en": "Pay application and user charges at MeeSeva Centres via Cash, UPI, Debit/Credit Card, or T-Wallet; pay any separate District Ground Water Department survey fee via Demand Draft (DD) in favour of the District Deputy Director, Ground Water Department, or IFMIS Cyber Treasury e-Challan where notified.",
+        "te": "దరఖాస్తు మరియు యూజర్ ఛార్జీలను మీసేవ కేంద్రాల్లో నగదు, UPI, డెబిట్/క్రెడిట్ కార్డు లేదా T-Wallet ద్వారా చెల్లించండి; జిల్లా భూగర్భ జల శాఖ సర్వే ఫీజు అవసరమైతే డిప్యూటీ డైరెక్టర్, భూగర్భ జల శాఖ పేరిట డిమాండ్ డ్రాఫ్ట్ (DD) లేదా IFMIS సైబర్ ట్రెజరీ ఇ-చలాన్ ద్వారా చెల్లించండి."
+      },
+      "whereToAvail": {
+        "en": "Online via Telangana MeeSeva portal (ts.meeseva.telangana.gov.in) and Ground Water Department portal (groundwater.telangana.gov.in); physically at any MeeSeva Centre, Mandal Tahsildar / WALTA Designated Authority office, or District Ground Water Officer (DGWO) office.",
+        "te": "ఆన్‌లైన్‌లో తెలంగాణ మీసేవ పోర్టల్ (ts.meeseva.telangana.gov.in) మరియు భూగర్భ జల శాఖ పోర్టల్ (groundwater.telangana.gov.in) ద్వారా; నేరుగా మీసేవ కేంద్రం, మండల తహసీల్దార్ (WALTA అథారిటీ) కార్యాలయం లేదా జిల్లా భూగర్భ జల అధికారి (DGWO) కార్యాలయంలో పొందవచ్చు."
+      },
+      "goRef": "Telangana Water, Land and Trees Act, 2002 (TSWALTA Form-2 & Form-3) & G.O.Ms.No. 15 I&CAD (27.05.2023)"
+    }
+  },
+  "items": [
+    {
+      "id": "groundwater-survey-commercial-noc",
+      "deptId": "irrigation",
+      "kind": "service",
+      "opportunitySector": null,
+      "category": "environment-water",
+      "subcategoryId": "groundwater-noc-survey",
+      "officeType": "labour-business",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "Hydrogeological Survey & Commercial/Industrial Groundwater NOC (Form-5 & Form-6)",
+        "te": "హైడ్రోజియాలజికల్ సర్వే & వాణిజ్య/పారిశ్రామిక భూగర్భ జల NOC (ఫారం-5 & ఫారం-6)"
+      },
+      "summary": {
+        "en": "Commercial units, factories, apartments, packaged drinking water plants, infrastructure projects, and mines extracting groundwater in Telangana must obtain a statutory NOC (Form-6) via TS-iPASS supported by a Hydrogeological & Geophysical (VES) Investigation Report under the Telangana State Ground Water Extraction Rules, 2023.",
+        "te": "తెలంగాణలో భూగర్భ జలాన్ని వినియోగించే వాణిజ్య సంస్థలు, పరిశ్రమలు, అపార్ట్‌మెంట్లు, ప్యాకేజ్డ్ డ్రింకింగ్ వాటర్ ప్లాంట్లు, మౌలిక సదుపాయాలు మరియు మైనింగ్ ప్రాజెక్టులు తెలంగాణ భూగర్భ జల వినియోగ నిబంధనలు, 2023 ప్రకారం హైడ్రోజియాలజికల్ & జియోఫిజికల్ (VES) సర్వే నివేదికతో TS-iPASS ద్వారా ఫారం-6 NOC పొందడం తప్పనిసరి."
+      },
+      "facts": {
+        "en": [
+          { "label": "Governing Rule", "value": "G.O.Ms.No. 15 (I&CAD, 27.05.2023) & TSWALTA 2002" },
+          { "label": "Forms & Portal", "value": "Form-5 Application → Form-6 NOC via TS-iPASS" },
+          { "label": "Unauthorised Penalty", "value": "₹14,500 (<25 KLD) to ₹42,000+ (>100 KLD); ₹1L floor" },
+          { "label": "Mandatory Compliance", "value": "Digital flow meter, RWH recharge & annual audit (>100 KLD)" }
+        ],
+        "te": [
+          { "label": "నిబంధన", "value": "G.O.Ms.No. 15 (I&CAD, 27.05.2023) & TSWALTA 2002" },
+          { "label": "ఫారాలు & పోర్టల్", "value": "ఫారం-5 దరఖాస్తు → TS-iPASS ద్వారా ఫారం-6 NOC" },
+          { "label": "అనుమతి లేకుంటే జరిమానా", "value": "₹14,500 (<25 KLD) నుండి ₹42,000+ (>100 KLD); కనీసం ₹1 లక్ష" },
+          { "label": "తప్పనిసరి నిబంధనలు", "value": "డిజిటల్ ఫ్లో మీటర్, ఇంకుడు గుంతలు & వార్షిక ఆడిట్ (>100 KLD)" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Mandatory Applicants: All commercial establishments, MSMEs, manufacturing industries, bulk water suppliers, packaged drinking water units, mining/quarrying operations, and large residential/group-housing infrastructure projects proposing new or existing groundwater extraction.",
+          "Exempt Categories: Individual domestic households (drinking/domestic use), agricultural farmers, rural drinking water schemes, and armed/police forces establishments are exempt from commercial abstraction charges.",
+          "Technical & Environmental Conditions: Applicant must submit a Hydrogeological & Geophysical (VES) Investigation Report assessing safe aquifer yield, mandal groundwater category (Safe / Semi-Critical / Critical / Over-Exploited), and spacing norms from public drinking water sources, plus mandatory Rainwater Harvesting (RWH) structures.",
+          "Required Documents: Filled Form-5 proforma, TS-iPASS Common Application Form (CAF), Hydrogeological Survey Report, land ownership/lease deed, site layout showing borewell & RWH locations, and Water Audit / Consent to Establish (where applicable)."
+        ],
+        "te": [
+          "తప్పనిసరి దరఖాస్తుదారులు: భూగర్భ జలాన్ని వినియోగించే అన్ని వాణిజ్య సంస్థలు, MSMEలు, పరిశ్రమలు, బల్క్ వాటర్ సప్లయర్లు, ప్యాకేజ్డ్ వాటర్ ప్లాంట్లు, మైనింగ్ మరియు పెద్ద నివాస అపార్ట్‌మెంట్లు/మౌలిక సదుపాయాల ప్రాజెక్టులు.",
+          "మినహాయింపు వర్గాలు: వ్యక్తిగత గృహ వినియోగదారులు, వ్యవసాయ రైతులు, గ్రామీణ తాగునీటి పథకాలు మరియు రక్షణ/పోలీసు సంస్థలకు వాణిజ్య భూగర్భ జల ఛార్జీల నుండి మినహాయింపు ఉంటుంది.",
+          "సాంకేతిక నిబంధనలు: ఆక్విఫర్ సామర్థ్యం, మండల భూగర్భ జల స్థితి (Safe/Semi-Critical/Critical/Over-Exploited) మరియు తాగునీటి వనరుల నుండి దూర నిబంధనలను చూపే హైడ్రోజియాలజికల్ & VES సర్వే నివేదికతో పాటు వర్షపు నీటి సంరక్షణ (RWH) నిర్మాణాలు తప్పనిసరి.",
+          "అవసరమైన పత్రాలు: ఫారం-5 దరఖాస్తు, TS-iPASS CAF, హైడ్రోజియాలజికల్ సర్వే నివేదిక, భూమి యాజమాన్య/లీజు పత్రం, బోరు & RWH స్థానాలతో సైట్ ప్లాన్ మరియు వాటర్ ఆడిట్ / PCB అనుమతి (వర్తించేచోట)."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Step 1: Commission a Hydrogeological & Geophysical (VES) feasibility investigation via the District Ground Water Officer (DGWO) or an accredited hydrogeologist, and check mandal groundwater status on groundwater.telangana.gov.in.",
+          "Step 2: Register and submit the Common Application Form (CAF) along with Form-5 particulars, site plan, RWH design, and survey report online on TS-iPASS (ipass.telangana.gov.in).",
+          "Step 3: Pay the notified application processing fee and applicable groundwater abstraction/restoration charges online through the TS-iPASS / IFMIS Cyber Treasury payment gateway.",
+          "Step 4: The District Ground Water Officer inspects the site, evaluates spacing and aquifer sustainability, and issues NOC in Form-6 (or rejection in Form-6A); install a tamper-proof digital flow meter, piezometer (if mandated), and register the well with the Mandal WALTA Authority."
+        ],
+        "te": [
+          "దశ 1: జిల్లా భూగర్భ జల అధికారి (DGWO) లేదా గుర్తింపు పొందిన హైడ్రోజియాలజిస్ట్ ద్వారా హైడ్రోజియాలజికల్ & VES సర్వే నివేదికను సిద్ధం చేయించుకుని, groundwater.telangana.gov.in లో మండల నీటి స్థితిని పరిశీలించండి.",
+          "దశ 2: TS-iPASS పోర్టల్ (ipass.telangana.gov.in) లో Common Application Form (CAF) తో పాటు ఫారం-5 వివరాలు, సైట్ ప్లాన్, RWH డిజైన్ మరియు సర్వే నివేదికను అప్‌లోడ్ చేయండి.",
+          "దశ 3: ప్రాజెక్ట్ స్థాయి మరియు KLD వినియోగ శ్లాబ్ ఆధారంగా నిర్ణయించిన ప్రాసెసింగ్ ఫీజు మరియు భూగర్భ జల అబ్‌స్ట్రాక్షన్/రెస్టోరేషన్ ఛార్జీలను TS-iPASS / IFMIS సైబర్ ట్రెజరీ ద్వారా ఆన్‌లైన్‌లో చెల్లించండి.",
+          "దశ 4: DGWO క్షేత్ర స్థాయి పరిశీలన జరిపి ఫారం-6 ద్వారా NOC (లేదా ఫారం-6A తిరస్కరణ) జారీ చేస్తారు; అనంతరం ట్యాంపర్-ప్రూఫ్ డిజిటల్ ఫ్లో మీటర్ అమర్చి మండల WALTA అథారిటీ వద్ద బావిని నమోదు చేయాలి."
+        ]
+      },
+      "fees": {
+        "en": "Statutory processing fees and volumetric groundwater abstraction/restoration charges (₹/m³) are levied per Annexure-I of G.O.Ms.No. 15 (2023) based on daily extraction volume (KLD), project type, and mandal category (Safe/Critical/Over-Exploited). Extracting without a valid NOC attracts Environmental Compensation: ₹14,500 (<25 KLD), ₹18,000 (25–50 KLD), ₹32,000 (50–100 KLD), ₹42,000 (>100 KLD), with a ₹1,00,000 minimum floor for defaulting packaged drinking water, bulk supplier, or mining units.",
+        "te": "G.O.Ms.No. 15 (2023) అనుబంధం-I ప్రకారం రోజువారీ నీటి వినియోగం (KLD), ప్రాజెక్ట్ రకం మరియు మండల భూగర్భ జల వర్గం ఆధారంగా ప్రాసెసింగ్ ఫీజు మరియు అబ్‌స్ట్రాక్షన్/రెస్టోరేషన్ ఛార్జీలు వర్తిస్తాయి. NOC లేకుండా వాణిజ్య నీటిని తోడితే పర్యావరణ నష్టపరిహారం: ₹14,500 (<25 KLD), ₹18,000 (25–50 KLD), ₹32,000 (50–100 KLD), ₹42,000 (>100 KLD), మరియు ప్యాకేజ్డ్ వాటర్/బల్క్ సప్లయర్/మైనింగ్ యూనిట్లకు కనీసం ₹1,00,000 జరిమానా ఉంటుంది."
+      },
+      "howToPay": {
+        "en": "Pay application fees and abstraction/restoration charges online through the TS-iPASS payment gateway (Netbanking, UPI, Debit/Credit Card) or IFMIS Cyber Treasury e-Challan; departmental survey charges (if opted from DGWO) are payable via Demand Draft or notified treasury challan.",
+        "te": "దరఖాస్తు ఫీజులు మరియు అబ్‌స్ట్రాక్షన్ ఛార్జీలను TS-iPASS పేమెంట్ గేట్‌వే (నెట్‌బ్యాంకింగ్, UPI, కార్డు) లేదా IFMIS సైబర్ ట్రెజరీ ఇ-చలాన్ ద్వారా చెల్లించండి; DGWO ద్వారా సర్వే కోరితే డిమాండ్ డ్రాఫ్ట్ లేదా ట్రెజరీ చలాన్ ద్వారా చెల్లించాలి."
+      },
+      "whereToAvail": {
+        "en": "Online at TS-iPASS (ipass.telangana.gov.in) and Ground Water Department portal (groundwater.telangana.gov.in); physically at the District Ground Water Office (DGWO), District Industries Centre (TS-iPASS cell), or Mandal Tahsildar (WALTA Authority) for post-NOC well registration.",
+        "te": "ఆన్‌లైన్‌లో TS-iPASS (ipass.telangana.gov.in) మరియు భూగర్భ జల శాఖ పోర్టల్ (groundwater.telangana.gov.in) లో; నేరుగా జిల్లా భూగర్భ జల కార్యాలయం (DGWO), జిల్లా పరిశ్రమల కేంద్రం (TS-iPASS సెల్) లేదా మండల తహసీల్దార్ (WALTA అథారిటీ) వద్ద పొందవచ్చు."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Extraction / Penalty Slab", "Rate / Requirement", "Applicability & Notes"],
+          "te": ["వినియోగ / జరిమానా శ్లాబ్", "రేటు / నిబంధన", "వర్తింపు & వివరాలు"]
+        },
+        "rows": {
+          "en": [
+            ["Domestic / Agricultural Use", "₹0 abstraction charge (Exempt)", "WALTA Form-2/3 permission still applies for new borewells"],
+            ["Commercial / Industrial NOC (Form-5 → 6)", "Slab-based processing + ₹/m³ fee", "Calculated in TS-iPASS by KLD & mandal category"],
+            ["Unauthorised Extraction (<25 KLD)", "₹14,500 (ECRGw penalty)", "Per G.O.Ms.No. 15 environmental compensation schedule"],
+            ["Unauthorised Extraction (25–50 KLD)", "₹18,000 (ECRGw penalty)", "Plus mandatory metering & RWH compliance"],
+            ["Unauthorised Extraction (50–100 KLD)", "₹32,000 (ECRGw penalty)", "Applicable across commercial/infrastructure units"],
+            ["Unauthorised (>100 KLD / Packaged Water)", "₹42,000+ (₹1,00,000 min floor)", "Annual water audit via accredited auditor mandatory >100 KLD"]
+          ],
+          "te": [
+            ["గృహ / వ్యవసాయ వినియోగం", "₹0 అబ్‌స్ట్రాక్షన్ ఛార్జీ (మినహాయింపు)", "కొత్త బోరుబావి తవ్వకానికి WALTA ఫారం-2/3 అనుమతి అవసరం"],
+            ["వాణిజ్య / పారిశ్రామిక NOC (ఫారం-5 → 6)", "శ్లాబ్ ఆధారిత ప్రాసెసింగ్ + ₹/m³ ఫీజు", "KLD & మండల వర్గం ప్రకారం TS-iPASS లో లెక్కింపు"],
+            ["అక్రమ వినియోగం (<25 KLD)", "₹14,500 (పర్యావరణ జరిమానా)", "G.O.Ms.No. 15 నిబంధనల ప్రకారం జరిమానా"],
+            ["అక్రమ వినియోగం (25–50 KLD)", "₹18,000 (పర్యావరణ జరిమానా)", "డిజిటల్ మీటర్ & RWH ఏర్పాటు తప్పనిసరి"],
+            ["అక్రమ వినియోగం (50–100 KLD)", "₹32,000 (పర్యావరణ జరిమానా)", "వాణిజ్య & మౌలిక సదుపాయాల ప్రాజెక్టులకు వర్తిస్తుంది"],
+            ["అక్రమ వినియోగం (>100 KLD / వాటర్ ప్లాంట్)", "₹42,000+ (కనీసం ₹1,00,000 జరిమానా)", ">100 KLD యూనిట్లకు వార్షిక వాటర్ ఆడిట్ తప్పనిసరి"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Never start commercial or packaged-water pumping before securing Form-6 NOC—even temporary borewell use without NOC attracts ₹14,500 to ₹1,00,000+ in Environmental Compensation and sealing of the borewell. Always calibrate your digital flow meter annually and upload readings on time.",
+        "te": "ఫారం-6 NOC పొందకముందే వాణిజ్య లేదా ప్యాకేజ్డ్ వాటర్ ప్లాంట్ పంపింగ్ ప్రారంభించవద్దు—NOC లేకుండా తాత్కాలికంగా వాడినా ₹14,500 నుండి ₹1,00,000+ వరకు జరిమానా మరియు బోరు సీజ్ చేసే అవకాశం ఉంటుంది. డిజిటల్ ఫ్లో మీటర్‌ను ప్రతి ఏటా కాలిబ్రేట్ చేయించండి."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": {
+            "en": "Telangana State Ground Water Department Official Portal",
+            "te": "తెలంగాణ రాష్ట్ర భూగర్భ జల శాఖ అధికారిక పోర్టల్"
+          },
+          "url": "https://groundwater.telangana.gov.in",
+          "goRef": "G.O.Ms.No. 15, I&CAD (WRG-GRC) Dept., dated 27.05.2023 (TGGWER 2023)",
+          "verify": {
+            "en": "Verify mandal groundwater categorization, hydrogeological reports, and WALTA/TGGWER forms.",
+            "te": "మండల భూగర్భ జల స్థితి, హైడ్రోజియాలజికల్ నివేదికలు మరియు WALTA/TGGWER ఫారాలను ఇక్కడ పరిశీలించండి."
+          }
+        },
+        {
+          "type": "portal",
+          "title": {
+            "en": "TS-iPASS Single Window Industrial Clearance Portal",
+            "te": "TS-iPASS సింగిల్ విండో పారిశ్రామిక అనుమతుల పోర్టల్"
+          },
+          "url": "https://ipass.telangana.gov.in",
+          "goRef": "TSWALTA Act, 2002 & Telangana State Ground Water Extraction Rules, 2023 (Form-5 & Form-6)",
+          "verify": {
+            "en": "Apply online for commercial and industrial groundwater extraction NOCs and track Form-6 approval.",
+            "te": "వాణిజ్య మరియు పారిశ్రామిక భూగర్భ జల NOC కోసం ఆన్‌లైన్‌లో దరఖాస్తు చేసి ఫారం-6 స్థితిని ట్రాక్ చేయండి."
+          }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "minor-irrigation-free-tank-silt",
+      "deptId": "irrigation",
+      "kind": "opportunity",
+      "opportunitySector": "farming-agri",
+      "category": "land-agriculture",
+      "subcategoryId": "tank-desilting-silt",
+      "officeType": "agriculture",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "Free Fertile Tank Silt (Ooru Mitti) & Minor Irrigation Tank Desilting for Farmers",
+        "te": "రైతులకు ఉచిత సారవంతమైన చెరువు మట్టి (ఊరు మట్టి) & చిన్న నీటిపారుదల చెరువుల పూడికతీత"
+      },
+      "summary": {
+        "en": "Under Telangana's Minor Irrigation Tank Restoration framework (Mission Kakatiya — Mana Ooru Mana Cheruvu), local farmers can excavate and transport nutrient-rich silt (Ooru Mitti) from designated Minor Irrigation tanks directly to their farmlands completely free of royalty or material charges, cutting chemical fertilizer costs while increasing tank storage.",
+        "te": "తెలంగాణ చిన్న నీటిపారుదల చెరువుల పునరుద్ధరణ కార్యక్రమం (మిషన్ కాకతీయ — మన ఊరు మన చెరువు) కింద, స్థానిక రైతులు గుర్తించిన చెరువుల నుండి పోషకాలు గల సారవంతమైన మట్టిని (ఊరు మట్టి) ఎలాంటి రాయల్టీ లేదా మట్టి రుసుము లేకుండా పూర్తిగా ఉచితంగా తమ పొలాలకు తరలించి రసాయన ఎరువుల ఖర్చును తగ్గించుకోవచ్చు."
+      },
+      "facts": {
+        "en": [
+          { "label": "Silt Royalty / Cost", "value": "₹0 — Free for farmers (within village/ayacut limits)" },
+          { "label": "Soil & Yield Benefit", "value": "Restores organic carbon, moisture & reduces DAP/urea use" },
+          { "label": "Apply / Coordinate", "value": "Irrigation AE / Tank Committee / Gram Panchayat" },
+          { "label": "Tank Benefit", "value": "Restores tank storage & boosts local borewell recharge" }
+        ],
+        "te": [
+          { "label": "మట్టి రాయల్టీ / ధర", "value": "₹0 — రైతులకు పూర్తిగా ఉచితం (గ్రామ/ఆయకట్టు పరిధిలో)" },
+          { "label": "పంట & నేల ప్రయోజనం", "value": "నేల సారం, తేమ పెరిగి DAP/యూరియా ఖర్చు తగ్గుతుంది" },
+          { "label": "దరఖాస్తు / సమన్వయం", "value": "ఇరిగేషన్ AE / చెరువు కమిటీ / గ్రామ పంచాయతీ" },
+          { "label": "చెరువు ప్రయోజనం", "value": "చెరువు నీటి నిల్వ సామర్థ్యం & భూగర్భ జలాలు పెరుగుతాయి" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Bonafide Local Farmers: Landholding farmers and tenant cultivators within the village or tank ayacut area where desilting or silt-lifting is permitted by the Irrigation & CAD Department.",
+          "Strictly Non-Commercial Agricultural Use: Silt lifted free of cost must be spread on agricultural fields for soil enrichment; commercial sale, brick-kiln use, or real-estate/road filling is strictly prohibited.",
+          "Designated Tank & Excavation Zone: Lifting is allowed only from dry tank-bed zones marked by the local Irrigation Assistant Engineer (AE) away from the bund toe, sluices, and weir safety buffers.",
+          "Required Documents: Pattadar Passbook / Aadhaar card, land survey number details (for tractor transit verification), and Gram Panchayat / Tank Committee / AE consent slip during active desilting drives."
+        ],
+        "te": [
+          "స్థానిక రైతులు: పూడికతీత లేదా మట్టి తరలింపు అనుమతి పొందిన చెరువు ఆయకట్టు లేదా సంబంధిత గ్రామ పరిధిలోని పట్టాదారు మరియు కౌలు రైతులు అర్హులు.",
+          "వ్యవసాయ వినియోగానికి మాత్రమే: ఉచితంగా తీసుకునే చెరువు మట్టిని కేవలం వ్యవసాయ భూముల సారవంతం కోసమే వాడాలి; వాణిజ్య అమ్మకాలు, ఇటుక బట్టీలు లేదా రియల్ ఎస్టేట్ ఫిల్లింగ్ కోసం వాడటం నిషేధం.",
+          "నిర్దేశిత ప్రాంతం: చెరువు కట్ట (బండ్), తూము (స్లూయిస్) మరియు మత్తడి (వేయిర్) లకు ప్రమాదం కలగకుండా ఇరిగేషన్ AE గుర్తించిన ఎండిన చెరువు లోతట్టు ప్రాంతం నుండి మాత్రమే మట్టిని తీయాలి.",
+          "అవసరమైన పత్రాలు: పట్టాదారు పాస్‌బుక్ / ఆధార్ కార్డు, పొలం సర్వే నంబర్ వివరాలు మరియు పూడికతీత సమయంలో గ్రామ పంచాయతీ / చెరువు కమిటీ / ఇరిగేషన్ AE అనుమతి పత్రం."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Step 1: Contact your Gram Panchayat Secretary, Rythu Vedika (AEO), or local Irrigation Assistant Engineer (AE) during summer (March–June) to check if your village Minor Irrigation tank is open for desilting / farmer silt lifting.",
+          "Step 2: Submit your farmer details (Name, Aadhaar, Pattadar Passbook/Survey No., and tractor number) at the Gram Panchayat / Tank Monitoring Committee register to obtain a free silt-lifting permit slip.",
+          "Step 3: Arrange your own tractor/tipper (or join the Panchayat/WUA group desilting schedule) to excavate only from the AE-demarcated tank-bed zone without disturbing the bund or sluice.",
+          "Step 4: Transport and spread the fertile silt evenly across your farmland before monsoon ploughing; local Irrigation/Revenue teams issue transit verification so tractors are not stopped for illegal mining."
+        ],
+        "te": [
+          "దశ 1: వేసవి కాలంలో (మార్చి–జూన్) మీ గ్రామ పంచాయతీ సెక్రటరీ, రైతు వేదిక (AEO) లేదా స్థానిక ఇరిగేషన్ AE ను సంప్రదించి చెరువులో పూడికతీత / మట్టి తరలింపు అనుమతి ఉందో లేదో తెలుసుకోండి.",
+          "దశ 2: గ్రామ పంచాయతీ / చెరువు పర్యవేక్షణ కమిటీ రిజిస్టర్‌లో రైతు పేరు, ఆధార్, పట్టాదారు పాస్‌బుక్/సర్వే నంబర్ మరియు ట్రాక్టర్ నంబర్ నమోదు చేసి ఉచిత మట్టి అనుమతి స్లిప్ పొందండి.",
+          "దశ 3: చెరువు కట్టకు మరియు తూములకు ఎలాంటి నష్టం కలగకుండా ఇరిగేషన్ AE గుర్తించిన లోతట్టు ప్రాంతం నుండే సొంత ట్రాక్టర్ లేదా రైతు బృందాల సహాయంతో మట్టిని తవ్వుకోండి.",
+          "దశ 4: వర్షాకాలం దుక్కులకు ముందే సారవంతమైన మట్టిని పొలంలో సమానంగా పరుచుకోండి; అక్రమ మట్టి రవాణాగా ఆపకుండా ఉండేందుకు పంచాయతీ/ఇరిగేషన్ ధృవీకరణ స్లిప్ వెంట ఉంచుకోండి."
+        ]
+      },
+      "fees": {
+        "en": "₹0 — Tank silt is completely free of government cost and mineral royalty for bonafide farmers using it on agricultural land; farmers only bear their own tractor loading and transport expenses (unless covered under an active departmental/MGNREGS desilting work).",
+        "te": "₹0 — వ్యవసాయ భూములకు వినియోగించే నిజమైన రైతులకు చెరువు మట్టి మరియు మినరల్ రాయల్టీ పూర్తిగా ఉచితం; రైతులు కేవలం ట్రాక్టర్ లోడింగ్ మరియు రవాణా ఖర్చులను మాత్రమే భరించాలి (డిపార్ట్‌మెంటల్ లేదా MGNREGS పూడికతీత పనులు లేని పక్షంలో)."
+      },
+      "howToPay": {
+        "en": "No payment required to any government department or contractor for the silt material; obtain the free authorization/transit slip from the Gram Panchayat or Irrigation AE before loading.",
+        "te": "మట్టి కోసం ఏ ప్రభుత్వ శాఖకు లేదా కాంట్రాక్టర్‌కు ఎలాంటి ఫీజు చెల్లించాల్సిన అవసరం లేదు; లోడింగ్‌కు ముందు గ్రామ పంచాయతీ లేదా ఇరిగేషన్ AE నుండి ఉచిత అనుమతి/రవాణా స్లిప్ తీసుకోండి."
+      },
+      "whereToAvail": {
+        "en": "Online tank status at missionkakatiya.cgg.gov.in and irrigation.telangana.gov.in; physically at your Gram Panchayat Office, local Irrigation Section Office (Assistant Engineer / Deputy Executive Engineer), Mandal Agriculture Office / Rythu Vedika, or Tank Restoration Committee.",
+        "te": "ఆన్‌లైన్‌లో చెరువుల వివరాలు missionkakatiya.cgg.gov.in మరియు irrigation.telangana.gov.in లో; నేరుగా గ్రామ పంచాయతీ కార్యాలయం, స్థానిక ఇరిగేషన్ సెక్షన్ కార్యాలయం (AE/DEE), మండల వ్యవసాయ కార్యాలయం / రైతు వేదిక లేదా చెరువు పునరుద్ధరణ కమిటీ వద్ద పొందవచ్చు."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Item / Activity", "Govt Fee / Royalty", "Rules & Conditions"],
+          "te": ["అంశం / ప్రక్రియ", "ప్రభుత్వ ఫీజు / రాయల్టీ", "నియమాలు & షరతులు"]
+        },
+        "rows": {
+          "en": [
+            ["Tank Silt Material (Ooru Mitti)", "₹0 (Free for Farmers)", "Exclusively for spreading on agricultural fields"],
+            ["Permission / Transit Slip", "₹0 (Free)", "Issued by Irrigation AE / Gram Panchayat Secretary"],
+            ["Excavation & Tractor Transport", "Farmer's own cost (unless MGNREGS/dept work)", "Must follow AE-marked safe depth & bund buffer"],
+            ["Commercial / Non-Agri Diversion", "Strictly Prohibited", "Attracts Mines & Geology / Revenue seizure & penalties"]
+          ],
+          "te": [
+            ["చెరువు మట్టి (ఊరు మట్టి)", "₹0 (రైతులకు ఉచితం)", "కేవలం వ్యవసాయ పొలాల్లో చల్లుకోవడానికి మాత్రమే"],
+            ["అనుమతి / రవాణా స్లిప్", "₹0 (ఉచితం)", "ఇరిగేషన్ AE / గ్రామ పంచాయతీ సెక్రటరీ ద్వారా జారీ"],
+            ["తవ్వకం & ట్రాక్టర్ రవాణా", "రైతు సొంత ఖర్చు (ప్రభుత్వ పని లేకుంటే)", "కట్ట నుండి సురక్షిత దూరం & లోతు నిబంధన పాటించాలి"],
+            ["వాణిజ్య / వ్యవసాయేతర వినియోగం", "పూర్తిగా నిషేధం", "మైన్స్ & రెవెన్యూ శాఖ ద్వారా వాహన సీజ్ & జరిమానా"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Always take a written/signed Village Tank Silt Slip from the Irrigation AE or Panchayat Secretary before moving silt by tractor—unpermitted excavation near the tank bund or transporting without a slip can lead to vehicle seizure by Revenue/Mining squads. Apply 15–20 tractor loads per acre before monsoon rains for best results.",
+        "te": "ట్రాక్టర్ ద్వారా చెరువు మట్టిని తరలించే ముందు తప్పనిసరిగా ఇరిగేషన్ AE లేదా పంచాయతీ సెక్రటరీ నుండి అనుమతి స్లిప్ తీసుకోండి—అనుమతి లేకుండా కట్ట దగ్గర తవ్వినా లేదా స్లిప్ లేకుండా తరలించినా రెవెన్యూ/మైనింగ్ అధికారులు వాహనాన్ని సీజ్ చేసే ప్రమాదం ఉంది."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": {
+            "en": "Telangana Irrigation & CAD Department — Mission Kakatiya Tank Restoration Portal",
+            "te": "తెలంగాణ నీటిపారుదల శాఖ — మిషన్ కాకతీయ చెరువుల పునరుద్ధరణ పోర్టల్"
+          },
+          "url": "https://missionkakatiya.cgg.gov.in",
+          "goRef": "G.O.Ms.No. 44, I&CAD Dept. & Mission Kakatiya (Mana Ooru Mana Cheruvu) Guidelines",
+          "verify": {
+            "en": "Check tank-wise restoration status, desilting quantities, and minor irrigation tank inventory.",
+            "te": "చెరువుల వారీగా పునరుద్ధరణ స్థితి, పూడికతీత పరిమాణం మరియు చిన్న నీటిపారుదల చెరువుల జాబితాను చూడండి."
+          }
+        },
+        {
+          "type": "portal",
+          "title": {
+            "en": "Irrigation & CAD Department Official Portal",
+            "te": "నీటిపారుదల & CAD శాఖ అధికారిక పోర్టల్"
+          },
+          "url": "https://irrigation.telangana.gov.in",
+          "goRef": "I&CAD Minor Irrigation Tank Management & Free Silt Policy Circulars",
+          "verify": {
+            "en": "Verify territorial Irrigation Circle/Division contacts, circulars, and tank guidelines.",
+            "te": "జిల్లాల వారీగా ఇరిగేషన్ సర్కిల్/డివిజన్ అధికారులు మరియు సర్క్యులర్లను ఇక్కడ చూడండి."
+          }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "irrigation-ftl-buffer-canal-noc",
+      "deptId": "irrigation",
+      "kind": "service",
+      "opportunitySector": null,
+      "category": "housing-property",
+      "subcategoryId": "ftl-buffer-zone-noc",
+      "officeType": "meeseva",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "Irrigation NOC for Layouts, Pipelines & Bridges near Tanks & Canals (FTL / Buffer Zone)",
+        "te": "చెరువులు & కాలువల సమీపంలో లేఅవుట్లు, పైప్‌లైన్లు & వంతెనలకు ఇరిగేషన్ NOC (FTL / బఫర్ జోన్)"
+      },
+      "summary": {
+        "en": "Landowners, layout developers, and utility/bridge agencies proposing plots, buildings, pipelines, or culverts near lakes, kuntas, rivers, canals, or nalas must obtain Irrigation FTL/Buffer Zone NOC through BuildNow (formerly TG-bPASS) or Executive Engineer hydraulic clearance under G.O.Ms.No. 168.",
+        "te": "చెరువులు, కుంటలు, నదులు, కాలువలు లేదా నాలాల సమీపంలో భూమి లేఅవుట్లు, భవనాలు, పైప్‌లైన్లు లేదా కల్వర్టులు/వంతెనలు నిర్మించేవారు G.O.Ms.No. 168 ప్రకారం BuildNow (గతంలో TG-bPASS) లేదా ఇరిగేషన్ EE ద్వారా FTL/బఫర్ జోన్ NOC తప్పనిసరిగా పొందాలి."
+      },
+      "facts": {
+        "en": [
+          { "label": "Governing Order", "value": "G.O.Ms.No. 168 (MA&UD, 07.04.2012) & LPC Norms" },
+          { "label": "Lake Buffer Zone", "value": "30 m (Lakes ≥10 Ha) · 9 m (Lakes <10 Ha)" },
+          { "label": "River / Nala Buffer", "value": "50–100 m (Rivers) · 2–9 m (Canals/Nalas)" },
+          { "label": "SLA & Portal", "value": "10 working days via buildnow.telangana.gov.in" }
+        ],
+        "te": [
+          { "label": "నిబంధన", "value": "G.O.Ms.No. 168 (MA&UD, 07.04.2012) & LPC నియమాలు" },
+          { "label": "చెరువు బఫర్ జోన్", "value": "30 మీ (≥10 హెక్టార్లు) · 9 మీ (<10 హెక్టార్లు)" },
+          { "label": "నది / నాలా బఫర్", "value": "50–100 మీ (నదులు) · 2–9 మీ (కాలువలు/నాలాలు)" },
+          { "label": "గడువు & పోర్టల్", "value": "buildnow.telangana.gov.in ద్వారా 10 పని దినాలు" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Mandatory for Vicinity Properties: Any plot, building, or layout falling near or abutting a lake, kunta (shikam), river, irrigation canal, or stormwater drain (nala) flagged in BuildNow / HMDA / DTCP GIS layers.",
+          "Utility Pipelines & Bridges: Public or private agencies proposing water/sewage pipelines, optical cables, culverts, or bridges crossing irrigation canals, tank bunds, or streams require hydraulic/afflux clearance from the Irrigation Executive/Superintending Engineer.",
+          "No-Construction Rule: Zero permanent construction or layout plotting is permitted inside the notified Full Tank Level (FTL) or statutory green buffer strip (30m for ≥10 ha tanks, 9m for <10 ha tanks/kuntas).",
+          "Required Documents: Registered sale deed/title document, Revenue Survey sketch (Tippon/village map) showing water body distance, joint Revenue-Irrigation survey/coordinates (where needed), and for bridges/pipelines: hydraulic alignment drawings and afflux calculations."
+        ],
+        "te": [
+          "సమీప ఆస్తులకు తప్పనిసరి: BuildNow / HMDA / DTCP GIS మ్యాపులలో చెరువు, కుంట (శిఖం), నది, కాలువ లేదా నాలా సమీపంలో గుర్తించబడిన ఏదైనా ప్లాట్, భవనం లేదా లేఅవుట్‌కు ఈ NOC అవసరం.",
+          "పైప్‌లైన్లు & వంతెనలు: కాలువలు, చెరువు కట్టలు లేదా వాగులను దాటే తాగునీరు/డ్రైనేజీ పైప్‌లైన్లు, కేబుల్స్, కల్వర్టులు లేదా వంతెనల కోసం ఇరిగేషన్ EE/SE నుండి హైడ్రాలిక్ క్లియరెన్స్ తీసుకోవాలి.",
+          "నిర్మాణ నిషేధం: నోటిఫైడ్ ఫుల్ ట్యాంక్ లెవల్ (FTL) లోపల మరియు చట్టబద్ధ బఫర్ జోన్ (≥10 హెక్టార్ల చెరువుకు 30 మీ, <10 హెక్టార్లకు 9 మీ) లో ఎలాంటి శాశ్వత నిర్మాణాలకు అనుమతి లేదు.",
+          "అవసరమైన పత్రాలు: రిజిస్టర్డ్ సేల్ డీడ్/పట్టా పత్రం, నీటి వనరు దూరాన్ని చూపే రెవెన్యూ సర్వే స్కెచ్ (టిప్పన్/గ్రామ నక్షా), జాయింట్ సర్వే కోఆర్డినేట్లు మరియు వంతెనలు/పైప్‌లైన్లకు హైడ్రాలిక్ డ్రాయింగ్‌లు."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Step 1: Pre-check your survey number against notified FTL and buffer boundaries on HMDA Lakes Portal (lakes.hmda.gov.in) or with the local Irrigation & Revenue offices before buying or designing.",
+          "Step 2: For buildings/layouts, submit the Common Application Form on BuildNow (buildnow.telangana.gov.in); if the site falls near a water body, the system automatically routes an NOC request to the Irrigation & Revenue Departments.",
+          "Step 3: For pipeline crossings or bridges, submit a formal alignment & hydraulic proposal to the Executive Engineer (EE), Irrigation Division concerned, and schedule a joint field inspection with Revenue & Irrigation surveyors.",
+          "Step 4: Pay the integrated BuildNow scrutiny fee (or departmental inspection/crossing charges for bridges/pipelines); after field verification and FTL demarcation, the Irrigation NOC is issued digitally within ~10 working days."
+        ],
+        "te": [
+          "దశ 1: స్థలం కొనుగోలు లేదా ప్లానింగ్‌కు ముందే HMDA లేక్స్ పోర్టల్ (lakes.hmda.gov.in) లేదా స్థానిక ఇరిగేషన్ & రెవెన్యూ కార్యాలయాల ద్వారా మీ సర్వే నంబర్ FTL/బఫర్ జోన్‌లో ఉందో లేదో తనిఖీ చేసుకోండి.",
+          "దశ 2: భవనాలు/లేఅవుట్ల కోసం BuildNow (buildnow.telangana.gov.in) లో Common Application Form సమర్పించండి; చెరువు/నాలా సమీపంలో ఉంటే సిస్టమ్ ఆటోమేటిక్‌గా ఇరిగేషన్ & రెవెన్యూ NOC కోసం ఫార్వార్డ్ చేస్తుంది.",
+          "దశ 3: పైప్‌లైన్ క్రాసింగ్ లేదా వంతెనల కోసం సంబంధిత ఇరిగేషన్ డివిజన్ ఎగ్జిక్యూటివ్ ఇంజనీర్ (EE) కు హైడ్రాలిక్ డిజైన్ ప్రతిపాదన సమర్పించి జాయింట్ సర్వే నిర్వహించండి.",
+          "దశ 4: BuildNow ఇంటిగ్రేటెడ్ స్క్రూటినీ ఫీజు (లేదా పైప్‌లైన్/వంతెనకు శాఖాపరమైన చలాన్) చెల్లించండి; క్షేత్ర స్థాయి FTL పరిశీలన తర్వాత సుమారు 10 పని దినాల్లో డిజిటల్ NOC జారీ అవుతుంది."
+        ]
+      },
+      "fees": {
+        "en": "No separate standalone cash fee at Irrigation counters for standard layout/building FTL NOCs—departmental scrutiny overhead is bundled into the dynamic BuildNow / HMDA / DTCP application fee (₹1 token fee for self-certification plots ≤75 sq. yds; area-based fee above). For dedicated pipeline crossings, bridges, or standalone joint-demarcation surveys, standard departmental scrutiny/inspection charges apply as notified by the Irrigation Circle.",
+        "te": "సాధారణ భవన/లేఅవుట్ FTL NOC కోసం ఇరిగేషన్ కౌంటర్లో ప్రత్యేక నగదు ఫీజు ఉండదు—విభాగపు స్క్రూటినీ ఫీజు BuildNow / HMDA / DTCP దరఖాస్తు ఫీజులోనే కలిసి ఉంటుంది (≤75 గజాల సెల్ఫ్-సర్టిఫికేషన్‌కు ₹1 టోకెన్ ఫీజు; ఆపై విస్తీర్ణం ప్రకారం). ప్రత్యేక పైప్‌లైన్ క్రాసింగ్‌లు, వంతెనలు లేదా జాయింట్ సర్వేలకు ఇరిగేషన్ సర్కిల్ నిర్ణయించిన స్క్రూటినీ/పర్యవేక్షణ ఛార్జీలు వర్తిస్తాయి."
+      },
+      "howToPay": {
+        "en": "Pay integrated building/layout fees online on BuildNow (buildnow.telangana.gov.in) via UPI, Netbanking, or Card; pay standalone Irrigation crossing/deposit charges via IFMIS Cyber Treasury e-Challan or Demand Draft as instructed by the Executive Engineer.",
+        "te": "భవన/లేఅవుట్ ఇంటిగ్రేటెడ్ ఫీజులను BuildNow (buildnow.telangana.gov.in) లో UPI, నెట్‌బ్యాంకింగ్ లేదా కార్డు ద్వారా చెల్లించండి; ప్రత్యేక పైప్‌లైన్/వంతెన క్రాసింగ్ డిపాజిట్ ఛార్జీలను EE సూచన ప్రకారం IFMIS సైబర్ ట్రెజరీ ఇ-చలాన్ లేదా DD ద్వారా చెల్లించాలి."
+      },
+      "whereToAvail": {
+        "en": "Online at BuildNow (buildnow.telangana.gov.in) and HMDA Lakes Portal (lakes.hmda.gov.in); physically at the territorial Irrigation Division Office (Executive Engineer / Superintending Engineer), Mandal Tahsildar (for joint FTL survey), or Municipal/HMDA/DTCP Town Planning wing.",
+        "te": "ఆన్‌లైన్‌లో BuildNow (buildnow.telangana.gov.in) మరియు HMDA లేక్స్ పోర్టల్ (lakes.hmda.gov.in) లో; నేరుగా స్థానిక ఇరిగేషన్ డివిజన్ కార్యాలయం (EE/SE), మండల తహసీల్దార్ (జాయింట్ FTL సర్వే కోసం) లేదా మున్సిపల్/HMDA/DTCP టౌన్ ప్లానింగ్ విభాగంలో పొందవచ్చు."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Water Body Category", "Mandatory No-Build Buffer", "NOC / Rule Reference"],
+          "te": ["నీటి వనరు రకం", "తప్పనిసరి బఫర్ జోన్ (నిర్మాణ రహిత)", "NOC / నిబంధన వివరాలు"]
+        },
+        "rows": {
+          "en": [
+            ["Lakes / Tanks ≥ 10 Hectares", "30 meters from FTL boundary", "G.O.Ms.No. 168 & Lake Protection Committee"],
+            ["Lakes / Kuntas < 10 Hectares", "9 meters from FTL boundary", "G.O.Ms.No. 168; HYDRAA/Irrigation enforcement"],
+            ["Rivers (Municipal / Non-Municipal)", "50 m (Urban) / 100 m (Rural)", "Strict flood-plain & river-bank protection"],
+            ["Canals / Vagus / Nalas (>10m wide)", "9 meters on either side", "Only approved 12m road/green open strip allowed"],
+            ["Canals / Nalas (Up to 10m wide)", "2 meters on either side", "Requires EE Irrigation clearance for culverts/pipelines"]
+          ],
+          "te": [
+            ["చెరువులు ≥ 10 హెక్టార్లు", "FTL హద్దు నుండి 30 మీటర్లు", "G.O.Ms.No. 168 & లేక్ ప్రొటెక్షన్ కమిటీ"],
+            ["చెరువులు / కుంటలు < 10 హెక్టార్లు", "FTL హద్దు నుండి 9 మీటర్లు", "G.O.Ms.No. 168; HYDRAA/ఇరిగేషన్ అమలు"],
+            ["నదులు (మున్సిపల్ / గ్రామీణ)", "50 మీ (పట్టణ) / 100 మీ (గ్రామీణ)", "వరద మైదాన & నదీ తీర రక్షణ నిబంధన"],
+            ["కాలువలు / వాగులు / నాలాలు (>10మీ వెడల్పు)", "ఇరువైపులా 9 మీటర్లు", "అనుమతించబడిన రహదారి/గ్రీన్ స్ట్రిప్ మాత్రమే"],
+            ["కాలువలు / నాలాలు (10మీ వరకు వెడల్పు)", "ఇరువైపులా 2 మీటర్లు", "కల్వర్టులు/పైప్‌లైన్లకు ఇరిగేషన్ EE అనుమతి అవసరం"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Within the HMDA/ORR jurisdiction, HYDRAA actively demolishes unauthorized structures inside FTL and buffer zones even if a Gram Panchayat layout existed earlier. Always verify the notified HMDA/Irrigation FTL map and obtain a joint Revenue-Irrigation NOC before purchasing lakeside land.",
+        "te": "HMDA/ORR పరిధిలో గతంలో గ్రామ పంచాయతీ లేఅవుట్ ఉన్నా సరే, FTL మరియు బఫర్ జోన్లలో ఉన్న అనధికారిక నిర్మాణాలను HYDRAA కఠినంగా తొలగిస్తుంది. చెరువు సమీపంలో భూమి కొనేముందే HMDA/ఇరిగేషన్ FTL మ్యాప్ మరియు జాయింట్ రెవెన్యూ-ఇరిగేషన్ NOC ను తప్పనిసరిగా నిర్ధారించుకోండి."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": {
+            "en": "Telangana BuildNow Unified Building & Layout Approval Portal",
+            "te": "తెలంగాణ BuildNow ఏకీకృత భవన & లేఅవుట్ అనుమతుల పోర్టల్"
+          },
+          "url": "https://buildnow.telangana.gov.in",
+          "goRef": "G.O.Ms.No. 168, MA&UD Dept., dated 07.04.2012 (FTL & Buffer Zone Rules)",
+          "verify": {
+            "en": "Submit building/layout applications and track automated Irrigation & Revenue FTL NOC approvals.",
+            "te": "భవన/లేఅవుట్ దరఖాస్తులు సమర్పించి ఇరిగేషన్ & రెవెన్యూ FTL NOC స్థితిని ఆన్‌లైన్‌లో ట్రాక్ చేయండి."
+          }
+        },
+        {
+          "type": "portal",
+          "title": {
+            "en": "HMDA Lake Protection Committee — FTL & Buffer Maps Portal",
+            "te": "HMDA లేక్ ప్రొటెక్షన్ కమిటీ — FTL & బఫర్ మ్యాప్‌ల పోర్టల్"
+          },
+          "url": "https://lakes.hmda.gov.in",
+          "goRef": "G.O.Ms.No. 157, MA&UD Dept., dated 06.04.2010 (Lake Protection Committee)",
+          "verify": {
+            "en": "Inspect notified lake FTL coordinates, buffer boundaries, and survey maps across HMDA region.",
+            "te": "HMDA పరిధిలోని చెరువుల FTL కోఆర్డినేట్లు, బఫర్ హద్దులు మరియు సర్వే మ్యాపులను పరిశీలించండి."
+          }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "irrigation-civil-contractor-registration",
+      "deptId": "irrigation",
+      "kind": "opportunity",
+      "opportunitySector": "msme-industry",
+      "category": "business-commerce",
+      "subcategoryId": "civil-contractor-enlistment",
+      "officeType": "labour-business",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "Irrigation Civil Contractor Registration (Class-V to Special Class) & Works Tenders",
+        "te": "ఇరిగేషన్ సివిల్ కాంట్రాక్టర్ రిజిస్ట్రేషన్ (క్లాస్-V నుండి స్పెషల్ క్లాస్) & పనుల టెండర్లు"
+      },
+      "summary": {
+        "en": "Civil engineers, construction firms, and SC/ST/Waddera entrepreneurs can enlist as registered contractors with the Telangana Irrigation & CAD Department (valid for 5 years) to bid on canal lining, tank bund repairs, check dams, and lift irrigation tenders up to unlimited value via eProcurement.",
+        "te": "సివిల్ ఇంజనీర్లు, నిర్మాణ సంస్థలు మరియు SC/ST/వడ్డెర యువత తెలంగాణ ఇరిగేషన్ & CAD శాఖలో (5 ఏళ్ల కాలపరిమితితో) కాంట్రాక్టర్లుగా నమోదు చేసుకుని, ఈ-ప్రొక్యూర్‌మెంట్ ద్వారా చెరువు కట్టల మరమ్మతులు, కాలువ లైనింగ్, చెక్ డ్యామ్‌లు మరియు లిఫ్ట్ ఇరిగేషన్ టెండర్లలో పాల్గొనవచ్చు."
+      },
+      "facts": {
+        "en": [
+          { "label": "Registration Fee", "value": "₹5,000 (Class-V/IV) to ₹30,000 (Special Class)" },
+          { "label": "Tender Limit", "value": "₹50 Lakh (Class-V) up to No Upper Limit (Special Class)" },
+          { "label": "Validity & Concessions", "value": "5 Years; SC/ST solvency & unemployed engineer relaxations" },
+          { "label": "Portals", "value": "contractorregistration.telangana.gov.in & tender.telangana.gov.in" }
+        ],
+        "te": [
+          { "label": "రిజిస్ట్రేషన్ ఫీజు", "value": "₹5,000 (క్లాస్-V/IV) నుండి ₹30,000 (స్పెషల్ క్లాస్)" },
+          { "label": "టెండర్ పరిమితి", "value": "₹50 లక్షలు (క్లాస్-V) నుండి అపరిమిత విలువ (స్పెషల్ క్లాస్)" },
+          { "label": "కాలపరిమితి & మినహాయింపు", "value": "5 ఏళ్లు; SC/ST సాల్వెన్సీ & నిరుద్యోగ ఇంజనీర్ సడలింపులు" },
+          { "label": "పోర్టళ్లు", "value": "contractorregistration.telangana.gov.in & tender.telangana.gov.in" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Eligible Entities: Indian individuals, sole proprietors, partnership firms, private/public limited companies, and labour contract cooperative societies (such as Waddera/SC/ST societies) meeting the solvency and turnover norms of the chosen class.",
+          "Financial Standing & Solvency: Scheduled bank Solvency Certificate required (e.g., ₹5 Lakh for Class-V, ₹10 Lakh for Class-IV, up to ₹6 Crore for Special Class); SC/ST applicants and eligible societies receive solvency exemptions upon submitting valid caste/society certificates.",
+          "Unemployed Engineer Concessions: Unemployed civil engineering graduates and diploma holders enjoy relaxed prior-turnover / work-experience norms at entry tiers (Class-V / Class-IV).",
+          "Required Documents: Online application with ₹2 court fee stamp, PAN, Aadhaar, Telangana GST registration, latest ITR/Form 26AS, Bank Solvency Certificate, experience/agent certificates, non-litigation/non-employment affidavits on Non-Judicial Stamp Paper, and DD/BC for registration fee."
+        ],
+        "te": [
+          "అర్హులైన దరఖాస్తుదారులు: ఎంచుకున్న క్లాస్‌కు తగిన సాల్వెన్సీ మరియు టర్నోవర్ నిబంధనలను పూర్తి చేసే వ్యక్తులు, ప్రొప్రైటర్‌షిప్‌లు, పార్ట్‌నర్‌షిప్ సంస్థలు, కంపెనీలు మరియు లేబర్ కాంట్రాక్ట్ సహకార సంఘాలు (వడ్డెర/SC/ST సొసైటీలు).",
+          "ఆర్థిక స్థోమత & సాల్వెన్సీ: షెడ్యూల్డ్ బ్యాంకు నుండి సాల్వెన్సీ సర్టిఫికేట్ అవసరం (క్లాస్-V కు ₹5 లక్షలు, క్లాస్-IV కు ₹10 లక్షల నుండి స్పెషల్ క్లాస్‌కు ₹6 కోట్ల వరకు); చెల్లుబాటు అయ్యే కుల ధృవీకరణ పత్రం గల SC/ST దరఖాస్తుదారులకు సాల్వెన్సీ మినహాయింపు ఉంటుంది.",
+          "నిరుద్యోగ ఇంజనీర్ల సడలింపులు: నిరుద్యోగ సివిల్ ఇంజనీరింగ్ డిగ్రీ/డిప్లొమా హోల్డర్లకు ప్రారంభ స్థాయిలో (క్లాస్-V / క్లాస్-IV) గత అనుభవ నిబంధనలలో ప్రత్యేక సడలింపులు ఉంటాయి.",
+          "అవసరమైన పత్రాలు: ₹2 కోర్టు ఫీజు స్టాంపుతో దరఖాస్తు, PAN, ఆధార్, తెలంగాణ GST సర్టిఫికేట్, ITR/ఫారం 26AS, బ్యాంకు సాల్వెన్సీ, అనుభవ పత్రాలు, నాన్-జుడీషియల్ స్టాంపు పేపర్‌పై అఫిడవిట్లు మరియు ఫీజు DD/BC."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Step 1: Register and submit your contractor enlistment application online at contractorregistration.telangana.gov.in by selecting the Civil category and target class (Class-V through Special Class).",
+          "Step 2: Obtain a Scheduled Bank Solvency Certificate (unless exempt under SC/ST category), GST registration, Non-Judicial Stamp Paper declarations, and a Demand Draft (DD) / Banker's Cheque for the G.O.Ms.No. 67 fee in favour of the Pay and Accounts Officer (PAO) concerned.",
+          "Step 3: Upload scanned documents online and submit the physical dossier (duplicate bio-data, court-fee stamped application, original DD, and affidavits) to the registering authority—ENC (Admin) / Commissioner of Tenders for Special/Class-I, or territorial Superintending/Executive Engineer circles for lower classes.",
+          "Step 4: Upon approval and issuance of the 5-year Registration Certificate, procure a Class-3 Digital Signature Certificate (DSC) and register as a bidder on eprocurement.telangana.gov.in / tender.telangana.gov.in to participate in live irrigation tenders."
+        ],
+        "te": [
+          "దశ 1: contractorregistration.telangana.gov.in లో సివిల్ విభాగం మరియు కావలసిన క్లాస్ (క్లాస్-V నుండి స్పెషల్ క్లాస్) ఎంచుకుని ఆన్‌లైన్ దరఖాస్తును నమోదు చేయండి.",
+          "దశ 2: షెడ్యూల్డ్ బ్యాంకు సాల్వెన్సీ సర్టిఫికేట్ (SC/ST మినహాయింపు లేకుంటే), GST రిజిస్ట్రేషన్, స్టాంపు పేపర్ అఫిడవిట్లు మరియు సంబంధిత Pay and Accounts Officer (PAO) పేరిట G.O.Ms.No. 67 ఫీజు DD/BC ని సిద్ధం చేసుకోండి.",
+          "దశ 3: స్కాన్ చేసిన పత్రాలను అప్‌లోడ్ చేసి, భౌతిక ఫైలును (బయోడేటా, కోర్టు స్టాంపు ఫారం, అసలు DD, అఫిడవిట్లు) స్పెషల్/క్లాస్-I కోసం ENC (Admin)/COT కార్యాలయానికి లేదా దిగువ క్లాసుల కోసం సంబంధిత SE/EE సర్కిల్‌కు సమర్పించండి.",
+          "దశ 4: 5 ఏళ్ల రిజిస్ట్రేషన్ సర్టిఫికేట్ పొందిన తర్వాత క్లాస్-3 డిజిటల్ సిగ్నేచర్ (DSC) తీసుకుని eprocurement.telangana.gov.in / tender.telangana.gov.in లో ఇరిగేషన్ టెండర్లకు బిడ్లు వేయండి."
+        ]
+      },
+      "fees": {
+        "en": "Non-refundable registration/processing fees as revised by G.O.Ms.No. 67 (I&CAD Reforms): Class-V ₹5,000; Class-IV ₹5,000; Class-III ₹6,000; Class-II ₹10,000; Class-I ₹20,000; Special Class ₹30,000. Separate EMD/bid security and eProcurement transaction charges apply per tender notice.",
+        "te": "G.O.Ms.No. 67 (I&CAD రీఫార్మ్స్) ప్రకారం సవరించిన నాన్-రిఫండబుల్ రిజిస్ట్రేషన్/ప్రాసెసింగ్ ఫీజులు: క్లాస్-V ₹5,000; క్లాస్-IV ₹5,000; క్లాస్-III ₹6,000; క్లాస్-II ₹10,000; క్లాస్-I ₹20,000; స్పెషల్ క్లాస్ ₹30,000. టెండర్ బిడ్డింగ్ సమయంలో ప్రత్యేక EMD మరియు ఈ-ప్రొక్యూర్‌మెంట్ ఛార్జీలు వర్తిస్తాయి."
+      },
+      "howToPay": {
+        "en": "Pay contractor registration fees via Demand Draft (DD) or Banker's Cheque (BC) drawn in favour of the Pay and Accounts Officer (PAO) concerned (or online treasury challan where enabled on the portal); pay tender EMD and eProcurement fees online via Netbanking, NEFT/RTGS, or e-BG on tender.telangana.gov.in.",
+        "te": "కాంట్రాక్టర్ రిజిస్ట్రేషన్ ఫీజును సంబంధిత Pay and Accounts Officer (PAO) పేరిట డిమాండ్ డ్రాఫ్ట్ (DD) లేదా బ్యాంకర్స్ చెక్ (BC) ద్వారా చెల్లించండి; టెండర్ EMD మరియు ఈ-ప్రొక్యూర్‌మెంట్ ఫీజులను tender.telangana.gov.in లో నెట్‌బ్యాంకింగ్ లేదా NEFT/RTGS ద్వారా చెల్లించండి."
+      },
+      "whereToAvail": {
+        "en": "Online at contractorregistration.telangana.gov.in (registration) and eprocurement.telangana.gov.in / tender.telangana.gov.in (tenders); physically at the Office of the Engineer-in-Chief (Administration) / Board of Chief Engineers, Jalasoudha, Errum Manzil, Hyderabad (Special/Class-I) and District/Circle SE & EE Irrigation offices (Class-II to V).",
+        "te": "ఆన్‌లైన్‌లో contractorregistration.telangana.gov.in (నమోదు) మరియు eprocurement.telangana.gov.in / tender.telangana.gov.in (టెండర్లు) లో; నేరుగా జలసౌధ, ఎర్రమంజిల్, హైదరాబాద్‌లోని ENC (అడ్మిన్) కార్యాలయం (స్పెషల్/క్లాస్-I) లేదా జిల్లా SE/EE ఇరిగేషన్ కార్యాలయాల్లో (క్లాస్-II నుండి V) పొందవచ్చు."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Contractor Class", "Tender Limit (G.O.Ms.No. 66)", "Reg. Fee (G.O.Ms.No. 67) & Solvency"],
+          "te": ["కాంట్రాక్టర్ క్లాస్", "టెండర్ పరిమితి (G.O.Ms.No. 66)", "ఫీజు (G.O.Ms.No. 67) & సాల్వెన్సీ"]
+        },
+        "rows": {
+          "en": [
+            ["Special Class", "Any amount (No upper limit)", "Fee: ₹30,000 · Solvency: ₹6 Crore"],
+            ["Class-I", "Up to ₹30.00 Crore", "Fee: ₹20,000 · Valid 5 years"],
+            ["Class-II", "Up to ₹10.00 Crore", "Fee: ₹10,000 · Valid 5 years"],
+            ["Class-III", "Up to ₹4.00 Crore", "Fee: ₹6,000 · Valid 5 years"],
+            ["Class-IV", "Up to ₹1.00 Crore", "Fee: ₹5,000 · Solvency: ₹10 Lakh (SC/ST exempt)"],
+            ["Class-V", "Up to ₹50.00 Lakh", "Fee: ₹5,000 · Solvency: ₹5 Lakh (SC/ST exempt)"]
+          ],
+          "te": [
+            ["స్పెషల్ క్లాస్", "ఎంత మొత్తమైనా (పరిమితి లేదు)", "ఫీజు: ₹30,000 · సాల్వెన్సీ: ₹6 కోట్లు"],
+            ["క్లాస్-I", "₹30.00 కోట్ల వరకు", "ఫీజు: ₹20,000 · 5 ఏళ్ల కాలపరిమితి"],
+            ["క్లాస్-II", "₹10.00 కోట్ల వరకు", "ఫీజు: ₹10,000 · 5 ఏళ్ల కాలపరిమితి"],
+            ["క్లాస్-III", "₹4.00 కోట్ల వరకు", "ఫీజు: ₹6,000 · 5 ఏళ్ల కాలపరిమితి"],
+            ["క్లాస్-IV", "₹1.00 కోటి వరకు", "ఫీజు: ₹5,000 · సాల్వెన్సీ: ₹10 లక్షలు (SC/ST మినహాయింపు)"],
+            ["క్లాస్-V", "₹50.00 లక్షల వరకు", "ఫీజు: ₹5,000 · సాల్వెన్సీ: ₹5 లక్షలు (SC/ST మినహాయింపు)"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "New entrants and unemployed engineers should start with Class-V (₹5,000 fee, up to ₹50 Lakh works) and check SC/ST/Waddera society solvency exemptions before paying for bank solvency certificates. Always verify your GST and DSC validity at least 30 days before bidding on eProcurement.",
+        "te": "కొత్తగా ప్రారంభించేవారు మరియు నిరుద్యోగ ఇంజనీర్లు క్లాస్-V (₹5,000 ఫీజు, ₹50 లక్షల వరకు పనులు) తో ప్రారంభించి, SC/ST/వడ్డెర సొసైటీ సాల్వెన్సీ మినహాయింపులను ముందుగానే పరిశీలించండి. టెండర్ వేయడానికి ముందే GST మరియు డిజిటల్ సిగ్నేచర్ (DSC) గడువును తనిఖీ చేసుకోండి."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": {
+            "en": "Telangana Contractor Registration Unified Portal",
+            "te": "తెలంగాణ కాంట్రాక్టర్ రిజిస్ట్రేషన్ ఏకీకృత పోర్టల్"
+          },
+          "url": "https://contractorregistration.telangana.gov.in",
+          "goRef": "G.O.Ms.No. 94 (01.07.2003), G.O.Ms.No. 66 & G.O.Ms.No. 67 (I&CAD Reforms)",
+          "verify": {
+            "en": "Submit online contractor registration, renewal, and class-upgradation applications.",
+            "te": "ఆన్‌లైన్ కాంట్రాక్టర్ నమోదు, రెన్యువల్ మరియు క్లాస్ అప్‌గ్రేడేషన్ దరఖాస్తులను సమర్పించండి."
+          }
+        },
+        {
+          "type": "portal",
+          "title": {
+            "en": "Telangana State eProcurement & Irrigation Tenders Portal",
+            "te": "తెలంగాణ రాష్ట్ర ఈ-ప్రొక్యూర్‌మెంట్ & ఇరిగేషన్ టెండర్ల పోర్టల్"
+          },
+          "url": "https://tender.telangana.gov.in",
+          "goRef": "I&CAD Procurement Guidelines & eProcurement Tender Rules",
+          "verify": {
+            "en": "Browse live minor/medium/major irrigation maintenance and civil works tenders.",
+            "te": "చెరువుల మరమ్మతులు, కాలువల నిర్వహణ మరియు ఇరిగేషన్ సివిల్ పనుల లైవ్ టెండర్లను చూడండి."
+          }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "wua-participatory-irrigation-management",
+      "deptId": "irrigation",
+      "kind": "opportunity",
+      "opportunitySector": "farming-agri",
+      "category": "government-rural",
+      "subcategoryId": "water-user-associations",
+      "officeType": "agriculture",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "Water User Associations (WUAs) & Participatory Irrigation Management (PIM)",
+        "te": "నీటి వినియోగదారుల సంఘాలు (WUAs) & భాగస్వామ్య నీటిపారుదల నిర్వహణ (PIM)"
+      },
+      "summary": {
+        "en": "Under the Telangana Farmers' Management of Irrigation Systems Act, 1997, ayacut farmers elect Water User Associations (WUAs) and Distributary/Project Committees to jointly plan seasonal water releases, execute minor canal & field-channel repairs using government O&M grants, and ensure tail-end farmers receive equitable irrigation water.",
+        "te": "తెలంగాణ రైతుల నీటిపారుదల వ్యవస్థల నిర్వహణ చట్టం, 1997 ప్రకారం, ఆయకట్టు రైతులు నీటి వినియోగదారుల సంఘాలు (WUAs) మరియు డిస్ట్రిబ్యూటరీ కమిటీలను ఎన్నుకుని నీటి విడుదల ప్రణాళిక, ప్రభుత్వ O&M గ్రాంట్లతో మైనర్ కాలువల మరమ్మతులు మరియు చివరి ఆయకట్టు రైతులకు సమాన నీటి పంపిణీని నిర్వహిస్తారు."
+      },
+      "facts": {
+        "en": [
+          { "label": "Governing Act", "value": "Act No. 11 of 1997 (Adapted via G.O.Ms.No. 45, 01.06.2016)" },
+          { "label": "Membership Cost", "value": "₹0 — Automatic voter/member status for ayacut farmers" },
+          { "label": "WUA Powers", "value": "Water scheduling, minor maintenance works & dispute resolution" },
+          { "label": "Nodal Authority", "value": "Competent Authority (I&CAD AE/DEE) & District Collector" }
+        ],
+        "te": [
+          { "label": "చట్టం", "value": "1997 చట్టం నం. 11 (G.O.Ms.No. 45, 01.06.2016 ద్వారా అన్వయం)" },
+          { "label": "సభ్యత్వ ఫీజు", "value": "₹0 — ఆయకట్టు రైతులకు సహజ సభ్యత్వం/ఓటు హక్కు" },
+          { "label": "సంఘం అధికారాలు", "value": "నీటి పంపిణీ ప్రణాళిక, చిన్న కాలువల మరమ్మతులు & వివాద పరిష్కారం" },
+          { "label": "నోడల్ అధికారి", "value": "ఇరిగేషన్ AE/DEE (కాంపిటెంట్ అథారిటీ) & జిల్లా కలెక్టర్" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Ayacut Landholders & Tenants: Every landholder registered in the notified command area (ayacut) of a Minor Irrigation tank, Medium project, or Major canal distributary is a voting member of the local Water User Association (WUA).",
+          "Three-Tier Governance Structure: Water User Association (WUA) at tank/minor-canal level, Distributary Committee (DC) for medium/major canal distributaries, and Project Committee (PC) at project level.",
+          "Managing Committee Candidature: Any enrolled WUA voter free of water-tax/maintenance dues and statutory disqualifications can contest in WUA Managing Committee / President elections notified by the District Collector.",
+          "Required Records: Land passbook / ROR entry confirming land within the notified ayacut, Aadhaar/voter ID, and WUA resolution & joint bank account details for receiving O&M maintenance funds."
+        ],
+        "te": [
+          "ఆయకట్టు రైతులు: చిన్న నీటిపారుదల చెరువు, మధ్యతరహా ప్రాజెక్ట్ లేదా ప్రధాన కాలువ డిస్ట్రిబ్యూటరీ నోటిఫైడ్ ఆయకట్టులో భూమి ఉన్న ప్రతి రైతు స్థానిక నీటి వినియోగదారుల సంఘంలో (WUA) సభ్యులు మరియు ఓటరుగా అర్హులు.",
+          "మూడంచెల వ్యవస్థ: చెరువు/మైనర్ స్థాయిలో నీటి వినియోగదారుల సంఘం (WUA), డిస్ట్రిబ్యూటరీ స్థాయిలో డిస్ట్రిబ్యూటరీ కమిటీ (DC) మరియు ప్రాజెక్ట్ స్థాయిలో ప్రాజెక్ట్ కమిటీ (PC) ఉంటాయి.",
+          "కమిటీ ఎన్నికల అర్హత: ఓటరు జాబితాలో పేరుండి, నీటి పన్ను బకాయిలు మరియు చట్టపరమైన అనర్హతలు లేని ఆయకట్టు రైతులు WUA మేనేజింగ్ కమిటీ / అధ్యక్ష పదవికి పోటీ చేయవచ్చు.",
+          "అవసరమైన పత్రాలు: ఆయకట్టు పరిధిని చూపే పట్టాదారు పాస్‌బుక్/ROR పత్రం, ఆధార్/ఓటరు గుర్తింపు కార్డు మరియు O&M గ్రాంట్ల కోసం WUA తీర్మానం & జాయింట్ బ్యాంకు ఖాతా వివరాలు."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Step 1: Verify your survey number in the Ayacut Voters List published by the Irrigation Competent Authority (AE/DEE) and Mandal Revenue Office before WUA general body or election notifications.",
+          "Step 2: Participate in the WUA General Body meeting (or Territorial Constituency election) to form the Managing Committee and designate water-distribution monitors across head, middle, and tail reaches.",
+          "Step 3: Submit seasonal crop-water indents and prioritized minor canal/sluice maintenance proposals (weed clearance, shutter oiling, breach patching) through the Competent Authority (Irrigation AE/DEE).",
+          "Step 4: Execute approved O&M / minor restoration works directly through the WUA (following measurement & social audit rules) and receive departmental O&M grants into the WUA's dedicated bank account."
+        ],
+        "te": [
+          "దశ 1: WUA సాధారణ సభ లేదా ఎన్నికల నోటిఫికేషన్‌కు ముందే ఇరిగేషన్ కాంపిటెంట్ అథారిటీ (AE/DEE) మరియు మండల రెవెన్యూ కార్యాలయం ప్రచురించిన ఆయకట్టు ఓటరు జాబితాలో మీ సర్వే నంబర్‌ను సరిచూసుకోండి.",
+          "దశ 2: WUA సాధారణ సభ లేదా ప్రాదేశిక నియోజకవర్గ ఎన్నికల్లో పాల్గొని మేనేజింగ్ కమిటీని ఎన్నుకుని ఎగువ, మధ్య మరియు దిగువ ఆయకట్టు నీటి పంపిణీని సమన్వయం చేయండి.",
+          "దశ 3: సీజనల్ పంట నీటి అవసరాలు మరియు చిన్న కాలువల మరమ్మతుల (పిచ్చిమొక్కల తొలగింపు, తూము గేట్ల మరమ్మతు) ప్రతిపాదనలను ఇరిగేషన్ AE/DEE ద్వారా సమర్పించండి.",
+          "దశ 4: ఆమోదించబడిన O&M పనులను WUA ద్వారా పూర్తి చేసి, కొలతలు మరియు సోషల్ ఆడిట్ అనంతరం WUA బ్యాంకు ఖాతాలో ప్రభుత్వ O&M నిధులను పొందండి."
+        ]
+      },
+      "fees": {
+        "en": "₹0 — Enrollment in a Water User Association and filing water-distribution or maintenance requests is completely free for ayacut farmers. Approved O&M and minor canal maintenance works are funded through Irrigation Department O&M allocations.",
+        "te": "₹0 — ఆయకట్టు రైతులకు నీటి వినియోగదారుల సంఘంలో సభ్యత్వం మరియు నీటి పంపిణీ/మరమ్మతు వినతులు పూర్తిగా ఉచితం. ఆమోదించబడిన O&M మరియు కాలువల నిర్వహణ పనులకు ఇరిగేషన్ శాఖ నుండి నిధులు మంజూరవుతాయి."
+      },
+      "howToPay": {
+        "en": "No fee payable by farmers to join or petition a WUA; departmental O&M grants and approved minor-work payments are disbursed directly into the registered WUA bank account against engineering measurement check.",
+        "te": "WUAలో చేరడానికి రైతులు ఎటువంటి ఫీజు చెల్లించాల్సిన అవసరం లేదు; ఆమోదించబడిన O&M గ్రాంట్లు మరియు మరమ్మతు బిల్లులు ఇంజనీరింగ్ కొలతల ఆధారంగా నేరుగా WUA బ్యాంకు ఖాతాలో జమ అవుతాయి."
+      },
+      "whereToAvail": {
+        "en": "Online Act & guidelines at irrigation.telangana.gov.in and indiacode.nic.in; physically at the local Irrigation Section/Sub-Division Office (AE/DEE — Competent Authority), Mandal Revenue Office (Tahsildar), or District Collectorate Irrigation Wing.",
+        "te": "ఆన్‌లైన్‌లో చట్టం & మార్గదర్శకాలు irrigation.telangana.gov.in మరియు indiacode.nic.in లో; నేరుగా స్థానిక ఇరిగేషన్ సెక్షన్/సబ్-డివిజన్ కార్యాలయం (AE/DEE), మండల రెవెన్యూ కార్యాలయం లేదా జిల్లా కలెక్టరేట్ ఇరిగేషన్ విభాగంలో సంప్రదించవచ్చు."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["PIM Tier / Function", "Authority / Composition", "Fee & Funding Basis"],
+          "te": ["PIM స్థాయి / విధి", "అధికార / కమిటీ నిర్మాణం", "ఫీజు & నిధుల విధానం"]
+        },
+        "rows": {
+          "en": [
+            ["Water User Association (WUA)", "Ayacut farmers at tank/minor level", "₹0 membership; O&M works funded via dept grants"],
+            ["Distributary Committee (DC)", "Presidents of WUAs under a distributary", "Coordinates inter-WUA canal scheduling & repairs"],
+            ["Project Committee (PC)", "Presidents of DCs under a project", "Coordinates seasonal reservoir release schedules"],
+            ["Water Dispute / Tail-End Complaint", "WUA Managing Committee / Irrigation EE", "₹0 to file complaint for equitable rotation"]
+          ],
+          "te": [
+            ["నీటి వినియోగదారుల సంఘం (WUA)", "చెరువు/మైనర్ స్థాయి ఆయకట్టు రైతులు", "₹0 సభ్యత్వం; శాఖాపరమైన O&M గ్రాంట్లతో పనులు"],
+            ["డిస్ట్రిబ్యూటరీ కమిటీ (DC)", "డిస్ట్రిబ్యూటరీ పరిధిలోని WUA అధ్యక్షులు", "WUAల మధ్య కాలువ నీటి పంపిణీ & మరమ్మతుల సమన్వయం"],
+            ["ప్రాజెక్ట్ కమిటీ (PC)", "ప్రాజెక్ట్ పరిధిలోని DC అధ్యక్షులు", "జలాశయ సీజనల్ నీటి విడుదల ప్రణాళిక"],
+            ["నీటి పంపిణీ ఫిర్యాదు", "WUA కమిటీ / ఇరిగేషన్ EE", "చివరి ఆయకట్టుకు నీరు అందకపోతే ₹0 ఫీజుతో ఫిర్యాదు"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Tail-end ayacut farmers should ensure their survey numbers are not missing from the official Ayacut Register and should submit collective WUA warabandi (rotational release) schedules before the Kharif/Rabi onset so head-reach over-drawal is prevented.",
+        "te": "చివరి ఆయకట్టు రైతులు తమ సర్వే నంబర్లు అధికారిక ఆయకట్టు రిజిస్టర్‌లో ఉన్నాయో లేదో సరిచూసుకుని, ఖరీఫ్/రబీ సీజన్ ప్రారంభానికి ముందే WUA ద్వారా వారబందీ (వంతులవారీ నీటి విడుదల) షెడ్యూల్‌ను ఖరారు చేయించుకోవాలి."
+      },
+      "sources": [
+        {
+          "type": "act",
+          "title": {
+            "en": "Telangana Farmers' Management of Irrigation Systems Act, 1997 (Act 11 of 1997)",
+            "te": "తెలంగాణ రైతుల నీటిపారుదల వ్యవస్థల నిర్వహణ చట్టం, 1997 (చట్టం నం. 11)"
+          },
+          "url": "https://www.indiacode.nic.in",
+          "goRef": "Act No. 11 of 1997, adapted to Telangana via G.O.Ms.No. 45 (I&CAD), dated 01.06.2016",
+          "verify": {
+            "en": "Read statutory powers, WUA/DC/PC election rules, water distribution rights, and O&M provisions.",
+            "te": "WUA/DC/PC అధికారాలు, ఎన్నికల నియమాలు, నీటి పంపిణీ హక్కులు మరియు O&M నిబంధనలను చదవండి."
+          }
+        },
+        {
+          "type": "portal",
+          "title": {
+            "en": "Telangana Irrigation & CAD Department Portal",
+            "te": "తెలంగాణ నీటిపారుదల & CAD శాఖ పోర్టల్"
+          },
+          "url": "https://irrigation.telangana.gov.in",
+          "goRef": "I&CAD Participatory Irrigation Management & Command Area Guidelines",
+          "verify": {
+            "en": "Access territorial irrigation circle directories and seasonal command-area water advisories.",
+            "te": "జిల్లాల వారీగా ఇరిగేషన్ సర్కిల్ వివరాలు మరియు సీజనల్ ఆయకట్టు నీటి సూచనలను ఇక్కడ చూడండి."
+          }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "check-dam-lift-irrigation-petitions",
+      "deptId": "irrigation",
+      "kind": "opportunity",
+      "opportunitySector": "farming-agri",
+      "category": "land-agriculture",
+      "subcategoryId": "lift-irrigation-check-dams",
+      "officeType": "praja-palana",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "Check Dam, Minor Tank Bund Repair & TSIDC Lift Irrigation Petitions for Farmers",
+        "te": "రైతుల కోసం చెక్ డ్యామ్, చెరువు కట్ట మరమ్మతులు & TSIDC లిఫ్ట్ ఇరిగేషన్ వినతులు"
+      },
+      "summary": {
+        "en": "Farmer groups and Gram Panchayats in upland or drought-prone villages without gravity-canal access can submit collective petitions for new check dams across streams, restoration of breached tanks/sluices, or minor lift irrigation schemes executed by TSIDC and handed over to beneficiary committees.",
+        "te": "గ్రావిటీ కాలువల సౌకర్యం లేని మెట్ట మరియు కరువు పీడిత గ్రామాల రైతు బృందాలు, గ్రామ పంచాయతీలు తమ వాగులపై కొత్త చెక్ డ్యామ్‌ల నిర్మాణం, దెబ్బతిన్న చెరువు కట్టలు/తూముల మరమ్మతులు లేదా TSIDC ద్వారా చిన్న లిఫ్ట్ ఇరిగేషన్ పథకాల కోసం సమష్టి వినతులు సమర్పించవచ్చు."
+      },
+      "facts": {
+        "en": [
+          { "label": "Implementing Bodies", "value": "I&CAD Minor Irrigation Wing & TSIDC" },
+          { "label": "Petition / Survey Fee", "value": "₹0 — Free via Prajavani / Collectorate / EE Office" },
+          { "label": "Target Beneficiaries", "value": "Upland, small/marginal & weaker-section farmer groups" },
+          { "label": "Handover Model", "value": "Lift schemes handed over to Beneficiary Committees for O&M" }
+        ],
+        "te": [
+          { "label": "అమలు చేసే సంస్థలు", "value": "I&CAD చిన్న నీటిపారుదల విభాగం & TSIDC" },
+          { "label": "వినతి / సర్వే ఫీజు", "value": "₹0 — ప్రజావాణి / కలెక్టరేట్ / EE కార్యాలయంలో ఉచితం" },
+          { "label": "లక్ష్య లబ్ధిదారులు", "value": "మెట్ట ప్రాంత, చిన్న/సన్నకారు & బలహీన వర్గాల రైతు బృందాలు" },
+          { "label": "నిర్వహణ విధానం", "value": "పూర్తయిన లిఫ్ట్ పథకాలను లబ్ధిదారుల కమిటీలకు అప్పగింత" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Collective Farmer & GP Proposals: Petitions are prioritized when submitted jointly by affected ayacut farmers, a Gram Panchayat resolution, or a registered Water User / Beneficiary Committee demonstrating contiguous agricultural landholding.",
+          "Hydrological & Technical Feasibility: Proposed check-dam streams (vagus) or TSIDC lift-irrigation points must have dependable seasonal water availability, zero downstream tank-inflow obstruction, and non-submergence of private patta lands (or farmer consent).",
+          "Revival of Defunct Lift Schemes: Existing TSIDC minor/medium lift irrigation schemes requiring pump/pipeline rehabilitation can be petitioned by the local Lift Irrigation Beneficiary Committee.",
+          "Required Documents: Collective petition signed by farmers with survey numbers and total ayacut acreage, Gram Panchayat resolution, village revenue map marking stream/tank location, and Pattadar Passbook copies."
+        ],
+        "te": [
+          "సమష్టి రైతు & పంచాయతీ ప్రతిపాదనలు: ప్రభావిత ఆయకట్టు రైతుల సమిష్టి వినతి, గ్రామ పంచాయతీ తీర్మానం లేదా నీటి వినియోగదారుల/లబ్ధిదారుల కమిటీ ద్వారా సమర్పించే ప్రతిపాదనలకు ప్రాధాన్యత ఉంటుంది.",
+          "సాంకేతిక & హైడ్రాలజికల్ అర్హత: ప్రతిపాదిత వాగుపై చెక్ డ్యామ్ లేదా TSIDC లిఫ్ట్ పాయింట్ వద్ద తగినంత నీటి లభ్యత ఉండాలి, దిగువ చెరువులకు నీటి ప్రవాహానికి ఆటంకం కలగకూడదు మరియు పట్టా భూములు ముంపుకు గురికాకూడదు.",
+          "నిలిచిపోయిన లిఫ్ట్ పథకాల పునరుద్ధరణ: పంపులు లేదా పైప్‌లైన్ మరమ్మతులు అవసరమైన పాత TSIDC లిఫ్ట్ ఇరిగేషన్ పథకాల కోసం స్థానిక లబ్ధిదారుల కమిటీ దరఖాస్తు చేయవచ్చు.",
+          "అవసరమైన పత్రాలు: సర్వే నంబర్లు మరియు మొత్తం ఆయకట్టు విస్తీర్ణంతో రైతులు సంతకం చేసిన వినతిపత్రం, గ్రామ పంచాయతీ తీర్మానం, వాగు/చెరువు స్థానాన్ని చూపే గ్రామ నక్షా మరియు పట్టాదారు పాస్‌బుక్ కాపీలు."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Step 1: Pass a Gram Panchayat resolution or prepare a joint farmer representation listing all beneficiary survey numbers, ayacut area (acres), and exact GPS/stream location of the needed check dam, tank repair, or lift irrigation scheme.",
+          "Step 2: Submit the representation in person at the Monday Prajavani / District Collectorate Grievance Cell or directly to the Executive Engineer (I&CAD Irrigation Division) / TSIDC District Executive Engineer, and obtain an acknowledgement number.",
+          "Step 3: The Irrigation/TSIDC Assistant Engineer conducts a joint field survey and preliminary hydraulic feasibility & cost estimate (checking catchment yield and submergence impact).",
+          "Step 4: Feasible proposals are forwarded through the Superintending Engineer / Chief Engineer for administrative sanction and budgetary allocation; once built, minor lift schemes are handed over to the local farmer Beneficiary Committee for joint O&M."
+        ],
+        "te": [
+          "దశ 1: అవసరమైన చెక్ డ్యామ్, చెరువు మరమ్మతు లేదా లిఫ్ట్ ఇరిగేషన్ పథకం స్థలం, లబ్ధిదారుల సర్వే నంబర్లు మరియు మొత్తం ఆయకట్టు విస్తీర్ణంతో గ్రామ పంచాయతీ తీర్మానం లేదా రైతుల ఉమ్మడి వినతిపత్రం సిద్ధం చేయండి.",
+          "దశ 2: సోమవారం ప్రజావాణి / జిల్లా కలెక్టరేట్ గ్రీవెన్స్ సెల్‌లో లేదా నేరుగా ఇరిగేషన్ ఎగ్జిక్యూటివ్ ఇంజనీర్ (EE) / TSIDC జిల్లా EE కార్యాలయంలో వినతిని సమర్పించి రసీదు నంబర్ పొందండి.",
+          "దశ 3: ఇరిగేషన్/TSIDC అసిస్టెంట్ ఇంజనీర్ క్షేత్ర స్థాయి సర్వే నిర్వహించి నీటి లభ్యత, ముంపు ప్రభావం మరియు అంచనా వ్యయంతో కూడిన ప్రాథమిక సాంకేతిక నివేదికను సిద్ధం చేస్తారు.",
+          "దశ 4: సాంకేతికంగా అనువైన ప్రతిపాదనలను SE/CE ద్వారా పరిపాలనా ఆమోదం మరియు బడ్జెట్ మంజూరు కోసం పంపుతారు; పూర్తయిన చిన్న లిఫ్ట్ పథకాలను నిర్వహణ కోసం స్థానిక రైతుల లబ్ధిదారుల కమిటీకి అప్పగిస్తారు."
+        ]
+      },
+      "fees": {
+        "en": "₹0 — Filing petitions, joint engineering surveys, and government-sanctioned check dam / tank-bund repair works are 100% state-funded. For TSIDC lift irrigation schemes handed over to farmer Beneficiary Committees, ongoing electricity and routine pump O&M costs are managed by the committee under applicable agricultural power rules.",
+        "te": "₹0 — వినతిపత్రాలు సమర్పించడం, ఇంజనీరింగ్ సర్వే మరియు ప్రభుత్వ ఆమోదిత చెక్ డ్యామ్/చెరువు కట్ట మరమ్మతు పనులు 100% ప్రభుత్వ నిధులతోనే జరుగుతాయి. రైతుల లబ్ధిదారుల కమిటీలకు అప్పగించిన TSIDC లిఫ్ట్ ఇరిగేషన్ పథకాలలో విద్యుత్ మరియు సాధారణ పంపు నిర్వహణను కమిటీ చూసుకోవాలి."
+      },
+      "howToPay": {
+        "en": "No payment required — petitions and departmental feasibility surveys are completely free; sanctioned civil works are tendered directly by I&CAD / TSIDC through eProcurement.",
+        "te": "ఎటువంటి రుసుము చెల్లించాల్సిన అవసరం లేదు — వినతులు మరియు ఇంజనీరింగ్ సర్వేలు పూర్తిగా ఉచితం; ఆమోదించబడిన పనులను I&CAD / TSIDC స్వయంగా ఈ-ప్రొక్యూర్‌మెంట్ ద్వారా చేపడతాయి."
+      },
+      "whereToAvail": {
+        "en": "Online portal info at irrigation.telangana.gov.in; physically at the District Collectorate (Prajavani Grievance Cell), local Irrigation Division Office (Executive Engineer, I&CAD), or District TSIDC (Telangana State Irrigation Development Corporation) Office.",
+        "te": "ఆన్‌లైన్ సమాచారం irrigation.telangana.gov.in లో; నేరుగా జిల్లా కలెక్టరేట్ (ప్రజావాణి గ్రీవెన్స్ సెల్), స్థానిక I&CAD ఇరిగేషన్ డివిజన్ కార్యాలయం (EE) లేదా జిల్లా TSIDC (తెలంగాణ రాష్ట్ర నీటిపారుదల అభివృద్ధి సంస్థ) కార్యాలయంలో సమర్పించవచ్చు."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Intervention Type", "Executing Agency", "Cost to Farmers & Model"],
+          "te": ["పని రకం", "అమలు చేసే సంస్థ", "రైతులకు ఖర్చు & విధానం"]
+        },
+        "rows": {
+          "en": [
+            ["New Check Dam across Stream (Vagu)", "I&CAD Minor Irrigation Circle", "₹0 petition & construction; 100% state funded"],
+            ["Tank Bund / Sluice / Weir Emergency Repair", "I&CAD Executive Engineer (EE)", "₹0 petition; priority before monsoon season"],
+            ["Minor / Medium Lift Irrigation Scheme", "TSIDC (Telangana State IDC)", "State capital grant; handed over to Beneficiary Committee"],
+            ["Emergency Breach Closure (Floods)", "I&CAD Circle & District Collector", "₹0 — immediate disaster-response action"]
+          ],
+          "te": [
+            ["వాగుపై కొత్త చెక్ డ్యామ్ నిర్మాణం", "I&CAD చిన్న నీటిపారుదల సర్కిల్", "₹0 వినతి & నిర్మాణం; 100% ప్రభుత్వ నిధులు"],
+            ["చెరువు కట్ట / తూము / మత్తడి మరమ్మతు", "I&CAD ఎగ్జిక్యూటివ్ ఇంజనీర్ (EE)", "₹0 వినతి; వర్షాకాలానికి ముందే ప్రాధాన్యత"],
+            ["చిన్న / మధ్యతరహా లిఫ్ట్ ఇరిగేషన్ పథకం", "TSIDC (రాష్ట్ర నీటిపారుదల అభివృద్ధి సంస్థ)", "ప్రభుత్వ మూలధన నిధులతో నిర్మాణం; రైతు కమిటీకి అప్పగింత"],
+            ["వరద గండి పూడ్చివేత (అత్యవసర)", "I&CAD సర్కిల్ & జిల్లా కలెక్టర్", "₹0 — తక్షణ విపత్తు నివారణ చర్య"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Submit tank bund, sluice, or weir repair petitions between January and April (well before the June monsoon) so engineers can complete estimates and repairs while water levels are low. Always attach a Gram Panchayat resolution and exact survey numbers to speed up technical scrutiny.",
+        "te": "చెరువు కట్ట, తూము లేదా మత్తడి మరమ్మతుల వినతులను జనవరి నుండి ఏప్రిల్ మధ్య (జూన్ వర్షాలకు ముందే) సమర్పిస్తే నీటి మట్టం తక్కువగా ఉన్నప్పుడే ఇంజనీర్లు అంచనాలు వేసి పనులు పూర్తి చేయగలరు. త్వరితగతిన సర్వే జరగడానికి గ్రామ పంచాయతీ తీర్మానం మరియు సర్వే నంబర్లు తప్పక జతచేయండి."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": {
+            "en": "Telangana Irrigation & CAD Department — Minor Irrigation & Check Dams",
+            "te": "తెలంగాణ నీటిపారుదల & CAD శాఖ — చిన్న నీటిపారుదల & చెక్ డ్యామ్‌లు"
+          },
+          "url": "https://irrigation.telangana.gov.in",
+          "goRef": "I&CAD Minor Irrigation Check Dam & Tank Maintenance Guidelines",
+          "verify": {
+            "en": "Check territorial Chief Engineer / Executive Engineer offices and check-dam/irrigation circulars.",
+            "te": "జిల్లాల వారీగా చీఫ్ ఇంజనీర్ / ఎగ్జిక్యూటివ్ ఇంజనీర్ కార్యాలయ వివరాలు మరియు సర్క్యులర్లను చూడండి."
+          }
+        },
+        {
+          "type": "portal",
+          "title": {
+            "en": "Government of Telangana Official State Portal (TSIDC & Irrigation)",
+            "te": "తెలంగాణ ప్రభుత్వ అధికారిక రాష్ట్ర పోర్టల్ (TSIDC & నీటిపారుదల)"
+          },
+          "url": "https://www.telangana.gov.in",
+          "goRef": "TSIDC Minor & Medium Lift Irrigation Implementation Guidelines",
+          "verify": {
+            "en": "Verify official department directories, TSIDC district offices, and District Collectorate contacts.",
+            "te": "అధికారిక శాఖల డైరెక్టరీ, TSIDC జిల్లా కార్యాలయాలు మరియు కలెక్టరేట్ సంప్రదింపు వివరాలను చూడండి."
+          }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "twris-idss-reservoir-flood-bulletins",
+      "deptId": "irrigation",
+      "kind": "service",
+      "opportunitySector": null,
+      "category": "environment-water",
+      "subcategoryId": "reservoir-canal-bulletins",
+      "officeType": "agriculture",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "TWRIS & IDSS Live Reservoir Storage, Canal Water Release & Flood Bulletins",
+        "te": "TWRIS & IDSS లైవ్ జలాశయ నీటి నిల్వ, కాలువ విడుదల & వరద హెచ్చరిక బులెటిన్లు"
+      },
+      "summary": {
+        "en": "Farmers, fishermen, and riverside citizens can track real-time reservoir inflows/outflows, FRL storage percentages, minor irrigation tank levels, canal release alerts, river gauges, and groundwater depths free of charge on the Telangana Irrigation Decision Support System (IDSS) and TWRIS geoportal.",
+        "te": "రైతులు, మత్స్యకారులు మరియు నదీ తీర ప్రాంత పౌరులు తెలంగాణ ఇరిగేషన్ డెసిషన్ సపోర్ట్ సిస్టమ్ (IDSS) మరియు TWRIS జియోపోర్టల్ ద్వారా లైవ్ జలాశయ ఇన్‌ఫ్లో/అవుట్‌ఫ్లో, నీటి నిల్వ శాతం, చెరువుల నీటి మట్టాలు, కాలువ విడుదల సమాచారం మరియు నది వరద హెచ్చరికలను ఉచితంగా తెలుసుకోవచ్చు."
+      },
+      "facts": {
+        "en": [
+          { "label": "Access Fee", "value": "₹0 — Open public live dashboard (No login needed)" },
+          { "label": "Data Coverage", "value": "Major/Medium reservoirs, MI tanks, river gauges & rainfall" },
+          { "label": "Update Frequency", "value": "Real-time / daily telemetry bulletins" },
+          { "label": "Official Portals", "value": "idss.telangana.gov.in & irrigation.telangana.gov.in" }
+        ],
+        "te": [
+          { "label": "యాక్సెస్ ఫీజు", "value": "₹0 — అందరికీ ఉచిత లైవ్ డాష్‌బోర్డ్ (లాగిన్ అవసరం లేదు)" },
+          { "label": "సమాచార విభాగాలు", "value": "ప్రధాన/మధ్యతరహా జలాశయాలు, MI చెరువులు, నది గేజ్‌లు & వర్షపాతం" },
+          { "label": "అప్‌డేట్ వ్యవధి", "value": "రియల్-టైమ్ / రోజువారీ టెలిమెట్రీ బులెటిన్లు" },
+          { "label": "అధికారిక పోర్టళ్లు", "value": "idss.telangana.gov.in & irrigation.telangana.gov.in" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Open to All Citizens: Any farmer, Water User Association (WUA) member, fisherman, researcher, or resident across Telangana can access live irrigation and flood telemetry data with zero registration.",
+          "Key Use Cases: Crop planning based on project storage before Kharif/Rabi sowing, verifying canal-release schedules, and monitoring flood-gate discharge warnings for riverside villages and livestock.",
+          "Spatial GIS Access (TWRIS): Satellite-mapped tank chains, basin boundaries, and command area layers are hosted via TWRIS in collaboration with ISRO's NRSC/Bhuvan geoportal.",
+          "Required Details: Only your basin/district/project name (e.g., Krishna or Godavari basin, SRSP, Nagarjuna Sagar, Kaleshwaram/Medigadda, Nizamsagar, Mid Manair) to filter live readings."
+        ],
+        "te": [
+          "అందరికీ అందుబాటులో: తెలంగాణలోని ప్రతి రైతు, WUA సభ్యులు, మత్స్యకారులు, పరిశోధకులు మరియు పౌరులు ఎటువంటి రిజిస్ట్రేషన్ లేకుండానే లైవ్ నీటిపారుదల మరియు వరద సమాచారాన్ని చూడవచ్చు.",
+          "ప్రధాన ఉపయోగాలు: ఖరీఫ్/రబీ సాగుకు ముందే జలాశయ నీటి నిల్వను బట్టి పంట ప్రణాళిక వేసుకోవడం, కాలువ నీటి విడుదల తేదీలు తెలుసుకోవడం మరియు నదీ పరివాహక గ్రామాలకు వరద గేట్ల విడుదల హెచ్చరికలను గమనించడం.",
+          "జియోస్పేషియల్ మ్యాపింగ్ (TWRIS): ISRO NRSC/భువన్ సహకారంతో రూపొందించిన TWRIS పోర్టల్‌లో చెరువుల గొలుసుకట్టు మ్యాపులు, బేసిన్ హద్దులు మరియు ఆయకట్టు వివరాలను చూడవచ్చు.",
+          "కావలసిన వివరాలు: లైవ్ డేటా చూడటానికి కేవలం మీ బేసిన్/జిల్లా లేదా ప్రాజెక్ట్ పేరు (ఉదా. కృష్ణా/గోదావరి బేసిన్, SRSP, నాగార్జున సాగర్, నిజాంసాగర్, మిడ్ మానేరు) ఎంచుకుంటే సరిపోతుంది."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Step 1: Open idss.telangana.gov.in (Telangana Irrigation Decision Support System) on your mobile or desktop browser.",
+          "Step 2: Select the relevant module—Reservoir Storage (FRL vs. present level & inflow/outflow in cusecs/TMC), Minor Irrigation (MI) Tanks, Rainfall Stations, River Gauges, or Groundwater Depths.",
+          "Step 3: Filter by river basin (Godavari / Krishna), district, or project name to check daily canal release status or spillway discharge alerts; download daily bulletins from irrigation.telangana.gov.in.",
+          "Step 4: During heavy-rain flood alerts, confirm local canal/sluice release timings with your Irrigation Section AE/WUA President and stay alert to District Collectorate / SDRF river-bank advisories."
+        ],
+        "te": [
+          "దశ 1: మీ మొబైల్ లేదా కంప్యూటర్ బ్రౌజర్‌లో idss.telangana.gov.in (తెలంగాణ IDSS) పోర్టల్‌ను తెరవండి.",
+          "దశ 2: జలాశయ నీటి నిల్వ (FRL vs ప్రస్తుత మట్టం & ఇన్‌ఫ్లో/అవుట్‌ఫ్లో క్యూసెక్కులు/TMCలు), చిన్న నీటిపారుదల (MI) చెరువులు, వర్షపాత కేంద్రాలు, నది గేజ్‌లు లేదా భూగర్భ జల లోతు విభాగాలను ఎంచుకోండి.",
+          "దశ 3: గోదావరి లేదా కృష్ణా బేసిన్, జిల్లా లేదా ప్రాజెక్ట్ పేరు ద్వారా ఫిల్టర్ చేసి రోజువారీ కాలువ విడుదల లేదా స్పిల్‌వే డిశ్చార్జ్ హెచ్చరికలను చూడండి; రోజువారీ బులెటిన్లను irrigation.telangana.gov.in నుండి డౌన్‌లోడ్ చేసుకోండి.",
+          "దశ 4: భారీ వర్షాలు మరియు వరద హెచ్చరికల సమయంలో స్థానిక ఇరిగేషన్ AE/WUA అధ్యక్షులు మరియు జిల్లా కలెక్టరేట్ నదీ తీర సూచనలను అనుసరించండి."
+        ]
+      },
+      "fees": {
+        "en": "₹0 — Completely free public information service provided by the Telangana Irrigation & CAD Department.",
+        "te": "₹0 — తెలంగాణ నీటిపారుదల & CAD శాఖ అందించే పూర్తిగా ఉచిత ప్రజా సమాచార సేవ."
+      },
+      "howToPay": {
+        "en": "No payment or registration required — open public access on idss.telangana.gov.in and irrigation.telangana.gov.in.",
+        "te": "ఎటువంటి చెల్లింపు లేదా రిజిస్ట్రేషన్ అవసరం లేదు — idss.telangana.gov.in మరియు irrigation.telangana.gov.in లో అందరికీ ఉచితంగా అందుబాటులో ఉంటుంది."
+      },
+      "whereToAvail": {
+        "en": "Online at Telangana IDSS (idss.telangana.gov.in) and I&CAD Portal (irrigation.telangana.gov.in); physically, daily flood/canal release notices are displayed at Dam/Project Flood Control Rooms, District Collectorates, and local Irrigation Section Offices.",
+        "te": "ఆన్‌లైన్‌లో తెలంగాణ IDSS (idss.telangana.gov.in) మరియు I&CAD పోర్టల్ (irrigation.telangana.gov.in) లో; నేరుగా ప్రాజెక్ట్ ఫ్లడ్ కంట్రోల్ రూమ్‌లు, జిల్లా కలెక్టరేట్లు మరియు స్థానిక ఇరిగేషన్ సెక్షన్ కార్యాలయాలలో రోజువారీ బులెటిన్లు అందుబాటులో ఉంటాయి."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Bulletin / Dashboard Module", "Key Metrics Shown", "Access & Cost"],
+          "te": ["బులెటిన్ / డాష్‌బోర్డ్ విభాగం", "చూపే ముఖ్య గణాంకాలు", "యాక్సెస్ & ఫీజు"]
+        },
+        "rows": {
+          "en": [
+            ["Reservoir Storage & Flood Status", "Present vs. FRL level, TMC storage, inflow/outflow (cusecs)", "₹0 · Real-time on idss.telangana.gov.in"],
+            ["Minor Irrigation (MI) Tanks", "District/mandal-wise tank fill levels & surplus status", "₹0 · Public GIS & tabular view"],
+            ["River Gauges & Flood Bulletins", "Godavari/Krishna basin gauge danger levels & alerts", "₹0 · Daily monsoon telemetry"],
+            ["Groundwater & Rainfall Telemetry", "Station-wise rainfall (mm) & piezometer water depths", "₹0 · Integrated across districts"]
+          ],
+          "te": [
+            ["జలాశయ నిల్వ & వరద స్థితి", "ప్రస్తుత vs FRL మట్టం, TMC నిల్వ, ఇన్‌ఫ్లో/అవుట్‌ఫ్లో (క్యూసెక్కులు)", "₹0 · idss.telangana.gov.in లో లైవ్"],
+            ["చిన్న నీటిపారుదల (MI) చెరువులు", "జిల్లా/మండల వారీగా చెరువుల నీటి నిల్వ & మత్తడి స్థితి", "₹0 · పబ్లిక్ GIS & పట్టిక రూపంలో"],
+            ["నది గేజ్‌లు & వరద బులెటిన్లు", "గోదావరి/కృష్ణా బేసిన్ ప్రమాదకర నీటి మట్టం & హెచ్చరికలు", "₹0 · రోజువారీ వర్షాకాల టెలిమెట్రీ"],
+            ["భూగర్భ జలం & వర్షపాత డేటా", "కేంద్రాల వారీగా వర్షపాతం (మి.మీ) & పీజోమీటర్ నీటి లోతు", "₹0 · అన్ని జిల్లాల సమగ్ర డేటా"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Before sowing water-intensive crops or investing in nursery preparation, check your project's live TMC storage and previous-year inflow trend on idss.telangana.gov.in—if storage is below seasonal norms, switch to Irrigated Dry (ID) crops advised by your Agriculture Officer.",
+        "te": "అధిక నీటి అవసరం ఉన్న పంటలు వేసేముందే idss.telangana.gov.in లో మీ ప్రాజెక్ట్ ప్రస్తుత TMC నీటి నిల్వను గమనించండి—నీటి నిల్వ తక్కువగా ఉంటే వ్యవసాయ అధికారి సూచించిన ఆరుతడి (ID) పంటలను ఎంచుకోవడం ద్వారా నష్టాన్ని నివారించవచ్చు."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": {
+            "en": "Telangana Irrigation Decision Support System (IDSS)",
+            "te": "తెలంగాణ ఇరిగేషన్ డెసిషన్ సపోర్ట్ సిస్టమ్ (IDSS)"
+          },
+          "url": "https://idss.telangana.gov.in",
+          "goRef": "Telangana State Water Resources & Real-Time Telemetry System (TWRIS / IDSS)",
+          "verify": {
+            "en": "Check live reservoir levels, inflows, outflows, MI tank status, rainfall, and river gauges.",
+            "te": "లైవ్ జలాశయ మట్టాలు, ఇన్‌ఫ్లో, అవుట్‌ఫ్లో, చెరువుల స్థితి, వర్షపాతం మరియు నది గేజ్‌లను ఇక్కడ చూడండి."
+          }
+        },
+        {
+          "type": "portal",
+          "title": {
+            "en": "Telangana Irrigation & CAD Department Official Portal",
+            "te": "తెలంగాణ నీటిపారుదల & CAD శాఖ అధికారిక పోర్టల్"
+          },
+          "url": "https://irrigation.telangana.gov.in",
+          "goRef": "I&CAD Daily Flood & Reservoir Operations Bulletins",
+          "verify": {
+            "en": "Access daily reservoir bulletins, circulars, and TWRIS geospatial water resource links.",
+            "te": "రోజువారీ జలాశయ బులెటిన్లు, సర్క్యులర్లు మరియు TWRIS జియోస్పేషియల్ లింక్‌లను ఇక్కడ చూడండి."
+          }
+        }
+      ],
+      "related": []
+    }
+  ]
+}

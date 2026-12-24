@@ -1,0 +1,1108 @@
+{
+  "deptId": "health",
+  "deptNum": "20",
+  "deptName": {
+    "en": "Health, Medical & Family Welfare Department",
+    "te": "వైద్య, ఆరోగ్య & కుటుంబ సంక్షేమ శాఖ"
+  },
+  "portal": "https://health.telangana.gov.in",
+  "helpline": "104 (Health/Aarogyasri) · 108 (Ambulance) · 102 (Maternal)",
+  "officialOverview": {
+    "en": "The Health, Medical & Family Welfare Department delivers free primary, secondary, and tertiary healthcare across Telangana through Basti & Palle Dawakhanas, T-Diagnostics, free dialysis centres, Kanti Velugu eye care, AYUSH clinics, 108/102 ambulances, and ₹10 lakh cashless Rajiv Aarogyasri coverage. It also runs maternal and disease-control welfare programs (JSY, MCH/Nutrition Kits, Nikshay Poshan TB nutrition DBT), coordinates Tele-MANAS (14416) mental health support and Jeevandan organ allocation, and regulates pharmacies, clinical establishments, food safety, and Jan Aushadhi Kendra entrepreneurship.",
+    "te": "వైద్య, ఆరోగ్య & కుటుంబ సంక్షేమ శాఖ తెలంగాణ వ్యాప్తంగా బస్తీ & పల్లె దవాఖానాలు, T-డయాగ్నస్టిక్స్, ఉచిత డయాలసిస్ కేంద్రాలు, కంటి వెలుగు కంటి వైద్యం, ఆయుష్ క్లినిక్‌లు, 108/102 అంబులెన్సులు మరియు ₹10 లక్షల నగదు రహిత రాజీవ్ ఆరోగ్యశ్రీ ద్వారా ఉచిత వైద్య సేవలను అందిస్తుంది. అదనంగా మాతాశిశు సంక్షేమ పథకాలు (JSY, MCH/పోషకాహార కిట్లు, నిక్షయ్ పోషణ్ TB పౌష్టికాహార DBT), టెలీ-మానస్ (14416) మానసిక ఆరోగ్య హెల్ప్‌లైన్, జీవన్‌దాన్ అవయవ దాన రిజిస్ట్రీని నిర్వహిస్తూ ఫార్మసీలు, క్లినికల్ సంస్థల లైసెన్సింగ్ మరియు జన ఔషధి కేంద్రాల స్వయం ఉపాధి అవకాశాలను కూడా కల్పిస్తుంది."
+  },
+  "existingUpgrades": {
+    "rajiv-aarogyasri": {
+      "kind": "welfare",
+      "fees": {
+        "en": "₹0 (Free) — Cashless secondary and tertiary treatment coverage enhanced from ₹5 lakh to ₹10,00,000 per family per year across 1,600+ listed procedures; no enrollment or annual card fee.",
+        "te": "₹0 (ఉచితం) — కుటుంబం మొత్తానికి ఏడాదికి ₹10,00,000 వరకు (₹5 లక్షల నుండి పెంచబడింది) 1,600+ వైద్య & శస్త్రచికిత్సలకు నగదు రహిత చికిత్స; నమోదు లేదా కార్డు ఫీజు లేదు."
+      },
+      "howToPay": {
+        "en": "No payment required — cashless package charges are settled directly by Rajiv Aarogyasri Health Care Trust (RAHCT) to empaneled network hospitals.",
+        "te": "ఎలాంటి చెల్లింపు అవసరం లేదు — చికిత్స ప్యాకేజీ ఖర్చులను రాజీవ్ ఆరోగ్యశ్రీ హెల్త్ కేర్ ట్రస్ట్ (RAHCT) నేరుగా ఎంప్యానెల్ చేసిన ఆసుపత్రులకు చెల్లిస్తుంది."
+      },
+      "whereToAvail": {
+        "en": "Online at rajivaarogyasri.telangana.gov.in (eligibility & empaneled hospital search); physically at all Government Teaching/District/Area Hospitals and empaneled private hospitals across Telangana via Aarogya Mithra helpdesks (Helpline: 104).",
+        "te": "rajivaarogyasri.telangana.gov.in పోర్టల్‌లో ఆన్‌లైన్‌లో (అర్హత & ఆసుపత్రుల వివరాలు); భౌతికంగా రాష్ట్రంలోని అన్ని ప్రభుత్వ బోధనా/జిల్లా/ఏరియా ఆసుపత్రులు మరియు ఎంప్యానెల్ ప్రైవేట్ ఆసుపత్రులలోని ఆరోగ్య మిత్ర హెల్ప్‌డెస్క్‌ల వద్ద (హెల్ప్‌లైన్: 104) పొందవచ్చు."
+      },
+      "goRef": "Rajiv Aarogyasri Health Care Trust Guidelines, HM&FW Dept., Govt. of Telangana (₹10 Lakh Enhancement & G.O.Ms.No. 32 Package Revisions)"
+    },
+    "drug-quality-dca": {
+      "kind": "service",
+      "fees": {
+        "en": "₹0 (Free) for citizens to file complaints regarding spurious/substandard medicines, MRP overpricing, or unlicensed pharmacy sales.",
+        "te": "నకిలీ/నాణ్యత లేని మందులు, MRP కంటే అధిక ధరలు లేదా లైసెన్స్ లేని మందుల విక్రయాలపై పౌరులు ఫిర్యాదు చేయడానికి ₹0 (ఉచితం)."
+      },
+      "howToPay": {
+        "en": "No fee payable — public grievance and drug quality reporting services are completely free.",
+        "te": "ఎలాంటి ఫీజు లేదు — ప్రజా ఫిర్యాదులు మరియు ఔషధ నాణ్యత నివేదన సేవలు పూర్తిగా ఉచితం."
+      },
+      "whereToAvail": {
+        "en": "Online at dca.telangana.gov.in (TG-SAFE / DCA complaint & alert portal); physically at Drugs Control Administration (DCA) Headquarters, Vengal Rao Nagar, Hyderabad, and District Drug Inspector Offices.",
+        "te": "dca.telangana.gov.in (TG-SAFE / DCA ఫిర్యాదుల పోర్టల్) లో ఆన్‌లైన్‌లో; భౌతికంగా ఔషధ నియంత్రణ సంస్థ (DCA) ప్రధాన కార్యాలయం, వెంగళరావు నగర్, హైదరాబాద్ మరియు జిల్లా డ్రగ్ ఇన్‌స్పెక్టర్ కార్యాలయాలలో ఫిర్యాదు చేయవచ్చు."
+      },
+      "goRef": "Drugs and Cosmetics Act, 1940 & Drugs (Prices Control) Order, 2013 (DPCO)"
+    },
+    "fssai-food-business-licence": {
+      "kind": "service",
+      "fees": {
+        "en": "Basic Registration (turnover up to ₹12 lakh/year): ₹100/year; State Licence (turnover ₹12 lakh–₹20 crore/year): ₹2,000 to ₹5,000/year depending on business category/capacity; Central Licence: ₹7,500/year. MeeSeva user charges apply if filed via MeeSeva.",
+        "te": "బేసిక్ రిజిస్ట్రేషన్ (వార్షిక టర్నోవర్ ₹12 లక్షల వరకు): ఏడాదికి ₹100; స్టేట్ లైసెన్స్ (₹12 లక్షలు–₹20 కోట్లు): వ్యాపార రకం/సామర్థ్యాన్ని బట్టి ఏడాదికి ₹2,000 నుండి ₹5,000; సెంట్రల్ లైసెన్స్: ఏడాదికి ₹7,500. మీసేవ ద్వారా దరఖాస్తు చేస్తే మీసేవ సేవా ఛార్జీలు వర్తిస్తాయి."
+      },
+      "howToPay": {
+        "en": "Online via FoSCoS payment gateway using UPI, NetBanking, Debit/Credit Card, or Treasury Challan; Cash/UPI/Card at MeeSeva Centres when applying via MeeSeva.",
+        "te": "FoSCoS పోర్టల్‌లో UPI, నెట్‌బ్యాంకింగ్, డెబిట్/క్రెడిట్ కార్డు లేదా ట్రెజరీ చలాన్ ద్వారా ఆన్‌లైన్‌లో, లేదా మీసేవ కేంద్రాలలో నగదు/UPI/కార్డుతో చెల్లించాలి."
+      },
+      "whereToAvail": {
+        "en": "Online at foscos.fssai.gov.in and meeseva.telangana.gov.in; physical inspection/support at District Food Safety Officer Offices / GHMC Assistant Medical Officer of Health (AMOH) & Institute of Preventive Medicine (IPM), Narayanguda, Hyderabad.",
+        "te": "foscos.fssai.gov.in మరియు meeseva.telangana.gov.in లో ఆన్‌లైన్‌లో; తనిఖీ & సహాయం జిల్లా ఫుడ్ సేఫ్టీ అధికారి కార్యాలయాలు / GHMC AMOH మరియు ఇన్‌స్టిట్యూట్ ఆఫ్ ప్రివెంటివ్ మెడిసిన్ (IPM), నారాయణగూడ, హైదరాబాద్‌లో లభిస్తాయి."
+      },
+      "goRef": "Food Safety and Standards Act, 2006 & FSS (Licensing and Registration of Food Businesses) Regulations, 2011"
+    },
+    "food-adulteration-complaints": {
+      "kind": "service",
+      "fees": {
+        "en": "₹0 (Free) to report food adulteration, stale food, or unhygienic restaurants/catering units to Food Safety authorities.",
+        "te": "కల్తీ ఆహారం, పాచిపోయిన ఆహారం లేదా అపరిశుభ్ర హోటళ్లపై ఫుడ్ సేఫ్టీ అధికారులకు ఫిర్యాదు చేయడానికి ₹0 (ఉచితం)."
+      },
+      "howToPay": {
+        "en": "No payment required — consumer food safety complaints are processed free of cost.",
+        "te": "ఎలాంటి చెల్లింపు అవసరం లేదు — ఆహార భద్రత ఫిర్యాదులు పూర్తిగా ఉచితంగా స్వీకరించబడతాయి."
+      },
+      "whereToAvail": {
+        "en": "Online at foscos.fssai.gov.in (Food Safety Connect) and ipm.telangana.gov.in; physically at Commissioner of Food Safety / IPM State Food Laboratory, Narayanguda, Hyderabad, District Food Safety Officers, and GHMC Circle AMOH Offices.",
+        "te": "foscos.fssai.gov.in (ఫుడ్ సేఫ్టీ కనెక్ట్) మరియు ipm.telangana.gov.in లో ఆన్‌లైన్‌లో; భౌతికంగా ఆహార భద్రత కమిషనర్ / IPM స్టేట్ ఫుడ్ ల్యాబ్, నారాయణగూడ, హైదరాబాద్, జిల్లా ఫుడ్ సేఫ్టీ అధికారులు & GHMC సర్కిల్ AMOH కార్యాలయాలలో పొందవచ్చు."
+      },
+      "goRef": "Food Safety and Standards Act, 2006 (Sections 27, 42 & 50–67) & Telangana Food Safety Enforcement Guidelines"
+    },
+    "basti-palle-dawakhanas-diagnostics": {
+      "kind": "service",
+      "fees": {
+        "en": "₹0 (Free) — Free MBBS doctor consultation, essential generic medicines, and 130+ T-Diagnostics pathology/radiology lab tests without any user charge.",
+        "te": "₹0 (ఉచితం) — MBBS వైద్యుడి సంప్రదింపు, అవసరమైన మందులు మరియు 130+ T-డయాగ్నస్టిక్స్ రక్త/ల్యాబ్ పరీక్షలు ఎలాంటి రుసుము లేకుండా ఉచితంగా అందిస్తారు."
+      },
+      "howToPay": {
+        "en": "No payment required — 100% state-funded free outpatient and diagnostic care.",
+        "te": "ఎలాంటి చెల్లింపు అవసరం లేదు — 100% ప్రభుత్వ నిధులతో ఉచిత అవుట్‌పేషెంట్ మరియు ల్యాబ్ పరీక్షలు."
+      },
+      "whereToAvail": {
+        "en": "Walk-in at your nearest Basti Dawakhana (urban wards/slums), Palle Dawakhana (Gram Panchayats), Urban/Rural PHCs, and T-Diagnostics Hub Laboratories at District/Area Hospitals; portals: hmfw.telangana.gov.in & chfw.telangana.gov.in.",
+        "te": "మీ సమీప బస్తీ దవాఖానా (పట్టణ వార్డులు), పల్లె దవాఖానా (గ్రామ పంచాయతీలు), UPHC/PHC మరియు జిల్లా/ఏరియా ఆసుపత్రులలోని T-డయాగ్నస్టిక్స్ హబ్ ల్యాబ్‌లలో నేరుగా పొందవచ్చు; hmfw.telangana.gov.in & chfw.telangana.gov.in."
+      },
+      "goRef": "HM&FW Dept., Govt. of Telangana — Basti/Palle Dawakhana & Telangana Diagnostics (T-Diagnostics) Hub-and-Spoke Guidelines"
+    },
+    "emergency-108-102-ambulances": {
+      "kind": "service",
+      "fees": {
+        "en": "₹0 (Free) — 24x7 emergency trauma/medical transport (108) and free maternal/newborn drop-back & ANC transport (102 Amma Vodi) for all citizens in Telangana.",
+        "te": "₹0 (ఉచితం) — తెలంగాణలోని పౌరులందరికీ 24x7 అత్యవసర వైద్య అంబులెన్స్ (108) మరియు గర్భిణులు/నవజాత శిశువుల ఉచిత రవాణా (102 అమ్మ ఒడి) పూర్తిగా ఉచితం."
+      },
+      "howToPay": {
+        "en": "No payment required — toll-free emergency dispatch and ambulance transport.",
+        "te": "ఎలాంటి చెల్లింపు అవసరం లేదు — టోల్-ఫ్రీ అత్యవసర కాల్ మరియు అంబులెన్స్ సేవలు ఉచితం."
+      },
+      "whereToAvail": {
+        "en": "Toll-free telephone dial 108 (medical/accident emergency) or 102 (maternal/infant transport) from any mobile or landline across Telangana; overseen by HM&FW (hmfw.telangana.gov.in) and District Medical & Health Offices (DM&HO).",
+        "te": "తెలంగాణలో ఎక్కడి నుండైనా టోల్-ఫ్రీ నంబర్లు 108 (అత్యవసర చికిత్స) లేదా 102 (మాతాశిశు రవాణా) కు కాల్ చేయాలి; hmfw.telangana.gov.in & జిల్లా DM&HO కార్యాలయాల పర్యవేక్షణ."
+      },
+      "goRef": "National Health Mission (NHM) Emergency Medical Transport & HM&FW Telangana 108/102 Operational Guidelines"
+    },
+    "blood-banks-eraktkosh": {
+      "kind": "service",
+      "fees": {
+        "en": "₹0 (Free) to search live blood/platelet availability; government blood banks charge ₹0 for eligible BPL/Aarogyasri/govt hospital patients, while private/charitable blood banks follow SBTC/NBTC capped processing charges.",
+        "te": "లైవ్ రక్త/ప్లేట్‌లెట్ నిల్వలను చూడటానికి ₹0 (ఉచితం); ప్రభుత్వ రక్త నిధి కేంద్రాలలో అర్హులైన BPL/ఆరోగ్యశ్రీ/ప్రభుత్వ ఆసుపత్రి రోగులకు ₹0; ప్రైవేట్/ట్రస్ట్ బ్లడ్ బ్యాంకులలో SBTC/NBTC నిర్ణయించిన ప్రాసెసింగ్ ఛార్జీలు వర్తిస్తాయి."
+      },
+      "howToPay": {
+        "en": "No fee for online search; where processing charges apply at licensed private/trust blood banks, pay via Cash/UPI/Card against an official blood bank receipt.",
+        "te": "ఆన్‌లైన్ శోధనకు ఫీజు లేదు; ప్రైవేట్/ట్రస్ట్ బ్లడ్ బ్యాంకులలో ప్రాసెసింగ్ ఛార్జీలు వర్తించే చోట అధికారిక రసీదుతో నగదు/UPI/కార్డు ద్వారా చెల్లించాలి."
+      },
+      "whereToAvail": {
+        "en": "Online via UMANG Portal/App (web.umang.gov.in — e-RaktKosh service) and mohfw.gov.in; physically at licensed Government Teaching/District Hospital Blood Banks (such as Osmania, Gandhi, NIMS, MGM) and Telangana State AIDS Control Society (TGSACS) / SBTC blood centres.",
+        "te": "UMANG పోర్టల్/యాప్ (web.umang.gov.in — e-RaktKosh సేవ) మరియు mohfw.gov.in ద్వారా ఆన్‌లైన్‌లో; భౌతికంగా ప్రభుత్వ బోధనా/జిల్లా ఆసుపత్రుల బ్లడ్ బ్యాంకులు (ఉస్మానియా, గాంధీ, నిమ్స్, MGM మొదలైనవి) & SBTC రక్త నిధి కేంద్రాలలో పొందవచ్చు."
+      },
+      "goRef": "Drugs and Cosmetics Act, 1940 (Part XII-B Blood Bank Rules) & National Blood Transfusion Council (NBTC) / Telangana SBTC Guidelines"
+    },
+    "employees-health-scheme-nehs": {
+      "kind": "welfare",
+      "fees": {
+        "en": "₹0 at point of cashless care (funded by monthly employee/trust contribution as notified by Govt.); ₹0 for Health Card application/download.",
+        "te": "నగదు రహిత చికిత్స సమయంలో ₹0 (ప్రభుత్వ నోటిఫికేషన్ ప్రకారం ఉద్యోగుల నెలవారీ/ట్రస్ట్ చందా ద్వారా నిధులు సమకూరుతాయి); హెల్త్ కార్డు దరఖాస్తు/డౌన్‌లోడ్ ₹0."
+      },
+      "howToPay": {
+        "en": "No direct payment at empaneled hospitals — monthly contributions are deducted via payroll/pension or administered via Employee Health Care Trust (EHCT); cashless bills are settled directly by RAHCT.",
+        "te": "ఎంప్యానెల్ ఆసుపత్రులలో నేరుగా చెల్లించనవసరం లేదు — నెలవారీ చందా జీతం/పెన్షన్ నుండి మినహాయించబడుతుంది లేదా EHCT ద్వారా నిర్వహిస్తారు; బిల్లులను RAHCT నేరుగా చెల్లిస్తుంది."
+      },
+      "whereToAvail": {
+        "en": "Online at nehs.telangana.gov.in (Employees) and jhs.telangana.gov.in (Accredited Journalists); physically at Government Employee Wellness Centres (EWC) and empaneled hospitals across Telangana via DDO/Pension/I&PR verification.",
+        "te": "nehs.telangana.gov.in (ప్రభుత్వ ఉద్యోగులు) మరియు jhs.telangana.gov.in (అక్రిడిటెడ్ జర్నలిస్టులు) పోర్టళ్లలో ఆన్‌లైన్‌లో; భౌతికంగా ప్రభుత్వ ఉద్యోగుల వెల్‌నెస్ సెంటర్లు (EWC) & ఎంప్యానెల్ ఆసుపత్రులలో పొందవచ్చు."
+      },
+      "goRef": "G.O.Ms.No. 174 HM&FW (M2) Dept., dt. 01-11-2013 & Subsequent NEHS / JHS Operational Orders"
+    }
+  },
+  "items": [
+    {
+      "id": "jsy-mch-nutrition-kits",
+      "deptId": "health",
+      "kind": "welfare",
+      "opportunitySector": null,
+      "category": "health",
+      "subcategoryId": "maternal-child-health",
+      "officeType": "hospital",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "Janani Suraksha Yojana (JSY), MCH / KCR Kits & Maternal Nutrition Kits",
+        "te": "జననీ సురక్ష యోజన (JSY), MCH / KCR కిట్లు & గర్భిణీ పోషకాహార కిట్లు"
+      },
+      "summary": {
+        "en": "Cashless institutional delivery in government hospitals with JSY cash assistance, state MCH/KCR Kit financial support (₹12,000 for baby boy / ₹13,000 for baby girl) plus 16-item baby care kit, and maternal Nutrition Kits during antenatal check-ups to combat anemia.",
+        "te": "ప్రభుత్వ ఆసుపత్రులలో ఉచిత ప్రసవంతో పాటు JSY నగదు సహాయం, రాష్ట్ర MCH/KCR కిట్ ఆర్థిక సహాయం (మగ బిడ్డకు ₹12,000 / ఆడ బిడ్డకు ₹13,000) మరియు 16 రకాల శిశు సంరక్షణ వస్తువుల కిట్, అలాగే రక్తహీనత నివారణకు గర్భిణీ పోషకాహార కిట్లు అందిస్తారు."
+      },
+      "facts": {
+        "en": [
+          { "label": "Fee / Subsidy", "value": "₹0 Fee · ₹12,000–₹13,000 State DBT + JSY Incentive" },
+          { "label": "Benefit / Scope", "value": "Free delivery, 16-item Baby Kit & 2 Nutrition Kits" },
+          { "label": "Apply Mode", "value": "ASHA / ANM / Govt Hospital Registration" },
+          { "label": "Helpline / SLA", "value": "104 / 102 · DBT in 3–4 installments" }
+        ],
+        "te": [
+          { "label": "ఫీజు / రాయితీ", "value": "₹0 ఫీజు · ₹12,000–₹13,000 రాష్ట్ర DBT + JSY సహాయం" },
+          { "label": "ప్రయోజనం", "value": "ఉచిత ప్రసవం, 16 వస్తువుల బేబీ కిట్ & 2 పోషకాహార కిట్లు" },
+          { "label": "దరఖాస్తు విధానం", "value": "ASHA / ANM / ప్రభుత్వ ఆసుపత్రి నమోదు" },
+          { "label": "హెల్ప్‌లైన్ / గడువు", "value": "104 / 102 · 3–4 విడతల్లో DBT" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "All pregnant women in Telangana delivering at Government Hospitals (PHC, CHC, Area, District, or Teaching Hospitals) qualify for free delivery, JSY institutional delivery support, and state MCH/Nutrition Kit benefits (up to 2 live births for state cash incentive).",
+          "JSY cash benefit applies to pregnant women delivering in government or JSY-accredited institutions (BPL/SC/ST priority in High Performing States criteria).",
+          "Maternal Nutrition Kits (targeting anemia) are distributed during the 2nd antenatal check-up (14–26 weeks) and 3rd antenatal check-up (27–34 weeks) at government health centres.",
+          "Required documents: Aadhaar Card, Mother & Child Protection (MCP) Card, Aadhaar-seeded active Bank Passbook, White Ration Card (if applicable), and hospital delivery/birth certificate."
+        ],
+        "te": [
+          "తెలంగాణలోని ప్రభుత్వ ఆసుపత్రులలో (PHC, CHC, ఏరియా, జిల్లా లేదా బోధనా ఆసుపత్రులు) ప్రసవించే గర్భిణీలందరూ ఉచిత ప్రసవం, JSY ప్రోత్సాహకం మరియు రాష్ట్ర MCH/పోషకాహార కిట్ ప్రయోజనాలకు అర్హులు (రాష్ట్ర నగదు ప్రోత్సాహకం గరిష్టంగా ఇద్దరు పిల్లల వరకు).",
+          "JSY నగదు ప్రయోజనం ప్రభుత్వ లేదా JSY-గుర్తింపు పొందిన ఆసుపత్రులలో ప్రసవించే అర్హులైన (BPL/SC/ST) గర్భిణీలకు వర్తిస్తుంది.",
+          "రక్తహీనత నివారణకు గర్భిణీ పోషకాహార కిట్లను 2వ ANC పరీక్ష (14–26 వారాలు) మరియు 3వ ANC పరీక్ష (27–34 వారాలు) సమయంలో ప్రభుత్వ ఆరోగ్య కేంద్రాలలో అందిస్తారు.",
+          "అవసరమైన పత్రాలు: ఆధార్ కార్డు, తల్లి & శిశు సంరక్షణ (MCP) కార్డు, ఆధార్ లింక్ అయిన బ్యాంకు ఖాతా పాస్‌బుక్, తెల్ల రేషన్ కార్డు (ఉంటే), మరియు ఆసుపత్రి జనన ధృవపత్రం."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Step 1: Register pregnancy early (within first 12 weeks) with your local ASHA worker, Anganwadi Centre, or nearest Government PHC/Basti/Palle Dawakhana to receive your MCP Card.",
+          "Step 2: Complete regular Antenatal Care (ANC) check-ups at the government facility; collect Maternal Nutrition Kits during the 2nd (14–26 weeks) and 3rd (27–34 weeks) ANC visits.",
+          "Step 3: Use free 102 Amma Vodi ambulance for institutional delivery at any Government Hospital; submit Aadhaar and Aadhaar-seeded bank details to the hospital data-entry/ANM desk.",
+          "Step 4: Receive the 16-item MCH/Baby Kit upon discharge and track JSY/MCH DBT installments credited directly to the mother's bank account (note: physical kit stock & DBT release schedules vary by district availability)."
+        ],
+        "te": [
+          "దశ 1: గర్భం దాల్చిన మొదటి 12 వారాలలోపు మీ స్థానిక ఆశా వర్కర్, అంగన్‌వాడీ కేంద్రం లేదా సమీప ప్రభుత్వ PHC/బస్తీ/పల్లె దవాఖానాలో నమోదు చేసుకుని MCP కార్డు పొందండి.",
+          "దశ 2: ప్రభుత్వ ఆరోగ్య కేంద్రంలో క్రమం తప్పకుండా ANC తనిఖీలు చేయించుకోండి; 2వ (14–26 వారాలు) మరియు 3వ (27–34 వారాలు) పరీక్షల వద్ద గర్భిణీ పోషకాహార కిట్లు తీసుకోండి.",
+          "దశ 3: ప్రభుత్వ ఆసుపత్రిలో ప్రసవం కోసం ఉచిత 102 అమ్మ ఒడి అంబులెన్స్ ఉపయోగించండి; ఆసుపత్రి డెస్క్/ANM వద్ద ఆధార్ & బ్యాంకు ఖాతా వివరాలు ఇవ్వండి.",
+          "దశ 4: డిశ్చార్జ్ సమయంలో 16 వస్తువుల MCH/బేబీ కిట్ పొందండి మరియు తల్లి బ్యాంకు ఖాతాలోకి నేరుగా జమయ్యే JSY/MCH DBT విడతలను ట్రాక్ చేయండి (గమనిక: జిల్లాల వారీగా కిట్ల నిల్వ & విడుదల సమయాలు మారవచ్చు)."
+        ]
+      },
+      "fees": {
+        "en": "₹0 (Free) — No application fee, hospital delivery charge, or kit fee; cash benefits are paid directly to the mother's bank account.",
+        "te": "₹0 (ఉచితం) — దరఖాస్తు ఫీజు, ప్రసవ ఛార్జీలు లేదా కిట్ రుసుము ఏమీ లేదు; నగదు సహాయం నేరుగా తల్లి బ్యాంకు ఖాతాలో జమ అవుతుంది."
+      },
+      "howToPay": {
+        "en": "No payment required — cash assistance under JSY and MCH/KCR Kit is credited directly via Direct Benefit Transfer (DBT) into the mother's Aadhaar-linked bank account.",
+        "te": "ఎలాంటి చెల్లింపు అవసరం లేదు — JSY మరియు MCH/KCR కిట్ ఆర్థిక సహాయం డైరెక్ట్ బెనిఫిట్ ట్రాన్స్‌ఫర్ (DBT) ద్వారా తల్లి ఆధార్-లింక్డ్ బ్యాంకు ఖాతాలోకి నేరుగా జమ అవుతుంది."
+      },
+      "whereToAvail": {
+        "en": "Registration & kits at Anganwadi Centres, Sub-Centres, Palle/Basti Dawakhanas, PHCs, Area Hospitals, and District/Teaching Maternity Hospitals; info at hmfw.telangana.gov.in and chfw.telangana.gov.in.",
+        "te": "అంగన్‌వాడీ కేంద్రాలు, సబ్-సెంటర్లు, పల్లె/బస్తీ దవాఖానాలు, PHCలు, ఏరియా ఆసుపత్రులు మరియు జిల్లా/బోధనా ప్రసూతి ఆసుపత్రులలో నమోదు & కిట్లు పొందవచ్చు; hmfw.telangana.gov.in & chfw.telangana.gov.in."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Component / Benefit", "Financial / Material Support", "Notes / Limit"],
+          "te": ["పథకం / అంశం", "ఆర్థిక / వస్తు సహాయం", "వివరాలు / పరిమితి"]
+        },
+        "rows": {
+          "en": [
+            ["State MCH / KCR Kit Cash (Baby Girl)", "₹13,000 DBT (plus 16-item baby kit)", "Up to 2 live births in govt hospitals; paid in installments"],
+            ["State MCH / KCR Kit Cash (Baby Boy)", "₹12,000 DBT (plus 16-item baby kit)", "Up to 2 live births in govt hospitals; paid in installments"],
+            ["Maternal Nutrition Kit (2 Kits)", "Nutrition Mix 1 kg, Dates 1 kg, Ghee 500g, 3 Iron Syrups, Chikki", "Issued during 2nd & 3rd ANC visits to prevent anemia"],
+            ["Janani Suraksha Yojana (JSY)", "₹600–₹700 (HPS) / ₹1,000–₹1,400 (LPS norms)", "Central NHM institutional delivery assistance for eligible mothers"]
+          ],
+          "te": [
+            ["రాష్ట్ర MCH / KCR కిట్ నగదు (ఆడ బిడ్డ)", "₹13,000 DBT (16 వస్తువుల బేబీ కిట్‌తో)", "ప్రభుత్వ ఆసుపత్రుల్లో 2 ప్రసవాల వరకు; విడతల్లో జమ"],
+            ["రాష్ట్ర MCH / KCR కిట్ నగదు (మగ బిడ్డ)", "₹12,000 DBT (16 వస్తువుల బేబీ కిట్‌తో)", "ప్రభుత్వ ఆసుపత్రుల్లో 2 ప్రసవాల వరకు; విడతల్లో జమ"],
+            ["గర్భిణీ పోషకాహార కిట్ (2 కిట్లు)", "పోషకాహార మిక్స్ 1 కేజీ, ఖర్జూరం 1 కేజీ, నెయ్యి 500గ్రా, 3 ఐరన్ సిరప్‌లు, చిక్కీ", "రక్తహీనత నివారణకు 2వ & 3వ ANC పరీక్షల వద్ద అందజేత"],
+            ["జననీ సురక్ష యోజన (JSY)", "₹600–₹700 (HPS) / ₹1,000–₹1,400 (LPS నిబంధనలు)", "అర్హులైన తల్లులకు కేంద్ర NHM సంస్థాగత ప్రసవ సహాయం"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Ensure your bank account is Aadhaar-seeded with NPCI DBT mapping enabled before delivery, and verify your MCP Card entries after every ANC visit so DBT installments are not delayed. Note that the former KCR Kit has been administratively transitioned to Mother and Child Health (MCH) Kits, and physical kit availability can vary by hospital supply.",
+        "te": "ప్రసవానికి ముందే మీ బ్యాంకు ఖాతాకు ఆధార్ & NPCI DBT లింక్ అయ్యేలా చూసుకోండి మరియు ప్రతి ANC పరీక్ష తర్వాత MCP కార్డులో వివరాలు నమోదయ్యాయో లేదో తనిఖీ చేసుకోండి. గతంలోని KCR కిట్ పథకం పరిపాలనా పరంగా మదర్ అండ్ చైల్డ్ హెల్త్ (MCH) కిట్‌గా మారినందున ఆసుపత్రిలో నిల్వ అందుబాటును ముందే నిర్ధారించుకోండి."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": {
+            "en": "HM&FW Telangana — Maternal & Child Health / MCH Kit Programs",
+            "te": "HM&FW తెలంగాణ — మాతాశిశు ఆరోగ్య & MCH కిట్ పథకాలు"
+          },
+          "url": "https://hmfw.telangana.gov.in",
+          "goRef": "HM&FW Dept., Govt. of Telangana Maternal & Child Health (MCH / KCR Kit & Nutrition Kit) Guidelines",
+          "verify": {
+            "en": "Check official maternal health program notifications and district hospital facilities.",
+            "te": "అధికారిక మాతాశిశు ఆరోగ్య పథకాల ప్రకటనలు మరియు జిల్లా ఆసుపత్రుల వివరాలను చూడండి."
+          }
+        },
+        {
+          "type": "national",
+          "title": {
+            "en": "MyScheme / MoHFW — Janani Suraksha Yojana (JSY) & Maternal Nutrition Support",
+            "te": "MyScheme / MoHFW — జననీ సురక్ష యోజన (JSY) & పోషకాహార సహాయం"
+          },
+          "url": "https://myscheme.gov.in",
+          "goRef": "National Health Mission (NHM) — Janani Suraksha Yojana (JSY) Guidelines",
+          "verify": {
+            "en": "Verify central JSY eligibility norms, urban/rural cash slabs, and required documents.",
+            "te": "కేంద్ర JSY అర్హత నిబంధనలు, గ్రామీణ/పట్టణ నగదు వివరాలు మరియు అవసరమైన పత్రాలను తనిఖీ చేయండి."
+          }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "ayush-free-clinics-telangana",
+      "deptId": "health",
+      "kind": "service",
+      "opportunitySector": null,
+      "category": "health",
+      "subcategoryId": "ayush-clinics",
+      "officeType": "hospital",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "Free AYUSH Clinics, Hospitals & Wellness Centres (Ayurveda, Homeopathy, Unani, Yoga)",
+        "te": "ఉచిత ఆయుష్ క్లినిక్‌లు, ఆసుపత్రులు & వెల్‌నెస్ కేంద్రాలు (ఆయుర్వేదం, హోమియోపతి, యునాని, యోగా)"
+      },
+      "summary": {
+        "en": "Free outpatient consultations, traditional therapies (Panchakarma, Regimental Therapy, Naturopathy), yoga sessions, and dispensed AYUSH medicines across Government AYUSH Hospitals, Dispensaries, and Ayushman Arogya Mandirs (AYUSH) in Telangana.",
+        "te": "తెలంగాణలోని ప్రభుత్వ ఆయుష్ ఆసుపత్రులు, డిస్పెన్సరీలు మరియు ఆయుష్మాన్ ఆరోగ్య మందిరాలలో (AYUSH) ఉచిత వైద్య సంప్రదింపులు, పంచకర్మ/ప్రకృతి చికిత్సలు, యోగా శిక్షణ మరియు ఉచిత ఆయుష్ మందులు అందించబడతాయి."
+      },
+      "facts": {
+        "en": [
+          { "label": "Fee / Subsidy", "value": "₹0 (Free) OPD & Medicines at Govt AYUSH Centres" },
+          { "label": "Benefit / Scope", "value": "Ayurveda, Homeopathy, Unani, Yoga & Naturopathy" },
+          { "label": "Apply Mode", "value": "Walk-in OPD Registration at Govt AYUSH Centres" },
+          { "label": "Helpline / SLA", "value": "104 · Same-day OPD & medicine issue" }
+        ],
+        "te": [
+          { "label": "ఫీజు / రాయితీ", "value": "ప్రభుత్వ ఆయుష్ కేంద్రాలలో ₹0 (ఉచిత) OPD & మందులు" },
+          { "label": "ప్రయోజనం", "value": "ఆయుర్వేదం, హోమియోపతి, యునాని, యోగా & ప్రకృతి వైద్యం" },
+          { "label": "దరఖాస్తు విధానం", "value": "ప్రభుత్వ ఆయుష్ కేంద్రాలలో నేరుగా OPD నమోదు" },
+          { "label": "హెల్ప్‌లైన్ / గడువు", "value": "104 · అదే రోజు వైద్యం & మందులు" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "All residents of Telangana across all age groups and income categories are eligible for free outpatient consultations and medicines at Government AYUSH Dispensaries and Hospitals.",
+          "In-patient care and specialized Panchakarma, Unani, or Nature Cure therapies are available based on physician assessment at Government AYUSH Hospitals.",
+          "Private AYUSH clinics and hospitals seeking to operate legally must register under the Telangana Clinical Establishments Rules, 2022.",
+          "Required documents: Aadhaar Card or basic ID/phone number for OPD slip registration; past medical reports for chronic conditions."
+        ],
+        "te": [
+          "తెలంగాణలోని అన్ని వయసుల మరియు ఆదాయ వర్గాల పౌరులు ప్రభుత్వ ఆయుష్ డిస్పెన్సరీలు & ఆసుపత్రులలో ఉచిత OPD వైద్యం మరియు మందులకు అర్హులు.",
+          "ప్రభుత్వ ఆయుష్ ఆసుపత్రులలో వైద్యుల సిఫార్సు మేరకు ఇన్-పేషెంట్ చికిత్స మరియు పంచకర్మ, యునాని లేదా ప్రకృతి చికిత్సలు అందుబాటులో ఉంటాయి.",
+          "ప్రైవేట్ ఆయుష్ క్లినిక్‌లు చట్టబద్ధంగా పనిచేయడానికి తెలంగాణ క్లినికల్ ఎస్టాబ్లిష్‌మెంట్స్ నిబంధనలు, 2022 కింద నమోదు చేసుకోవాలి.",
+          "అవసరమైన పత్రాలు: OPD చీటీ కోసం ఆధార్ కార్డు లేదా ఫోన్ నంబర్; దీర్ఘకాలిక వ్యాధులకు పాత వైద్య నివేదికలు."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Step 1: Locate your nearest Government AYUSH Dispensary, Ayushman Arogya Mandir (AYUSH), or specialty Government AYUSH Hospital via ayush.telangana.gov.in.",
+          "Step 2: Visit during government OPD hours (typically 9:00 AM–2:00 PM / hospital schedule) and register at the OPD counter with your name and Aadhaar/mobile number.",
+          "Step 3: Consult the Ayurveda, Homeopathy, Unani, or Yoga & Naturopathy doctor and undergo clinical assessment.",
+          "Step 4: Collect prescribed medicines free of charge from the dispensary pharmacy counter or attend scheduled therapy/yoga sessions."
+        ],
+        "te": [
+          "దశ 1: ayush.telangana.gov.in ద్వారా మీ సమీప ప్రభుత్వ ఆయుష్ డిస్పెన్సరీ, ఆయుష్మాన్ ఆరోగ్య మందిర్ (AYUSH) లేదా ప్రభుత్వ ఆయుష్ ఆసుపత్రిని గుర్తించండి.",
+          "దశ 2: ప్రభుత్వ OPD వేళల్లో (సాధారణంగా ఉదయం 9:00–మధ్యాహ్నం 2:00 / ఆసుపత్రి సమయాలు) వెళ్లి ఆధార్/మొబైల్ నంబర్‌తో OPD కౌంటర్‌లో నమోదు చేసుకోండి.",
+          "దశ 3: ఆయుర్వేదం, హోమియోపతి, యునాని లేదా యోగా & ప్రకృతి వైద్య నిపుణుడిని కలిసి పరీక్ష చేయించుకోండి.",
+          "దశ 4: డిస్పెన్సరీ ఫార్మసీ కౌంటర్‌లో ఉచితంగా మందులు పొందండి లేదా సూచించిన యోగా/థెరపీ సెషన్లకు హాజరుకండి."
+        ]
+      },
+      "fees": {
+        "en": "₹0 (Free) for OPD consultation, yoga sessions, and essential medicines at Government AYUSH Dispensaries and Hospitals (nominal user charges apply only for select special inpatient rooms at Nature Cure/teaching hospitals if opted).",
+        "te": "ప్రభుత్వ ఆయుష్ డిస్పెన్సరీలు & ఆసుపత్రులలో OPD సంప్రదింపు, యోగా మరియు మందులకు ₹0 (ఉచితం) (నేచర్ క్యూర్/టీచింగ్ ఆసుపత్రుల్లో ప్రత్యేక పేయింగ్ రూమ్‌లు కోరుకుంటే మాత్రమే నామమాత్రపు ఛార్జీలు ఉంటాయి)."
+      },
+      "howToPay": {
+        "en": "No payment required at government AYUSH dispensaries and general OPDs; if opting for paid special inpatient wards at Government Nature Cure Hospital, pay at the hospital cash/UPI counter against an official receipt.",
+        "te": "ప్రభుత్వ ఆయుష్ డిస్పెన్సరీలు & సాధారణ OPDలలో చెల్లింపు అవసరం లేదు; ప్రభుత్వ నేచర్ క్యూర్ ఆసుపత్రిలో ప్రత్యేక వార్డు కోరుకుంటే ఆసుపత్రి కౌంటర్‌లో అధికారిక రసీదుతో చెల్లించాలి."
+      },
+      "whereToAvail": {
+        "en": "Online directory at ayush.telangana.gov.in; physically at Government Ayurvedic, Unani, Homeopathic & Nature Cure Hospitals (Erragadda, Charminar, Ramanthapur, Begumpet in Hyderabad), District AYUSH Wings, and Mandal/Urban AYUSH Dispensaries.",
+        "te": "ayush.telangana.gov.in లో ఆన్‌లైన్ జాబితా; భౌతికంగా హైదరాబాద్ (ఎర్రగడ్డ, చార్మినార్, రామంతాపూర్, బేగంపేట) లోని ప్రభుత్వ ఆయుర్వేద, యునాని, హోమియోపతి & నేచర్ క్యూర్ ఆసుపత్రులు, జిల్లా ఆయుష్ విభాగాలు మరియు మండల/పట్టణ ఆయుష్ డిస్పెన్సరీలలో పొందవచ్చు."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Service Type", "Fee", "Coverage / Notes"],
+          "te": ["సేవ రకం", "ఫీజు", "వివరాలు / పరిమితి"]
+        },
+        "rows": {
+          "en": [
+            ["AYUSH OPD Consultation & Medicines", "₹0 (Free)", "Available at Govt Ayurveda, Unani, Homeopathy & Yoga centres"],
+            ["Ayushman Arogya Mandir (AYUSH) Yoga", "₹0 (Free)", "Preventive wellness, lifestyle disorder & geriatric care"],
+            ["General Ward Inpatient / Panchakarma", "₹0 (Free)", "At Govt AYUSH Teaching Hospitals subject to bed availability"]
+          ],
+          "te": [
+            ["ఆయుష్ OPD సంప్రదింపు & మందులు", "₹0 (ఉచితం)", "ప్రభుత్వ ఆయుర్వేద, యునాని, హోమియోపతి & యోగా కేంద్రాలలో"],
+            ["ఆయుష్మాన్ ఆరోగ్య మందిర్ (ఆయుష్) యోగా", "₹0 (ఉచితం)", "జీవనశైలి వ్యాధుల నివారణ & వృద్ధుల సంరక్షణ"],
+            ["జనరల్ వార్డు ఇన్-పేషెంట్ / పంచకర్మ", "₹0 (ఉచితం)", "ప్రభుత్వ ఆయుష్ టీచింగ్ ఆసుపత్రుల్లో పడకల లభ్యత మేరకు"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Bring your regular allopathic prescriptions along so AYUSH doctors can check for drug interactions before starting herbal or homeopathic therapies; verify private AYUSH practitioners carry valid state registration.",
+        "te": "మీరు ఇప్పటికే వాడుతున్న అల్లోపతి మందుల చీటీలను వెంట తీసుకెళ్లండి, తద్వారా ఆయుష్ వైద్యులు సురక్షితమైన చికిత్సను సూచించగలరు; ప్రైవేట్ ఆయుష్ వైద్యులకు రాష్ట్ర రిజిస్ట్రేషన్ ఉందో లేదో నిర్ధారించుకోండి."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": {
+            "en": "Department of AYUSH, Government of Telangana",
+            "te": "ఆయుష్ శాఖ, తెలంగాణ ప్రభుత్వం"
+          },
+          "url": "https://ayush.telangana.gov.in",
+          "goRef": "National AYUSH Mission (NAM) & Dept. of AYUSH Telangana Clinical & Dispensary Guidelines",
+          "verify": {
+            "en": "Find district-wise Government AYUSH hospitals, dispensaries, and practitioner registration info.",
+            "te": "జిల్లా వారీ ప్రభుత్వ ఆయుష్ ఆసుపత్రులు, డిస్పెన్సరీలు మరియు వైద్యుల రిజిస్ట్రేషన్ వివరాలు చూడండి."
+          }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "jeevandan-organ-donation-registry",
+      "deptId": "health",
+      "kind": "service",
+      "opportunitySector": null,
+      "category": "health",
+      "subcategoryId": "organ-donation-transplant",
+      "officeType": "hospital",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "Telangana Jeevandan Organ Donation Pledge & Cadaver Transplant Registry",
+        "te": "తెలంగాణ జీవన్‌దాన్ అవయవ దాన ప్రతిజ్ఞ & కడవర్ ట్రాన్స్‌ప్లాంట్ రిజిస్ట్రీ"
+      },
+      "summary": {
+        "en": "Official state cadaveric organ donation and transparent waiting-list allocation program operated under NIMS, Hyderabad and HM&FW. Citizens can pledge organs online for free, while end-stage organ failure patients register on the transplant waiting list exclusively through licensed Jeevandan-network hospitals.",
+        "te": "నిమ్స్ (NIMS), హైదరాబాద్ మరియు వైద్య ఆరోగ్య శాఖ ఆధ్వర్యంలో నిర్వహించబడే అధికారిక రాష్ట్ర అవయవ దాన & పారదర్శక కేటాయింపు కార్యక్రమం. పౌరులు ఆన్‌లైన్‌లో ఉచితంగా అవయవ దాన ప్రతిజ్ఞ చేయవచ్చు; అవయవ మార్పిడి అవసరమైన రోగులు లైసెన్స్ పొందిన జీవన్‌దాన్ ఆసుపత్రుల ద్వారా వెయిటింగ్ లిస్టులో నమోదు చేసుకోవాలి."
+      },
+      "facts": {
+        "en": [
+          { "label": "Fee / Subsidy", "value": "₹0 Pledge & Registry · Up to ₹10L Transplant via Aarogyasri" },
+          { "label": "Benefit / Scope", "value": "Kidney, Liver, Heart, Lung, Pancreas & Cornea Allocation" },
+          { "label": "Apply Mode", "value": "Online (Donor Pledge) / Licensed Hospital (Recipient)" },
+          { "label": "Helpline / SLA", "value": "jeevandan.gov.in · Transparent Score-Based Queue" }
+        ],
+        "te": [
+          { "label": "ఫీజు / రాయితీ", "value": "ప్రతిజ్ఞ & రిజిస్ట్రీ ₹0 · ఆరోగ్యశ్రీ కింద ₹10 లక్షల వరకు మార్పిడి" },
+          { "label": "ప్రయోజనం", "value": "కిడ్నీ, లివర్, గుండె, ఊపిరితిత్తులు, క్లోమం & కార్నియా కేటాయింపు" },
+          { "label": "దరఖాస్తు విధానం", "value": "ఆన్‌లైన్ (దాత ప్రతిజ్ఞ) / లైసెన్స్‌డ్ ఆసుపత్రి (రోగి నమోదు)" },
+          { "label": "హెల్ప్‌లైన్ / గడువు", "value": "jeevandan.gov.in · పారదర్శక స్కోర్ ఆధారిత వరుస" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Organ Donor Pledge: Any resident aged 18+ can pledge organs voluntarily online (family consent is still legally required at the time of brain-stem death).",
+          "Organ Recipient Registration: Patients with diagnosed end-stage organ failure (kidney, liver, heart, lung, etc.) must be medically evaluated and registered by a Jeevandan-empanelled transplant hospital—patients cannot self-register directly.",
+          "Required documents (Recipient): Clinical workup, blood group/HLA reports, Aadhaar Card, and Telangana/patient domicile details submitted by the treating transplant surgeon/hospital.",
+          "Required documents (Donor Pledge): Aadhaar/ID details, photo, and witness/next-of-kin contact details."
+        ],
+        "te": [
+          "అవయవ దాన ప్రతిజ్ఞ: 18 ఏళ్లు నిండిన ఎవరైనా ఆన్‌లైన్‌లో స్వచ్ఛందంగా అవయవ దాన ప్రతిజ్ఞ చేయవచ్చు (బ్రెయిన్-స్టెమ్ డెత్ సమయంలో కుటుంబ సభ్యుల సమ్మతి తప్పనిసరి).",
+          "అవయవ గ్రహీత నమోదు: చివరి దశ అవయవ వైఫల్యం ఉన్న రోగులను జీవన్‌దాన్ అనుమతి పొందిన ట్రాన్స్‌ప్లాంట్ ఆసుపత్రి వైద్య పరీక్షల తర్వాత మాత్రమే వెయిటింగ్ లిస్టులో నమోదు చేస్తుంది — రోగులు నేరుగా స్వయంగా నమోదు చేసుకోలేరు.",
+          "అవసరమైన పత్రాలు (రోగి): వైద్య నివేదికలు, బ్లడ్ గ్రూప్/HLA రిపోర్టులు, ఆధార్ కార్డు మరియు చికిత్స చేసే ఆసుపత్రి ధృవీకరణ.",
+          "అవసరమైన పత్రాలు (దాత ప్రతిజ్ఞ): ఆధార్/గుర్తింపు వివరాలు, ఫోటో మరియు కుటుంబ సాక్షి వివరాలు."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Step 1 (Donor Pledge): Visit jeevandan.gov.in, fill out the online Organ Donation Pledge Form (Form-7 equivalent), download your Donor Card, and inform your family members.",
+          "Step 2 (Recipient Registration): Consult a Jeevandan-licensed Government (such as NIMS, Osmania, Gandhi) or authorized private transplant hospital for medical evaluation.",
+          "Step 3: The hospital transplant coordinator uploads your medical profile, blood group, and urgency score to the centralized Jeevandan Telangana waiting list.",
+          "Step 4: Whenever a compatible brain-dead donor organ becomes available, Jeevandan allocates it strictly by standardized medical priority/waiting-time criteria; eligible White Ration Card holders can avail cashless transplant surgery up to ₹10 lakh under Rajiv Aarogyasri."
+        ],
+        "te": [
+          "దశ 1 (దాత ప్రతిజ్ఞ): jeevandan.gov.in లో ఆన్‌లైన్ ఆర్గాన్ డొనేషన్ ప్లెడ్జ్ ఫారమ్ పూరించి డోనర్ కార్డును డౌన్‌లోడ్ చేసుకోండి మరియు మీ కుటుంబ సభ్యులకు తెలియజేయండి.",
+          "దశ 2 (రోగి నమోదు): వైద్య పరీక్షల కోసం జీవన్‌దాన్ లైసెన్స్ పొందిన ప్రభుత్వ (నిమ్స్, ఉస్మానియా, గాంధీ మొదలైనవి) లేదా గుర్తింపు పొందిన ప్రైవేట్ ట్రాన్స్‌ప్లాంట్ ఆసుపత్రిని సంప్రదించండి.",
+          "దశ 3: ఆసుపత్రి ట్రాన్స్‌ప్లాంట్ కోఆర్డినేటర్ మీ వైద్య వివరాలు, బ్లడ్ గ్రూప్ మరియు అత్యవసర స్కోరును జీవన్‌దాన్ తెలంగాణ సెంట్రల్ వెయిటింగ్ లిస్టులో అప్‌లోడ్ చేస్తారు.",
+          "దశ 4: సరిపోయే దాత అవయవం లభించినప్పుడు జీవన్‌దాన్ వైద్య ప్రాధాన్యత/వరుస క్రమం ప్రకారం పారదర్శకంగా కేటాయిస్తుంది; అర్హులైన తెల్ల రేషన్ కార్డుదారులు రాజీవ్ ఆరోగ్యశ్రీ కింద ₹10 లక్షల వరకు నగదు రహిత శస్త్రచికిత్స పొందవచ్చు."
+        ]
+      },
+      "fees": {
+        "en": "₹0 (Free) to pledge organs online or to be listed on the official Jeevandan state waiting list (note: hospital medical workup and surgery costs apply as per hospital tariff unless covered up to ₹10,00,000 under Rajiv Aarogyasri / NEHS).",
+        "te": "ఆన్‌లైన్‌లో అవయవ దాన ప్రతిజ్ఞ చేయడానికి మరియు జీవన్‌దాన్ రాష్ట్ర వెయిటింగ్ లిస్టులో నమోదు కావడానికి ₹0 (ఉచితం) (గమనిక: ఆసుపత్రి పరీక్షలు & శస్త్రచికిత్స ఖర్చులు రాజీవ్ ఆరోగ్యశ్రీ/NEHS కింద ₹10 లక్షల వరకు కవర్ కాకపోతే ఆసుపత్రి నిబంధనల ప్రకారం ఉంటాయి)."
+      },
+      "howToPay": {
+        "en": "No payment required to Jeevandan Trust — beware of any middlemen demanding money for organ priority or registration. Hospital charges (if non-Aarogyasri) are paid directly to the licensed hospital.",
+        "te": "జీవన్‌దాన్ ట్రస్ట్‌కు ఎలాంటి రుసుము చెల్లించనవసరం లేదు — అవయవ కేటాయింపులో ప్రాధాన్యత పేరుతో డబ్బులు అడిగే దళారులను నమ్మకండి. ఆరోగ్యశ్రీ వర్తించని ఆసుపత్రి ఖర్చులను నేరుగా ఆసుపత్రిలోనే చెల్లించాలి."
+      },
+      "whereToAvail": {
+        "en": "Online at jeevandan.gov.in; physically through Jeevandan State Office at NIMS (Punjagutta, Hyderabad) and licensed transplant centres across Telangana (NIMS, Osmania, Gandhi, and approved corporate transplant hospitals).",
+        "te": "jeevandan.gov.in లో ఆన్‌లైన్‌లో; భౌతికంగా నిమ్స్ (పంజాగుట్ట, హైదరాబాద్) లోని జీవన్‌దాన్ రాష్ట్ర కార్యాలయం మరియు తెలంగాణలోని లైసెన్స్ పొందిన ట్రాన్స్‌ప్లాంట్ ఆసుపత్రుల (నిమ్స్, ఉస్మానియా, గాంధీ & ఆమోదించబడిన ప్రైవేట్ ఆసుపత్రులు) ద్వారా పొందవచ్చు."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Service / Stage", "Fee", "Notes / Coverage"],
+          "te": ["సేవ / దశ", "ఫీజు", "వివరాలు / కవరేజ్"]
+        },
+        "rows": {
+          "en": [
+            ["Online Donor Organ Pledge Card", "₹0 (Free)", "Instant digital pledge card at jeevandan.gov.in"],
+            ["Jeevandan Cadaver Waiting-List Fee", "₹0 (Free)", "Registered via authorized transplant hospital only"],
+            ["Transplant Surgery (Aarogyasri BPL)", "₹0 (Cashless up to ₹10 lakh)", "Covered at empaneled govt/network transplant hospitals"]
+          ],
+          "te": [
+            ["ఆన్‌లైన్ అవయవ దాన ప్రతిజ్ఞ కార్డు", "₹0 (ఉచితం)", "jeevandan.gov.in లో తక్షణ డిజిటల్ కార్డు"],
+            ["జీవన్‌దాన్ కడవర్ వెయిటింగ్ లిస్ట్ ఫీజు", "₹0 (ఉచితం)", "అనుమతి పొందిన ట్రాన్స్‌ప్లాంట్ ఆసుపత్రి ద్వారా మాత్రమే"],
+            ["అవయవ మార్పిడి శస్త్రచికిత్స (ఆరోగ్యశ్రీ BPL)", "₹0 (₹10 లక్షల వరకు నగదు రహితం)", "ఎంప్యానెల్ ప్రభుత్వ/నెట్‌వర్క్ ఆసుపత్రులలో"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Jeevandan allocation is strictly centralized and score-based; never pay agents promising faster organ allocation. If you pledge your organs online, discuss your decision with your next of kin since family consent is required by law.",
+        "te": "జీవన్‌దాన్ అవయవ కేటాయింపు పూర్తిగా కేంద్రీకృత & స్కోర్ ఆధారితమైనది; త్వరగా అవయవం ఇప్పిస్తామని చెప్పే దళారులకు ఎప్పుడూ డబ్బులు ఇవ్వకండి. ఆన్‌లైన్‌లో ప్రతిజ్ఞ చేసిన తర్వాత మీ కుటుంబ సభ్యులకు తప్పనిసరిగా తెలియజేయండి."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": {
+            "en": "Jeevandan — Cadaveric Organ Transplantation Programme, Telangana",
+            "te": "జీవన్‌దాన్ — కడవరిక్ ఆర్గాన్ ట్రాన్స్‌ప్లాంటేషన్ ప్రోగ్రామ్, తెలంగాణ"
+          },
+          "url": "https://jeevandan.gov.in",
+          "goRef": "Transplantation of Human Organs and Tissues Act, 1994 & Jeevandan Telangana Trust Guidelines",
+          "verify": {
+            "en": "Pledge organs online, check licensed transplant hospitals, and view transparent organ allocation statistics.",
+            "te": "ఆన్‌లైన్‌లో అవయవ దాన ప్రతిజ్ఞ చేయండి, లైసెన్స్‌డ్ ఆసుపత్రులు మరియు అవయవ కేటాయింపు గణాంకాలను చూడండి."
+          }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "tele-manas-mental-health-14416",
+      "deptId": "health",
+      "kind": "service",
+      "opportunitySector": null,
+      "category": "health",
+      "subcategoryId": "mental-health-care",
+      "officeType": "hospital",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "Tele-MANAS (14416) 24x7 Mental Health Helpline & District Mental Health Care",
+        "te": "టెలీ-మానస్ (14416) 24x7 మానసిక ఆరోగ్య హెల్ప్‌లైన్ & జిల్లా మానసిక ఆరోగ్య సేవలు"
+      },
+      "summary": {
+        "en": "Free 24x7 confidential mental health counselling, psychological first aid, and video tele-psychiatry consultations (including e-prescriptions) by dialing toll-free 14416, backed by Telangana's Tele-MANAS Cell at IMH Erragadda and District Mental Health Program (DMHP) OPDs.",
+        "te": "టోల్-ఫ్రీ నంబర్ 14416 కు కాల్ చేయడం ద్వారా 24x7 ఉచిత మరియు గోప్యమైన మానసిక ఆరోగ్య కౌన్సెలింగ్, మానసిక ప్రథమ చికిత్స మరియు వీడియో టెలీ-సైకియాట్రీ (ఇ-ప్రిస్క్రిప్షన్‌తో సహా) సేవలు పొందవచ్చు; IMH ఎర్రగడ్డ మరియు జిల్లా మానసిక ఆరోగ్య కేంద్రాల (DMHP) సహకారం ఉంటుంది."
+      },
+      "facts": {
+        "en": [
+          { "label": "Fee / Subsidy", "value": "₹0 (Free) 24x7 Confidential Counselling & Care" },
+          { "label": "Benefit / Scope", "value": "Tier-1 Counselors, Tier-2 Psychiatrists & DMHP OPDs" },
+          { "label": "Apply Mode", "value": "Dial 14416 / 1800-89-14416 or Walk-in DMHP OPD" },
+          { "label": "Helpline / SLA", "value": "14416 (24x7) · Immediate tele-counselling" }
+        ],
+        "te": [
+          { "label": "ఫీజు / రాయితీ", "value": "₹0 (ఉచితం) 24x7 గోప్యమైన కౌన్సెలింగ్ & చికిత్స" },
+          { "label": "ప్రయోజనం", "value": "టైర్-1 కౌన్సెలర్లు, టైర్-2 సైకియాట్రిస్టులు & DMHP OPDలు" },
+          { "label": "దరఖాస్తు విధానం", "value": "14416 / 1800-89-14416 కు కాల్ లేదా DMHP OPD" },
+          { "label": "హెల్ప్‌లైన్ / గడువు", "value": "14416 (24x7) · తక్షణ టెలీ-కౌన్సెలింగ్" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Any resident in Telangana—students, working adults, elderly citizens, or family members—experiencing anxiety, depression, exam/work stress, sleep disorders, substance use concerns, or suicidal distress.",
+          "Available in Telugu, Hindi, Urdu, and English through trained Telangana Tele-MANAS counselors.",
+          "No income limit, ration card, or prior referral is required for calling 14416 or visiting DMHP outpatient clinics.",
+          "Required documents: None needed to call 14416; basic ID/phone number only if visiting District Hospital DMHP clinics or IMH Erragadda for in-person follow-up and free medicines."
+        ],
+        "te": [
+          "ఆందోళన, నిరాశ, పరీక్షల/పని ఒత్తిడి, నిద్రలేమి, వ్యసనాలు లేదా ఆత్మహత్య ఆలోచనలతో బాధపడుతున్న తెలంగాణలోని విద్యార్థులు, పెద్దలు, వృద్ధులు లేదా కుటుంబ సభ్యులందరూ అర్హులు.",
+          "తెలంగాణ టెలీ-మానస్ కౌన్సెలర్ల ద్వారా తెలుగు, హిందీ, ఉర్దూ మరియు ఇంగ్లీష్ భాషలలో సేవలు అందుబాటులో ఉంటాయి.",
+          "14416 కు కాల్ చేయడానికి లేదా DMHP OPDలలో చూపించుకోవడానికి ఆదాయ పరిమితి లేదా రేషన్ కార్డు అవసరం లేదు.",
+          "అవసరమైన పత్రాలు: 14416 కాల్ చేయడానికి ఎలాంటి పత్రాలు అవసరం లేదు; జిల్లా ఆసుపత్రి DMHP క్లినిక్ లేదా IMH ఎర్రగడ్డలో నేరుగా మందులు తీసుకోవడానికి ఫోన్ నంబర్/ఆధార్ సరిపోతుంది."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Step 1: Dial toll-free 14416 (or 1800-89-14416) at any hour, day or night, and choose your preferred language from the IVR menu.",
+          "Step 2 (Tier-1): Speak directly with a trained mental health counselor for immediate emotional support, stress management, and psychological first aid.",
+          "Step 3 (Tier-2): If clinical evaluation is needed, the counselor schedules a tele-consultation or video session with a specialist clinical psychologist or psychiatrist and shares an e-prescription.",
+          "Step 4 (In-Person Care): For severe or ongoing treatment, you are seamlessly linked to the nearest District Mental Health Program (DMHP) clinic at your District Hospital or the Institute of Mental Health (IMH), Erragadda, Hyderabad."
+        ],
+        "te": [
+          "దశ 1: పగలు లేదా రాత్రి ఎప్పుడైనా టోల్-ఫ్రీ నంబర్ 14416 (లేదా 1800-89-14416) కు కాల్ చేసి IVR మెనూలో మీ భాషను ఎంచుకోండి.",
+          "దశ 2 (టైర్-1): తక్షణ మానసిక ఊరట, ఒత్తిడి నివారణ మరియు ప్రథమ చికిత్స కోసం శిక్షణ పొందిన కౌన్సెలర్‌తో మాట్లాడండి.",
+          "దశ 3 (టైర్-2): వైద్య మూల్యాంకనం అవసరమైతే కౌన్సెలర్ క్లినికల్ సైకాలజిస్ట్ లేదా సైకియాట్రిస్ట్‌తో వీడియో కన్సల్టేషన్ ఏర్పాటు చేసి ఇ-ప్రిస్క్రిప్షన్ అందిస్తారు.",
+          "దశ 4 (నేరుగా చికిత్స): దీర్ఘకాలిక లేదా తీవ్రమైన సమస్యలకు మీ సమీప జిల్లా ఆసుపత్రి DMHP క్లినిక్ లేదా ఇన్‌స్టిట్యూట్ ఆఫ్ మెంటల్ హెల్త్ (IMH), ఎర్రగడ్డ, హైదరాబాద్‌కు అనుసంధానిస్తారు."
+        ]
+      },
+      "fees": {
+        "en": "₹0 (Free) — Toll-free helpline calls, tele-counselling, psychiatrist video consultations, and essential psychiatric medicines at DMHP / IMH government clinics are completely free.",
+        "te": "₹0 (ఉచితం) — టోల్-ఫ్రీ హెల్ప్‌లైన్ కాల్స్, టెలీ-కౌన్సెలింగ్, సైకియాట్రిస్ట్ వీడియో సంప్రదింపు మరియు DMHP / IMH ప్రభుత్వ క్లినిక్‌లలో మందులు పూర్తిగా ఉచితం."
+      },
+      "howToPay": {
+        "en": "No payment required — 100% free public mental health service under NHM and HM&FW Telangana.",
+        "te": "ఎలాంటి చెల్లింపు అవసరం లేదు — NHM మరియు తెలంగాణ వైద్య ఆరోగ్య శాఖ ఆధ్వర్యంలో 100% ఉచిత మానసిక ఆరోగ్య సేవ."
+      },
+      "whereToAvail": {
+        "en": "By phone at 14416 / 1800-89-14416 and online info via mohfw.gov.in / hmfw.telangana.gov.in; physically at the State Tele-MANAS Cell at Institute of Mental Health (IMH), Erragadda, Hyderabad, and DMHP Wings at District/Area Hospitals.",
+        "te": "ఫోన్ ద్వారా 14416 / 1800-89-14416 మరియు mohfw.gov.in / hmfw.telangana.gov.in; భౌతికంగా ఇన్‌స్టిట్యూట్ ఆఫ్ మెంటల్ హెల్త్ (IMH), ఎర్రగడ్డ, హైదరాబాద్ మరియు జిల్లా/ఏరియా ఆసుపత్రులలోని DMHP విభాగాలలో పొందవచ్చు."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Care Tier", "Fee", "Service Scope"],
+          "te": ["సేవా స్థాయి", "ఫీజు", "సేవా వివరాలు"]
+        },
+        "rows": {
+          "en": [
+            ["Tier-1 Helpline (14416)", "₹0 (Free)", "24x7 crisis support & counseling in Telugu/Hindi/Urdu/English"],
+            ["Tier-2 Tele-Psychiatry", "₹0 (Free)", "Video/audio session with psychiatrist/psychologist + e-prescription"],
+            ["Tier-3 In-Person (IMH / DMHP)", "₹0 (Free)", "District Hospital DMHP OPD, inpatient care & free medicines"]
+          ],
+          "te": [
+            ["టైర్-1 హెల్ప్‌లైన్ (14416)", "₹0 (ఉచితం)", "తెలుగు/హిందీ/ఉర్దూ/ఇంగ్లీష్‌లో 24x7 కౌన్సెలింగ్"],
+            ["టైర్-2 టెలీ-సైకియాట్రీ", "₹0 (ఉచితం)", "సైకియాట్రిస్ట్/సైకాలజిస్ట్ వీడియో కన్సల్టేషన్ + ఇ-ప్రిస్క్రిప్షన్"],
+            ["టైర్-3 ప్రత్యక్ష చికిత్స (IMH / DMHP)", "₹0 (ఉచితం)", "జిల్లా ఆసుపత్రి DMHP OPD, ఇన్-పేషెంట్ కేర్ & ఉచిత మందులు"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Tele-MANAS callers do not have to share full personal identity during initial Tier-1 crisis calls; call 14416 early for academic exam stress, postpartum distress, or caregiving burnout rather than waiting for an emergency.",
+        "te": "టెలీ-మానస్ టైర్-1 కౌన్సెలింగ్ కాల్‌లో మీ పూర్తి వ్యక్తిగత వివరాలను చెప్పాల్సిన అవసరం లేదు; అత్యవసర పరిస్థితి వచ్చేవరకు ఆగకుండా పరీక్షల ఒత్తిడి లేదా ఇతర మానసిక సమస్యల ప్రారంభంలోనే 14416 కు కాల్ చేయండి."
+      },
+      "sources": [
+        {
+          "type": "national",
+          "title": {
+            "en": "Ministry of Health & Family Welfare — Tele-MANAS (14416) National Tele-Mental Health Programme",
+            "te": "కేంద్ర ఆరోగ్య & కుటుంబ సంక్షేమ శాఖ — టెలీ-మానస్ (14416) జాతీయ మానసిక ఆరోగ్య కార్యక్రమం"
+          },
+          "url": "https://www.mohfw.gov.in",
+          "goRef": "National Tele Mental Health Programme (Tele-MANAS) Operational Guidelines & Mental Healthcare Act, 2017",
+          "verify": {
+            "en": "Verify official toll-free numbers (14416 / 1800-89-14416) and state Tele-MANAS cell directory.",
+            "te": "అధికారిక టోల్-ఫ్రీ నంబర్లు (14416 / 1800-89-14416) మరియు రాష్ట్ర టెలీ-మానస్ కేంద్రాల వివరాలను తనిఖీ చేయండి."
+          }
+        },
+        {
+          "type": "portal",
+          "title": {
+            "en": "HM&FW Telangana — Institute of Mental Health (IMH) & DMHP Services",
+            "te": "HM&FW తెలంగాణ — ఇన్‌స్టిట్యూట్ ఆఫ్ మెంటల్ హెల్త్ (IMH) & DMHP సేవలు"
+          },
+          "url": "https://hmfw.telangana.gov.in",
+          "goRef": "District Mental Health Programme (DMHP) Telangana Guidelines",
+          "verify": {
+            "en": "Check Telangana public mental health hospital locations and district clinical services.",
+            "te": "తెలంగాణ ప్రభుత్వ మానసిక ఆరోగ్య ఆసుపత్రులు మరియు జిల్లా స్థాయి వైద్య సేవల వివరాలను చూడండి."
+          }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "free-dialysis-kanti-velugu",
+      "deptId": "health",
+      "kind": "service",
+      "opportunitySector": null,
+      "category": "health",
+      "subcategoryId": "dialysis-eye-care",
+      "officeType": "hospital",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "Free Dialysis Centres & Kanti Velugu Eye Care / Free Spectacles",
+        "te": "ఉచిత డయాలసిస్ కేంద్రాలు & కంటి వెలుగు కంటి వైద్యం / ఉచిత కళ్లద్దాలు"
+      },
+      "summary": {
+        "en": "Free life-saving haemodialysis sessions for chronic kidney disease (CKD) patients at Government District/Area/Teaching Hospitals, alongside Kanti Velugu universal eye screening, free reading/prescription spectacles, and cataract/glaucoma surgery referrals.",
+        "te": "ప్రభుత్వ జిల్లా, ఏరియా మరియు బోధనా ఆసుపత్రులలో దీర్ఘకాలిక కిడ్నీ వ్యాధి (CKD) రోగులకు పూర్తిగా ఉచిత హిమోడయాలసిస్ సేవలు; అలాగే కంటి వెలుగు ద్వారా ఉచిత కంటి పరీక్షలు, ఉచిత రీడింగ్/దృష్టి కళ్లద్దాలు మరియు కంటిశుక్లం/గ్లకోమా శస్త్రచికిత్స రిఫరల్స్ అందిస్తారు."
+      },
+      "facts": {
+        "en": [
+          { "label": "Fee / Subsidy", "value": "₹0 (Free) Dialysis Sessions & Eye Spectacles" },
+          { "label": "Benefit / Scope", "value": "Haemodialysis + Eye Screening, Glasses & Referrals" },
+          { "label": "Apply Mode", "value": "Govt Hospital Nephrology Desk / Kanti Velugu Camp" },
+          { "label": "Helpline / SLA", "value": "104 · Scheduled dialysis / Camp spectacles" }
+        ],
+        "te": [
+          { "label": "ఫీజు / రాయితీ", "value": "₹0 (ఉచిత) డయాలసిస్ సెషన్లు & కళ్లద్దాలు" },
+          { "label": "ప్రయోజనం", "value": "హిమోడయాలసిస్ + కంటి పరీక్ష, కళ్లద్దాలు & శస్త్రచికిత్స రిఫరల్స్" },
+          { "label": "దరఖాస్తు విధానం", "value": "ప్రభుత్వ ఆసుపత్రి నెఫ్రాలజీ విభాగం / కంటి వెలుగు శిబిరం" },
+          { "label": "హెల్ప్‌లైన్ / గడువు", "value": "104 · షెడ్యూల్ ప్రకారం డయాలసిస్ / శిబిరంలో కళ్లద్దాలు" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Free Dialysis Centres: Any Telangana resident diagnosed with Chronic Kidney Disease (CKD) / End-Stage Renal Disease requiring maintenance haemodialysis, certified by a Government Nephrologist/Physician.",
+          "Kanti Velugu Eye Care: Universal coverage for all citizens across Telangana (no income or ration card restriction) during active Kanti Velugu camp drives or at District/CHC Ophthalmology OPDs.",
+          "Free cataract and major eye surgeries identified during screening are covered free at Government Hospitals or empaneled hospitals under Rajiv Aarogyasri / NPCB.",
+          "Required documents: Aadhaar Card, Nephrology diagnosis & viral marker test reports (HBsAg, Anti-HCV, HIV) for dialysis slot allotment; Aadhaar/mobile number for eye care."
+        ],
+        "te": [
+          "ఉచిత డయాలసిస్ కేంద్రాలు: దీర్ఘకాలిక కిడ్నీ వ్యాధితో (CKD) బాధపడుతూ క్రమం తప్పకుండా హిమోడయాలసిస్ అవసరమని ప్రభుత్వ నెఫ్రాలజిస్ట్/వైద్యుడు ధృవీకరించిన తెలంగాణ పౌరులందరూ అర్హులు.",
+          "కంటి వెలుగు కంటి వైద్యం: కంటి వెలుగు శిబిరాలు లేదా ప్రభుత్వ జిల్లా/CHC కంటి విభాగాలలో ఆదాయ లేదా రేషన్ కార్డు పరిమితి లేకుండా పౌరులందరూ ఉచిత పరీక్షలు & కళ్లద్దాలకు అర్హులు.",
+          "కంటి పరీక్షలో గుర్తించిన కంటిశుక్లం మరియు ఇతర పెద్ద కంటి శస్త్రచికిత్సలు ప్రభుత్వ ఆసుపత్రులు లేదా రాజీవ్ ఆరోగ్యశ్రీ ఎంప్యానెల్ ఆసుపత్రుల్లో ఉచితంగా చేస్తారు.",
+          "అవసరమైన పత్రాలు: డయాలసిస్ స్లాట్ కోసం ఆధార్ కార్డు, నెఫ్రాలజీ నివేదిక & వైరల్ మార్కర్ (HBsAg, Anti-HCV, HIV) పరీక్ష రిపోర్టులు; కంటి వైద్యం కోసం ఆధార్/మొబైల్ నంబర్."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Step 1 (Free Dialysis): Visit the Nephrology / Dialysis Unit at your nearest Government District, Area, or Teaching Hospital (e.g., NIMS, Osmania, Gandhi, or district single-use dialysis centres) with your CKD diagnosis and viral screening reports.",
+          "Step 2 (Dialysis Slot): The Medical Officer registers your profile on the hospital dialysis roster and assigns weekly haemodialysis session slots (typically 2–3 sessions/week) along with a single-use dialyzer.",
+          "Step 3 (Kanti Velugu / Eye Care): Attend your Ward/Gram Panchayat Kanti Velugu camp (when notified) or visit the nearest CHC/District Hospital Ophthalmology OPD for visual acuity testing, refraction, and eye drops.",
+          "Step 4: Collect free reading spectacles immediately on the spot or prescription spectacles/cataract surgery referral dates as advised by the ophthalmic team."
+        ],
+        "te": [
+          "దశ 1 (ఉచిత డయాలసిస్): మీ CKD వైద్య నివేదికలు మరియు వైరల్ స్క్రీనింగ్ రిపోర్టులతో సమీప ప్రభుత్వ జిల్లా, ఏరియా లేదా బోధనా ఆసుపత్రి (నిమ్స్, ఉస్మానియా, గాంధీ లేదా జిల్లా డయాలసిస్ కేంద్రం) డయాలసిస్ విభాగాన్ని సంప్రదించండి.",
+          "దశ 2 (స్లాట్ కేటాయింపు): మెడికల్ ఆఫీసర్ మీ వివరాలను నమోదు చేసి వారానికి అవసరమైన డయాలసిస్ స్లాట్లను (సాధారణంగా వారానికి 2–3 సెషన్లు) సింగిల్-యూజ్ డయలైజర్‌తో కేటాయిస్తారు.",
+          "దశ 3 (కంటి వెలుగు / కంటి వైద్యం): మీ వార్డు/గ్రామ పంచాయతీలో నిర్వహించే కంటి వెలుగు శిబిరానికి లేదా సమీప CHC/జిల్లా ఆసుపత్రి కంటి విభాగానికి వెళ్లి దృష్టి పరీక్ష చేయించుకోండి.",
+          "దశ 4: శిబిరంలోనే ఉచిత రీడింగ్ కళ్లద్దాలు పొందండి లేదా వైద్యుల సూచన మేరకు ప్రిస్క్రిప్షన్ కళ్లద్దాలు/కంటిశుక్లం శస్త్రచికిత్స తేదీని తీసుకోండి."
+        ]
+      },
+      "fees": {
+        "en": "₹0 (Free) — Haemodialysis sessions, single-use dialyzers, and Kanti Velugu eye screening, drops, and reading/prescription glasses are provided completely free of cost.",
+        "te": "₹0 (ఉచితం) — హిమోడయాలసిస్ సెషన్లు, సింగిల్-యూజ్ డయలైజర్లు మరియు కంటి వెలుగు కంటి పరీక్షలు, చుక్కల మందులు & కళ్లద్దాలు పూర్తిగా ఉచితంగా అందిస్తారు."
+      },
+      "howToPay": {
+        "en": "No payment required — dialysis infrastructure is funded by the State Government / Telangana Vaidya Vidhana Parishad (TVVP) & Aarogyasri, and Kanti Velugu is 100% state-funded.",
+        "te": "ఎలాంటి చెల్లింపు అవసరం లేదు — డయాలసిస్ కేంద్రాలు రాష్ట్ర ప్రభుత్వం / TVVP & ఆరోగ్యశ్రీ నిధులతో, కంటి వెలుగు 100% ప్రభుత్వ నిధులతో ఉచితంగా నిర్వహించబడతాయి."
+      },
+      "whereToAvail": {
+        "en": "Dialysis at 100+ Government District, Area & Teaching Hospital Dialysis Centres across Telangana; Eye care at Kanti Velugu Ward/Village camps and Govt Hospital Ophthalmology Units; info at hmfw.telangana.gov.in & chfw.telangana.gov.in.",
+        "te": "తెలంగాణ వ్యాప్తంగా 100+ ప్రభుత్వ జిల్లా, ఏరియా & బోధనా ఆసుపత్రులలోని డయాలసిస్ కేంద్రాలలో; కంటి వెలుగు శిబిరాలు & ప్రభుత్వ ఆసుపత్రుల కంటి విభాగాలలో పొందవచ్చు; hmfw.telangana.gov.in & chfw.telangana.gov.in."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Program", "Citizen Fee", "What Is Included"],
+          "te": ["కార్యక్రమం", "పౌరుల ఫీజు", "అందించే సేవలు"]
+        },
+        "rows": {
+          "en": [
+            ["Govt Free Dialysis Centres", "₹0 (Free)", "Single-use dialyzer, consumables & weekly haemodialysis sessions"],
+            ["Kanti Velugu Eye Screening", "₹0 (Free)", "Comprehensive eye check-up, vitamin/eye drops & reading glasses on spot"],
+            ["Prescription Glasses & Cataract Referral", "₹0 (Free)", "Custom spectacles delivery & free surgery linkage at Govt/Aarogyasri hospitals"]
+          ],
+          "te": [
+            ["ప్రభుత్వ ఉచిత డయాలసిస్ కేంద్రాలు", "₹0 (ఉచితం)", "సింగిల్-యూజ్ డయలైజర్, మందులు & వారాంతపు డయాలసిస్ సెషన్లు"],
+            ["కంటి వెలుగు కంటి పరీక్ష", "₹0 (ఉచితం)", "సమగ్ర కంటి పరీక్ష, చుక్కల మందులు & అక్కడికక్కడే రీడింగ్ కళ్లద్దాలు"],
+            ["ప్రిస్క్రిప్షన్ కళ్లద్దాలు & కంటిశుక్లం చికిత్స", "₹0 (ఉచితం)", "కళ్లద్దాల పంపిణీ & ప్రభుత్వ/ఆరోగ్యశ్రీ ఆసుపత్రులలో ఉచిత శస్త్రచికిత్స"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "CKD patients who also hold a White Ration Card can access Rajiv Aarogyasri dialysis sessions at empaneled private centres if slots at the nearest government hospital are full. Keep your viral marker tests updated every 3–6 months as required by dialysis protocols.",
+        "te": "సమీప ప్రభుత్వ ఆసుపత్రిలో డయాలసిస్ స్లాట్లు ఖాళీ లేకపోతే, తెల్ల రేషన్ కార్డు ఉన్న CKD రోగులు రాజీవ్ ఆరోగ్యశ్రీ కింద ఎంప్యానెల్ ప్రైవేట్ ఆసుపత్రులలో కూడా ఉచిత డయాలసిస్ పొందవచ్చు. డయాలసిస్ నిబంధనల ప్రకారం ప్రతి 3–6 నెలలకు వైరల్ మార్కర్ పరీక్షలు అప్‌డేట్ చేయించుకోండి."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": {
+            "en": "HM&FW Telangana — Free Dialysis Centres & Telangana Vaidya Vidhana Parishad",
+            "te": "HM&FW తెలంగాణ — ఉచిత డయాలసిస్ కేంద్రాలు & తెలంగాణ వైద్య విధాన పరిషత్"
+          },
+          "url": "https://hmfw.telangana.gov.in",
+          "goRef": "HM&FW Dept., Govt. of Telangana Single-Use Free Dialysis Expansion & TVVP Guidelines",
+          "verify": {
+            "en": "Check government hospital dialysis centre locations and TVVP secondary care services.",
+            "te": "ప్రభుత్వ ఆసుపత్రులలోని డయాలసిస్ కేంద్రాలు మరియు TVVP వైద్య సేవల వివరాలను చూడండి."
+          }
+        },
+        {
+          "type": "portal",
+          "title": {
+            "en": "CHFW Telangana — Kanti Velugu Universal Eye Care Program",
+            "te": "CHFW తెలంగాణ — కంటి వెలుగు సార్వత్రిక కంటి సంరక్షణ కార్యక్రమం"
+          },
+          "url": "http://chfw.telangana.gov.in",
+          "goRef": "Commissionerate of Health & Family Welfare (CHFW) — Kanti Velugu Operational Guidelines",
+          "verify": {
+            "en": "View Kanti Velugu camp guidelines, spectacle distribution reports, and eye care centres.",
+            "te": "కంటి వెలుగు శిబిరాల మార్గదర్శకాలు, కళ్లద్దాల పంపిణీ వివరాలు మరియు కంటి వైద్య కేంద్రాలను చూడండి."
+          }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "nikshay-poshan-tb-nutrition",
+      "deptId": "health",
+      "kind": "welfare",
+      "opportunitySector": null,
+      "category": "health",
+      "subcategoryId": "tb-nutrition-support",
+      "officeType": "hospital",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "TB Nikshay Poshan Yojana (₹1,000/Month Nutrition DBT) & Free DOTS Treatment",
+        "te": "TB నిక్షయ్ పోషణ్ యోజన (నెలకు ₹1,000 పోషకాహార DBT) & ఉచిత చికిత్స"
+      },
+      "summary": {
+        "en": "Monthly Direct Benefit Transfer (DBT) of ₹1,000/month (enhanced from ₹500/month) for nutritional support throughout the anti-TB treatment period, along with completely free TB diagnostic tests and NTEP DOTS medicines for all notified TB patients in Telangana.",
+        "te": "తెలంగాణలో నిక్షయ్ పోర్టల్‌లో నమోదైన TB (క్షయ) రోగులందరికీ చికిత్స కొనసాగినంత కాలం పోషకాహారం కోసం నెలకు ₹1,000 (గతంలోని ₹500 నుండి పెంచబడింది) నేరుగా బ్యాంకు ఖాతాలో DBT ద్వారా జమ చేస్తారు; దీనితో పాటు ఉచిత TB పరీక్షలు & DOTS మందులు ఇస్తారు."
+      },
+      "facts": {
+        "en": [
+          { "label": "Fee / Subsidy", "value": "₹0 Fee · ₹1,000/month Nutrition DBT" },
+          { "label": "Benefit / Scope", "value": "Cash DBT + Free CBNAAT/Sputum Tests & TB Drugs" },
+          { "label": "Apply Mode", "value": "Nikshay Portal Registration via Govt/Private Hospital" },
+          { "label": "Helpline / SLA", "value": "104 / District TB Centre · Monthly/Phase DBT" }
+        ],
+        "te": [
+          { "label": "ఫీజు / రాయితీ", "value": "₹0 ఫీజు · నెలకు ₹1,000 పోషకాహార DBT" },
+          { "label": "ప్రయోజనం", "value": "నగదు DBT + ఉచిత CBNAAT/కఫ పరీక్షలు & TB మందులు" },
+          { "label": "దరఖాస్తు విధానం", "value": "ప్రభుత్వ/ప్రైవేట్ ఆసుపత్రి ద్వారా నిక్షయ్ నమోదు" },
+          { "label": "హెల్ప్‌లైన్ / గడువు", "value": "104 / జిల్లా TB కేంద్రం · నెలవారీ/దశల వారీ DBT" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "All diagnosed Tuberculosis (TB) patients—pulmonary or extra-pulmonary, drug-sensitive or drug-resistant—notified from either public or private hospitals in Telangana on the official Nikshay portal.",
+          "No income limit, caste restriction, or ration card requirement applies.",
+          "For pediatric TB patients without an individual bank account, DBT can be credited to the Aadhaar-verified bank account of a parent or legal guardian.",
+          "Required documents: Aadhaar Card, TB diagnosis/notification record, and active Bank Account Passbook (IFSC & account number) mapped on Nikshay."
+        ],
+        "te": [
+          "తెలంగాణలోని ప్రభుత్వ లేదా ప్రైవేట్ ఆసుపత్రులలో TB (క్షయ) నిర్ధారణ అయ్యి అధికారిక నిక్షయ్ పోర్టల్‌లో నమోదైన రోగులందరూ (సాధారణ లేదా డ్రగ్-రెసిస్టెంట్ TB) అర్హులు.",
+          "ఆదాయ పరిమితి, కుల నిబంధన లేదా రేషన్ కార్డు అవసరం లేదు.",
+          "బ్యాంకు ఖాతా లేని చిన్న పిల్లల (పిడియాట్రిక్ TB) విషయంలో తల్లిదండ్రులు లేదా సంరక్షకుల ఆధార్-ధృవీకరించిన బ్యాంకు ఖాతాలో DBT జమ చేస్తారు.",
+          "అవసరమైన పత్రాలు: ఆధార్ కార్డు, TB నిర్ధారణ/నోటిఫికేషన్ వివరాలు మరియు నిక్షయ్ పోర్టల్‌లో లింక్ చేసిన బ్యాంకు ఖాతా పాస్‌బుక్ (IFSC & ఖాతా సంఖ్య)."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Step 1: Get tested for persistent cough (>2 weeks), fever, or weight loss free of cost at your nearest PHC, Basti/Palle Dawakhana, or District TB Centre (sputum microscopy / CBNAAT / Truenat).",
+          "Step 2: Upon positive diagnosis (at either a government or private clinic), ensure the doctor or Senior Treatment Supervisor (STS) notifies your case on the NTEP Nikshay Portal and issues your Nikshay ID.",
+          "Step 3: Submit your Aadhaar and bank account details to the STS / TB Health Visitor (TBHV) at the Tuberculosis Unit (TU) for PFMS bank validation.",
+          "Step 4: Collect free NTEP anti-TB drugs regularly and receive ₹1,000/month DBT directly into your bank account throughout your treatment duration (typically 6+ months, extended if treatment continues)."
+        ],
+        "te": [
+          "దశ 1: రెండు వారాలకు మించి దగ్గు, జ్వరం లేదా బరువు తగ్గడం వంటి లక్షణాలు ఉంటే సమీప PHC, బస్తీ/పల్లె దవాఖానా లేదా జిల్లా TB కేంద్రంలో ఉచితంగా (కఫ పరీక్ష / CBNAAT / Truenat) పరీక్ష చేయించుకోండి.",
+          "దశ 2: ప్రభుత్వ లేదా ప్రైవేట్ ఆసుపత్రిలో TB నిర్ధారణ అయిన తర్వాత డాక్టర్ లేదా సీనియర్ ట్రీట్‌మెంట్ సూపర్‌వైజర్ (STS) ద్వారా NTEP నిక్షయ్ పోర్టల్‌లో మీ పేరు నమోదు చేయించి నిక్షయ్ ID పొందండి.",
+          "దశ 3: PFMS బ్యాంకు ధృవీకరణ కోసం ట్యూబర్‌క్యులోసిస్ యూనిట్ (TU) లోని STS / TB హెల్త్ విజిటర్ వద్ద మీ ఆధార్ మరియు బ్యాంకు ఖాతా వివరాలు ఇవ్వండి.",
+          "దశ 4: క్రమం తప్పకుండా ఉచిత NTEP TB మందులు తీసుకుంటూ చికిత్స కొనసాగినంత కాలం (సాధారణంగా 6 నెలలు లేదా అంతకంటే ఎక్కువ) నెలకు ₹1,000 DBT నేరుగా మీ బ్యాంకు ఖాతాలో పొందండి."
+        ]
+      },
+      "fees": {
+        "en": "₹0 (Free) — All TB diagnostics, full course of anti-TB medicines, and Nikshay registration are completely free.",
+        "te": "₹0 (ఉచితం) — అన్ని TB పరీక్షలు, పూర్తి కోర్సు మందులు మరియు నిక్షయ్ నమోదు పూర్తిగా ఉచితం."
+      },
+      "howToPay": {
+        "en": "No payment required — ₹1,000/month nutritional incentive is credited directly to the patient's verified bank account via PFMS Direct Benefit Transfer (DBT).",
+        "te": "ఎలాంటి చెల్లింపు అవసరం లేదు — నెలకు ₹1,000 పోషకాహార ప్రోత్సాహకం PFMS డైరెక్ట్ బెనిఫిట్ ట్రాన్స్‌ఫర్ (DBT) ద్వారా రోగి బ్యాంకు ఖాతాలోకి నేరుగా జమ అవుతుంది."
+      },
+      "whereToAvail": {
+        "en": "Online tracking at ntep.in (NTEP / Nikshay); physically at all Government PHCs, Basti/Palle Dawakhanas, District TB Centres (DTC), and Tuberculosis Units (TU) across Telangana, or via any private hospital notifying on Nikshay.",
+        "te": "ntep.in (NTEP / నిక్షయ్) పోర్టల్‌లో ఆన్‌లైన్ వివరాలు; భౌతికంగా తెలంగాణలోని అన్ని ప్రభుత్వ PHCలు, బస్తీ/పల్లె దవాఖానాలు, జిల్లా TB కేంద్రాలు (DTC), ట్యూబర్‌క్యులోసిస్ యూనిట్లు (TU) మరియు నిక్షయ్‌లో నమోదు చేసే ప్రైవేట్ ఆసుపత్రులలో పొందవచ్చు."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Support Component", "Amount / Cost", "Duration & Delivery"],
+          "te": ["సహాయ విభాగం", "మొత్తం / ఫీజు", "వ్యవధి & విధానం"]
+        },
+        "rows": {
+          "en": [
+            ["Nikshay Poshan Yojana DBT", "₹1,000 / month (enhanced from ₹500)", "Credited via PFMS DBT for full treatment duration"],
+            ["TB Diagnostics (CBNAAT / Truenat / Sputum)", "₹0 (Free)", "Available at Govt PHCs, T-Diagnostics & District TB Centres"],
+            ["NTEP DOTS Anti-TB Medicines", "₹0 (Free)", "Full regimen provided free through Govt & Nikshay-linked centres"]
+          ],
+          "te": [
+            ["నిక్షయ్ పోషణ్ యోజన DBT", "నెలకు ₹1,000 (₹500 నుండి పెంచబడింది)", "పూర్తి చికిత్స కాలం పాటు PFMS DBT ద్వారా జమ"],
+            ["TB నిర్ధారణ పరీక్షలు (CBNAAT/Truenat/కఫం)", "₹0 (ఉచితం)", "ప్రభుత్వ PHCలు, T-డయాగ్నస్టిక్స్ & జిల్లా TB కేంద్రాలలో"],
+            ["NTEP DOTS TB మందులు", "₹0 (ఉచితం)", "ప్రభుత్వ & నిక్షయ్ అనుసంధానిత కేంద్రాలలో పూర్తి కోర్సు ఉచితం"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Even if you take treatment at a private doctor/hospital, ask for your Nikshay ID so you don't miss the ₹1,000/month nutrition DBT and free medicine linkage; ensure your bank account is active and not dormant so PFMS transfers do not bounce.",
+        "te": "మీరు ప్రైవేట్ డాక్టర్/ఆసుపత్రిలో చికిత్స తీసుకుంటున్నా సరే, నెలకు ₹1,000 పోషకాహార DBT & ఉచిత మందుల ప్రయోజనం కోల్పోకుండా ఉండటానికి మీ నిక్షయ్ IDని తప్పనిసరిగా అడిగి తీసుకోండి; PFMS నగదు ఆగకుండా బ్యాంకు ఖాతా యాక్టివ్‌గా ఉండేలా చూసుకోండి."
+      },
+      "sources": [
+        {
+          "type": "national",
+          "title": {
+            "en": "National Tuberculosis Elimination Programme (NTEP) — Nikshay Poshan Yojana",
+            "te": "జాతీయ క్షయ నిర్మూలన కార్యక్రమం (NTEP) — నిక్షయ్ పోషణ్ యోజన"
+          },
+          "url": "https://ntep.in",
+          "goRef": "MoHFW / NTEP Nikshay Poshan Yojana Guidelines (Enhanced to ₹1,000/month DBT)",
+          "verify": {
+            "en": "Verify TB patient DBT nutrition guidelines, NTEP treatment protocols, and District TB Officer contacts.",
+            "te": "TB రోగుల DBT పోషకాహార మార్గదర్శకాలు, చికిత్స నియమాలు మరియు జిల్లా TB అధికారి వివరాలను చూడండి."
+          }
+        },
+        {
+          "type": "national",
+          "title": {
+            "en": "Ministry of Health & Family Welfare (MoHFW) — TB Elimination & Nikshay Portal",
+            "te": "కేంద్ర ఆరోగ్య & కుటుంబ సంక్షేమ శాఖ — TB నిర్మూలన & నిక్షయ్ పోర్టల్"
+          },
+          "url": "https://www.mohfw.gov.in",
+          "goRef": "National Health Mission (NHM) — NTEP Nutritional Support Scheme",
+          "verify": {
+            "en": "Check official central circulars confirming ₹1,000/month enhancement and free diagnostics.",
+            "te": "నెలకు ₹1,000 పెంపు మరియు ఉచిత పరీక్షలకు సంబంధించిన అధికారిక కేంద్ర ప్రభుత్వ ఉత్తర్వులను చూడండి."
+          }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "clinical-establishment-pharmacy-licence",
+      "deptId": "health",
+      "kind": "service",
+      "opportunitySector": null,
+      "category": "business-commerce",
+      "subcategoryId": "medical-pharmacy-licensing",
+      "officeType": "labour-business",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "Clinical Establishment Registration & Retail/Wholesale Pharmacy Licence (DCA ODLS)",
+        "te": "క్లినికల్ ఎస్టాబ్లిష్‌మెంట్ రిజిస్ట్రేషన్ & రిటైల్/హోల్‌సేల్ ఫార్మసీ లైసెన్స్ (DCA ODLS)"
+      },
+      "summary": {
+        "en": "Mandatory statutory registration for private clinics, diagnostic labs, polyclinics, AYUSH clinics, and hospitals under the Telangana Clinical Establishments Rules, 2022, plus online retail (Form 20/21) and wholesale (Form 20B/21B) drug sales licensing through the Drugs Control Administration (ODLS).",
+        "te": "తెలంగాణ క్లినికల్ ఎస్టాబ్లిష్‌మెంట్స్ నిబంధనలు, 2022 కింద ప్రైవేట్ క్లినిక్‌లు, డయాగ్నస్టిక్ ల్యాబ్‌లు, ఆయుష్ క్లినిక్‌లు మరియు ఆసుపత్రుల తప్పనిసరి రిజిస్ట్రేషన్; అలాగే DCA ఆన్‌లైన్ పోర్టల్ (ODLS) ద్వారా రిటైల్ (ఫారమ్ 20/21) & హోల్‌సేల్ (ఫారమ్ 20B/21B) మందుల దుకాణాల లైసెన్సింగ్."
+      },
+      "facts": {
+        "en": [
+          { "label": "Fee / Subsidy", "value": "DCA Pharmacy: ₹1,500/Form (₹3,000 combined) · CE: Tiered" },
+          { "label": "Benefit / Scope", "value": "Legal Clinic/Lab/Hospital & Pharmacy Operation" },
+          { "label": "Apply Mode", "value": "Online (clinicalestablishments / odls.telangana.gov.in)" },
+          { "label": "Helpline / SLA", "value": "DM&HO / Area Drug Inspector Inspection" }
+        ],
+        "te": [
+          { "label": "ఫీజు / రాయితీ", "value": "DCA ఫార్మసీ: ఫారమ్‌కు ₹1,500 (కలిపి ₹3,000) · CE: శ్లాబ్‌ల వారీగా" },
+          { "label": "ప్రయోజనం", "value": "చట్టబద్ధ క్లినిక్/ల్యాబ్/ఆసుపత్రి & మెడికల్ షాప్ నిర్వహణ" },
+          { "label": "దరఖాస్తు విధానం", "value": "ఆన్‌లైన్ (clinicalestablishments / odls.telangana.gov.in)" },
+          { "label": "హెల్ప్‌లైన్ / గడువు", "value": "DM&HO / ప్రాంతీయ డ్రగ్ ఇన్‌స్పెక్టర్ తనిఖీ" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Clinical Establishment Registration: Every private medical, dental, AYUSH, physiotherapy, diagnostic lab, imaging centre, or inpatient hospital in Telangana must register with the District Registering Authority (DM&HO); government establishments are fee-exempt.",
+          "Retail Pharmacy Licence (Form 20 & 21): Requires a Registered Pharmacist (registered with Telangana State Pharmacy Council), minimum shop floor area (typically ≥10 sq.m / 15 sq.m for retail-cum-wholesale), commercial premises proof, and cold-chain refrigerator.",
+          "Wholesale Pharmacy Licence (Form 20B & 21B): Requires a Registered Pharmacist or approved Competent Person (graduate with 1 year or 10+2/SSLC with 4 years drug sales experience) and adequate storage space.",
+          "Required documents: Ownership/rental deed, floor layout plan, Telangana Medical/AYUSH/Pharmacy Council registration certificate, refrigerator invoice (for Schedule C/C1), biomedical waste tie-up & fire/building clearances (for hospitals)."
+        ],
+        "te": [
+          "క్లినికల్ ఎస్టాబ్లిష్‌మెంట్ రిజిస్ట్రేషన్: తెలంగాణలోని ప్రతి ప్రైవేట్ మెడికల్, డెంటల్, ఆయుష్, ఫిజియోథెరపీ, డయాగ్నస్టిక్ ల్యాబ్, ఇమేజింగ్ సెంటర్ లేదా ఆసుపత్రి జిల్లా రిజిస్టరింగ్ అథారిటీ (DM&HO) వద్ద నమోదు చేసుకోవాలి; ప్రభుత్వ సంస్థలకు ఫీజు మినహాయింపు ఉంటుంది.",
+          "రిటైల్ ఫార్మసీ లైసెన్స్ (ఫారమ్ 20 & 21): తెలంగాణ స్టేట్ ఫార్మసీ కౌన్సిల్‌లో నమోదైన రిజిస్టర్డ్ ఫార్మసిస్ట్, కనీస షాప్ విస్తీర్ణం (సాధారణంగా ≥10 చ.మీ / రిటైల్-హోల్‌సేల్ కలిపి ≥15 చ.మీ), ప్రాంగణ పత్రాలు మరియు రిఫ్రిజిరేటర్ అవసరం.",
+          "హోల్‌సేల్ ఫార్మసీ లైసెన్స్ (ఫారమ్ 20B & 21B): రిజిస్టర్డ్ ఫార్మసిస్ట్ లేదా అర్హత గల కాంపిటెంట్ పర్సన్ (డిగ్రీ + 1 ఏడాది లేదా 10వ/12వ తరగతి + 4 ఏళ్ల అనుభవం) మరియు సరిపడా నిల్వ స్థలం ఉండాలి.",
+          "అవసరమైన పత్రాలు: ప్రాంగణ యజమాని/లీజు పత్రం, ఫ్లోర్ ప్లాన్, కౌన్సిల్ రిజిస్ట్రేషన్ సర్టిఫికెట్, ఫ్రిడ్జ్ బిల్లు (షెడ్యూల్ C/C1 కోసం), బయోమెడికల్ వేస్ట్ ఒప్పందం & ఆసుపత్రులకు ఫైర్/భవన అనుమతులు."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Step 1 (Clinical Establishment): Register at clinicalestablishments.telangana.gov.in, select establishment category (Solo Clinic, Polyclinic, Diagnostic Lab, Hospital by bed count) and area tier (Metro/Urban/Rural/Tribal), upload practitioner/facility documents, pay the prescribed fee, and obtain Provisional Registration followed by Permanent Registration after inspection.",
+          "Step 2 (Pharmacy Licence): Register as a new user on dca.telangana.gov.in / odls.telangana.gov.in and choose Sales Licence → Retail (Form 19 → Form 20 & 21) or Wholesale (Form 20B & 21B).",
+          "Step 3: Enter firm constitution, premises area, and Registered Pharmacist / Competent Person details; upload layout blueprint, rental/ownership deed, affidavit, and refrigerator purchase invoice.",
+          "Step 4: Pay the statutory fee online (₹1,500 per form; ₹3,000 for combined Form 20/21 or 20B/21B), complete physical verification by the assigned District Drug Inspector / DM&HO team, and download the digitally signed licence."
+        ],
+        "te": [
+          "దశ 1 (క్లినికల్ ఎస్టాబ్లిష్‌మెంట్): clinicalestablishments.telangana.gov.in లో నమోదు చేసుకుని సంస్థ రకం (క్లినిక్, పాలీక్లినిక్, ల్యాబ్, పడకల సంఖ్య ఆధారంగా ఆసుపత్రి) & ప్రాంతం (మెట్రో/పట్టణ/గ్రామీణ/గిరిజన) ఎంచుకొని పత్రాలు అప్‌లోడ్ చేసి ఫీజు చెల్లించాలి; ప్రాథమిక రిజిస్ట్రేషన్ తర్వాత తనిఖీ పూర్తయ్యాక శాశ్వత రిజిస్ట్రేషన్ పొందుతారు.",
+          "దశ 2 (ఫార్మసీ లైసెన్స్): dca.telangana.gov.in / odls.telangana.gov.in లో కొత్త యూజర్‌గా నమోదు చేసుకుని Sales Licence → Retail (ఫారమ్ 20 & 21) లేదా Wholesale (ఫారమ్ 20B & 21B) ఎంచుకోండి.",
+          "దశ 3: సంస్థ వివరాలు, దుకాణం విస్తీర్ణం మరియు రిజిస్టర్డ్ ఫార్మసిస్ట్ / కాంపిటెంట్ పర్సన్ వివరాలు నమోదు చేసి లేఅవుట్ ప్లాన్, లీజు పత్రం, అఫిడవిట్ మరియు ఫ్రిడ్జ్ బిల్లు అప్‌లోడ్ చేయండి.",
+          "దశ 4: ఆన్‌లైన్‌లో చట్టబద్ధ ఫీజు (ఫారమ్‌కు ₹1,500; కలిపి ₹3,000) చెల్లించండి; ప్రాంతీయ డ్రగ్ ఇన్‌స్పెక్టర్ / DM&HO భౌతిక తనిఖీ తర్వాత డిజిటల్ సంతకం గల లైసెన్స్ డౌన్‌లోడ్ చేసుకోండి."
+        ]
+      },
+      "fees": {
+        "en": "Pharmacy Sales Licence (DCA): ₹1,500 per form (₹3,000 combined for Form 20 + Form 21 Retail or Form 20B + Form 21B Wholesale). Clinical Establishment Registration: Tiered statutory fee schedule under G.O.Ms.No. 64 based on facility type, bed strength, and Metro/Urban/Rural/Tribal location (₹0 for government facilities).",
+        "te": "ఫార్మసీ సేల్స్ లైసెన్స్ (DCA): ఫారమ్‌కు ₹1,500 (ఫారమ్ 20 + 21 రిటైల్ లేదా 20B + 21B హోల్‌సేల్ కలిపి ₹3,000). క్లినికల్ ఎస్టాబ్లిష్‌మెంట్ రిజిస్ట్రేషన్: G.O.Ms.No. 64 ప్రకారం సంస్థ రకం, పడకల సంఖ్య & మెట్రో/పట్టణ/గ్రామీణ/గిరిజన ప్రాంతం ఆధారంగా శ్లాబ్ ఫీజు (ప్రభుత్వ సంస్థలకు ₹0)."
+      },
+      "howToPay": {
+        "en": "Online via integrated payment gateway / IFMIS Cyber Treasury e-Challan on odls.telangana.gov.in and clinicalestablishments.telangana.gov.in using UPI, NetBanking, or Debit/Credit Card.",
+        "te": "odls.telangana.gov.in మరియు clinicalestablishments.telangana.gov.in పోర్టళ్లలో అనుసంధానించిన పేమెంట్ గేట్‌వే / IFMIS సైబర్ ట్రెజరీ ఇ-చలాన్ ద్వారా UPI, నెట్‌బ్యాంకింగ్ లేదా కార్డుతో ఆన్‌లైన్‌లో చెల్లించాలి."
+      },
+      "whereToAvail": {
+        "en": "Online at clinicalestablishments.telangana.gov.in and odls.telangana.gov.in (via dca.telangana.gov.in); physical inspection and support at District Medical & Health Officer (DM&HO) Offices and District Drugs Control Administration (DCA) Offices.",
+        "te": "clinicalestablishments.telangana.gov.in మరియు odls.telangana.gov.in (dca.telangana.gov.in ద్వారా) పోర్టళ్లలో ఆన్‌లైన్‌లో; భౌతిక తనిఖీ & సహాయం జిల్లా DM&HO కార్యాలయాలు మరియు జిల్లా DCA కార్యాలయాలలో జరుగుతాయి."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Licence / Registration Category", "Statutory Fee", "Validity / Notes"],
+          "te": ["లైసెన్స్ / రిజిస్ట్రేషన్ రకం", "చట్టబద్ధ ఫీజు", "చెల్లుబాటు / వివరాలు"]
+        },
+        "rows": {
+          "en": [
+            ["Retail Pharmacy Licence (Form 20 + Form 21)", "₹3,000 (₹1,500 per form)", "General + Schedule C/C1 drugs; 5-year retention cycle"],
+            ["Wholesale Pharmacy Licence (Form 20B + Form 21B)", "₹3,000 (₹1,500 per form)", "General + Schedule C/C1 wholesale; 5-year retention cycle"],
+            ["Clinical Establishment (Provisional / Permanent)", "Tiered under G.O.Ms.No. 64", "Varies by Metro/Urban/Rural/Tribal & bed count; Govt centres ₹0"]
+          ],
+          "te": [
+            ["రిటైల్ ఫార్మసీ లైసెన్స్ (ఫారమ్ 20 + 21)", "₹3,000 (ఫారమ్‌కు ₹1,500)", "సాధారణ + షెడ్యూల్ C/C1 మందులు; 5 ఏళ్ల రిటెన్షన్"],
+            ["హోల్‌సేల్ ఫార్మసీ లైసెన్స్ (ఫారమ్ 20B + 21B)", "₹3,000 (ఫారమ్‌కు ₹1,500)", "సాధారణ + షెడ్యూల్ C/C1 హోల్‌సేల్; 5 ఏళ్ల రిటెన్షన్"],
+            ["క్లినికల్ ఎస్టాబ్లిష్‌మెంట్ (తాత్కాలిక / శాశ్వత)", "G.O.Ms.No. 64 శ్లాబ్ ప్రకారం", "ప్రాంతం & పడకల సంఖ్యను బట్టి మారుతుంది; ప్రభుత్వ సంస్థలకు ₹0"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "In a retail pharmacy, the Registered Pharmacist's full-time availability and original certificate display are strictly verified during DCA inspections; never rent out a pharmacist certificate without active presence, as licence cancellation and prosecution apply under the Drugs and Cosmetics Act.",
+        "te": "రిటైల్ ఫార్మసీలో DCA తనిఖీ సమయంలో రిజిస్టర్డ్ ఫార్మసిస్ట్ పూర్తికాలపు హాజరు మరియు అసలు సర్టిఫికెట్ ప్రదర్శనను కఠినంగా పరిశీలిస్తారు; ఫార్మసిస్ట్ లేకుండా కేవలం సర్టిఫికెట్‌తో షాపు నడిపితే లైసెన్స్ రద్దు & చట్టపరమైన చర్యలు ఉంటాయి."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": {
+            "en": "Telangana Clinical Establishments Registration & Regulation Portal",
+            "te": "తెలంగాణ క్లినికల్ ఎస్టాబ్లిష్‌మెంట్స్ రిజిస్ట్రేషన్ & నియంత్రణ పోర్టల్"
+          },
+          "url": "https://clinicalestablishments.telangana.gov.in",
+          "goRef": "G.O.Ms.No. 64 HM&FW Dept., dt. 14-06-2022 (Telangana Clinical Establishments Rules, 2022)",
+          "verify": {
+            "en": "Check category-wise fee schedule, minimum standards, and apply for Provisional/Permanent registration.",
+            "te": "కేటగిరీ వారీ ఫీజుల వివరాలు, కనీస ప్రమాణాలు మరియు తాత్కాలిక/శాశ్వత రిజిస్ట్రేషన్ కోసం చూడండి."
+          }
+        },
+        {
+          "type": "portal",
+          "title": {
+            "en": "Drugs Control Administration (DCA) Telangana & ODLS",
+            "te": "ఔషధ నియంత్రణ సంస్థ (DCA) తెలంగాణ & ODLS"
+          },
+          "url": "https://dca.telangana.gov.in",
+          "goRef": "Drugs and Cosmetics Act, 1940 & Rules, 1945 (Forms 19, 20, 21, 20B, 21B)",
+          "verify": {
+            "en": "Access ODLS licensing checklists, fee schedules, and track pharmacy licence applications.",
+            "te": "ODLS లైసెన్సింగ్ చెక్‌లిస్ట్‌లు, ఫీజు వివరాలు మరియు దరఖాస్తు స్థితిని తనిఖీ చేయండి."
+          }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "jan-aushadhi-kendra-pmbi-grant",
+      "deptId": "health",
+      "kind": "opportunity",
+      "opportunitySector": "msme-industry",
+      "category": "opportunities-schemes",
+      "subcategoryId": "generic-pharmacy-enterprise",
+      "officeType": "labour-business",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "Pradhan Mantri Bharatiya Janaushadhi Kendra (PMBJK) Pharmacy Setup & ₹2 Lakh Special Grant",
+        "te": "ప్రధానమంత్రి భారతీయ జన ఔషధి కేంద్రం (PMBJK) ఫార్మసీ ఏర్పాటు & ₹2 లక్షల ప్రత్యేక గ్రాంట్"
+      },
+      "summary": {
+        "en": "Government-backed healthcare entrepreneurship opportunity to open a Jan Aushadhi generic medicine store in Telangana—offering up to 20%–30% trade margin on MRP, monthly purchase-linked incentives, and a ₹2,00,000 one-time infrastructure/IT grant for women, SC/ST, Divyangjan, ex-servicemen, and Aspirational Districts.",
+        "te": "తెలంగాణలో జన ఔషధి జెనరిక్ మందుల దుకాణం ఏర్పాటు చేసుకునే ప్రభుత్వ ఆరోగ్య రంగ స్వయం ఉపాధి అవకాశం — MRP పై 20%–30% వరకు ట్రేడ్ మార్జిన్, నెలవారీ కొనుగోలు ఆధారిత ప్రోత్సాహకాలు మరియు మహిళలు, SC/ST, దివ్యాంగులు, మాజీ సైనికులు & ఆస్పిరేషనల్ జిల్లాలకు ₹2,00,000 ఒకేసారి మౌలిక/IT గ్రాంట్ లభిస్తుంది."
+      },
+      "facts": {
+        "en": [
+          { "label": "Fee / Subsidy", "value": "₹5,000 App Fee · Up to ₹2L Special + Monthly Incentive" },
+          { "label": "Benefit / Scope", "value": "Generic Pharmacy Business + Purchase Incentives" },
+          { "label": "Apply Mode", "value": "Online at janaushadhi.gov.in + DCA Drug Licence" },
+          { "label": "Helpline / SLA", "value": "PMBI / DCA Inspection · Space ≥120 sq. ft." }
+        ],
+        "te": [
+          { "label": "ఫీజు / రాయితీ", "value": "₹5,000 దరఖాస్తు ఫీజు · ₹2 లక్షల ప్రత్యేక + నెలవారీ ప్రోత్సాహకం" },
+          { "label": "ప్రయోజనం", "value": "జెనరిక్ ఫార్మసీ వ్యాపారం + కొనుగోలు ప్రోత్సాహకాలు" },
+          { "label": "దరఖాస్తు విధానం", "value": "janaushadhi.gov.in ఆన్‌లైన్ + DCA డ్రగ్ లైసెన్స్" },
+          { "label": "హెల్ప్‌లైన్ / గడువు", "value": "PMBI / DCA తనిఖీ · కనీస స్థలం ≥120 చ.అడుగులు" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Individuals (having D.Pharm/B.Pharm degree or employing a Registered Pharmacist), NGOs, charitable societies, trusts, or government hospital premises in Telangana.",
+          "Shop space requirement: Minimum 120 sq. ft. (owned or leased for at least 3 years) meeting distance guidelines from existing Janaushadhi Kendras.",
+          "Special ₹2,00,000 one-time grant eligibility: Women entrepreneurs, Divyangjan, SC, ST, ex-servicemen, and applicants opening stores in NITI Aayog-identified Aspirational Districts (e.g., Bhadradri Kothagudem, Jayashankar Bhupalpally, Komaram Bheem Asifabad in Telangana).",
+          "Required documents: Aadhaar, PAN, Registered Pharmacist certificate (Telangana State Pharmacy Council), 120+ sq. ft. lease/ownership deed, caste/disability/ex-servicemen certificate (if claiming special incentive), and DCA Retail Drug Licence (Form 20 & 21) prior to final activation."
+        ],
+        "te": [
+          "వ్యక్తులు (D.Pharm/B.Pharm పట్టా కలిగి ఉండాలి లేదా రిజిస్టర్డ్ ఫార్మసిస్ట్‌ను నియమించుకోవాలి), NGOలు, ట్రస్టులు లేదా ప్రభుత్వ ఆసుపత్రి ప్రాంగణాల దరఖాస్తుదారులు అర్హులు.",
+          "దుకాణం స్థలం: కనీసం 120 చ.అడుగులు (స్వంతం లేదా కనీసం 3 ఏళ్ల లీజు ఒప్పందం) మరియు ప్రస్తుత జన ఔషధి కేంద్రాల నుండి దూర నిబంధనలకు అనుగుణంగా ఉండాలి.",
+          "ప్రత్యేక ₹2,00,000 ఒకేసారి గ్రాంట్ అర్హత: మహిళా పారిశ్రామికవేత్తలు, దివ్యాంగులు, SC, ST, మాజీ సైనికులు మరియు NITI ఆయోగ్ గుర్తించిన ఆస్పిరేషనల్ జిల్లాలలో (భద్రాద్రి కొత్తగూడెం, జయశంకర్ భూపాలపల్లి, కొమురం భీమ్ ఆసిఫాబాదు మొదలైనవి) కేంద్రాలు తెరిచే వారికి వర్తిస్తుంది.",
+          "అవసరమైన పత్రాలు: ఆధార్, పాన్, రిజిస్టర్డ్ ఫార్మసిస్ట్ సర్టిఫికెట్, 120+ చ.అడుగుల లీజు/యాజమాన్య పత్రం, ప్రత్యేక రాయితీకి కుల/దివ్యాంగ/మాజీ సైనిక ధృవపత్రం మరియు తుది ఆమోదానికి ముందు DCA రిటైల్ డ్రగ్ లైసెన్స్ (ఫారమ్ 20 & 21)."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Step 1: Check vacant blocks/locations and apply online at janaushadhi.gov.in under 'Apply for Kendra', paying the ₹5,000 non-refundable application fee (exempt for women/SC/ST/Divyang/ex-servicemen/aspirational districts as per PMBI guidelines).",
+          "Step 2: Receive In-Principle Approval from Pharmaceuticals & Medical Devices Bureau of India (PMBI) after location feasibility verification.",
+          "Step 3: Furnish the 120+ sq. ft. outlet with standard PMBJP branding, racks, computer, and refrigerator, and obtain Retail Pharmacy Licences (Form 20 & 21) via Telangana DCA ODLS (odls.telangana.gov.in).",
+          "Step 4: Upload the DCA Drug Licence and store photos on the PMBI portal to receive the unique Store Code, begin sourcing generic medicines with trade margins & POS incentives, and claim infrastructure/IT grant reimbursement against bills."
+        ],
+        "te": [
+          "దశ 1: janaushadhi.gov.in లో 'Apply for Kendra' ద్వారా ఖాళీ ప్రాంతాలను పరిశీలించి ₹5,000 నాన్-రిఫండబుల్ దరఖాస్తు ఫీజుతో ఆన్‌లైన్ దరఖాస్తు చేయండి (PMBI నిబంధనల ప్రకారం మహిళలు/SC/ST/దివ్యాంగ/ఆస్పిరేషనల్ జిల్లాలకు ఫీజు మినహాయింపు ఉంటుంది).",
+          "దశ 2: స్థల పరిశీలన పూర్తయిన తర్వాత PMBI నుండి ప్రాథమిక ఆమోదం (In-Principle Approval) పొందండి.",
+          "దశ 3: 120+ చ.అడుగుల దుకాణంలో PMBJP బ్రాండింగ్, ర్యాక్‌లు, కంప్యూటర్ మరియు ఫ్రిడ్జ్ ఏర్పాటు చేసి తెలంగాణ DCA ODLS (odls.telangana.gov.in) ద్వారా రిటైల్ డ్రగ్ లైసెన్స్ (ఫారమ్ 20 & 21) పొందండి.",
+          "దశ 4: DCA డ్రగ్ లైసెన్స్ మరియు షాపు ఫోటోలను PMBI పోర్టల్‌లో అప్‌లోడ్ చేసి స్టోర్ కోడ్ పొందండి; ట్రేడ్ మార్జిన్ & POS ప్రోత్సాహకాలతో మందుల విక్రయం ప్రారంభించి, బిల్లుల ఆధారంగా మౌలిక/IT గ్రాంట్ రీయింబర్స్‌మెంట్ క్లెయిమ్ చేసుకోండి."
+        ]
+      },
+      "fees": {
+        "en": "PMBI Application Fee: ₹5,000 (exempt for women, SC/ST, Divyangjan, ex-servicemen & Aspirational Districts per PMBI norms) + Telangana DCA Retail Drug Licence Fee: ₹3,000 (Form 20 & 21). Subsidy/Incentives: Trade margin (up to 20%–30% on MRP), monthly purchase-linked incentives (up to ₹20,000/month via POS), plus ₹2,00,000 special one-time infrastructure/IT grant for eligible categories.",
+        "te": "PMBI దరఖాస్తు ఫీజు: ₹5,000 (PMBI నిబంధనల ప్రకారం మహిళలు, SC/ST, దివ్యాంగులు, మాజీ సైనికులు & ఆస్పిరేషనల్ జిల్లాలకు మినహాయింపు) + తెలంగాణ DCA రిటైల్ డ్రగ్ లైసెన్స్ ఫీజు: ₹3,000 (ఫారమ్ 20 & 21). రాయితీ/ప్రోత్సాహకాలు: MRP పై 20%–30% ట్రేడ్ మార్జిన్, POS ద్వారా నెలవారీ కొనుగోలు ప్రోత్సాహకాలు (నెలకు ₹20,000 వరకు) మరియు అర్హత వర్గాలకు ₹2,00,000 ఒకేసారి మౌలిక/IT గ్రాంట్."
+      },
+      "howToPay": {
+        "en": "Application fee paid online via UPI/NetBanking/Card on janaushadhi.gov.in; DCA licence fee paid online on odls.telangana.gov.in. Store incentives and special grant reimbursements are credited directly to the operator's linked bank account by PMBI.",
+        "te": "దరఖాస్తు ఫీజును janaushadhi.gov.in లో UPI/నెట్‌బ్యాంకింగ్/కార్డు ద్వారా, DCA లైసెన్స్ ఫీజును odls.telangana.gov.in లో ఆన్‌లైన్‌లో చెల్లించాలి. స్టోర్ ప్రోత్సాహకాలు మరియు ప్రత్యేక గ్రాంట్ రీయింబర్స్‌మెంట్లను PMBI నేరుగా నిర్వాహకుల బ్యాంకు ఖాతాలో జమ చేస్తుంది."
+      },
+      "whereToAvail": {
+        "en": "Online at janaushadhi.gov.in (PMBJP Portal) and myscheme.gov.in, paired with Telangana Retail Drug Licensing at odls.telangana.gov.in / dca.telangana.gov.in and local District Drug Inspector Offices.",
+        "te": "janaushadhi.gov.in (PMBJP పోర్టల్) మరియు myscheme.gov.in లో ఆన్‌లైన్‌లో; తెలంగాణ రిటైల్ డ్రగ్ లైసెన్సింగ్ కోసం odls.telangana.gov.in / dca.telangana.gov.in మరియు జిల్లా డ్రగ్ ఇన్‌స్పెక్టర్ కార్యాలయాలలో పొందవచ్చు."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Financial / Incentive Head", "Amount / Rate", "Eligibility & Limit"],
+          "te": ["ఆర్థిక / ప్రోత్సాహక అంశం", "మొత్తం / శాతం", "అర్హత & పరిమితి"]
+        },
+        "rows": {
+          "en": [
+            ["PMBI Application Fee", "₹5,000 (Exempt for special categories)", "Non-refundable processing fee at janaushadhi.gov.in"],
+            ["DCA Retail Drug Licence (Form 20+21)", "₹3,000", "Mandatory state pharmacy licence via odls.telangana.gov.in"],
+            ["Special One-Time Infrastructure & IT Grant", "Up to ₹2,00,000 (₹1.5L furniture + ₹50K IT)", "Women, SC/ST, Divyang, Ex-servicemen & Aspirational Districts"],
+            ["Purchase-Linked Monthly Incentive & Margin", "Up to 20%–30% MRP margin + monthly POS incentive", "Linked to monthly generic medicine purchases via PMBI POS"]
+          ],
+          "te": [
+            ["PMBI దరఖాస్తు ఫీజు", "₹5,000 (ప్రత్యేక వర్గాలకు మినహాయింపు)", "janaushadhi.gov.in లో నాన్-రిఫండబుల్ ఫీజు"],
+            ["DCA రిటైల్ డ్రగ్ లైసెన్స్ (ఫారమ్ 20+21)", "₹3,000", "odls.telangana.gov.in ద్వారా తప్పనిసరి రాష్ట్ర లైసెన్స్"],
+            ["ప్రత్యేక ఒకేసారి మౌలిక & IT గ్రాంట్", "₹2,00,000 వరకు (₹1.5L ఫర్నిచర్ + ₹50K IT)", "మహిళలు, SC/ST, దివ్యాంగులు, మాజీ సైనికులు & ఆస్పిరేషనల్ జిల్లాలు"],
+            ["నెలవారీ కొనుగోలు ప్రోత్సాహకం & మార్జిన్", "MRP పై 20%–30% వరకు + POS ప్రోత్సాహకం", "PMBI POS ద్వారా నెలవారీ మందుల కొనుగోళ్లపై ఆధారపడి ఉంటుంది"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Do not sign a long-term shop lease or buy racks until PMBI grants In-Principle Approval for your proposed location's distance compliance; pair your PMBJP setup with MUDRA / PMEGP bank credit if you need working capital for initial medicine stock.",
+        "te": "మీరు ప్రతిపాదించిన స్థలానికి దూర నిబంధనల ప్రకారం PMBI నుండి ప్రాథమిక ఆమోదం వచ్చేవరకు దీర్ఘకాలిక షాపు లీజు ఒప్పందం చేసుకోవద్దు లేదా ఫర్నిచర్ కొనవద్దు; ప్రారంభ మందుల నిల్వకు వర్కింగ్ క్యాపిటల్ అవసరమైతే MUDRA / PMEGP బ్యాంకు రుణాలతో అనుసంధానించుకోవచ్చు."
+      },
+      "sources": [
+        {
+          "type": "national",
+          "title": {
+            "en": "Pradhan Mantri Bhartiya Janaushadhi Pariyojana (PMBJP) — Official Portal",
+            "te": "ప్రధానమంత్రి భారతీయ జన ఔషధి పరియోజన (PMBJP) — అధికారిక పోర్టల్"
+          },
+          "url": "https://janaushadhi.gov.in",
+          "goRef": "Department of Pharmaceuticals, Govt. of India — PMBJP Kendra Guidelines & Incentive Policy",
+          "verify": {
+            "en": "Check vacant districts/blocks, apply online for Kendra allotment, and review incentive rules.",
+            "te": "ఖాళీ జిల్లాలు/మండలాలను చూసి ఆన్‌లైన్‌లో కేంద్రం కోసం దరఖాస్తు చేయండి మరియు ప్రోత్సాహక నిబంధనలను పరిశీలించండి."
+          }
+        },
+        {
+          "type": "portal",
+          "title": {
+            "en": "Drugs Control Administration (DCA) Telangana — ODLS Pharmacy Licensing",
+            "te": "ఔషధ నియంత్రణ సంస్థ (DCA) తెలంగాణ — ODLS ఫార్మసీ లైసెన్సింగ్"
+          },
+          "url": "https://dca.telangana.gov.in",
+          "goRef": "Drugs and Cosmetics Act, 1940 (Form 20 & Form 21 Retail Drug Sale Licence)",
+          "verify": {
+            "en": "Obtain the mandatory state retail drug licence needed to activate a Janaushadhi Kendra in Telangana.",
+            "te": "తెలంగాణలో జన ఔషధి కేంద్రాన్ని ప్రారంభించడానికి అవసరమైన రాష్ట్ర రిటైల్ డ్రగ్ లైసెన్స్ పొందండి."
+          }
+        }
+      ],
+      "related": []
+    }
+  ]
+}

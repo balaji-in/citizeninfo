@@ -1,0 +1,42 @@
+{
+  "citizeninfo-session-context": {
+    "enabled": true,
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "python3 ./hooks/session_context.py",
+        "timeout": 5
+      }
+    ]
+  },
+  "citizeninfo-data-and-js-guard": {
+    "enabled": true,
+    "PostToolUse": [
+      {
+        "matcher": "edit_file|write_file",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 ./hooks/post_edit_guard.py",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  },
+  "citizeninfo-git-safety-guard": {
+    "enabled": true,
+    "PreToolUse": [
+      {
+        "matcher": "run_command",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 ./hooks/pre_command_guard.py",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  }
+}

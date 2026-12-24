@@ -1,0 +1,1421 @@
+{
+  "deptId": "law",
+  "deptNum": "26",
+  "deptName": {
+    "en": "Law Department (TSLSA, Lok Adalat & Ombudsmen)",
+    "te": "న్యాయ శాఖ (ఉచిత న్యాయ సహాయం, లోక్ అదాలత్)"
+  },
+  "portal": "https://tslsa.telangana.gov.in",
+  "helpline": "15100 (Free Legal Aid) · 040-23232877 (Lokayukta)",
+  "officialOverview": {
+    "en": "The Law Department of the Government of Telangana, together with the Telangana State Legal Services Authority (TSLSA), High Court & District e-Courts, Lokayukta, and State Human Rights Commission (TSHRC), delivers free legal aid (helpline 15100), zero-fee Lok Adalat and mediation dispute resolution, Tele-Law consultations via Gram Panchayats/CSCs, online case tracking and certified court records, Notary Public licensing, crime victim compensation up to ₹3 lakh+, and paid Para-Legal Volunteer (PLV) and Legal Aid Defense Counsel (LADCS) opportunities.",
+    "te": "తెలంగాణ ప్రభుత్వ న్యాయ శాఖ, తెలంగాణ రాష్ట్ర న్యాయ సేవాధికార సంస్థ (TSLSA), హైకోర్టు మరియు జిల్లా ఈ-కోర్టులు, లోకాయుక్త మరియు రాష్ట్ర మానవ హక్కుల కమిషన్ (TSHRC) కలిసి పౌరులకు ఉచిత న్యాయ సహాయం (హెల్ప్‌లైన్ 15100), రుసుము లేని లోక్ అదాలత్ మరియు మధ్యవర్తిత్వ పరిష్కారాలు, గ్రామ పంచాయతీ/CSCల ద్వారా టెలీ-లా ఉచిత న్యాయ సలహాలు, ఆన్‌లైన్ కేసు స్థితి మరియు సర్టిఫైడ్ కోర్టు ప్రతులు, నోటరీ పబ్లిక్ లైసెన్సింగ్, నేర బాధితులకు ₹3 లక్షల+ వరకు నష్టపరిహారం, మరియు పారా-లీగల్ వాలంటీర్ (PLV) & లీగల్ ఎయిడ్ డిఫెన్స్ కౌన్సెల్ (LADCS) ఉపాధి అవకాశాలను అందిస్తాయి."
+  },
+  "existingUpgrades": {
+    "civil-court-succession-certificate": {
+      "kind": "service",
+      "fees": {
+        "en": "Ad-valorem court fee under Schedule I of the Telangana Court-fees and Suits Valuation Act, 1956, calculated as a percentage of the net value of debts, bank deposits, and securities claimed (typically 2%–3%+ across valuation slabs), plus nominal process/publication charges (gazette/newspaper notice). Note: For simple government benefits without high-value bank/share claims, a Tahsildar Family Member Certificate via MeeSeva costs ~₹45–₹80.",
+        "te": "తెలంగాణ కోర్టు-ఫీజులు మరియు దావాల విలువ నిర్ధారణ చట్టం, 1956 షెడ్యూల్ I ప్రకారం క్లెయిమ్ చేసే బ్యాంకు డిపాజిట్లు, షేర్లు మరియు అప్పుల నికర విలువపై శాతం ఆధారంగా అడ్-వలోరెమ్ కోర్టు ఫీజు (సాధారణంగా శ్లాబులను బట్టి 2%–3%+), అదనంగా ప్రాసెస్ మరియు పత్రికా/గెజిట్ నోటీసు ఖర్చులు వర్తిస్తాయి. గమనిక: సాధారణ ప్రభుత్వ ప్రయోజనాల కోసం మీసేవ ద్వారా తహసీల్దార్ ఫ్యామిలీ మెంబర్ సర్టిఫికెట్ ఫీజు ~₹45–₹80 మాత్రమే."
+      },
+      "howToPay": {
+        "en": "Paid via non-judicial / judicial court-fee stamps or IFMIS Cyber Treasury e-Challan (https://ifmis.telangana.gov.in) deposited into the competent Civil Court Nazarat / Treasury account at the time of petition filing or prior to issuance of the Succession Certificate.",
+        "te": "పిటిషన్ దాఖలు చేసే సమయంలో లేదా వారసత్వ ధృవీకరణ పత్రం జారీకి ముందు సంబంధిత సివిల్ కోర్టు నజారత్ / ట్రెజరీ ఖాతాలో జ్యుడీషియల్ కోర్టు-ఫీజు స్టాంపుల ద్వారా లేదా IFMIS సైబర్ ట్రెజరీ ఈ-చలాన్ (https://ifmis.telangana.gov.in) ద్వారా చెల్లించాలి."
+      },
+      "whereToAvail": {
+        "en": "Offline filing (with e-Courts tracking at https://services.ecourts.gov.in and https://efiling.ecourts.gov.in) at the Principal Junior/Senior Civil Judge Court or City Civil Court (Purani Haveli, Hyderabad) having jurisdiction over the deceased person's ordinary residence or asset location.",
+        "te": "మరణించిన వ్యక్తి నివసించిన లేదా ఆస్తులు ఉన్న పరిధిలోని ప్రిన్సిపల్ జూనియర్/సీనియర్ సివిల్ జడ్జి కోర్టు లేదా సిటీ సివిల్ కోర్టు (పురానీ హవేలి, హైదరాబాద్) లో దాఖలు చేయాలి (ఆన్‌లైన్ ట్రాకింగ్ కోసం https://services.ecourts.gov.in మరియు https://efiling.ecourts.gov.in)."
+      },
+      "goRef": "Indian Succession Act, 1925 (Part X, Sec 370–390); Telangana Court-fees and Suits Valuation Act, 1956 (Schedule I)"
+    },
+    "tslsa-free-legal-aid-15100": {
+      "kind": "service",
+      "fees": {
+        "en": "₹0 (100% Free — Court fees, advocate fees, process fees, and certified copy expenses are borne by TSLSA/DLSA for women, children, SC/ST members, disabled persons, industrial workmen, custody/trafficking victims regardless of income, and any Telangana citizen with annual income ≤ ₹1,00,000).",
+        "te": "₹0 (పూర్తిగా ఉచితం — మహిళలు, పిల్లలు, SC/STలు, దివ్యాంగులు, పారిశ్రామిక కార్మికులు, కస్టడీ/మానవ అక్రమ రవాణా బాధితులకు ఆదాయ పరిమితి లేకుండా, మరియు ఇతర తెలంగాణ పౌరులకు వార్షిక ఆదాయం ₹1,00,000 లోపు ఉంటే కోర్టు ఫీజులు, న్యాయవాది ఫీజు, ప్రాసెస్ మరియు సర్టిఫైడ్ కాపీ ఖర్చులన్నీ TSLSA/DLSA భరిస్తాయి)."
+      },
+      "howToPay": {
+        "en": "No payment required — completely free statutory legal aid funded by the Telangana State Legal Services Authority (TSLSA) and NALSA.",
+        "te": "ఎటువంటి రుసుము చెల్లించనవసరం లేదు — తెలంగాణ రాష్ట్ర న్యాయ సేవాధికార సంస్థ (TSLSA) మరియు NALSA ద్వారా పూర్తిగా ఉచిత న్యాయ సహాయం అందించబడుతుంది."
+      },
+      "whereToAvail": {
+        "en": "Online via https://tslsa.telangana.gov.in or https://nalsa.gov.in (LSAMS portal) or toll-free helpline 15100; in person at TSLSA (Nyaya Seva Sadan, Telangana High Court Premises, Hyderabad - 500066, Ph: 040-23446723), City Civil Court Legal Services Authority (Purani Haveli), or any District Legal Services Authority (DLSA) / Mandal Legal Services Committee (MLSC) in all 33 districts.",
+        "te": "ఆన్‌లైన్‌లో https://tslsa.telangana.gov.in లేదా https://nalsa.gov.in (LSAMS పోర్టల్) లేదా టోల్-ఫ్రీ హెల్ప్‌లైన్ 15100 ద్వారా; నేరుగా TSLSA (న్యాయ సేవా సదన్, తెలంగాణ హైకోర్టు ఆవరణ, హైదరాబాద్ - 500066, ఫోన్: 040-23446723), సిటీ సివిల్ కోర్టు లీగల్ సర్వీసెస్ అథారిటీ (పురానీ హవేలి) లేదా 33 జిల్లాల్లోని DLSA / మండల లీగల్ సర్వీసెస్ కమిటీ (MLSC) కార్యాలయాల్లో పొందవచ్చు."
+      },
+      "goRef": "Legal Services Authorities Act, 1987 (Section 12); TSLSA Free Legal Aid Income Ceiling Rules (₹1,00,000/year)"
+    },
+    "lok-adalat-permanent-lok-adalat": {
+      "kind": "service",
+      "fees": {
+        "en": "₹0 (Zero filing fee — No court fee is payable for Lok Adalat or Permanent Lok Adalat public utility petitions up to ₹1 Crore pecuniary value; furthermore, if a pending civil court suit is settled in Lok Adalat, 100% of the previously paid court fee is refunded under Section 21 of the Legal Services Authorities Act, 1987).",
+        "te": "₹0 (పూర్తిగా ఉచితం — లోక్ అదాలత్ లేదా ₹1 కోటి విలువ వరకు ఉన్న పబ్లిక్ యుటిలిటీ కేసుల శాశ్వత లోక్ అదాలత్ పిటిషన్లకు ఎటువంటి కోర్టు ఫీజు లేదు; అంతేకాకుండా సివిల్ కోర్టులో పెండింగ్‌లో ఉన్న కేసు లోక్ అదాలత్‌లో రాజీ కుదిరితే, ముందుగా చెల్లించిన కోర్టు ఫీజు 100% వాపసు ఇవ్వబడుతుంది)."
+      },
+      "howToPay": {
+        "en": "No payment required — zero application fee. Court-fee refunds on settled suits are issued via court treasury refund voucher / bank transfer.",
+        "te": "ఎటువంటి చెల్లింపు అవసరం లేదు — దరఖాస్తు ఫీజు ₹0. కోర్టులో రాజీ అయిన కేసుల ఫీజు వాపసు కోర్టు ట్రెజరీ రీఫండ్ వోచర్ / బ్యాంకు ఖాతా ద్వారా అందుతుంది."
+      },
+      "whereToAvail": {
+        "en": "Online referrals/schedules at https://tslsa.telangana.gov.in; in person at National/State Lok Adalat benches and Permanent Lok Adalats for Public Utility Services (PLA-PUS) located in Nyaya Seva Sadan (Telangana High Court Premises, Hyderabad), City Civil Court (Purani Haveli), and every District Court Complex (DLSA) across Telangana.",
+        "te": "ఆన్‌లైన్ వివరాలకు https://tslsa.telangana.gov.in; నేరుగా న్యాయ సేవా సదన్ (తెలంగాణ హైకోర్టు ఆవరణ, హైదరాబాద్), సిటీ సివిల్ కోర్టు (పురానీ హవేలి) మరియు తెలంగాణలోని అన్ని జిల్లా కోర్టు ప్రాంగణాల్లోని DLSA లోక్ అదాలత్ మరియు శాశ్వత లోక్ అదాలత్ (PLA-PUS) బెంచ్‌లలో దరఖాస్తు చేసుకోవచ్చు."
+      },
+      "goRef": "Legal Services Authorities Act, 1987 (Chapter VI Sec 19–22 & Chapter VIA Sec 22A–22E); PLA Pecuniary Limit Notification (₹1 Crore)"
+    },
+    "telangana-lokayukta-complaints": {
+      "kind": "service",
+      "fees": {
+        "en": "₹150 statutory complaint fee (Form I & Form II with duly notarized affidavit), payable along with the complaint against public servants for corruption, abuse of power, or maladministration (exemptions apply where specifically ordered for indigent complainants).",
+        "te": "ప్రజా సేవకులపై అవినీతి, అధికార దుర్వినియోగం లేదా పరిపాలనా లోపాలపై ఫారం-I మరియు ఫారం-II (నోటరీ అఫిడవిట్‌తో) ఫిర్యాదు దాఖలు చేయడానికి ₹150 చట్టబద్ధమైన ఫిర్యాదు ఫీజు వర్తిస్తుంది."
+      },
+      "howToPay": {
+        "en": "Paid in Cash at the Lokayukta Registry counter (if submitting in person) OR by Demand Draft (DD), Banker's Cheque, or Money Order (M.O.) drawn in favour of the 'Registrar, Institution of Lokayukta of Telangana', payable at Hyderabad.",
+        "te": "నేరుగా సమర్పించేటప్పుడు లోకాయుక్త రిజిస్ట్రీ కౌంటర్‌లో నగదు ద్వారా లేదా 'Registrar, Institution of Lokayukta of Telangana' పేరిట హైదరాబాద్‌లో చెల్లుబాటు అయ్యే డిమాండ్ డ్రాఫ్ట్ (DD), బ్యాంకర్స్ చెక్ లేదా మనీ ఆర్డర్ (M.O.) ద్వారా చెల్లించాలి."
+      },
+      "whereToAvail": {
+        "en": "Portal & forms at https://lokayukta.telangana.gov.in; physical filing or registered post at the Institution of Lokayukta of Telangana, 5-9-49, Basheerbagh, Hyderabad - 500063 (Helpline: 040-23232877).",
+        "te": "పోర్టల్ మరియు ఫారాల కోసం https://lokayukta.telangana.gov.in; నేరుగా లేదా రిజిస్టర్డ్ పోస్ట్ ద్వారా లోకాయుక్త కార్యాలయం, 5-9-49, బషీర్‌బాగ్, హైదరాబాద్ - 500063 (హెల్ప్‌లైన్: 040-23232877) వద్ద సమర్పించాలి."
+      },
+      "goRef": "Telangana Lokayukta Act, 1983 (Act 11 of 1983 as adapted to Telangana) & Telangana Lokayukta and Upa-Lokayukta (Investigation) Rules"
+    },
+    "telangana-human-rights-tshrc": {
+      "kind": "service",
+      "fees": {
+        "en": "₹0 (Free — No application fee, stamp duty, or court fee is required to file a human rights violation complaint before TSHRC or HRCNet).",
+        "te": "₹0 (ఉచితం — TSHRC లేదా HRCNet వద్ద మానవ హక్కుల ఉల్లంఘన ఫిర్యాదు దాఖలు చేయడానికి ఎటువంటి దరఖాస్తు ఫీజు, స్టాంప్ డ్యూటీ లేదా కోర్టు ఫీజు లేదు)."
+      },
+      "howToPay": {
+        "en": "No payment required — complaints are accepted completely free of charge online, by post, email, or in person.",
+        "te": "ఎటువంటి రుసుము చెల్లించనవసరం లేదు — ఆన్‌లైన్, పోస్ట్, ఈమెయిల్ లేదా నేరుగా సమర్పించే ఫిర్యాదులన్నీ పూర్తిగా ఉచితం."
+      },
+      "whereToAvail": {
+        "en": "Online via the National Human Rights Commission Network portal https://hrcnet.nic.in or by email to office-shrc@telangana.gov.in / secy-shrc@telangana.gov.in; in person or by post at Telangana State Human Rights Commission (TSHRC), Gruhakalpa Complex, M.J. Road, Opposite Gandhi Bhavan, Nampally, Hyderabad - 500001 (Phone: 040-24601572 / 040-24601571).",
+        "te": "ఆన్‌లైన్‌లో జాతీయ మానవ హక్కుల నెట్‌వర్క్ పోర్టల్ https://hrcnet.nic.in ద్వారా లేదా office-shrc@telangana.gov.in / secy-shrc@telangana.gov.in కు ఈమెయిల్ ద్వారా; నేరుగా లేదా పోస్ట్ ద్వారా తెలంగాణ రాష్ట్ర మానవ హక్కుల కమిషన్ (TSHRC), గృహకల్ప కాంప్లెక్స్, M.J. రోడ్, గాంధీ భవన్ ఎదురుగా, నాంపల్లి, హైదరాబాద్ - 500001 (ఫోన్: 040-24601572 / 040-24601571) వద్ద ఫిర్యాదు చేయవచ్చు."
+      },
+      "goRef": "Protection of Human Rights Act, 1993 (Section 21) & Telangana State Human Rights Commission (Procedure) Regulations"
+    }
+  },
+  "items": [
+    {
+      "id": "notary-public-appointment-renewal",
+      "deptId": "law",
+      "kind": "service",
+      "opportunitySector": null,
+      "category": "justice-police",
+      "subcategoryId": "notary-licensing",
+      "officeType": "labour-business",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "Notary Public Appointment, Renewal & Verification (Telangana Law Dept)",
+        "te": "నోటరీ పబ్లిక్ నియామకం, పునరుద్ధరణ మరియు ధృవీకరణ (తెలంగాణ న్యాయ శాఖ)"
+      },
+      "summary": {
+        "en": "Apply for a new 5-year Notary Public Certificate of Practice, renew an expiring certificate in Form XVI, or verify authorized notaries across Telangana under the Notaries Act, 1952.",
+        "te": "నోటరీల చట్టం, 1952 ప్రకారం తెలంగాణలో కొత్త 5-సంవత్సరాల నోటరీ పబ్లిక్ ప్రాక్టీస్ సర్టిఫికెట్ కోసం దరఖాస్తు చేయండి, ఫారం XVI లో పునరుద్ధరణ చేసుకోండి లేదా అధికారిక నోటరీల జాబితాను ధృవీకరించండి."
+      },
+      "facts": {
+        "en": [
+          {
+            "label": "Fee / Subsidy",
+            "value": "₹2,000 (Certificate) · ₹1,000 (Renewal)"
+          },
+          {
+            "label": "Benefit / Scope",
+            "value": "5-year Notary Practice Certificate"
+          },
+          {
+            "label": "Apply Mode",
+            "value": "Law Dept / Notary Portal + Bharatkosh / IFMIS"
+          },
+          {
+            "label": "Helpline / SLA",
+            "value": "Apply renewal 6 months before expiry"
+          }
+        ],
+        "te": [
+          {
+            "label": "ఫీజు / రాయితీ",
+            "value": "₹2,000 (సర్టిఫికెట్) · ₹1,000 (పునరుద్ధరణ)"
+          },
+          {
+            "label": "ప్రయోజనం",
+            "value": "5 సంవత్సరాల నోటరీ ప్రాక్టీస్ సర్టిఫికెట్"
+          },
+          {
+            "label": "దరఖాస్తు విధానం",
+            "value": "న్యాయ శాఖ / నోటరీ పోర్టల్ + భారత్‌కోష్ / IFMIS"
+          },
+          {
+            "label": "హెల్ప్‌లైన్ / గడువు",
+            "value": "గడువు ముగియడానికి 6 నెలల ముందే పునరుద్ధరణ"
+          }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "General category male advocates must have at least 10 years of continuous legal practice on the date of application (Rule 3, Notaries Rules, 1956).",
+          "Women advocates and SC/ST/OBC advocates must have at least 7 years of continuous legal practice.",
+          "Members of the Judicial Service (10+ years) or Indian/State Legal Service meeting Rule 3 criteria are also eligible.",
+          "Required documents: Bar Council Enrolment Certificate, Practice Experience Certificate from District Judge/Bar Association, Memorial in Form I/II (for appointment) or Form XVI (for renewal), Income Tax returns / PAN, Aadhaar, and prescribed fee receipt."
+        ],
+        "te": [
+          "జనరల్ కేటగిరీ పురుష న్యాయవాదులకు దరఖాస్తు నాటికి కనీసం 10 సంవత్సరాల నిరంతర న్యాయవాద ప్రాక్టీస్ ఉండాలి (నోటరీ రూల్స్, 1956 రూల్ 3).",
+          "మహిళా న్యాయవాదులు మరియు SC/ST/OBC న్యాయవాదులకు కనీసం 7 సంవత్సరాల ప్రాక్టీస్ సరిపోతుంది.",
+          "జ్యుడీషియల్ సర్వీస్ (10+ ఏళ్లు) లేదా ప్రభుత్వ లీగల్ సర్వీస్ సభ్యులు కూడా రూల్ 3 ప్రకారం అర్హులు.",
+          "అవసరమైన పత్రాలు: బార్ కౌన్సిల్ ఎన్‌రోల్‌మెంట్ సర్టిఫికెట్, జిల్లా జడ్జి/బార్ అసోసియేషన్ ప్రాక్టీస్ ధృవీకరణ, మెమోరియల్ ఫారం I/II (నియామకం) లేదా ఫారం XVI (పునరుద్ధరణ), PAN/ఆదాయపు పన్ను రిటర్న్స్, ఆధార్ మరియు ఫీజు రసీదు."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Check Telangana Law Department Gazette/GOIR notifications at https://goir.telangana.gov.in (for State Notaries) or https://notary.gov.in (for Central Notaries in Telangana).",
+          "Prepare the Memorial / Application (or Form XVI for 5-year renewal at least 6 months prior to expiry) with Bar Association/District Judge endorsement.",
+          "Pay the statutory appointment/certificate fee (₹2,000) or renewal fee (₹1,000) via IFMIS Cyber Treasury e-Challan (State) or BharatKosh (Central).",
+          "Submit application and attend the Interview Board verification; upon approval, receive the Certificate of Practice and verify active registration on GOIR / notary.gov.in."
+        ],
+        "te": [
+          "రాష్ట్ర నోటరీల కోసం https://goir.telangana.gov.in లో తెలంగాణ న్యాయ శాఖ నోటిఫికేషన్లను (లేదా కేంద్ర నోటరీల కోసం https://notary.gov.in ను) పరిశీలించండి.",
+          "బార్ అసోసియేషన్ / జిల్లా జడ్జి సిఫార్సుతో మెమోరియల్ దరఖాస్తు (లేదా గడువు ముగియడానికి 6 నెలల ముందు ఫారం XVI పునరుద్ధరణ) సిద్ధం చేయండి.",
+          "IFMIS సైబర్ ట్రెజరీ ఈ-చలాన్ (రాష్ట్ర నోటరీ) లేదా భారత్‌కోష్ (కేంద్ర నోటరీ) ద్వారా చట్టబద్ధమైన నియామక ఫీజు (₹2,000) లేదా పునరుద్ధరణ ఫీజు (₹1,000) చెల్లించండి.",
+          "దరఖాస్తు సమర్పించి ఇంటర్వ్యూ బోర్డు ధృవీకరణకు హాజరవ్వండి; ఆమోదం తర్వాత సర్టిఫికెట్ ఆఫ్ ప్రాక్టీస్ పొంది GOIR / notary.gov.in లో ధృవీకరించుకోండి."
+        ]
+      },
+      "fees": {
+        "en": "₹2,000 for initial Certificate of Practice (after selection) and ₹1,000 for 5-year Renewal in Form XVI under the amended Notaries Rules, 1956. Citizens using a Notary must pay only the statutory fees displayed on the Notary's mandatory office fee chart (e.g., ₹15–₹50 for common affidavit/document attestation and ₹10–₹35 for administering oaths).",
+        "te": "సవరించిన నోటరీ రూల్స్, 1956 ప్రకారం కొత్త సర్టిఫికెట్ ఆఫ్ ప్రాక్టీస్ ఫీజు ₹2,000 మరియు ఫారం XVI ద్వారా 5-సంవత్సరాల పునరుద్ధరణ ఫీజు ₹1,000. పౌరులు అఫిడవిట్లు/పత్రాల అటెస్టేషన్ కోసం నోటరీ కార్యాలయంలో ప్రదర్శించబడిన చట్టబద్ధమైన ఫీజు (సాధారణంగా ₹15–₹50) మాత్రమే చెల్లించాలి."
+      },
+      "howToPay": {
+        "en": "State-appointed Notaries pay via IFMIS Cyber Treasury e-Challan (https://ifmis.telangana.gov.in) under the Law Department / Registration & Stamps head of account via UPI, Net Banking, or Card; Central-appointed Notaries pay online via BharatKosh (https://bharatkosh.gov.in).",
+        "te": "రాష్ట్ర ప్రభుత్వ నోటరీలు IFMIS సైబర్ ట్రెజరీ ఈ-చలాన్ (https://ifmis.telangana.gov.in) ద్వారా UPI, నెట్ బ్యాంకింగ్ లేదా కార్డుతో చెల్లించాలి; కేంద్ర నోటరీలు భారత్‌కోష్ (https://bharatkosh.gov.in) ద్వారా ఆన్‌లైన్‌లో చెల్లించాలి."
+      },
+      "whereToAvail": {
+        "en": "Online at https://goir.telangana.gov.in (Law Department G.O.s & Notary notifications) and https://notary.gov.in (Central Notary portal); offline through Law Department (Dr. B.R. Ambedkar Telangana State Secretariat, Hyderabad) and District Registration / Principal District Judge offices.",
+        "te": "ఆన్‌లైన్‌లో https://goir.telangana.gov.in (న్యాయ శాఖ G.O.లు మరియు నోటరీ నోటిఫికేషన్లు) మరియు https://notary.gov.in; ఆఫ్‌లైన్‌లో న్యాయ శాఖ (డా. బి.ఆర్. అంబేద్కర్ తెలంగాణ రాష్ట్ర సచివాలయం, హైదరాబాద్) మరియు జిల్లా రిజిస్ట్రేషన్ / ప్రిన్సిపల్ జిల్లా జడ్జి కార్యాలయాల్లో పొందవచ్చు."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": [
+            "Notary Service / Fee Type",
+            "Statutory Amount",
+            "Validity / Rule"
+          ],
+          "te": [
+            "నోటరీ సేవ / ఫీజు రకం",
+            "చట్టబద్ధమైన రుసుము",
+            "చెల్లుబాటు / నియమం"
+          ]
+        },
+        "rows": {
+          "en": [
+            [
+              "Issue of Certificate of Practice (Appointment)",
+              "₹2,000",
+              "5 years validity (Notaries Rules, 1956)"
+            ],
+            [
+              "Renewal of Certificate of Practice (Form XVI)",
+              "₹1,000",
+              "Apply at least 6 months before expiry (Rule 8B)"
+            ],
+            [
+              "Duplicate Certificate / Area Extension",
+              "₹750",
+              "As per amended Notaries Rules schedule"
+            ],
+            [
+              "Citizen Verification / Affidavit Attestation",
+              "As per mandatory office fee chart",
+              "Must include Notarial Stamp & Serial Register entry"
+            ]
+          ],
+          "te": [
+            [
+              "కొత్త సర్టిఫికెట్ ఆఫ్ ప్రాక్టీస్ జారీ (నియామకం)",
+              "₹2,000",
+              "5 సంవత్సరాల చెల్లుబాటు (నోటరీ రూల్స్, 1956)"
+            ],
+            [
+              "సర్టిఫికెట్ ఆఫ్ ప్రాక్టీస్ పునరుద్ధరణ (ఫారం XVI)",
+              "₹1,000",
+              "గడువుకు 6 నెలల ముందే దరఖాస్తు (రూల్ 8B)"
+            ],
+            [
+              "డూప్లికేట్ సర్టిఫికెట్ / ప్రాంత విస్తరణ",
+              "₹750",
+              "సవరించిన నోటరీ రూల్స్ షెడ్యూల్ ప్రకారం"
+            ],
+            [
+              "పౌరుల అఫిడవిట్ / పత్రాల నోటరైజేషన్",
+              "కార్యాలయ ఫీజు పట్టిక ప్రకారం",
+              "నోటరీ స్టాంపు మరియు రిజిస్టర్ సీరియల్ నంబర్ తప్పనిసరి"
+            ]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Always verify that the Notary affixes their official Notarial Stamp, signs with date, and enters a serial number from their Notarial Register—undated or unnumbered notarizations can be rejected by courts, passport offices, and banks.",
+        "te": "నోటరీ చేయించుకునేటప్పుడు అధికారిక నోటరీ స్టాంపు, తేదీతో సంతకం మరియు నోటరీ రిజిస్టర్ సీరియల్ నంబర్ నమోదు చేశారో లేదో తప్పనిసరిగా తనిఖీ చేయండి—నంబర్ లేని నోటరీ పత్రాలను కోర్టులు మరియు బ్యాంకులు తిరస్కరించవచ్చు."
+      },
+      "sources": [
+        {
+          "type": "act",
+          "title": {
+            "en": "Notaries Act, 1952 & Notaries Rules, 1956 (India Code / DoJ)",
+            "te": "నోటరీల చట్టం, 1952 & నోటరీ రూల్స్, 1956"
+          },
+          "url": "https://notary.gov.in",
+          "goRef": "Notaries Act, 1952 (Act 53 of 1952) & Notaries Rules, 1956 (Rule 3 & Rule 8B)",
+          "verify": {
+            "en": "Verify eligibility years, Form XVI renewal portal, and official notary lists.",
+            "te": "అర్హత సంవత్సరాలు, ఫారం XVI పునరుద్ధరణ మరియు అధికారిక నోటరీల జాబితాను ధృవీకరించండి."
+          }
+        },
+        {
+          "type": "portal",
+          "title": {
+            "en": "Telangana Government Order Issue Register (GOIR — Law Department)",
+            "te": "తెలంగాణ ప్రభుత్వ ఉత్తర్వుల రిజిస్టర్ (GOIR — న్యాయ శాఖ)"
+          },
+          "url": "https://goir.telangana.gov.in",
+          "goRef": "Law Department (Telangana) Notary Appointment & Renewal Notifications",
+          "verify": {
+            "en": "Search state-level Notary appointment, renewal, and fee G.O.s issued by Telangana Law Department.",
+            "te": "తెలంగాణ న్యాయ శాఖ జారీ చేసిన రాష్ట్ర నోటరీ నియామక మరియు పునరుద్ధరణ G.O.లను శోధించండి."
+          }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "court-annexed-pre-litigation-mediation",
+      "deptId": "law",
+      "kind": "service",
+      "opportunitySector": null,
+      "category": "justice-police",
+      "subcategoryId": "mediation-adr",
+      "officeType": "praja-palana",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "Pre-Litigation & Court-Annexed Mediation Centres (Free Dispute Resolution)",
+        "te": "ప్రీ-లిటిగేషన్ మరియు కోర్టు-అనుబంధ మధ్యవర్తిత్వ కేంద్రాలు (ఉచిత వివాద పరిష్కారం)"
+      },
+      "summary": {
+        "en": "Resolve family, matrimonial, property, cheque-bounce, and commercial disputes confidentially without years of court trials through TSLSA/High Court Mediation & ADR Centres across all 33 Telangana districts.",
+        "te": "కుటుంబ, వైవాహిక, ఆస్తి, చెక్ బౌన్స్ మరియు వాణిజ్య వివాదాలను కోర్టు విచారణలు లేకుండా గోప్యంగా మరియు త్వరగా పరిష్కరించుకోవడానికి తెలంగాణలోని 33 జిల్లాల్లో ఉన్న TSLSA మరియు హైకోర్టు మధ్యవర్తిత్వ (ADR) కేంద్రాలను వినియోగించుకోండి."
+      },
+      "facts": {
+        "en": [
+          {
+            "label": "Fee / Subsidy",
+            "value": "₹0 (Free at TSLSA / Court ADR Centres)"
+          },
+          {
+            "label": "Benefit / Scope",
+            "value": "100% Court Fee Refund on settlement"
+          },
+          {
+            "label": "Apply Mode",
+            "value": "DLSA / Court Referral / Mediation Application"
+          },
+          {
+            "label": "Helpline / SLA",
+            "value": "15100 · Typically 60–90 days resolution"
+          }
+        ],
+        "te": [
+          {
+            "label": "ఫీజు / రాయితీ",
+            "value": "₹0 (TSLSA / కోర్టు ADR కేంద్రాల్లో ఉచితం)"
+          },
+          {
+            "label": "ప్రయోజనం",
+            "value": "రాజీ కుదిరితే 100% కోర్టు ఫీజు వాపసు"
+          },
+          {
+            "label": "దరఖాస్తు విధానం",
+            "value": "DLSA / కోర్టు రెఫరల్ / మధ్యవర్తిత్వ దరఖాస్తు"
+          },
+          {
+            "label": "హెల్ప్‌లైన్ / గడువు",
+            "value": "15100 · సాధారణంగా 60–90 రోజుల్లో పరిష్కారం"
+          }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Any citizen, family member, business, or litigant in Telangana with a civil, matrimonial, partition, landlord-tenant, consumer, Section 138 NI Act (cheque bounce), or compoundable criminal dispute.",
+          "Both parties must voluntarily consent to participate in good-faith mediation sessions.",
+          "Mandatory pre-institution mediation applies to specified commercial disputes under Section 12A of the Commercial Courts Act, 2015 (unless urgent interim relief is sought).",
+          "Required documents: Identity proof (Aadhaar), brief written statement of dispute with opposite party contact details, and case number/plaint copy (if already pending in court)."
+        ],
+        "te": [
+          "సివిల్, వైవాహిక, ఆస్తి పంపకం, ఇంటి అద్దె, వినియోగదారుల, సెక్షన్ 138 NI యాక్ట్ (చెక్ బౌన్స్) లేదా రాజీపడదగిన క్రిమినల్ వివాదాలు ఉన్న తెలంగాణలోని ఏ పౌరుడైనా దరఖాస్తు చేయవచ్చు.",
+          "ఇరు పక్షాలు స్వచ్ఛందంగా మధ్యవర్తిత్వ సమావేశాలకు అంగీకరించాలి.",
+          "కమర్షియల్ కోర్టుల చట్టం, 2015 సెక్షన్ 12A కింద నిర్దిష్ట వాణిజ్య వివాదాలకు కేసు వేయకముందే ప్రీ-ఇన్‌స్టిట్యూషన్ మధ్యవర్తిత్వం తప్పనిసరి.",
+          "అవసరమైన పత్రాలు: గుర్తింపు కార్డు (ఆధార్), వివాద సంక్షిప్త వివరణ మరియు అవతలి పక్షం చిరునామా/ఫోన్ వివరాలు, కోర్టులో కేసు ఉంటే కేసు నంబర్ ప్రతి."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Request the presiding judge to refer your pending case to the Court-Annexed Mediation Centre under Section 89 CPC, OR submit a direct Pre-Litigation Mediation application at the DLSA / ADR Centre.",
+          "TSLSA/DLSA issues a notice inviting the opposite party and appoints a trained judge-mediator or advocate-mediator.",
+          "Attend confidential joint and private caucus sessions (typically 1 to 4 sittings) to negotiate mutually acceptable terms.",
+          "Sign the written Mediated Settlement Agreement; for court-referred cases, the court passes a binding decree and orders 100% refund of court fee; under the Mediation Act, 2023, mediated agreements are enforceable like a court decree."
+        ],
+        "te": [
+          "కోర్టులో పెండింగ్‌లో ఉన్న కేసును సెక్షన్ 89 CPC కింద మధ్యవర్తిత్వ కేంద్రానికి పంపమని జడ్జిని కోరండి, లేదా నేరుగా DLSA / ADR కేంద్రంలో ప్రీ-లిటిగేషన్ మధ్యవర్తిత్వ దరఖాస్తు ఇవ్వండి.",
+          "TSLSA/DLSA అవతలి పక్షానికి నోటీసు పంపి, శిక్షణ పొందిన జడ్జి-మీడియేటర్ లేదా అడ్వొకేట్-మీడియేటర్‌ను నియమిస్తుంది.",
+          "గోప్యంగా జరిగే సంయుక్త మరియు వ్యక్తిగత సమావేశాల్లో (సాధారణంగా 1 నుండి 4 సిట్టింగ్‌లు) పాల్గొని ఇరువురికీ ఆమోదయోగ్యమైన షరతులపై చర్చించండి.",
+          "రాతపూర్వక మధ్యవర్తిత్వ రాజీ ఒప్పందంపై సంతకం చేయండి; కోర్టు పంపిన కేసుల్లో కోర్టు డిక్రీ జారీ చేసి 100% కోర్టు ఫీజును వాపసు చేస్తుంది. మధ్యవర్తిత్వ చట్టం, 2023 ప్రకారం రాజీ ఒప్పందం కోర్టు డిక్రీతో సమానంగా అమలు అవుతుంది."
+        ]
+      },
+      "fees": {
+        "en": "₹0 (Free at Telangana High Court Mediation Centre and all 33 District ADR / TSLSA Mediation Centres for general civil, matrimonial, and pre-litigation cases). For Commercial Courts Act Section 12A pre-institution mediation, statutory SLSA/DLSA administrative fees apply based on claim value (starting around ₹15,000 shared between parties for ₹3L+ commercial claims).",
+        "te": "₹0 (సాధారణ సివిల్, వైవాహిక మరియు ప్రీ-లిటిగేషన్ కేసులకు తెలంగాణ హైకోర్టు మరియు 33 జిల్లా ADR / TSLSA మధ్యవర్తిత్వ కేంద్రాల్లో పూర్తిగా ఉచితం). కమర్షియల్ కోర్టుల చట్టం సెక్షన్ 12A వాణిజ్య వివాదాలకు మాత్రం క్లెయిమ్ విలువను బట్టి చట్టబద్ధమైన రుసుము వర్తిస్తుంది."
+      },
+      "howToPay": {
+        "en": "No payment required for TSLSA / court-annexed mediation (₹0). For Commercial Section 12A statutory mediation, pay via Demand Draft or treasury challan payable to TSLSA / DLSA.",
+        "te": "TSLSA / కోర్టు-అనుబంధ మధ్యవర్తిత్వానికి ఎటువంటి రుసుము చెల్లించనవసరం లేదు (₹0). సెక్షన్ 12A వాణిజ్య మధ్యవర్తిత్వానికి TSLSA / DLSA పేరిట డీడీ లేదా ట్రెజరీ చలాన్ ద్వారా చెల్లించాలి."
+      },
+      "whereToAvail": {
+        "en": "Online guidance via https://tslsa.telangana.gov.in and https://tshc.gov.in; in person at the Telangana High Court Mediation & Arbitration Centre (Nyaya Seva Sadan, Hyderabad - 500066, Ph: 040-23446723), City Civil Court ADR Centre (Purani Haveli), and District ADR Centres at every District Court Complex.",
+        "te": "ఆన్‌లైన్ సమాచారం కోసం https://tslsa.telangana.gov.in మరియు https://tshc.gov.in; నేరుగా తెలంగాణ హైకోర్టు మీడియేషన్ & ఆర్బిట్రేషన్ సెంటర్ (న్యాయ సేవా సదన్, హైదరాబాద్ - 500066, ఫోన్: 040-23446723), సిటీ సివిల్ కోర్టు ADR సెంటర్ (పురానీ హవేలి) మరియు ప్రతి జిల్లా కోర్టు ప్రాంగణంలోని ADR కేంద్రాల్లో పొందవచ్చు."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": [
+            "Mediation Track",
+            "Citizen Fee",
+            "Legal Effect & Benefit"
+          ],
+          "te": [
+            "మధ్యవర్తిత్వ విభాగం",
+            "పౌరుల ఫీజు",
+            "చట్టబద్ధమైన ప్రభావం & ప్రయోజనం"
+          ]
+        },
+        "rows": {
+          "en": [
+            [
+              "Court-Annexed Mediation (Sec 89 CPC)",
+              "₹0 (Free)",
+              "Binding consent decree + 100% court fee refund"
+            ],
+            [
+              "Pre-Litigation Mediation (TSLSA / DLSA)",
+              "₹0 (Free)",
+              "Enforceable settlement under Mediation Act, 2023"
+            ],
+            [
+              "Matrimonial / Family Court Mediation",
+              "₹0 (Free)",
+              "Confidential counseling & amicable settlement"
+            ],
+            [
+              "Commercial Pre-Institution (Sec 12A)",
+              "Statutory slab by claim value",
+              "Mandatory prior to commercial suit filing"
+            ]
+          ],
+          "te": [
+            [
+              "కోర్టు-అనుబంధ మధ్యవర్తిత్వం (Sec 89 CPC)",
+              "₹0 (ఉచితం)",
+              "చట్టబద్ధమైన డిక్రీ + 100% కోర్టు ఫీజు వాపసు"
+            ],
+            [
+              "ప్రీ-లిటిగేషన్ మధ్యవర్తిత్వం (TSLSA / DLSA)",
+              "₹0 (ఉచితం)",
+              "మధ్యవర్తిత్వ చట్టం, 2023 కింద అమలు అయ్యే ఒప్పందం"
+            ],
+            [
+              "వైవాహిక / కుటుంబ కోర్టు మధ్యవర్తిత్వం",
+              "₹0 (ఉచితం)",
+              "గోప్యమైన కౌన్సెలింగ్ మరియు శాంతియుత పరిష్కారం"
+            ],
+            [
+              "వాణిజ్య ప్రీ-ఇన్‌స్టిట్యూషన్ (Sec 12A)",
+              "క్లెయిమ్ విలువ శ్లాబు ప్రకారం",
+              "వాణిజ్య దావాకు ముందు తప్పనిసరి ప్రక్రియ"
+            ]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Anything said during mediation is strictly confidential and cannot be used against you in court if talks fail—so you risk nothing by trying mediation first before paying years of litigation fees.",
+        "te": "మధ్యవర్తిత్వ చర్చల్లో మీరు చెప్పిన విషయాలు పూర్తిగా గోప్యంగా ఉంటాయి మరియు రాజీ కుదరకపోయినా కోర్టులో మీకు వ్యతిరేకంగా వాడబడవు—కాబట్టి ఏళ్ల తరబడి కోర్టు ఖర్చులు పెట్టే ముందు మధ్యవర్తిత్వం ప్రయత్నించడం సురక్షితం."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": {
+            "en": "Telangana State Legal Services Authority (TSLSA) — Mediation & ADR",
+            "te": "తెలంగాణ రాష్ట్ర న్యాయ సేవాధికార సంస్థ (TSLSA) — మధ్యవర్తిత్వం & ADR"
+          },
+          "url": "https://tslsa.telangana.gov.in",
+          "goRef": "Mediation Act, 2023; Code of Civil Procedure Section 89; Legal Services Authorities Act, 1987",
+          "verify": {
+            "en": "Check District ADR Centre contacts, mediator panels, and mediation schedules.",
+            "te": "జిల్లా ADR కేంద్రాల వివరాలు, మీడియేటర్ల జాబితా మరియు షెడ్యూల్‌లను చూడండి."
+          }
+        },
+        {
+          "type": "portal",
+          "title": {
+            "en": "High Court for the State of Telangana — Mediation & Arbitration Centre",
+            "te": "తెలంగాణ హైకోర్టు — మీడియేషన్ & ఆర్బిట్రేషన్ సెంటర్"
+          },
+          "url": "https://tshc.gov.in",
+          "goRef": "Telangana High Court Mediation Rules & Commercial Courts Act Sec 12A",
+          "verify": {
+            "en": "Official High Court mediation rules, notifications, and ADR centre circulars.",
+            "te": "అధికారిక హైకోర్టు మధ్యవర్తిత్వ నియమాలు మరియు ADR కేంద్రం సర్క్యులర్లను చూడండి."
+          }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "ecourts-telangana-case-status-certified-copies",
+      "deptId": "law",
+      "kind": "service",
+      "opportunitySector": null,
+      "category": "justice-police",
+      "subcategoryId": "ecourts-records",
+      "officeType": "praja-palana",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "e-Courts Services — Case Status, Cause Lists & Certified Judgments (Telangana High Court & District Courts)",
+        "te": "ఈ-కోర్టు సేవలు — కేసు స్థితి, కాజ్ లిస్ట్ మరియు సర్టిఫైడ్ తీర్పు ప్రతులు (తెలంగాణ హైకోర్టు & జిల్లా కోర్టులు)"
+      },
+      "summary": {
+        "en": "Check live hearing dates, daily cause lists, and download free web copies of orders across the Telangana High Court and all 33 District Courts, or apply for official Certified Copies through the Copying Section.",
+        "te": "తెలంగాణ హైకోర్టు మరియు 33 జిల్లా కోర్టుల్లో కేసు విచారణ తేదీలు, రోజువారీ కాజ్ లిస్టులు మరియు ఆన్‌లైన్ ఆర్డర్ ప్రతులను ఉచితంగా చూడండి, లేదా కాపీయింగ్ సెక్షన్ ద్వారా అధికారిక సర్టిఫైడ్ కాపీల కోసం దరఖాస్తు చేయండి."
+      },
+      "facts": {
+        "en": [
+          {
+            "label": "Fee / Subsidy",
+            "value": "₹0 (Online Status/Orders) · Nominal per-page fee (Certified Copy)"
+          },
+          {
+            "label": "Benefit / Scope",
+            "value": "24x7 Case Tracking & Official Court Records"
+          },
+          {
+            "label": "Apply Mode",
+            "value": "e-Courts Portal / App + Court Copying Section"
+          },
+          {
+            "label": "Helpline / SLA",
+            "value": "Instant online · 3–7 days (Urgent/Ordinary CC)"
+          }
+        ],
+        "te": [
+          {
+            "label": "ఫీజు / రాయితీ",
+            "value": "₹0 (ఆన్‌లైన్ స్థితి/ప్రతులు) · పేజీకి నామమాత్ర ఫీజు (సర్టిఫైడ్ కాపీ)"
+          },
+          {
+            "label": "ప్రయోజనం",
+            "value": "24x7 కేసు ట్రాకింగ్ మరియు అధికారిక కోర్టు రికార్డులు"
+          },
+          {
+            "label": "దరఖాస్తు విధానం",
+            "value": "ఈ-కోర్టు పోర్టల్ / యాప్ + కోర్టు కాపీయింగ్ సెక్షన్"
+          },
+          {
+            "label": "హెల్ప్‌లైన్ / గడువు",
+            "value": "ఆన్‌లైన్ తక్షణం · 3–7 రోజులు (అర్జంట్/ఆర్డినరీ CC)"
+          }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Any litigant, advocate, or citizen can search public case status, daily cause lists, and published judgments online without login.",
+          "Parties to the case (or their authorized advocate) can apply for Certified Copies of orders, decrees, depositions, or pleadings; third parties may apply with an affidavit showing bona fide interest.",
+          "Required details for online search: CNR Number (16-digit Case Number Record), Case Type/Number/Year, Party Name, Advocate Name, or FIR Number.",
+          "Required for Certified Copy: Copying Application (CA) form, case details, court-fee stamp, and identity proof."
+        ],
+        "te": [
+          "ఏ కక్షిదారుడు, న్యాయవాది లేదా పౌరుడైనా లాగిన్ అవసరం లేకుండా ఆన్‌లైన్‌లో కేసు స్థితి, రోజువారీ కాజ్ లిస్టులు మరియు ప్రచురించబడిన తీర్పులను చూడవచ్చు.",
+          "కేసు కక్షిదారులు (లేదా వారి న్యాయవాది) తీర్పులు, డిక్రీలు, వాంగ్మూలాల సర్టిఫైడ్ కాపీల కోసం దరఖాస్తు చేయవచ్చు; మూడవ వ్యక్తులు సహేతుకమైన కారణంతో అఫిడవిట్ సమర్పించాలి.",
+          "ఆన్‌లైన్ శోధనకు వివరాలు: CNR నంబర్ (16 అంకెలు), కేసు రకం/నంబర్/సంవత్సరం, పార్టీ పేరు, న్యాయవాది పేరు లేదా FIR నంబర్.",
+          "సర్టిఫైడ్ కాపీ కోసం: కాపీయింగ్ దరఖాస్తు (CA) ఫారం, కేసు వివరాలు, కోర్టు-ఫీజు స్టాంపు మరియు గుర్తింపు కార్డు."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Visit https://tshc.gov.in (for Telangana High Court) or https://services.ecourts.gov.in / https://districts.ecourts.gov.in/telangana (for District & Mandal Courts), or open the eCourts Services mobile app.",
+          "Select State (Telangana), District, and Court Complex, then search by CNR Number, Case Number, Party Name, or FIR Number to view next hearing date and download web copies of daily orders/judgments.",
+          "For a legally valid Certified Copy (needed for appeals, bank/revenue compliance, or official records), submit a Copying Application (Urgent or Ordinary) at the Court Copying Section or via enabled e-Copying modules.",
+          "Pay the calculated copying charges / stamp sheets and collect the stamped, sealed Certified Copy once notified on the Copying List or SMS alert."
+        ],
+        "te": [
+          "తెలంగాణ హైకోర్టు కోసం https://tshc.gov.in లేదా జిల్లా/మండల కోర్టుల కోసం https://services.ecourts.gov.in / https://districts.ecourts.gov.in/telangana పోర్టల్ (లేదా eCourts Services యాప్) తెరవండి.",
+          "రాష్ట్రం (తెలంగాణ), జిల్లా మరియు కోర్టు కాంప్లెక్స్ ఎంచుకుని, CNR నంబర్, కేసు నంబర్, పార్టీ పేరు లేదా FIR నంబర్ ద్వారా తదుపరి విచారణ తేదీ మరియు వెబ్ ఆర్డర్లను ఉచితంగా డౌన్‌లోడ్ చేసుకోండి.",
+          "అప్పీళ్లు, బ్యాంకు లేదా రెవెన్యూ పనులకు చెల్లుబాటు అయ్యే అధికారిక సర్టిఫైడ్ కాపీ కోసం కోర్టు కాపీయింగ్ సెక్షన్ (లేదా ఆన్‌లైన్ ఈ-కాపీయింగ్) లో అర్జంట్ లేదా ఆర్డినరీ దరఖాస్తు ఇవ్వండి.",
+          "పేజీల ప్రకారం లెక్కించిన కాపీయింగ్ ఫీజు / స్టాంపు పేపర్లు చెల్లించి, కాపీయింగ్ లిస్టులో లేదా SMS ద్వారా సమాచారం వచ్చాక సీలు వేసిన సర్టిఫైడ్ కాపీని తీసుకోండి."
+        ]
+      },
+      "fees": {
+        "en": "₹0 (Free) for online Case Status, Daily Cause Lists, e-Courts SMS alerts, and web-copy judgment downloads. Official Certified Copies carry nominal per-page copying charges + court-fee stamp (typically ₹5–₹20 per page depending on Ordinary vs. Urgent track under High Court Civil/Criminal Rules of Practice; ₹0 for eligible TSLSA legal-aid beneficiaries).",
+        "te": "ఆన్‌లైన్ కేసు స్థితి, రోజువారీ కాజ్ లిస్ట్, SMS అలర్ట్‌లు మరియు వెబ్ తీర్పు ప్రతుల డౌన్‌లోడ్ ₹0 (పూర్తిగా ఉచితం). అధికారిక సర్టిఫైడ్ కాపీలకు హైకోర్టు నిబంధనల ప్రకారం ఆర్డినరీ/అర్జంట్ ట్రాక్‌ను బట్టి పేజీకి నామమాత్రపు కాపీయింగ్ ఛార్జీ మరియు కోర్టు-ఫీజు స్టాంపు వర్తిస్తుంది (TSLSA ఉచిత న్యాయ సహాయ లబ్ధిదారులకు ₹0)."
+      },
+      "howToPay": {
+        "en": "No payment needed for online tracking/web copies. Certified Copy charges are paid via court-fee stamps / copy stamp papers at the Court Copying Section or digital e-Pay/e-Challan where enabled on e-Courts / TSHC portals.",
+        "te": "ఆన్‌లైన్ ట్రాకింగ్ మరియు వెబ్ ప్రతులకు చెల్లింపు అవసరం లేదు. సర్టిఫైడ్ కాపీ ఛార్జీలను కోర్టు కాపీయింగ్ సెక్షన్‌లో కోర్టు-ఫీజు స్టాంపులు / కాపీ స్టాంపు పేపర్ల ద్వారా లేదా పోర్టల్‌లో అందుబాటులో ఉన్న ఈ-పే/ఈ-చలాన్ ద్వారా చెల్లించాలి."
+      },
+      "whereToAvail": {
+        "en": "Online at https://tshc.gov.in (High Court), https://services.ecourts.gov.in, https://districts.ecourts.gov.in/telangana, and https://efiling.ecourts.gov.in; offline at the Telangana High Court Copying Section (Madina, Hyderabad - 500066) and e-Sewa Kendras / Copying Sections at all District & Taluka Court Complexes.",
+        "te": "ఆన్‌లైన్‌లో https://tshc.gov.in (హైకోర్టు), https://services.ecourts.gov.in, https://districts.ecourts.gov.in/telangana మరియు https://efiling.ecourts.gov.in; నేరుగా తెలంగాణ హైకోర్టు కాపీయింగ్ సెక్షన్ (మదీనా, హైదరాబాద్ - 500066) మరియు అన్ని జిల్లా/మండల కోర్టు ప్రాంగణాల్లోని ఈ-సేవా కేంద్రాలు / కాపీయింగ్ సెక్షన్లలో పొందవచ్చు."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": [
+            "e-Courts / Record Service",
+            "Fee",
+            "Legal Validity"
+          ],
+          "te": [
+            "ఈ-కోర్టు / రికార్డు సేవ",
+            "ఫీజు",
+            "చట్టబద్ధమైన విలువ"
+          ]
+        },
+        "rows": {
+          "en": [
+            [
+              "Online Case Status, Cause List & Web Orders",
+              "₹0 (Free)",
+              "Informational / Reference copy only"
+            ],
+            [
+              "Certified Copy (Ordinary Application)",
+              "Nominal court-fee + per-page stamp",
+              "Legally valid for appeals, banks & govt offices"
+            ],
+            [
+              "Certified Copy (Urgent Application)",
+              "Higher urgent slab per page",
+              "Priority delivery (typically 2–3 working days)"
+            ],
+            [
+              "Court Complex e-Sewa Kendra Assistance",
+              "₹0 (Free public helpdesk)",
+              "Free scanning, status check & e-filing guidance"
+            ]
+          ],
+          "te": [
+            [
+              "ఆన్‌లైన్ కేసు స్థితి, కాజ్ లిస్ట్ & వెబ్ ఆర్డర్లు",
+              "₹0 (ఉచితం)",
+              "సమాచారం / రిఫరెన్స్ కోసం మాత్రమే"
+            ],
+            [
+              "సర్టిఫైడ్ కాపీ (ఆర్డినరీ దరఖాస్తు)",
+              "నామమాత్ర కోర్టు ఫీజు + పేజీ స్టాంపు",
+              "అప్పీళ్లు, బ్యాంకులు & ప్రభుత్వ కార్యాలయాలకు చెల్లుబాటు"
+            ],
+            [
+              "సర్టిఫైడ్ కాపీ (అర్జంట్ దరఖాస్తు)",
+              "పేజీకి అర్జంట్ శ్లాబ్ ఛార్జీ",
+              "ప్రాధాన్యత జారీ (సాధారణంగా 2–3 పని దినాలు)"
+            ],
+            [
+              "కోర్టు కాంప్లెక్స్ ఈ-సేవా కేంద్రం సహాయం",
+              "₹0 (ఉచిత సహాయ కేంద్రం)",
+              "ఉచిత స్కానింగ్, స్టేటస్ చెక్ & ఈ-ఫైలింగ్ సహాయం"
+            ]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Save your 16-digit CNR Number (e.g., TSHC... or TS...) in the eCourts Services mobile app to receive automatic hearing-date alerts, and remember that web-downloaded PDFs are NOT substitutes for a stamped Certified Copy when filing appeals or property mutations.",
+        "te": "మీ 16 అంకెల CNR నంబర్‌ను eCourts Services మొబైల్ యాప్‌లో సేవ్ చేసుకుంటే విచారణ తేదీ అలర్ట్‌లు ఆటోమేటిక్‌గా వస్తాయి; అప్పీళ్లు లేదా భూమి మ్యుటేషన్ల కోసం వెబ్ PDF కాపీ కాకుండా తప్పనిసరిగా స్టాంపు వేసిన సర్టిఫైడ్ కాపీ తీసుకోవాలి."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": {
+            "en": "High Court for the State of Telangana Official Portal",
+            "te": "తెలంగాణ రాష్ట్ర హైకోర్టు అధికారిక పోర్టల్"
+          },
+          "url": "https://tshc.gov.in",
+          "goRef": "High Court for the State of Telangana Rules & e-Courts Integration",
+          "verify": {
+            "en": "Check High Court case status, daily cause lists, judgments, and copying circulars.",
+            "te": "హైకోర్టు కేసు స్థితి, రోజువారీ కాజ్ లిస్టులు, తీర్పులు మరియు కాపీయింగ్ సర్క్యులర్లను చూడండి."
+          }
+        },
+        {
+          "type": "national",
+          "title": {
+            "en": "e-Courts Services & Telangana District Courts Portal",
+            "te": "ఈ-కోర్టు సేవలు & తెలంగాణ జిల్లా కోర్టుల పోర్టల్"
+          },
+          "url": "https://services.ecourts.gov.in",
+          "goRef": "e-Courts Mission Mode Project (Department of Justice, Govt. of India)",
+          "verify": {
+            "en": "Track any District or Mandal court case across Telangana via CNR, party name, or FIR.",
+            "te": "CNR, పార్టీ పేరు లేదా FIR ద్వారా తెలంగాణలోని ఏ జిల్లా/మండల కోర్టు కేసునైనా ట్రాక్ చేయండి."
+          }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "tele-law-free-online-legal-advice",
+      "deptId": "law",
+      "kind": "service",
+      "opportunitySector": null,
+      "category": "justice-police",
+      "subcategoryId": "tele-law-advice",
+      "officeType": "meeseva",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "Tele-Law Free Online Legal Advice via Gram Panchayats & CSCs",
+        "te": "టెలీ-లా: గ్రామ పంచాయతీలు మరియు CSCల ద్వారా ఉచిత ఆన్‌లైన్ న్యాయ సలహా"
+      },
+      "summary": {
+        "en": "Connect via video or phone with qualified panel lawyers for pre-litigation legal advice on land, family, wage, pension, or police matters at your local Telangana Gram Panchayat CSC or via the Tele-Law mobile app—completely free of charge.",
+        "te": "భూమి, కుటుంబ, వేతన, పెన్షన్ లేదా పోలీసు సమస్యలపై వ్యాజ్యానికి ముందే న్యాయ సలహా పొందడానికి మీ గ్రామ పంచాయతీ CSC కేంద్రంలో లేదా టెలీ-లా యాప్ ద్వారా ప్యానెల్ న్యాయవాదులతో వీడియో/ఫోన్ ద్వారా పూర్తిగా ఉచితంగా మాట్లాడండి."
+      },
+      "facts": {
+        "en": [
+          {
+            "label": "Fee / Subsidy",
+            "value": "₹0 (100% Free for all citizens)"
+          },
+          {
+            "label": "Benefit / Scope",
+            "value": "Video/audio consultation with Panel Lawyer"
+          },
+          {
+            "label": "Apply Mode",
+            "value": "CSC Centre / PLV / Tele-Law Citizen App"
+          },
+          {
+            "label": "Helpline / SLA",
+            "value": "Same-day / scheduled slot · Nyaya Bandhu link"
+          }
+        ],
+        "te": [
+          {
+            "label": "ఫీజు / రాయితీ",
+            "value": "₹0 (పౌరులందరికీ 100% ఉచితం)"
+          },
+          {
+            "label": "ప్రయోజనం",
+            "value": "ప్యానెల్ న్యాయవాదితో వీడియో/ఆడియో న్యాయ సలహా"
+          },
+          {
+            "label": "దరఖాస్తు విధానం",
+            "value": "CSC కేంద్రం / PLV / టెలీ-లా సిటిజన్ యాప్"
+          },
+          {
+            "label": "హెల్ప్‌లైన్ / గడువు",
+            "value": "అదే రోజు లేదా షెడ్యూల్డ్ స్లాట్ · న్యాయ బంధు లింక్"
+          }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Open to ALL citizens across Telangana (no fee charged to any applicant under the universalized Tele-Law DISHA framework).",
+          "Priority facilitation via Para-Legal Volunteers (PLVs) for rural residents, women, SC/ST communities, senior citizens, workers, and persons eligible under Section 12 of the Legal Services Authorities Act.",
+          "Covers pre-litigation matters: land & property disputes, domestic violence/maintenance, labour & minimum wages, tenancy, FIR/police complaints, consumer rights, and welfare entitlements.",
+          "Required details: Mobile number, basic identity details (Aadhaar), and brief summary or supporting papers of the grievance."
+        ],
+        "te": [
+          "తెలంగాణలోని పౌరులందరికీ అందుబాటులో ఉంది (సార్వత్రిక టెలీ-లా DISHA కింద ఎవరికీ ఫీజు వసూలు చేయబడదు).",
+          "గ్రామీణ ప్రజలు, మహిళలు, SC/STలు, సీనియర్ సిటిజన్లు, కార్మికులు మరియు సెక్షన్ 12 అర్హులకు పారా-లీగల్ వాలంటీర్ల (PLV) ద్వారా ప్రత్యేక సహాయం లభిస్తుంది.",
+          "వర్తించే అంశాలు: భూమి & ఆస్తి వివాదాలు, గృహ హింస/భరణం, కార్మిక వేతనాలు, కౌలు సమస్యలు, FIR/పోలీసు ఫిర్యాదులు, వినియోగదారుల హక్కులు మరియు సంక్షేమ పథకాలు.",
+          "అవసరమైనవి: మొబైల్ నంబర్, ప్రాథమిక గుర్తింపు (ఆధార్) మరియు సమస్యకు సంబంధించిన సంక్షిప్త వివరాలు లేదా పత్రాలు."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Visit your nearest Common Service Centre (CSC) at the Gram Panchayat / Mandal level, contact a local Para-Legal Volunteer (PLV), OR download the 'Tele-Law for Citizens' mobile app / visit https://www.tele-law.in.",
+          "Register your grievance with mobile OTP verification and upload or describe key documents (notices, FIR, land patta, or agreements).",
+          "Select an available time slot to connect with a Telangana Panel Lawyer in Telugu, English, or Hindi via video or telephone call.",
+          "Receive structured pre-litigation advice; if court representation is needed, the case can be escalated directly to Nyaya Bandhu (https://www.probono-doj.in) or TSLSA/DLSA Free Legal Aid (15100)."
+        ],
+        "te": [
+          "మీ గ్రామ పంచాయతీ/మండలంలోని సమీప కామన్ సర్వీస్ సెంటర్ (CSC) కు వెళ్లండి, స్థానిక పారా-లీగల్ వాలంటీర్ (PLV) ను సంప్రదించండి, లేదా 'Tele-Law for Citizens' మొబైల్ యాప్ / https://www.tele-law.in పోర్టల్‌లో లాగిన్ అవ్వండి.",
+          "మొబైల్ OTP తో మీ ఫిర్యాదును నమోదు చేసి, సంబంధిత పత్రాలు (నోటీసులు, FIR, భూమి పట్టా మొదలైనవి) అప్‌లోడ్ చేయండి లేదా వివరించండి.",
+          "తెలుగు, ఇంగ్లీష్ లేదా హిందీలో అందుబాటులో ఉన్న తెలంగాణ ప్యానెల్ న్యాయవాదితో వీడియో లేదా ఫోన్ కాల్ కోసం టైమ్ స్లాట్ ఎంచుకోండి.",
+          "ప్రీ-లిటిగేషన్ న్యాయ సలహా పొందండి; కోర్టులో వాదించాల్సి వస్తే కేసును నేరుగా న్యాయ బంధు (https://www.probono-doj.in) లేదా TSLSA/DLSA ఉచిత న్యాయ సహాయం (15100) కు పంపవచ్చు."
+        ]
+      },
+      "fees": {
+        "en": "₹0 (100% Free — Neither the CSC VLE nor the panel lawyer charges any consultation or registration fee to citizens; CSC VLE incentives are paid by the Department of Justice under DISHA).",
+        "te": "₹0 (100% ఉచితం — CSC నిర్వాహకుడు లేదా ప్యానెల్ న్యాయవాది పౌరుల నుండి ఎటువంటి ఫీజు తీసుకోరు; CSC ప్రోత్సాహకాన్ని కేంద్ర న్యాయ శాఖ DISHA కింద చెల్లిస్తుంది)."
+      },
+      "howToPay": {
+        "en": "No payment required — completely free digital legal advice service funded by the Ministry of Law & Justice and NALSA/TSLSA.",
+        "te": "ఎటువంటి చెల్లింపు అవసరం లేదు — కేంద్ర న్యాయ మంత్రిత్వ శాఖ మరియు NALSA/TSLSA ద్వారా పూర్తిగా ఉచితంగా అందించబడే సేవ."
+      },
+      "whereToAvail": {
+        "en": "Online at https://www.tele-law.in, Tele-Law for Citizens Mobile App, or UMANG portal; offline at Gram Panchayat Common Service Centres (CSCs) and District Legal Services Authority (DLSA) legal aid clinics across all 33 Telangana districts.",
+        "te": "ఆన్‌లైన్‌లో https://www.tele-law.in, Tele-Law for Citizens యాప్ లేదా UMANG పోర్టల్ ద్వారా; ఆఫ్‌లైన్‌లో తెలంగాణలోని 33 జిల్లాల గ్రామ పంచాయతీ కామన్ సర్వీస్ సెంటర్లు (CSCలు) మరియు DLSA లీగల్ ఎయిడ్ క్లినిక్‌లలో పొందవచ్చు."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": [
+            "Service Stage",
+            "Citizen Fee",
+            "Delivery Channel"
+          ],
+          "te": [
+            "సేవా దశ",
+            "పౌరుల ఫీజు",
+            "అందించే విధానం"
+          ]
+        },
+        "rows": {
+          "en": [
+            [
+              "Case Registration & Document Upload via CSC/App",
+              "₹0 (Free)",
+              "CSC VLE / Para-Legal Volunteer / Citizen App"
+            ],
+            [
+              "Video / Audio Consultation with Panel Lawyer",
+              "₹0 (Free)",
+              "Tele-Law Portal (Telugu / English / Hindi)"
+            ],
+            [
+              "Court Representation Referral (if eligible)",
+              "₹0 (Free)",
+              "Nyaya Bandhu (Pro Bono) / TSLSA Helpline 15100"
+            ]
+          ],
+          "te": [
+            [
+              "CSC / యాప్ ద్వారా కేసు నమోదు & పత్రాల అప్‌లోడ్",
+              "₹0 (ఉచితం)",
+              "CSC VLE / పారా-లీగల్ వాలంటీర్ / సిటిజన్ యాప్"
+            ],
+            [
+              "ప్యానెల్ న్యాయవాదితో వీడియో / ఆడియో సలహా",
+              "₹0 (ఉచితం)",
+              "టెలీ-లా పోర్టల్ (తెలుగు / ఇంగ్లీష్ / హిందీ)"
+            ],
+            [
+              "కోర్టు వాదన కోసం రెఫరల్ (అర్హులైతే)",
+              "₹0 (ఉచితం)",
+              "న్యాయ బంధు (ప్రో బోనో) / TSLSA హెల్ప్‌లైన్ 15100"
+            ]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Do not pay any middleman or CSC operator for a Tele-Law consultation—it is strictly free. Ask for your Tele-Law Case ID so you can follow up or escalate to TSLSA free court representation if the dispute requires filing a case.",
+        "te": "టెలీ-లా సలహా కోసం ఎవరికీ డబ్బులు ఇవ్వకండి—ఇది పూర్తిగా ఉచితం. తదుపరి ఫాలో-అప్ లేదా TSLSA ఉచిత కోర్టు న్యాయవాదిని పొందేందుకు మీ టెలీ-లా కేసు ID ని తప్పనిసరిగా అడిగి తీసుకోండి."
+      },
+      "sources": [
+        {
+          "type": "national",
+          "title": {
+            "en": "Tele-Law Official Portal (Department of Justice & NALSA)",
+            "te": "టెలీ-లా అధికారిక పోర్టల్ (న్యాయ శాఖ & NALSA)"
+          },
+          "url": "https://www.tele-law.in",
+          "goRef": "Designing Innovative Solutions for Holistic Access to Justice (DISHA) Scheme — Tele-Law",
+          "verify": {
+            "en": "Book pre-litigation lawyer consultations, locate nearest CSC, and track advice status.",
+            "te": "ప్రీ-లిటిగేషన్ న్యాయవాది సలహా బుక్ చేసుకోండి, సమీప CSC ని కనుగొనండి."
+          }
+        },
+        {
+          "type": "national",
+          "title": {
+            "en": "Nyaya Bandhu — Pro Bono Legal Services Portal (DoJ)",
+            "te": "న్యాయ బంధు — ప్రో బోనో న్యాయ సేవల పోర్టల్ (DoJ)"
+          },
+          "url": "https://www.probono-doj.in",
+          "goRef": "Department of Justice Pro Bono Legal Services / Tele-Law Integration",
+          "verify": {
+            "en": "Connect with registered pro bono advocates when pre-litigation advice requires court representation.",
+            "te": "ప్రీ-లిటిగేషన్ సలహా తర్వాత కోర్టు వాదన అవసరమైతే ఉచిత ప్రో బోనో న్యాయవాదులను పొందండి."
+          }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "para-legal-volunteer-plv-enrolment",
+      "deptId": "law",
+      "kind": "opportunity",
+      "opportunitySector": "youth-skills",
+      "category": "opportunities-schemes",
+      "subcategoryId": "plv-community-legal",
+      "officeType": "praja-palana",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "Para-Legal Volunteer (PLV) Enrolment, Training & Honorarium (TSLSA / DLSA)",
+        "te": "పారా-లీగల్ వాలంటీర్ (PLV) నమోదు, శిక్షణ మరియు గౌరవ వేతనం (TSLSA / DLSA)"
+      },
+      "summary": {
+        "en": "Apply to serve as a trained Para-Legal Volunteer (PLV) with District Legal Services Authorities (DLSAs) across Telangana—earn a daily duty honorarium while helping rural citizens, women, and prisoners access free legal aid and welfare schemes.",
+        "te": "తెలంగాణలోని జిల్లా న్యాయ సేవాధికార సంస్థల (DLSA) ద్వారా శిక్షణ పొందిన పారా-లీగల్ వాలంటీర్ (PLV) గా సేవలందించడానికి దరఖాస్తు చేయండి—గ్రామీణ ప్రజలు, మహిళలు మరియు ఖైదీలకు ఉచిత న్యాయ సహాయం అందిస్తూ రోజువారీ గౌరవ వేతనం పొందండి."
+      },
+      "facts": {
+        "en": [
+          {
+            "label": "Fee / Subsidy",
+            "value": "₹0 Apply Fee · ₹250+/day Duty Honorarium"
+          },
+          {
+            "label": "Benefit / Scope",
+            "value": "Free NALSA/TSLSA Training + ID Card + Duty Pay"
+          },
+          {
+            "label": "Apply Mode",
+            "value": "DLSA Notification / Offline Application"
+          },
+          {
+            "label": "Helpline / SLA",
+            "value": "15100 · District-wise periodic recruitment"
+          }
+        ],
+        "te": [
+          {
+            "label": "ఫీజు / రాయితీ",
+            "value": "₹0 దరఖాస్తు ఫీజు · రోజుకు ₹250+ గౌరవ వేతనం"
+          },
+          {
+            "label": "ప్రయోజనం",
+            "value": "ఉచిత NALSA/TSLSA శిక్షణ + ఐడీ కార్డు + డ్యూటీ వేతనం"
+          },
+          {
+            "label": "దరఖాస్తు విధానం",
+            "value": "DLSA నోటిఫికేషన్ / ఆఫ్‌లైన్ దరఖాస్తు"
+          },
+          {
+            "label": "హెల్ప్‌లైన్ / గడువు",
+            "value": "15100 · జిల్లాల వారీగా నోటిఫికేషన్లు"
+          }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Indian citizen residing in the concerned Telangana district (18+ years, typically minimum 10th/Intermediate pass; law students and graduates are strongly encouraged).",
+          "Eligible profiles under NALSA PLV Scheme: Law students, teachers (including retired), retired govt servants/senior citizens, MSW students, Anganwadi workers, doctors/physicians, members of women SHGs/NGOs, and educated youth with community service commitment.",
+          "Must not be actively affiliated with political parties or have any criminal conviction/pending moral-turpitude case.",
+          "Required documents: Filled PLV application form, Aadhaar/residence proof, educational certificates, passport photos, and character/NGO/college recommendation (if applicable)."
+        ],
+        "te": [
+          "సంబంధిత తెలంగాణ జిల్లాలో నివసిస్తున్న భారతీయ పౌరులై ఉండాలి (18+ ఏళ్లు, కనీసం 10వ తరగతి/ఇంటర్మీడియట్ ఉత్తీర్ణత; న్యాయ విద్యార్థులు మరియు గ్రాడ్యుయేట్లకు ప్రాధాన్యత).",
+          "NALSA PLV పథకం కింద అర్హులు: న్యాయ విద్యార్థులు, ఉపాధ్యాయులు (రిటైర్డ్ సహా), రిటైర్డ్ ప్రభుత్వ ఉద్యోగులు/సీనియర్ సిటిజన్లు, MSW విద్యార్థులు, అంగన్‌వాడీ కార్యకర్తలు, మహిళా SHG సభ్యులు మరియు సేవాభావం గల యువత.",
+          "రాజకీయ పార్టీలతో క్రియాశీల సంబంధం లేదా క్రిమినల్ కేసులు ఉండకూడదు.",
+          "అవసరమైన పత్రాలు: నింపిన PLV దరఖాస్తు ఫారం, ఆధార్/నివాస ధృవీకరణ, విద్యార్హత పత్రాలు, పాస్‌పోర్ట్ ఫోటోలు మరియు సిఫార్సు పత్రం (వర్తిస్తే)."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Monitor recruitment notifications on https://tslsa.telangana.gov.in and your District Court S3WaaS portal (via https://districts.ecourts.gov.in/telangana) when the DLSA invites PLV applications.",
+          "Submit the prescribed PLV application form with photocopies of educational/residence documents to the Secretary, District Legal Services Authority (DLSA) or Mandal Legal Services Committee (MLSC).",
+          "Attend the DLSA selection interview/screening conducted by the Principal District Judge / DLSA Secretary.",
+          "Complete the mandatory induction training programme under the NALSA PLV syllabus, receive your official TSLSA PLV Identity Card, and take up rostered duties at Front Offices, Legal Aid Clinics, Jails, Police Stations, or Gram Panchayats."
+        ],
+        "te": [
+          "DLSA దరఖాస్తులు ఆహ్వానించినప్పుడు https://tslsa.telangana.gov.in మరియు మీ జిల్లా కోర్టు వెబ్‌సైట్ (https://districts.ecourts.gov.in/telangana ద్వారా) లో నోటిఫికేషన్లను గమనించండి.",
+          "విద్యార్హత మరియు నివాస పత్రాల నకళ్లతో నిర్ణీత PLV దరఖాస్తు ఫారాన్ని జిల్లా న్యాయ సేవాధికార సంస్థ (DLSA) కార్యదర్శికి లేదా మండల లీగల్ సర్వీసెస్ కమిటీకి సమర్పించండి.",
+          "ప్రిన్సిపల్ జిల్లా జడ్జి / DLSA కార్యదర్శి నిర్వహించే ఎంపిక ఇంటర్వ్యూ/స్క్రీనింగ్‌కు హాజరవ్వండి.",
+          "NALSA PLV సిలబస్ ప్రకారం ఉచిత శిక్షణ పూర్తి చేసి, అధికారిక TSLSA PLV గుర్తింపు కార్డు పొందండి మరియు ఫ్రంట్ ఆఫీసులు, లీగల్ ఎయిడ్ క్లినిక్‌లు, జైళ్లు, పోలీస్ స్టేషన్లు లేదా గ్రామ పంచాయతీలలో విధులు నిర్వహించండి."
+        ]
+      },
+      "fees": {
+        "en": "₹0 (Free — Zero application or training fee). Selected PLVs are NOT salaried employees, but receive a daily honorarium (baseline ₹250/day as per NALSA/TSLSA norms, subject to state periodic revisions and actual assigned duty days) plus actual travel/conveyance expenses for outreach camps.",
+        "te": "₹0 (ఉచితం — దరఖాస్తు లేదా శిక్షణకు ఎటువంటి ఫీజు లేదు). ఎంపికైన PLVలు రెగ్యులర్ జీతం పొందే ఉద్యోగులు కారు; వారికి కేటాయించిన డ్యూటీ రోజులను బట్టి NALSA/TSLSA నిబంధనల ప్రకారం రోజువారీ గౌరవ వేతనం (బేస్‌లైన్ ₹250/రోజు, రాష్ట్ర సవరణలకు లోబడి) మరియు ప్రయాణ ఖర్చులు చెల్లించబడతాయి."
+      },
+      "howToPay": {
+        "en": "No payment required from applicants — duty honorariums and travel reimbursements are credited directly to the PLV's bank account by the concerned DLSA.",
+        "te": "దరఖాస్తుదారులు ఎటువంటి రుసుము చెల్లించనవసరం లేదు — డ్యూటీ గౌరవ వేతనం మరియు ప్రయాణ ఖర్చులు సంబంధిత DLSA ద్వారా నేరుగా PLV బ్యాంకు ఖాతాకు జమ చేయబడతాయి."
+      },
+      "whereToAvail": {
+        "en": "Notifications at https://tslsa.telangana.gov.in and https://nalsa.gov.in; applications submitted at the District Legal Services Authority (DLSA) / Nyaya Seva Sadan in all 33 District Court Complexes across Telangana (or TSLSA Central Office, High Court Premises, Hyderabad - 500066).",
+        "te": "నోటిఫికేషన్లు https://tslsa.telangana.gov.in మరియు https://nalsa.gov.in లో ఉంటాయి; దరఖాస్తులను తెలంగాణలోని 33 జిల్లా కోర్టు ప్రాంగణాల్లోని జిల్లా న్యాయ సేవాధికార సంస్థ (DLSA) / న్యాయ సేవా సదన్ కార్యాలయాల్లో సమర్పించాలి."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": [
+            "PLV Engagement Item",
+            "Amount / Norm",
+            "Details"
+          ],
+          "te": [
+            "PLV నియామక అంశం",
+            "మొత్తం / నియమం",
+            "వివరాలు"
+          ]
+        },
+        "rows": {
+          "en": [
+            [
+              "Application & Induction Training Fee",
+              "₹0 (Free)",
+              "Training material & orientation covered by TSLSA/DLSA"
+            ],
+            [
+              "Daily Duty Honorarium (Active Rostered Days)",
+              "₹250+ per day (NALSA baseline)",
+              "Paid only for days actually deployed at Clinics / Front Offices"
+            ],
+            [
+              "Outreach Camp Travel / Conveyance",
+              "Reimbursed at actuals / norm",
+              "When deputed for rural legal literacy or jail visits"
+            ],
+            [
+              "Empanelment Tenure",
+              "1 year (renewable)",
+              "Based on active performance & DLSA review"
+            ]
+          ],
+          "te": [
+            [
+              "దరఖాస్తు & శిక్షణ ఫీజు",
+              "₹0 (ఉచితం)",
+              "శిక్షణ సామగ్రి & అవగాహన TSLSA/DLSA భరిస్తాయి"
+            ],
+            [
+              "రోజువారీ గౌరవ వేతనం (డ్యూటీ చేసిన రోజులకు)",
+              "రోజుకు ₹250+ (NALSA ప్రమాణం)",
+              "లీగల్ ఎయిడ్ క్లినిక్‌లు / ఫ్రంట్ ఆఫీసుల్లో పనిచేసిన రోజులకే చెల్లింపు"
+            ],
+            [
+              "అవగాహన శిబిరాల ప్రయాణ ఖర్చులు",
+              "నిబంధనల ప్రకారం రీయింబర్స్‌మెంట్",
+              "గ్రామీణ చట్టపరమైన శిబిరాలు లేదా జైలు సందర్శనల కోసం"
+            ],
+            [
+              "సేవా కాలపరిమితి",
+              "1 సంవత్సరం (పునరుద్ధరణకు అర్హం)",
+              "పనితీరు మరియు DLSA సమీక్ష ఆధారంగా"
+            ]
+          ]
+        }
+      },
+      "tips": {
+        "en": "PLV service is voluntary social service with a duty honorarium—not a permanent government job. For law students and social work graduates, a TSLSA PLV certificate and hands-on clinic/Tele-Law experience is highly valued for judicial and legal careers.",
+        "te": "PLV అనేది గౌరవ వేతనంతో కూడిన స్వచ్ఛంద సామాజిక సేవ మాత్రమే—ఇది శాశ్వత ప్రభుత్వ ఉద్యోగం కాదు. న్యాయ మరియు సామాజిక సేవా విద్యార్థులకు TSLSA PLV అనుభవం మరియు సర్టిఫికెట్ కెరీర్‌లో ఎంతో ఉపయోగపడుతుంది."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": {
+            "en": "Telangana State Legal Services Authority (TSLSA) — PLV & Notifications",
+            "te": "తెలంగాణ రాష్ట్ర న్యాయ సేవాధికార సంస్థ (TSLSA) — PLV & నోటిఫికేషన్లు"
+          },
+          "url": "https://tslsa.telangana.gov.in",
+          "goRef": "NALSA Scheme for Para-Legal Volunteers (Revised) & TSLSA District PLV Guidelines",
+          "verify": {
+            "en": "Check active district-wise PLV recruitment notifications and DLSA contact directories.",
+            "te": "జిల్లాల వారీగా తాజా PLV నియామక నోటిఫికేషన్లు మరియు DLSA చిరునామాలను తనిఖీ చేయండి."
+          }
+        },
+        {
+          "type": "national",
+          "title": {
+            "en": "National Legal Services Authority (NALSA) — Para-Legal Volunteers Scheme",
+            "te": "జాతీయ న్యాయ సేవాధికార సంస్థ (NALSA) — పారా-లీగల్ వాలంటీర్ల పథకం"
+          },
+          "url": "https://nalsa.gov.in",
+          "goRef": "NALSA Para-Legal Volunteers (PLV) Scheme Operational Guidelines",
+          "verify": {
+            "en": "Download official NALSA PLV Scheme roles, duties, training curriculum, and honorarium rules.",
+            "te": "అధికారిక NALSA PLV పథకం బాధ్యతలు, శిక్షణ మరియు గౌరవ వేతన నియమాలను చూడండి."
+          }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "victim-compensation-scheme-tslsa",
+      "deptId": "law",
+      "kind": "welfare",
+      "opportunitySector": "welfare-grant",
+      "category": "family-women-seniors",
+      "subcategoryId": "victim-compensation",
+      "officeType": "police-bharosa",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "Telangana Victim Compensation & Women/Senior Legal Representation (TSLSA)",
+        "te": "తెలంగాణ నేర బాధితుల నష్టపరిహారం మరియు మహిళలు/సీనియర్లకు ఉచిత న్యాయ ప్రాతినిధ్యం (TSLSA)"
+      },
+      "summary": {
+        "en": "Claim statutory financial compensation (₹1 lakh immediate interim relief for acid attacks; up to ₹3 lakh+ for death, rape, or permanent disability) under Section 357A CrPC / Section 396 BNSS, alongside free legal representation for women, children, and senior citizens.",
+        "te": "సెక్షన్ 357A CrPC / సెక్షన్ 396 BNSS కింద యాసిడ్ దాడి బాధితులకు ₹1 లక్ష తక్షణ మధ్యంతర సహాయం, మరణం/లైంగిక దాడి/శాశ్వత వైకల్యం కేసుల్లో ₹3 లక్షల+ వరకు ఆర్థిక నష్టపరిహారంతో పాటు మహిళలు, పిల్లలు మరియు సీనియర్ సిటిజన్లకు ఉచిత న్యాయ సహాయం పొందండి."
+      },
+      "facts": {
+        "en": [
+          {
+            "label": "Fee / Subsidy",
+            "value": "₹0 Fee · ₹1L–₹3L+ Compensation (DBT)"
+          },
+          {
+            "label": "Benefit / Scope",
+            "value": "Financial Relief + Free Medical & Legal Aid"
+          },
+          {
+            "label": "Apply Mode",
+            "value": "DLSA / TSLSA / Trial Court / Bharosa Centre"
+          },
+          {
+            "label": "Helpline / SLA",
+            "value": "15100 · Acid Attack interim within 15 days"
+          }
+        ],
+        "te": [
+          {
+            "label": "ఫీజు / రాయితీ",
+            "value": "₹0 ఫీజు · ₹1 లక్ష–₹3 లక్షల+ నష్టపరిహారం (DBT)"
+          },
+          {
+            "label": "ప్రయోజనం",
+            "value": "ఆర్థిక సహాయం + ఉచిత వైద్య మరియు న్యాయ సహాయం"
+          },
+          {
+            "label": "దరఖాస్తు విధానం",
+            "value": "DLSA / TSLSA / విచారణ కోర్టు / భరోసా కేంద్రం"
+          },
+          {
+            "label": "హెల్ప్‌లైన్ / గడువు",
+            "value": "15100 · యాసిడ్ దాడి మధ్యంతర సహాయం 15 రోజుల్లో"
+          }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Victims or dependents who suffered loss or injury from a crime (homicide/dowry death, acid attack, rape/POCSO sexual assault, grievous injury, human trafficking) and require rehabilitation.",
+          "Eligible even when the offender is not traced or identified, or where trial ends in acquittal/discharge, subject to DLSA inquiry and Telangana Victim Compensation Scheme, 2015 / NALSA 2018 Women Victims Scheme norms.",
+          "Women, children, and senior citizens needing maintenance/protection (Domestic Violence Act, Maintenance & Welfare of Parents and Senior Citizens Act, 2007) also receive free TSLSA panel advocates.",
+          "Required documents: Copy of FIR/Charge Sheet or Court Recommendation, Medico-Legal Certificate (MLC) / Disability / Post-Mortem / Death Certificate, identity & bank passbook details, and Legal Heir/Family Member proof (in death cases)."
+        ],
+        "te": [
+          "నేరం (హత్య/వరకట్న మరణం, యాసిడ్ దాడి, అత్యాచారం/POCSO లైంగిక దాడి, తీవ్ర గాయం, మానవ అక్రమ రవాణా) వల్ల నష్టం లేదా గాయపడిన బాధితులు లేదా వారిపై ఆధారపడిన కుటుంబ సభ్యులు అర్హులు.",
+          "నిందితుడు పట్టుబడకపోయినా లేదా విచారణలో నిర్దోషిగా విడుదలైనా, బాధితులకు పునరావాసం అవసరమైతే తెలంగాణ విక్టిమ్ కంపెన్సేషన్ స్కీమ్, 2015 / NALSA 2018 పథకం ప్రకారం DLSA విచారణ తర్వాత పరిహారం పొందవచ్చు.",
+          "గృహ హింస, భరణం లేదా సీనియర్ సిటిజన్ల రక్షణ చట్టం, 2007 కింద మహిళలు, పిల్లలు మరియు వృద్ధులకు ఉచిత TSLSA న్యాయవాది సహాయం అందుతుంది.",
+          "అవసరమైన పత్రాలు: FIR/ఛార్జ్ షీట్ లేదా కోర్టు సిఫార్సు, మెడికో-లీగల్ (MLC)/వైకల్య/పోస్ట్‌మార్టం/మరణ ధృవీకరణ పత్రం, బ్యాంకు పాస్‌బుక్, ఆధార్ మరియు మరణ కేసుల్లో వారసత్వ/ఫ్యామిలీ మెంబర్ సర్టిఫికెట్."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Obtain the FIR and medical/hospital treatment records immediately (free first-aid & medical care is mandatory for acid attack and sexual assault survivors).",
+          "Apply directly to the Secretary, District Legal Services Authority (DLSA) where the crime occurred—or request the Trial Court / Bharosa Centre / One Stop Centre (Sakhi) to forward a Section 357A CrPC / Section 396 BNSS recommendation.",
+          "For acid attacks, DLSA processes immediate ₹1,00,000 interim medical relief within 15 days of notice; for other claims, DLSA completes inquiry and verifies loss/medical expenses.",
+          "Approved compensation is transferred directly via DBT / cheque to the victim's or dependent's bank account (with protective fixed-deposit terms for minors)."
+        ],
+        "te": [
+          "వెంటనే FIR మరియు ఆసుపత్రి వైద్య చికిత్స రికార్డులను పొందండి (యాసిడ్ దాడి మరియు లైంగిక దాడి బాధితులకు ఉచిత ప్రథమ చికిత్స మరియు వైద్యం తప్పనిసరి).",
+          "నేరం జరిగిన జిల్లాలోని DLSA కార్యదర్శికి నేరుగా దరఖాస్తు చేయండి—లేదా విచారణ కోర్టు / భరోసా కేంద్రం / సఖి (One Stop Centre) ద్వారా సెక్షన్ 357A CrPC / సెక్షన్ 396 BNSS సిఫార్సును పంపించండి.",
+          "యాసిడ్ దాడి కేసుల్లో నోటీసు అందిన 15 రోజుల్లోనే DLSA ₹1,00,000 తక్షణ మధ్యంతర వైద్య సహాయాన్ని మంజూరు చేస్తుంది; ఇతర కేసుల్లో విచారణ పూర్తి చేసి పరిహారం నిర్ణయిస్తుంది.",
+          "ఆమోదించబడిన నష్టపరిహారం నేరుగా బాధితుడు లేదా ఆధారపడిన వారి బ్యాంకు ఖాతాకు DBT / చెక్కు ద్వారా జమ అవుతుంది (మైనర్ల విషయంలో ఫిక్స్‌డ్ డిపాజిట్ నిబంధనలు వర్తిస్తాయి)."
+        ]
+      },
+      "fees": {
+        "en": "₹0 (100% Free — Zero application, court, or legal aid fee; statutory grant is disbursed directly to victims/dependents).",
+        "te": "₹0 (100% ఉచితం — ఎటువంటి దరఖాస్తు, కోర్టు లేదా న్యాయ సహాయ ఫీజు లేదు; నష్టపరిహారం నేరుగా బాధితులకు/కుటుంబాలకు అందుతుంది)."
+      },
+      "howToPay": {
+        "en": "No payment required — approved victim compensation is credited directly via DBT / account-payee cheque to the victim or legal dependents by DLSA/TSLSA.",
+        "te": "ఎటువంటి రుసుము చెల్లించనవసరం లేదు — మంజూరైన నష్టపరిహారం DLSA/TSLSA ద్వారా నేరుగా బాధితుని లేదా వారసుల బ్యాంకు ఖాతాలో DBT / చెక్కు ద్వారా జమ చేయబడుతుంది."
+      },
+      "whereToAvail": {
+        "en": "Online info & contacts at https://tslsa.telangana.gov.in and https://nalsa.gov.in; applications accepted at all 33 District Legal Services Authorities (DLSAs), TSLSA (Nyaya Seva Sadan, Telangana High Court Premises, Hyderabad - 500066, Ph: 040-23446723), and Police Bharosa / Sakhi One Stop Centres.",
+        "te": "ఆన్‌లైన్ సమాచారం కోసం https://tslsa.telangana.gov.in మరియు https://nalsa.gov.in; దరఖాస్తులను 33 జిల్లాల DLSA కార్యాలయాలు, TSLSA (న్యాయ సేవా సదన్, హైదరాబాద్ - 500066, ఫోన్: 040-23446723) మరియు పోలీస్ భరోసా / సఖి వన్ స్టాప్ సెంటర్ల వద్ద సమర్పించవచ్చు."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": [
+            "Crime / Injury Category",
+            "Telangana Scheme Scale (G.O.Ms.No.9)",
+            "Special Relief / Notes"
+          ],
+          "te": [
+            "నేరం / గాయం విభాగం",
+            "తెలంగాణ పథకం పరిమితి (G.O.Ms.No.9)",
+            "ప్రత్యేక సహాయం / వివరాలు"
+          ]
+        },
+        "rows": {
+          "en": [
+            [
+              "Loss of Life (Victim age up to 40 yrs)",
+              "Up to ₹3,00,000",
+              "₹2,00,000 (age 40–60 yrs); ₹1,00,000 (above 60 yrs)"
+            ],
+            [
+              "Acid Attack (Limb loss / disfigurement)",
+              "Minimum ₹3,00,000",
+              "₹1,00,000 interim paid within 15 days + free medical care"
+            ],
+            [
+              "Rape / Sexual Assault Survivors",
+              "₹2,00,000 (base state scale)",
+              "Enhanced scales apply under NALSA 2018 Women Victims Scheme"
+            ],
+            [
+              "Women / Child / Senior Legal Aid & Maintenance",
+              "₹0 Lawyer & Court Fee",
+              "Free TSLSA panel advocate regardless of income (Women/Children)"
+            ]
+          ],
+          "te": [
+            [
+              "ప్రాణనష్టం (బాధితుని వయస్సు 40 ఏళ్ల లోపు)",
+              "₹3,00,000 వరకు",
+              "40–60 ఏళ్లు: ₹2,00,000; 60 ఏళ్లు పైబడితే: ₹1,00,000"
+            ],
+            [
+              "యాసిడ్ దాడి (అవయవ నష్టం / తీవ్ర గాయం)",
+              "కనీసం ₹3,00,000",
+              "15 రోజుల్లో ₹1,00,000 మధ్యంతర సహాయం + ఉచిత వైద్యం"
+            ],
+            [
+              "అత్యాచారం / లైంగిక దాడి బాధితులు",
+              "₹2,00,000 (రాష్ట్ర ప్రాథమిక స్కేల్)",
+              "NALSA 2018 మహిళా బాధితుల పథకం కింద అదనపు పరిహార స్కేళ్లు వర్తిస్తాయి"
+            ],
+            [
+              "మహిళలు / పిల్లలు / సీనియర్ల ఉచిత న్యాయ సహాయం",
+              "₹0 న్యాయవాది & కోర్టు ఫీజు",
+              "మహిళలు & పిల్లలకు ఆదాయ పరిమితి లేకుండా ఉచిత TSLSA న్యాయవాది"
+            ]
+          ]
+        }
+      },
+      "tips": {
+        "en": "You do NOT need to wait for a criminal trial to finish or for an accused to be convicted—file a Section 357A CrPC / Section 396 BNSS application with the DLSA immediately after the FIR for interim medical and rehabilitation relief.",
+        "te": "నష్టపరిహారం కోసం క్రిమినల్ కేసు తీర్పు వచ్చేవరకు వేచి ఉండనవసరం లేదు—FIR నమోదైన వెంటనే మధ్యంతర వైద్య మరియు పునరావాస సహాయం కోసం DLSA లో సెక్షన్ 357A CrPC / సెక్షన్ 396 BNSS దరఖాస్తు దాఖలు చేయవచ్చు."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": {
+            "en": "Telangana Victim Compensation Scheme, 2015 (TSLSA / Law Dept)",
+            "te": "తెలంగాణ విక్టిమ్ కంపెన్సేషన్ స్కీమ్, 2015 (TSLSA / న్యాయ శాఖ)"
+          },
+          "url": "https://tslsa.telangana.gov.in",
+          "goRef": "G.O.Ms.No. 9, Law (LA&J - Home Courts.B) Dept., dt. 07-03-2015; Sec 357A CrPC / Sec 396 BNSS",
+          "verify": {
+            "en": "View Telangana Victim Compensation Scheme schedule, DLSA addresses, and legal aid guidelines.",
+            "te": "తెలంగాణ బాధితుల పరిహార పట్టిక, DLSA చిరునామాలు మరియు న్యాయ సహాయ మార్గదర్శకాలు చూడండి."
+          }
+        },
+        {
+          "type": "national",
+          "title": {
+            "en": "NALSA Compensation Scheme for Women Victims / Survivors of Sexual Assault",
+            "te": "లైంగిక దాడి బాధిత మహిళల కోసం NALSA నష్టపరిహార పథకం"
+          },
+          "url": "https://nalsa.gov.in",
+          "goRef": "NALSA Compensation Scheme for Women Victims/Survivors of Sexual Assault/Other Crimes, 2018",
+          "verify": {
+            "en": "Check minimum/maximum compensation ranges for sexual assault, acid attack, and loss of life.",
+            "te": "లైంగిక దాడి, యాసిడ్ దాడి మరియు ప్రాణనష్టం కేసుల కనీస/గరిష్ట పరిహార వివరాలను చూడండి."
+          }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "legal-aid-defense-counsel-advocate-welfare",
+      "deptId": "law",
+      "kind": "opportunity",
+      "opportunitySector": "youth-skills",
+      "category": "opportunities-schemes",
+      "subcategoryId": "legal-aid-careers",
+      "officeType": "labour-business",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "Legal Aid Defense Counsel System (LADCS) & Telangana Advocates' Welfare Opportunities",
+        "te": "లీగల్ ఎయిడ్ డిఫెన్స్ కౌన్సెల్ సిస్టమ్ (LADCS) మరియు తెలంగాణ న్యాయవాదుల సంక్షేమ అవకాశాలు"
+      },
+      "summary": {
+        "en": "Explore full-time salaried criminal defense advocate and support staff contracts (₹14,000–₹1,00,000/month) under TSLSA's Legal Aid Defense Counsel System across Telangana districts, DLSA panel empanelment, and Telangana Advocates' Welfare Fund benefits.",
+        "te": "తెలంగాణ జిల్లాల్లోని TSLSA లీగల్ ఎయిడ్ డిఫెన్స్ కౌన్సెల్ సిస్టమ్ (LADCS) కింద పూర్తి-కాలపు వేతన డిఫెన్స్ న్యాయవాది మరియు సహాయ సిబ్బంది అవకాశాలు (నెలకు ₹14,000–₹1,00,000), DLSA ప్యానెల్ ఎంపానెల్‌మెంట్ మరియు తెలంగాణ అడ్వొకేట్స్ వెల్ఫేర్ ఫండ్ ప్రయోజనాలను తెలుసుకోండి."
+      },
+      "facts": {
+        "en": [
+          {
+            "label": "Fee / Subsidy",
+            "value": "₹25,000–₹1,00,000/mo (LADCS Lawyers)"
+          },
+          {
+            "label": "Benefit / Scope",
+            "value": "Salaried DLSA Defence Counsel + Welfare Fund"
+          },
+          {
+            "label": "Apply Mode",
+            "value": "TSLSA / District Court Recruitment Circulars"
+          },
+          {
+            "label": "Helpline / SLA",
+            "value": "040-23446723 · 1–2 yr renewable contracts"
+          }
+        ],
+        "te": [
+          {
+            "label": "ఫీజు / రాయితీ",
+            "value": "నెలకు ₹25,000–₹1,00,000 (LADCS న్యాయవాదులు)"
+          },
+          {
+            "label": "ప్రయోజనం",
+            "value": "వేతనంతో కూడిన DLSA డిఫెన్స్ కౌన్సెల్ + వెల్ఫేర్ ఫండ్"
+          },
+          {
+            "label": "దరఖాస్తు విధానం",
+            "value": "TSLSA / జిల్లా కోర్టు నియామక సర్క్యులర్లు"
+          },
+          {
+            "label": "హెల్ప్‌లైన్ / గడువు",
+            "value": "040-23446723 · 1–2 ఏళ్ల పొడిగించదగిన కాంట్రాక్టులు"
+          }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Chief Legal Aid Defense Counsel: Practicing advocate with 10+ years criminal law experience; Deputy Chief LADC: 7+ years criminal practice; Assistant LADC: 0–3 years practice (ideal for junior advocates).",
+          "Support Staff (Office Assistant / DEO & Peon): Graduates/computer-proficient candidates (for DEO) and 10th pass (for Attendant/Peon) as specified in each DLSA notification.",
+          "LADCS appointees work full-time for the DLSA Legal Aid Defense Office on 1–2 year renewable contracts and cannot take private criminal cases during tenure.",
+          "Telangana Advocates' Welfare Fund: Enrolled advocates practicing in Telangana who register as Fund members gain death, medical, and retirement security funded by the statutory ₹250 Welfare Fund Stamp on Vakalatnamas."
+        ],
+        "te": [
+          "చీఫ్ లీగల్ ఎయిడ్ డిఫెన్స్ కౌన్సెల్: క్రిమినల్ లాలో 10+ ఏళ్ల అనుభవం గల న్యాయవాది; డిప్యూటీ చీఫ్ LADC: 7+ ఏళ్ల అనుభవం; అసిస్టెంట్ LADC: 0–3 ఏళ్ల అనుభవం (జూనియర్ న్యాయవాదులకు అనుకూలం).",
+          "సహాయ సిబ్బంది (ఆఫీస్ అసిస్టెంట్ / DEO & ప్యూన్): ప్రతి DLSA నోటిఫికేషన్ ప్రకారం డిగ్రీ/కంప్యూటర్ అర్హత (DEO) మరియు 10వ తరగతి (ప్యూన్).",
+          "LADCS లో ఎంపికైన న్యాయవాదులు 1–2 ఏళ్ల కాంట్రాక్టుపై పూర్తి-కాలపు DLSA సేవలో పనిచేయాలి (ప్రైవేట్ క్రిమినల్ కేసులు తీసుకోరాదు).",
+          "తెలంగాణ అడ్వొకేట్స్ వెల్ఫేర్ ఫండ్: తెలంగాణలో ప్రాక్టీస్ చేస్తున్న సభ్య న్యాయవాదులకు వకాలత్‌నామాపై ₹250 వెల్ఫేర్ ఫండ్ స్టాంపు ద్వారా సమకూరే నిధి నుండి మరణ, వైద్య మరియు పదవీ విరమణ భద్రత లభిస్తుంది."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Track district-wise LADCS & Panel Advocate recruitment notifications on https://tslsa.telangana.gov.in and https://districts.ecourts.gov.in/telangana.",
+          "Submit the prescribed application form with Bar Council enrolment certificate, criminal practice proof / case list, and experience certificates to the DLSA / TSLSA office before the closing date.",
+          "Appear for the selection interview conducted by the DLSA Selection Committee / Principal District Judge.",
+          "For Bar social security, enroll in the Telangana Advocates' Welfare Fund Committee via your local Bar Association / Bar Council of Telangana and affix the ₹250 Welfare Fund Stamp on every Vakalatnama."
+        ],
+        "te": [
+          "జిల్లాల వారీగా LADCS మరియు ప్యానెల్ న్యాయవాదుల నియామక నోటిఫికేషన్లను https://tslsa.telangana.gov.in మరియు https://districts.ecourts.gov.in/telangana లో గమనించండి.",
+          "బార్ కౌన్సిల్ ఎన్‌రోల్‌మెంట్ సర్టిఫికెట్, క్రిమినల్ ప్రాక్టీస్ మరియు అనుభవ పత్రాలతో నిర్ణీత దరఖాస్తును చివరి తేదీలోపు DLSA / TSLSA కార్యాలయంలో సమర్పించండి.",
+          "DLSA ఎంపిక కమిటీ / ప్రిన్సిపల్ జిల్లా జడ్జి నిర్వహించే ఇంటర్వ్యూకు హాజరవ్వండి.",
+          "సామాజిక భద్రత కోసం మీ బార్ అసోసియేషన్ / తెలంగాణ బార్ కౌన్సిల్ ద్వారా తెలంగాణ అడ్వొకేట్స్ వెల్ఫేర్ ఫండ్‌లో సభ్యత్వం పొంది, ప్రతి వకాలత్‌నామాపై ₹250 వెల్ఫేర్ ఫండ్ స్టాంపు అతికించండి."
+        ]
+      },
+      "fees": {
+        "en": "₹0 application fee for TSLSA / DLSA LADCS and Panel Advocate recruitment. Monthly LADCS remuneration ranges from ₹70,000–₹1,00,000 (Chief), ₹50,000–₹75,000 (Deputy Chief), ₹25,000–₹45,000 (Assistant LADC), ₹18,000–₹25,000 (Office Assistant/DEO), and ~₹14,000 (Peon) depending on city/district class. Note: Telangana does not currently run a separate state monthly junior-advocate stipend G.O., making Assistant LADC and DLSA Panels the primary salaried state-legal-aid avenues.",
+        "te": "TSLSA / DLSA LADCS మరియు ప్యానెల్ న్యాయవాదుల నియామక దరఖాస్తు ఫీజు ₹0. జిల్లా/నగర కేటగిరీని బట్టి నెలవారీ వేతనాలు: చీఫ్ ₹70,000–₹1,00,000, డిప్యూటీ చీఫ్ ₹50,000–₹75,000, అసిస్టెంట్ LADC ₹25,000–₹45,000, ఆఫీస్ అసిస్టెంట్/DEO ₹18,000–₹25,000, ప్యూన్ ~₹14,000. గమనిక: తెలంగాణలో ప్రత్యేక ప్రభుత్వ జూనియర్ న్యాయవాది స్టైపెండ్ G.O. లేనందున అసిస్టెంట్ LADC మరియు DLSA ప్యానెల్ అవకాశాలు అత్యంత కీలకం."
+      },
+      "howToPay": {
+        "en": "No application fee payable for LADCS recruitment — monthly honorariums are disbursed directly to selected counsels/staff by the DLSA/TSLSA bank transfer. For Welfare Fund membership, prescribed admission/annual fees and ₹250 Welfare Fund Stamps are handled through Bar Association / Advocates' Welfare Fund channels.",
+        "te": "LADCS నియామకానికి ఎటువంటి దరఖాస్తు ఫీజు లేదు — నెలవారీ వేతనం DLSA/TSLSA ద్వారా నేరుగా బ్యాంకు ఖాతాకు జమ అవుతుంది. వెల్ఫేర్ ఫండ్ సభ్యత్వ ఫీజులు మరియు ₹250 వెల్ఫేర్ ఫండ్ స్టాంపులను బార్ అసోసియేషన్ / అడ్వొకేట్స్ వెల్ఫేర్ ఫండ్ కమిటీ ద్వారా పొందాలి."
+      },
+      "whereToAvail": {
+        "en": "Online notifications at https://tslsa.telangana.gov.in, https://nalsa.gov.in, and https://districts.ecourts.gov.in/telangana; physical offices at TSLSA (Nyaya Seva Sadan, Telangana High Court Premises, Hyderabad - 500066, Ph: 040-23446723) and all 33 District Legal Services Authority (DLSA) offices.",
+        "te": "ఆన్‌లైన్ నోటిఫికేషన్లు https://tslsa.telangana.gov.in, https://nalsa.gov.in మరియు https://districts.ecourts.gov.in/telangana లో; కార్యాలయాలు TSLSA (న్యాయ సేవా సదన్, తెలంగాణ హైకోర్టు ఆవరణ, హైదరాబాద్ - 500066, ఫోన్: 040-23446723) మరియు 33 జిల్లాల DLSA కార్యాలయాల్లో అందుబాటులో ఉంటాయి."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": [
+            "LADCS / Legal Aid Role",
+            "Monthly Remuneration / Benefit",
+            "Experience / Qualification"
+          ],
+          "te": [
+            "LADCS / న్యాయ సహాయ పదవి",
+            "నెలవారీ వేతనం / ప్రయోజనం",
+            "అనుభవం / అర్హత"
+          ]
+        },
+        "rows": {
+          "en": [
+            [
+              "Chief Legal Aid Defense Counsel",
+              "₹70,000 – ₹1,00,000 / month",
+              "10+ years criminal law practice"
+            ],
+            [
+              "Deputy Chief Legal Aid Defense Counsel",
+              "₹50,000 – ₹75,000 / month",
+              "7+ years criminal law practice"
+            ],
+            [
+              "Assistant Legal Aid Defense Counsel",
+              "₹25,000 – ₹45,000 / month",
+              "0–3 years practice (Junior Advocates)"
+            ],
+            [
+              "Office Assistant / DEO & Peon",
+              "₹18,000–₹25,000 (DEO) · ~₹14,000 (Peon)",
+              "Graduate + typing/computer (DEO) · 10th pass (Peon)"
+            ],
+            [
+              "Telangana Advocates' Welfare Fund",
+              "Death, Medical & Retirement Claims",
+              "Funded by ₹250 Welfare Stamp on Vakalatnamas"
+            ]
+          ],
+          "te": [
+            [
+              "చీఫ్ లీగల్ ఎయిడ్ డిఫెన్స్ కౌన్సెల్",
+              "నెలకు ₹70,000 – ₹1,00,000",
+              "10+ ఏళ్ల క్రిమినల్ లా ప్రాక్టీస్"
+            ],
+            [
+              "డిప్యూటీ చీఫ్ లీగల్ ఎయిడ్ డిఫెన్స్ కౌన్సెల్",
+              "నెలకు ₹50,000 – ₹75,000",
+              "7+ ఏళ్ల క్రిమినల్ లా ప్రాక్టీస్"
+            ],
+            [
+              "అసిస్టెంట్ లీగల్ ఎయిడ్ డిఫెన్స్ కౌన్సెల్",
+              "నెలకు ₹25,000 – ₹45,000",
+              "0–3 ఏళ్ల ప్రాక్టీస్ (జూనియర్ న్యాయవాదులు)"
+            ],
+            [
+              "ఆఫీస్ అసిస్టెంట్ / DEO & ప్యూన్",
+              "₹18,000–₹25,000 (DEO) · ~₹14,000 (ప్యూన్)",
+              "డిగ్రీ + కంప్యూటర్ (DEO) · 10వ తరగతి (ప్యూన్)"
+            ],
+            [
+              "తెలంగాణ అడ్వొకేట్స్ వెల్ఫేర్ ఫండ్",
+              "మరణ, వైద్య & పదవీ విరమణ ప్రయోజనాలు",
+              "వకాలత్‌నామాపై ₹250 వెల్ఫేర్ స్టాంపు ద్వారా నిధి"
+            ]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Junior advocates (0–3 years experience) should apply for Assistant LADC posts in their home district DLSA—it provides steady ₹25,000–₹45,000 monthly pay plus intense criminal trial experience before Sessions and Magistrate courts.",
+        "te": "0–3 ఏళ్ల అనుభవం ఉన్న జూనియర్ న్యాయవాదులు తమ జిల్లా DLSA లో అసిస్టెంట్ LADC పోస్టులకు దరఖాస్తు చేసుకోవాలి—ఇది నెలకు ₹25,000–₹45,000 స్థిర వేతనంతో పాటు సెషన్స్ మరియు మేజిస్ట్రేట్ కోర్టుల్లో విలువైన క్రిమినల్ విచారణ అనుభవాన్ని అందిస్తుంది."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": {
+            "en": "TSLSA — Legal Aid Defense Counsel System (LADCS) Notifications",
+            "te": "TSLSA — లీగల్ ఎయిడ్ డిఫెన్స్ కౌన్సెల్ సిస్టమ్ (LADCS) నోటిఫికేషన్లు"
+          },
+          "url": "https://tslsa.telangana.gov.in",
+          "goRef": "NALSA Legal Aid Defense Counsel System (Modified) Scheme & TSLSA District Notifications",
+          "verify": {
+            "en": "Check open district-wise LADCS vacancies, pay brackets, and application deadlines.",
+            "te": "జిల్లాల వారీగా ఖాళీగా ఉన్న LADCS పోస్టులు, వేతనాలు మరియు గడువు తేదీలను చూడండి."
+          }
+        },
+        {
+          "type": "act",
+          "title": {
+            "en": "Telangana Advocates' Welfare Fund Act, 1987 (as amended — GOIR)",
+            "te": "తెలంగాణ అడ్వొకేట్స్ వెల్ఫేర్ ఫండ్ చట్టం, 1987 (సవరణలు — GOIR)"
+          },
+          "url": "https://goir.telangana.gov.in",
+          "goRef": "Telangana Advocates' Welfare Fund Act, 1987 (₹250 Welfare Stamp Amendment)",
+          "verify": {
+            "en": "Verify statutory Welfare Fund stamp amendments and Law Department notifications.",
+            "te": "చట్టబద్ధమైన వెల్ఫేర్ ఫండ్ స్టాంప్ సవరణలు మరియు న్యాయ శాఖ నోటిఫికేషన్లను తనిఖీ చేయండి."
+          }
+        }
+      ],
+      "related": []
+    }
+  ]
+}

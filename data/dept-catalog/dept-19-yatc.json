@@ -1,0 +1,977 @@
+{
+  "deptId": "yatc",
+  "deptNum": "19",
+  "deptName": {
+    "en": "Youth Advancement, Tourism & Culture (YAT&C)",
+    "te": "యువజన, పర్యాటక & సాంస్కృతిక శాఖ (YAT&C)"
+  },
+  "portal": "https://tourism.telangana.gov.in",
+  "helpline": "1800-425-46464 (Tourism) · 040-27536125 (Sports)",
+  "officialOverview": {
+    "en": "The Telangana Youth Advancement, Tourism & Culture (YAT&C) Department promotes tourism investments, heritage conservation, sports excellence, youth leadership, cinema facilitation, and public libraries across the state. Citizens and entrepreneurs can access TGTDC Haritha resorts and tours, capital subsidies and homestay registrations under Telangana Tourism Policy 2025–2030, SATG 2% sports quota verification, multi-crore medallist cash awards, Hakimpet Sports School admissions, TGFDC single-window film clearances, artist ID cards and pensions, and free public library reading rooms.",
+    "te": "తెలంగాణ యువజన, పర్యాటక & సాంస్కృతిక శాఖ (YAT&C) రాష్ట్రవ్యాప్తంగా పర్యాటక పెట్టుబడులు, వారసత్వ సంరక్షణ, క్రీడా అభివృద్ధి, యువజన నాయకత్వం, చలనచిత్ర అనుమతులు మరియు ప్రజా గ్రంథాలయాలను నిర్వహిస్తుంది. పౌరులు & ఔత్సాహిక పారిశ్రామికవేత్తలు TGTDC హరిత రిసార్టులు & టూర్లు, తెలంగాణ టూరిజం పాలసీ 2025–2030 పెట్టుబడి రాయితీలు & హోమ్‌స్టే నమోదు, SATG 2% స్పోర్ట్స్ కోటా ధృవీకరణ, పతక విజేతలకు నగదు ప్రోత్సాహకాలు, హకీంపేట్ స్పోర్ట్స్ స్కూల్ ప్రవేశాలు, TGFDC ఏకగవాక్ష సినిమా షూటింగ్ అనుమతులు, కళాకారుల ID కార్డులు & పెన్షన్ మరియు ఉచిత ప్రజా గ్రంథాలయ సేవలను పొందవచ్చు."
+  },
+  "existingUpgrades": {
+    "sports-quota-2-percent": {
+      "kind": "service",
+      "fees": {
+        "en": "₹0 (Free) for SATG online sports merit certificate verification (Form-I to Form-IV) and priority list inclusion; nominal tournament entry or stadium coaching fees apply only if registering for specific SATG coaching camps.",
+        "te": "SATG ఆన్‌లైన్ క్రీడా మెరిట్ సర్టిఫికెట్ల (ఫామ్-I నుండి IV) ధృవీకరణ & ప్రాధాన్యత జాబితా నమోదు పూర్తిగా ఉచితం (₹0); ప్రత్యేక SATG కోచింగ్ క్యాంపులకు మాత్రమే నామమాత్రపు శిక్షణ రుసుము ఉంటుంది."
+      },
+      "howToPay": {
+        "en": "No payment required for 2% sports quota verification on satg.telangana.gov.in; where applicable for recruitment applications (TGPSC/TSLPRB), pay only the standard recruitment exam fee via Netbanking, UPI, Debit/Credit Card, or T-Wallet.",
+        "te": "satg.telangana.gov.in లో 2% స్పోర్ట్స్ కోటా ధృవీకరణకు ఎలాంటి చెల్లింపు అవసరం లేదు; TGPSC/పోలీస్ నియామక దరఖాస్తు ఫీజును మాత్రమే నెట్‌బ్యాంకింగ్, UPI, కార్డ్ లేదా T-Wallet ద్వారా చెల్లించాలి."
+      },
+      "whereToAvail": {
+        "en": "Online at satg.telangana.gov.in (Sports Authority of Telangana portal); physically at the Sports Authority of Telangana (SATG) Headquarters, Lal Bahadur (L.B.) Stadium, Basheerbagh, Hyderabad, or your District Youth & Sports Office (DYSO) at the District Stadium.",
+        "te": "ఆన్‌లైన్‌లో satg.telangana.gov.in లో; భౌతికంగా లాల్ బహదూర్ (L.B.) స్టేడియం, బషీర్‌బాగ్, హైదరాబాద్ లోని SATG ప్రధాన కార్యాలయం లేదా మీ జిల్లా స్టేడియంలోని జిల్లా యువజన & క్రీడా కార్యాలయం (DYSO) లో."
+      },
+      "goRef": "G.O.Ms.No. 74, YAT&C (Sports) Dept (09.08.2012) & G.O.Ms.No. 5, YAT&C (Sports) Dept (14.05.2018)"
+    },
+    "telangana-tourism-tgtdc": {
+      "kind": "service",
+      "fees": {
+        "en": "₹0 portal browsing or enquiry fee; room tariffs at TGTDC Haritha Hotels typically start around ₹1,200–₹4,500+/night by location/room tier, package bus tours range from ~₹450 (city day tour) to ₹3,000+ (multi-day heritage/temple packages), and boating/sound-and-light tickets start around ₹60–₹250 per person.",
+        "te": "పోర్టల్ పరిశీలనకు ఫీజు ₹0; TGTDC హరిత హోటళ్ల గది అద్దెలు ప్రాంతాన్ని బట్టి సుమారు ₹1,200–₹4,500+/రాత్రి, ప్యాకేజీ బస్సు టూర్లు ~₹450 నుండి ₹3,000+ వరకు మరియు బోటింగ్/సౌండ్-అండ్-లైట్ టికెట్లు వ్యక్తికి సుమారు ₹60–₹250 నుండి ప్రారంభమవుతాయి."
+      },
+      "howToPay": {
+        "en": "Online payment exclusively on tgtdc.in (official TGTDC booking gateway) via UPI, Netbanking, Debit/Credit Card, or Wallets; over-the-counter Card/UPI/Cash at authorized TGTDC Central Reservation Offices (CRO) and boat/show ticket counters. Never pay personal UPI IDs.",
+        "te": "tgtdc.in అధికారిక పోర్టల్‌లో UPI, నెట్‌బ్యాంకింగ్, డెబిట్/క్రెడిట్ కార్డ్ లేదా వాలెట్ల ద్వారా మాత్రమే చెల్లించండి; లేదా అధికారిక TGTDC రిజర్వేషన్ కార్యాలయాలు & బోట్ కౌంటర్లలో కార్డ్/UPI/నగదు ద్వారా చెల్లించండి. వ్యక్తిగత UPI IDలకు ఎప్పుడూ పంపకండి."
+      },
+      "whereToAvail": {
+        "en": "Online at tgtdc.in and tourism.telangana.gov.in; physically at TGTDC Central Reservation Office (Tourism House, Himayatnagar & Yatri Nivas, Begumpet/Tank Bund, Hyderabad), District Haritha Resorts, and authorized TGTDC tour boarding counters; 24×7 Toll-Free Helpline: 1800-425-46464.",
+        "te": "ఆన్‌లైన్‌లో tgtdc.in మరియు tourism.telangana.gov.in లో; భౌతికంగా TGTDC సెంట్రల్ రిజర్వేషన్ ఆఫీస్ (టూరిజం హౌస్, హిమాయత్‌నగర్ & యాత్రీ నివాస్, హైదరాబాద్), జిల్లా హరిత రిసార్టులు & అధికారిక కౌంటర్లలో; 24×7 టోల్-ఫ్రీ హెల్ప్‌లైన్: 1800-425-46464."
+      },
+      "goRef": "Telangana Tourism Policy 2025–2030 (YAT&C Dept, effective 17.03.2025) & TGTDC Tariff Schedules"
+    },
+    "artist-id-pension-culture": {
+      "kind": "welfare",
+      "fees": {
+        "en": "₹0 (Free) to apply for Artist ID Card, Cultural Troupe Empanelment, or Senior Artist Monthly Pension via the Department of Language & Culture portal; standard MeeSeva statutory user charge (typically ₹35–₹45) applies only if submitting through a MeeSeva Centre. Subsidised auditorium rents apply for Ravindra Bharathi bookings.",
+        "te": "భాషా సాంస్కృతిక శాఖ పోర్టల్ ద్వారా కళాకారుల ID కార్డు, బృందాల ఎంప్యానెల్‌మెంట్ & సీనియర్ కళాకారుల పెన్షన్ దరఖాస్తు పూర్తిగా ఉచితం (₹0); మీసేవ కేంద్రం ద్వారా దరఖాస్తు చేస్తే నామమాత్రపు మీసేవ సేవా రుసుము (₹35–₹45) వర్తిస్తుంది. రవీంద్రభారతి బుకింగ్‌కు రాయితీ అద్దె వర్తిస్తుంది."
+      },
+      "howToPay": {
+        "en": "No payment required for pension or Artist ID welfare benefits (Senior Artist Pension is credited directly to bank via DBT); for MeeSeva-assisted filing pay Cash/UPI/Card at the MeeSeva counter; for Ravindra Bharathi auditorium slot rent pay via Demand Draft / e-Challan / official counter receipt as notified.",
+        "te": "పెన్షన్ & కళాకారుల ID సంక్షేమ ప్రయోజనాలకు ఎలాంటి చెల్లింపు అవసరం లేదు (పెన్షన్ నేరుగా DBT ద్వారా బ్యాంకులో జమ అవుతుంది); మీసేవలో దరఖాస్తుకు కౌంటర్ వద్ద నగదు/UPI/కార్డ్ చెల్లించాలి; రవీంద్రభారతి అద్దెను DD / ఇ-చలాన్ / అధికారిక కౌంటర్ ద్వారా చెల్లించాలి."
+      },
+      "whereToAvail": {
+        "en": "Online via tgdtculture.com (Department of Language & Culture), ts.meeseva.telangana.gov.in, or culture.gov.in (for Central Veteran Artist Financial Assistance); physically at Ravindra Bharathi (Saifabad/Lakdikapul, Hyderabad), MeeSeva Centres, and District Cultural/Collectorate Offices.",
+        "te": "ఆన్‌లైన్‌లో tgdtculture.com (భాషా సాంస్కృతిక శాఖ), ts.meeseva.telangana.gov.in లేదా culture.gov.in లో; భౌతికంగా రవీంద్రభారతి (సైఫాబాద్, హైదరాబాద్), మీసేవ కేంద్రాలు & జిల్లా కలెక్టరేట్ సాంస్కృతిక విభాగాల్లో."
+      },
+      "goRef": "YAT&C (Language & Culture) Artist Welfare & Kalakar Pension Orders; Ministry of Culture Scheme for Financial Assistance for Veteran Artists"
+    }
+  },
+  "items": [
+    {
+      "id": "telangana-tourism-policy-2025-incentives",
+      "deptId": "yatc",
+      "kind": "opportunity",
+      "opportunitySector": "tourism-culture",
+      "category": "opportunities-schemes",
+      "subcategoryId": "tourism-hospitality-grants",
+      "officeType": "labour-business",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "Telangana Tourism Policy 2025–2030: Capital Subsidies, SGST & STA Grants",
+        "te": "తెలంగాణ టూరిజం పాలసీ 2025–2030: పెట్టుబడి సబ్సిడీలు, SGST & STA గ్రాంట్లు"
+      },
+      "summary": {
+        "en": "Set up Eco-Resorts, Heritage Hotels, Wayside Amenities, Wellness Centres, or MICE venues under Telangana Tourism Policy 2025–2030 (effective March 17, 2025) with up to 25% Capital Investment Subsidy (capped at ₹25 Lakh for qualifying rural/STA projects), 50% Net SGST reimbursement for 5 years, and land conversion waivers across 27 Special Tourism Areas.",
+        "te": "తెలంగాణ టూరిజం పాలసీ 2025–2030 (మార్చి 17, 2025 నుండి అమలు) కింద ఎకో-రిసార్టులు, హెరిటేజ్ హోటళ్లు, వేసైడ్ అమెనిటీస్, వెల్‌నెస్ కేంద్రాలు లేదా MICE వేదికలను ఏర్పాటు చేసేవారికి గ్రామీణ/27 ప్రత్యేక పర్యాటక ప్రాంతాల్లో (STA) 25% వరకు పెట్టుబడి సబ్సిడీ (₹25 లక్షల పరిమితి), 5 ఏళ్ల పాటు 50% నెట్ SGST రీయింబర్స్‌మెంట్ & భూ మార్పిడి ఫీజు మినహాయింపు లభిస్తాయి."
+      },
+      "facts": {
+        "en": [
+          { "label": "Capital Subsidy", "value": "Up to 25% (capped ₹25L in rural/STA Category C & D)" },
+          { "label": "SGST Reimbursement", "value": "50% Net SGST for 5 Years (eligible units)" },
+          { "label": "Special Zones", "value": "27 Special Tourism Areas (STAs) + PPP/VGF" },
+          { "label": "Apply / Info Portal", "value": "tourism.telangana.gov.in · invest.telangana.gov.in" }
+        ],
+        "te": [
+          { "label": "పెట్టుబడి సబ్సిడీ", "value": "గ్రామీణ/STA కేటగిరీ C & D లలో 25% వరకు (గరిష్టం ₹25 లక్షలు)" },
+          { "label": "SGST రీయింబర్స్‌మెంట్", "value": "అర్హత గల యూనిట్లకు 5 ఏళ్లు 50% నెట్ SGST వాపసు" },
+          { "label": "ప్రత్యేక జోన్లు", "value": "27 ప్రత్యేక పర్యాటక ప్రాంతాలు (STA) + PPP/VGF" },
+          { "label": "దరఖాస్తు / పోర్టల్", "value": "tourism.telangana.gov.in · invest.telangana.gov.in" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Eligible Project Types: New Hotels, Eco-Resorts, Heritage Properties, Wayside Amenities on highways, Wellness & Medical Tourism centres, Adventure Parks, Convention/MICE centres, and PPP tourism infrastructure launched within the 2025–2030 policy window.",
+          "Project Categories & Location Tiers: Incentives are graded by investment size (Small, Medium, Large, Mega, Iconic) and geography—higher Capital Investment Subsidies and Viability Gap Funding (VGF) apply outside the Telangana Core Urban Region (TCUR), especially in the 27 notified Special Tourism Areas (STAs).",
+          "Operational & Compliance Rule: Unit must obtain single-window statutory clearances, register with Telangana Tourism, and commence commercial operations to claim post-commencement SGST and capital subsidies.",
+          "Required Documents: Company/MSME/Proprietorship registration, Detailed Project Report (DPR), land ownership/registered lease deed, project bank sanction letter, Chartered Accountant fixed-capital certificate, and GST registration."
+        ],
+        "te": [
+          "అర్హత గల ప్రాజెక్టులు: 2025–2030 పాలసీ కాలంలో ప్రారంభించే కొత్త హోటళ్లు, ఎకో-రిసార్టులు, హెరిటేజ్ ప్రాపర్టీలు, హైవే వేసైడ్ అమెనిటీస్, వెల్‌నెస్/మెడికల్ టూరిజం కేంద్రాలు, అడ్వెంచర్ పార్కులు & MICE కేంద్రాలు.",
+          "పెట్టుబడి & ప్రాంతీయ వర్గీకరణ: ప్రాజెక్ట్ పరిమాణం (చిన్న, మధ్యతరహా, భారీ, మెగా, ఐకానిక్) & ప్రాంతాన్ని బట్టి ప్రోత్సాహకాలు ఉంటాయి; ముఖ్యంగా TCUR వెలుపల మరియు 27 ప్రత్యేక పర్యాటక ప్రాంతాల్లో (STA) అధిక పెట్టుబడి సబ్సిడీ & VGF వర్తిస్తాయి.",
+          "కార్యాచరణ నిబంధన: ప్రాజెక్ట్ ఏకగవాక్ష అనుమతులు పొంది, తెలంగాణ టూరిజంలో నమోదై వాణిజ్య కార్యకలాపాలు ప్రారంభించిన తర్వాత సబ్సిడీ క్లెయిమ్ చేయాలి.",
+          "అవసరమైన పత్రాలు: సంస్థ/MSME నమోదు, ప్రాజెక్ట్ నివేదిక (DPR), భూ యాజమాన్య/లీజు పత్రం, బ్యాంకు లోన్ మంజూరు పత్రం, CA స్థిర మూలధన ధృవీకరణ & GST సర్టిఫికెట్."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Step 1 — Check STA & Category Eligibility: Download the Telangana Tourism Policy 2025–2030 guidelines from tourism.telangana.gov.in or invest.telangana.gov.in and verify whether your site falls in one of the 27 Special Tourism Areas (STAs) or Category C/D districts.",
+          "Step 2 — Single-Window Project Registration: Submit your tourism project proposal and apply for land conversion, building, fire, and pollution clearances through the Telangana single-window facilitation desk (TG-iPASS / Tourism Investment Cell).",
+          "Step 3 — Complete Construction & Obtain Tourism Classification: Construct the resort/wayside amenity/heritage facility per safety and Tourism Friendly Index (TFI) standards and obtain commencement-of-operation registration from YAT&C / TGTDC.",
+          "Step 4 — File Subsidy & SGST Claims: Submit audited bills, bank payment proofs, and GST returns to the Commissionerate of Tourism within the prescribed post-commencement window for Capital Subsidy, stamp duty waiver, and 50% Net SGST reimbursement."
+        ],
+        "te": [
+          "దశ 1 — STA & వర్గ అర్హత తనిఖీ: tourism.telangana.gov.in లేదా invest.telangana.gov.in నుండి టూరిజం పాలసీ 2025–2030 మార్గదర్శకాలు డౌన్‌లోడ్ చేసి మీ స్థలం 27 STAలలో లేదా కేటగిరీ C/D లో ఉందో లేదో పరిశీలించండి.",
+          "దశ 2 — ఏకగవాక్ష ప్రాజెక్ట్ నమోదు: భూ మార్పిడి, బిల్డింగ్, ఫైర్ & కాలుష్య అనుమతుల కోసం తెలంగాణ ఏకగవాక్ష డెస్క్ (TG-iPASS / టూరిజం ఇన్వెస్ట్‌మెంట్ సెల్) ద్వారా దరఖాస్తు చేయండి.",
+          "దశ 3 — నిర్మాణం & టూరిజం గుర్తింపు: భద్రత & టూరిజం ఫ్రెండ్లీ ఇండెక్స్ (TFI) ప్రమాణాల ప్రకారం రిసార్ట్/అమెనిటీ నిర్మాణం పూర్తి చేసి వాణిజ్య ప్రారంభ నమోదు పొందండి.",
+          "దశ 4 — సబ్సిడీ & SGST క్లెయిమ్: ఆడిట్ బిల్లులు, బ్యాంకు చెల్లింపు ఆధారాలు & GST రిటర్న్‌లతో కమిషనరేట్ ఆఫ్ టూరిజంలో పెట్టుబడి సబ్సిడీ & 50% నెట్ SGST రీయింబర్స్‌మెంట్ దరఖాస్తు దాఖలు చేయండి."
+        ]
+      },
+      "fees": {
+        "en": "₹0 fee to register an incentive intent under Tourism Policy 2025–2030; statutory single-window clearance charges (e.g., building/fire/PCB) apply as per project FCI, while eligible tourism units receive land conversion charge waivers and stamp duty concessions.",
+        "te": "టూరిజం పాలసీ 2025–2030 ప్రోత్సాహకాల నమోదుకు ఫీజు ₹0; ప్రాజెక్ట్ మూలధనం బట్టి సాధారణ ఏకగవాక్ష అనుమతి ఛార్జీలు వర్తిస్తాయి, అయితే అర్హత గల యూనిట్లకు భూ మార్పిడి ఫీజు & స్టాంప్ డ్యూటీ మినహాయింపులు లభిస్తాయి."
+      },
+      "howToPay": {
+        "en": "No payment required to claim Capital Subsidy or SGST reimbursements (sanctioned amounts are disbursed directly via bank transfer/DBT); applicable statutory clearance fees are paid online via TG-iPASS Netbanking/UPI or IFMIS Cyber Treasury e-Challan.",
+        "te": "పెట్టుబడి సబ్సిడీ లేదా SGST వాపసు క్లెయిమ్‌లకు ఎలాంటి చెల్లింపు అవసరం లేదు (మంజూరైన మొత్తం నేరుగా బ్యాంకు ఖాతాలో జమ అవుతుంది); చట్టబద్ధ అనుమతి ఫీజులను TG-iPASS ఆన్‌లైన్/UPI లేదా IFMIS సైబర్ ట్రెజరీ ఇ-చలాన్ ద్వారా చెల్లించాలి."
+      },
+      "whereToAvail": {
+        "en": "Online at tourism.telangana.gov.in and invest.telangana.gov.in; physically at the Commissionerate of Tourism / YAT&C Department (Tourism House, Himayatnagar, Hyderabad) or District Tourism & Industries Facilitation Cells at District Collectorates (IDOC).",
+        "te": "ఆన్‌లైన్‌లో tourism.telangana.gov.in మరియు invest.telangana.gov.in లో; భౌతికంగా కమిషనరేట్ ఆఫ్ టూరిజం (టూరిజం హౌస్, హిమాయత్‌నగర్, హైదరాబాద్) లేదా జిల్లా కలెక్టరేట్ (IDOC) లోని జిల్లా పర్యాటక & పరిశ్రమల సహాయ కేంద్రాల్లో."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Policy Incentive Component", "Subsidy / Concession Rate", "Key Scope & Eligibility Limit"],
+          "te": ["పాలసీ ప్రోత్సాహక విభాగం", "సబ్సిడీ / రాయితీ శాతం", "ప్రధాన పరిధి & అర్హత పరిమితి"]
+        },
+        "rows": {
+          "en": [
+            ["Capital Investment Subsidy (CIS)", "Up to 25% of Eligible Project Cost (excl. land)", "Capped at ₹25 Lakh for qualifying rural/Category C & D/STA projects"],
+            ["Net SGST Reimbursement", "50% of Net SGST paid", "Available for 5 years from commencement (subject to urban exclusions)"],
+            ["Special Tourism Areas (27 STAs)", "Tailored VGF, lower land lease & extended SGST", "Applies to 27 notified waterfall, Buddhist, spiritual, heritage & eco hubs"],
+            ["Land & Stamp Duty Concessions", "Land conversion waivers & stamp duty relief", "Facilitated via single-window clearances & PPP (BOT/JV) models"]
+          ],
+          "te": [
+            ["పెట్టుబడి సబ్సిడీ (CIS)", "అర్హత గల ప్రాజెక్ట్ వ్యయంపై 25% వరకు (భూమి మినహా)", "గ్రామీణ/కేటగిరీ C & D/STA ప్రాజెక్టులకు గరిష్టంగా ₹25 లక్షలు"],
+            ["నెట్ SGST రీయింబర్స్‌మెంట్", "చెల్లించిన నెట్ SGST లో 50%", "ప్రారంభం నుండి 5 ఏళ్ల పాటు (పట్టణ మినహాయింపులకు లోబడి)"],
+            ["ప్రత్యేక పర్యాటక ప్రాంతాలు (27 STAలు)", "VGF, తక్కువ భూ లీజు & పొడిగించిన SGST", "27 జలపాత, బౌద్ధ, ఆధ్యాత్మిక, వారసత్వ & ఎకో టూరిజం కేంద్రాలు"],
+            ["భూ మార్పిడి & స్టాంప్ డ్యూటీ రాయితీ", "భూ మార్పిడి ఫీజు & స్టాంప్ డ్యూటీ మినహాయింపు", "ఏకగవాక్ష అనుమతులు & PPP (BOT/JV) ప్రాజెక్టులకు వర్తింపు"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Before purchasing land or starting civil works, verify whether your location falls inside one of the 27 notified Special Tourism Areas (STAs)—STA sites unlock lower land lease rates and Viability Gap Funding (VGF) unavailable in saturated urban zones.",
+        "te": "భూమి కొనుగోలు లేదా నిర్మాణం ప్రారంభించే ముందే మీ ప్రాంతం 27 ప్రత్యేక పర్యాటక ప్రాంతాల్లో (STA) ఉందో లేదో సరిచూసుకోండి—STA ప్రాంతాల్లో తక్కువ లీజు ధరలు & VGF వంటి అదనపు ప్రయోజనాలు లభిస్తాయి."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": { "en": "Telangana Tourism Department — Policy & Investor Facilitation", "te": "తెలంగాణ పర్యాటక శాఖ — పాలసీ & పెట్టుబడుల పోర్టల్" },
+          "url": "https://tourism.telangana.gov.in",
+          "goRef": "Telangana Tourism Policy 2025–2030 (YAT&C Dept, effective 17.03.2025)",
+          "verify": { "en": "Review official Telangana Tourism Policy 2025–2030 guidelines, 27 STA circuits, and investor contacts.", "te": "తెలంగాణ టూరిజం పాలసీ 2025–2030 మార్గదర్శకాలు & 27 STA వివరాలు పరిశీలించండి." }
+        },
+        {
+          "type": "portal",
+          "title": { "en": "Invest Telangana — Tourism & Hospitality Policy Repository", "te": "ఇన్వెస్ట్ తెలంగాణ — పర్యాటక & ఆతిథ్య పాలసీ విభాగం" },
+          "url": "https://invest.telangana.gov.in",
+          "goRef": "Telangana Tourism Policy 2025–2030 Incentive Schedules",
+          "verify": { "en": "Download official policy PDFs and single-window project clearance checklists.", "te": "అధికారిక పాలసీ PDFలు & ఏకగవాక్ష అనుమతుల చెక్‌లిస్టులు డౌన్‌లోడ్ చేయండి." }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "telangana-homestay-rural-adventure-tourism",
+      "deptId": "yatc",
+      "kind": "opportunity",
+      "opportunitySector": "tourism-culture",
+      "category": "business-commerce",
+      "subcategoryId": "tourism-hospitality-permits",
+      "officeType": "labour-business",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "Telangana Homestay, Rural/Agri-Tourism & Adventure Operator Registration",
+        "te": "తెలంగాణ హోమ్‌స్టే, గ్రామీణ/అగ్రి-టూరిజం & అడ్వెంచర్ ఆపరేటర్ నమోదు"
+      },
+      "summary": {
+        "en": "Turn your independent home, heritage residence (gadi), farm stay, or adventure outfit into an officially certified Telangana Tourism Homestay or Rural/Adventure unit—gaining government recognition, digital marketing on tourism channels, and access to state tourism awards.",
+        "te": "మీ స్వంత ఇల్లు, వారసత్వ నివాసం (గడి), వ్యవసాయ క్షేత్రం లేదా అడ్వెంచర్ సేవలను అధికారిక తెలంగాణ టూరిజం హోమ్‌స్టే లేదా గ్రామీణ/అడ్వెంచర్ యూనిట్‌గా నమోదు చేసుకోండి—ప్రభుత్వ గుర్తింపు, డిజిటల్ ప్రచారం & రాష్ట్ర టూరిజం అవార్డులకు అర్హత పొందండి."
+      },
+      "facts": {
+        "en": [
+          { "label": "Eligible Units", "value": "Independent Homes, Heritage Gadis, Farm & Eco Stays" },
+          { "label": "Excluded Units", "value": "Commercial Hotels, Lodges, Hostels & PGs" },
+          { "label": "Key Benefit", "value": "Official Classification & State Portal Listing" },
+          { "label": "Official Portal", "value": "tourism.telangana.gov.in (homestays.tgtdc.in)" }
+        ],
+        "te": [
+          { "label": "అర్హత గల యూనిట్లు", "value": "స్వంత ఇళ్లు, వారసత్వ గడులు, ఫామ్ & ఎకో స్టేలు" },
+          { "label": "మినహాయింపులు", "value": "కమర్షియల్ హోటళ్లు, లాడ్జీలు, హాస్టళ్లు & PGలు" },
+          { "label": "ప్రధాన ప్రయోజనం", "value": "అధికారిక వర్గీకరణ & రాష్ట్ర పోర్టల్‌లో ప్రచారం" },
+          { "label": "అధికారిక పోర్టల్", "value": "tourism.telangana.gov.in (homestays.tgtdc.in)" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Property Requirement (Homestays & Rural/Agri-Tourism): Owner-occupied residential houses, traditional rural/tribal dwellings, heritage homes, or farmhouses with clean guest rooms and hygienic bathrooms; commercial hotels, lodges, and PGs are ineligible.",
+          "Adventure & Experiential Operators: Trekking, water-sports, camping, and eco-tour operators must hold certified safety gear, trained instructors/guides, and valid local/forest clearances where applicable.",
+          "Safety & Guest Verification: Must maintain guest ID registers (Aadhaar/Passport), follow Tourist Police / Tourism Friendly Index (TFI) safety protocols, and display emergency helpline 1800-425-46464.",
+          "Required Documents: Owner Aadhaar/PAN, Property Tax / Ownership or Lease Proof, 4–6 clear interior/exterior photos, Police NOC / local Panchayat or Municipal intimation, and safety/first-aid checklist."
+        ],
+        "te": [
+          "ఆస్తి అర్హత (హోమ్‌స్టే & గ్రామీణ/అగ్రి-టూరిజం): యజమాని నివసించే ఇల్లు, సంప్రదాయ గ్రామీణ/గిరిజన నివాసం, వారసత్వ గృహం లేదా ఫామ్‌హౌస్‌లో శుభ్రమైన అతిథి గదులు ఉండాలి; కమర్షియల్ హోటళ్లు, లాడ్జీలు & PGలు అనర్హం.",
+          "అడ్వెంచర్ ఆపరేటర్లు: ట్రెక్కింగ్, వాటర్-స్పోర్ట్స్, క్యాంపింగ్ & ఎకో-టూర్ నిర్వాహకులకు ధృవీకరించబడిన భద్రతా పరికరాలు, శిక్షణ పొందిన గైడ్లు & స్థానిక/అటవీ శాఖ అనుమతులు తప్పనిసరి.",
+          "భద్రత & అతిథి నమోదు: అతిథుల ID రిజిస్టర్ (ఆధార్/పాస్‌పోర్ట్) నిర్వహించి, టూరిస్ట్ పోలీస్ & TFI భద్రతా నిబంధనలు పాటించాలి; హెల్ప్‌లైన్ 1800-425-46464 ప్రదర్శించాలి.",
+          "అవసరమైన పత్రాలు: యజమాని ఆధార్/PAN, ఇంటి పన్ను/యాజమాన్య పత్రం, గదుల ఫోటోలు, పోలీస్/స్థానిక సంస్థ సమాచార పత్రం & భద్రతా చెక్‌లిస్ట్."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Step 1 — Prepare Property / Safety Standards: Ensure guest rooms, potable water, first-aid kit, fire safety, and authentic local/agri-tourism experiences meet the Telangana Homestay / Rural Tourism checklist.",
+          "Step 2 — Apply Online via Telangana Tourism / TGTDC Homestay Portal: Register owner details, district/circuit (such as heritage, waterfall, or tribal eco-circuits), room count, and upload property photos and ownership proof.",
+          "Step 3 — Inspection & Classification: A District Tourism Officer / TGTDC inspection team verifies room hygiene, host residence, and safety norms to award official Homestay or Rural/Adventure recognition.",
+          "Step 4 — Portal Listing & Award Eligibility: Once certified, display your official Telangana Tourism certificate at the entrance, list on official tourism directories, and apply for annual Telangana Tourism Awards."
+        ],
+        "te": [
+          "దశ 1 — గదులు & భద్రతా ఏర్పాట్లు: అతిథి గదులు, తాగునీరు, ప్రథమ చికిత్స కిట్, అగ్నిమాపక భద్రత & స్థానిక/వ్యవసాయ అనుభవ ఏర్పాట్లను మార్గదర్శకాల ప్రకారం సిద్ధం చేయండి.",
+          "దశ 2 — ఆన్‌లైన్ దరఖాస్తు: తెలంగాణ టూరిజం / TGTDC హోమ్‌స్టే పోర్టల్ ద్వారా యజమాని వివరాలు, జిల్లా/టూరిజం సర్క్యూట్, గదుల సంఖ్య, ఫోటోలు & యాజమాన్య పత్రాలతో దరఖాస్తు చేయండి.",
+          "దశ 3 — తనిఖీ & వర్గీకరణ: జిల్లా పర్యాటక అధికారి / TGTDC బృందం గదుల శుభ్రత & భద్రతా ప్రమాణాలను తనిఖీ చేసి అధికారిక హోమ్‌స్టే గుర్తింపు ఇస్తారు.",
+          "దశ 4 — పోర్టల్ ప్రచారం & అవార్డులు: ధృవీకరణ పత్రాన్ని ప్రదర్శించి, అధికారిక టూరిజం డైరెక్టరీలో జాబితా అవ్వండి మరియు రాష్ట్ర టూరిజం అవార్డులకు దరఖాస్తు చేసుకోండి."
+        ]
+      },
+      "fees": {
+        "en": "Nominal state inspection/classification fee applies per Telangana Tourism Homestay guidelines (often waived or subsidized for rural/tribal homestays under Tourism Policy 2025–2030); ₹0 to access policy checklists online.",
+        "te": "తెలంగాణ టూరిజం హోమ్‌స్టే మార్గదర్శకాల ప్రకారం నామమాత్రపు తనిఖీ/వర్గీకరణ రుసుము ఉంటుంది (టూరిజం పాలసీ 2025–2030 కింద గ్రామీణ/గిరిజన హోమ్‌స్టేలకు రాయితీలు/మినహాయింపులు లభిస్తాయి); ఆన్‌లైన్ సమాచారం ఉచితం (₹0)."
+      },
+      "howToPay": {
+        "en": "Online via UPI, Netbanking, or Debit/Credit Card on the official TGTDC / Telangana Tourism registration portal, or via official Demand Draft / Cyber Treasury e-Challan as notified in the district inspection memo.",
+        "te": "అధికారిక TGTDC / తెలంగాణ టూరిజం పోర్టల్‌లో UPI, నెట్‌బ్యాంకింగ్ లేదా కార్డ్ ద్వారా ఆన్‌లైన్‌లో లేదా జిల్లా తనిఖీ నోటీసు ప్రకారం DD / సైబర్ ట్రెజరీ ఇ-చలాన్ ద్వారా చెల్లించవచ్చు."
+      },
+      "whereToAvail": {
+        "en": "Online at tourism.telangana.gov.in (Homestay & Rural Tourism section) and tgtdc.in / homestays.tgtdc.in; physically at District Tourism Offices in District Collectorates (IDOC) and TGTDC Head Office, Himayatnagar, Hyderabad.",
+        "te": "ఆన్‌లైన్‌లో tourism.telangana.gov.in (హోమ్‌స్టే విభాగం) మరియు tgtdc.in / homestays.tgtdc.in లో; భౌతికంగా జిల్లా కలెక్టరేట్లలోని (IDOC) జిల్లా పర్యాటక కార్యాలయాలు & TGTDC ప్రధాన కార్యాలయం, హిమాయత్‌నగర్, హైదరాబాద్‌లో."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Hospitality / Operator Track", "Who Qualifies", "Key Support Under Policy 2025–2030"],
+          "te": ["ఆతిథ్య / ఆపరేటర్ విభాగం", "అర్హులు ఎవరు", "పాలసీ 2025–2030 కింద ప్రధాన సహాయం"]
+        },
+        "rows": {
+          "en": [
+            ["Urban & Heritage Homestays", "Homeowners with spare rooms in Hyderabad, Warangal & towns", "Official state certification, portal listing & guest safety framework"],
+            ["Rural, Tribal & Eco-Homestays", "Families near forests, waterfalls, dams & Buddhist/craft hubs", "Community tourism promotion, training & Tourism Awards eligibility"],
+            ["Agri-Tourism & Farm Stays", "Working farms offering rural cuisine, orchard & village tours", "Diversified farm income + inclusion in TGTDC weekend circuits"],
+            ["Adventure Tour Operators", "Certified trekking, kayaking, cycling & rock-climbing operators", "STA circuit access & safety accreditation under TFI standards"]
+          ],
+          "te": [
+            ["పట్టణ & హెరిటేజ్ హోమ్‌స్టేలు", "హైదరాబాద్, వరంగల్ & పట్టణాల్లో అదనపు గదులు ఉన్న యజమానులు", "ప్రభుత్వ గుర్తింపు, పోర్టల్ లిస్టింగ్ & అతిథి భద్రతా ప్రమాణాలు"],
+            ["గ్రామీణ, గిరిజన & ఎకో హోమ్‌స్టేలు", "అడవులు, జలపాతాలు, ప్రాజెక్టులు & బౌద్ధ/కళా కేంద్రాల సమీప కుటుంబాలు", "కమ్యూనిటీ టూరిజం ప్రచారం, శిక్షణ & టూరిజం అవార్డుల అర్హత"],
+            ["అగ్రి-టూరిజం & ఫామ్ స్టేలు", "గ్రామీణ ఆహారం, తోటలు & పల్లె అనుభవాలు అందించే రైతు క్షేత్రాలు", "అదనపు వ్యవసాయ ఆదాయం + TGTDC వీకెండ్ టూర్లలో చేరిక"],
+            ["అడ్వెంచర్ టూర్ ఆపరేటర్లు", "ధృవీకరించబడిన ట్రెక్కింగ్, కయాకింగ్, సైక్లింగ్ & క్లైంబింగ్ సంస్థలు", "STA సర్క్యూట్లలో అనుమతి & TFI భద్రతా గుర్తింపు"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Do not register an existing commercial lodge or PG as a Homestay—inspectors reject applications where the owner or family does not actually reside on the property.",
+        "te": "వాణిజ్య లాడ్జీలు లేదా PGలను హోమ్‌స్టేగా దరఖాస్తు చేయవద్దు—యజమాని లేదా కుటుంబం స్వయంగా అక్కడ నివసించకపోతే తనిఖీలో దరఖాస్తు తిరస్కరించబడుతుంది."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": { "en": "Telangana Tourism — Homestay & Rural Tourism Framework", "te": "తెలంగాణ పర్యాటక శాఖ — హోమ్‌స్టే & గ్రామీణ పర్యాటక విభాగం" },
+          "url": "https://tourism.telangana.gov.in",
+          "goRef": "Telangana Tourism Policy 2025–2030 & Telangana Homestay Guidelines",
+          "verify": { "en": "Verify official homestay classification rules, rural circuits, and authorized booking portals.", "te": "అధికారిక హోమ్‌స్టే వర్గీకరణ నిబంధనలు & గ్రామీణ టూరిజం వివరాలు సరిచూసుకోండి." }
+        },
+        {
+          "type": "portal",
+          "title": { "en": "Government of Telangana Official Portal — YAT&C Circulars", "te": "తెలంగాణ ప్రభుత్వ అధికారిక పోర్టల్ — YAT&C సర్క్యులర్లు" },
+          "url": "https://www.telangana.gov.in",
+          "goRef": "YAT&C Department Homestay & Eco-Tourism Directives",
+          "verify": { "en": "Cross-check official departmental links and district tourism contact directories.", "te": "అధికారిక శాఖ లింకులు & జిల్లా పర్యాటక అధికారుల వివరాలు తనిఖీ చేయండి." }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "satg-medallist-cash-incentives-sports-policy",
+      "deptId": "yatc",
+      "kind": "opportunity",
+      "opportunitySector": "youth-skills",
+      "category": "opportunities-schemes",
+      "subcategoryId": "sports-grants-incentives",
+      "officeType": "praja-palana",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "SATG Cash Incentives for Medallists & Telangana Sports Policy 2025 Grants",
+        "te": "SATG క్రీడా పతక విజేతలకు నగదు ప్రోత్సాహకాలు & తెలంగాణ స్పోర్ట్స్ పాలసీ 2025"
+      },
+      "summary": {
+        "en": "Telangana athletes winning medals or participating in Olympics, Paralympics, Asian Games, Commonwealth Games, and National Games receive enhanced state cash awards—up to ₹6 Crore for Olympic/Paralympic Gold, ₹3 Crore for Asian Games Gold, and ₹1.5 Crore for CWG Gold—alongside training support under Telangana Sports Policy 2025.",
+        "te": "ఒలింపిక్స్, పారాలింపిక్స్, ఆసియన్ గేమ్స్, కామన్వెల్త్ & నేషనల్ గేమ్స్‌లో పతకాలు లేదా ప్రాతినిధ్యం వహించిన తెలంగాణ క్రీడాకారులకు ఒలింపిక్ స్వర్ణానికి ₹6 కోట్లు, ఆసియన్ గేమ్స్ స్వర్ణానికి ₹3 కోట్లు, CWG స్వర్ణానికి ₹1.5 కోట్ల వరకు భారీ నగదు పురస్కారాలు & శిక్షణ సహాయం లభిస్తాయి."
+      },
+      "facts": {
+        "en": [
+          { "label": "Olympic / Paralympic Gold", "value": "₹6 Crore + Govt Job + ₹15L Participation Grant" },
+          { "label": "Asian / Para-Asian Gold", "value": "₹3 Crore (Silver ₹1.5 Cr · Bronze ₹75L)" },
+          { "label": "CWG / Para-CWG Gold", "value": "₹1.5 Crore (Silver ₹75L · Bronze ₹50L)" },
+          { "label": "Official Portal", "value": "satg.telangana.gov.in" }
+        ],
+        "te": [
+          { "label": "ఒలింపిక్ / పారాలింపిక్ స్వర్ణం", "value": "₹6 కోట్లు + ప్రభుత్వ ఉద్యోగం + ₹15L ప్రాతినిధ్య సహాయం" },
+          { "label": "ఆసియన్ / పారా-ఆసియన్ స్వర్ణం", "value": "₹3 కోట్లు (రజతం ₹1.5 కోట్లు · కాంస్యం ₹75L)" },
+          { "label": "CWG / పారా-CWG స్వర్ణం", "value": "₹1.5 కోట్లు (రజతం ₹75L · కాంస్యం ₹50L)" },
+          { "label": "అధికారిక పోర్టల్", "value": "satg.telangana.gov.in" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Domicile & Representation: Athlete must be a bona fide resident of Telangana (or represent Telangana / India while domiciled in Telangana) in recognized IOA, IPC, Asian, Commonwealth, or National Games events.",
+          "Recognized Competitions Only: Medals/participation must be in disciplines listed by the Ministry of Youth Affairs & Sports (MYAS), IOA, or SATG—excluding unapproved private/invitational meets.",
+          "State Sports Repository Registration: Athletes must maintain an active profile on the SATG State Sports Repository linked with the National Sports Repository System (NSRS).",
+          "Required Documents: Official Medal/Participation Certificate (Form-I/II), Telangana Domicile/Residence Certificate, Aadhaar, Bank Passbook (for DBT), and endorsement from the State/National Sports Federation."
+        ],
+        "te": [
+          "నివాస & ప్రాతినిధ్య అర్హత: క్రీడాకారుడు తెలంగాణ స్థానికుడై ఉండాలి మరియు IOA, IPC, ఆసియన్, కామన్వెల్త్ లేదా నేషనల్ గేమ్స్ పోటీల్లో తెలంగాణ/భారత్ తరఫున ప్రాతినిధ్యం వహించాలి.",
+          "గుర్తింపు పొందిన పోటీలే: MYAS, IOA లేదా SATG గుర్తించిన క్రీడల్లో సాధించిన పతకాలు మాత్రమే అర్హం—ప్రైవేట్ టోర్నమెంట్లకు వర్తించవు.",
+          "స్పోర్ట్స్ రిపోజిటరీ నమోదు: NSRS తో అనుసంధానించబడిన SATG రాష్ట్ర క్రీడా రిపోజిటరీలో క్రీడాకారుల ప్రొఫైల్ నమోదు తప్పనిసరి.",
+          "అవసరమైన పత్రాలు: అధికారిక పతక/ప్రాతినిధ్య సర్టిఫికెట్ (ఫామ్-I/II), తెలంగాణ నివాస ధృవీకరణ, ఆధార్, బ్యాంక్ పాస్‌బుక్ & సంబంధిత క్రీడా ఫెడరేషన్ సిఫార్సు."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Step 1 — Register on State Sports Repository / SATG Portal: Create your athlete profile on satg.telangana.gov.in (integrated with NSRS) and keep tournament records updated.",
+          "Step 2 — Submit Cash Incentive Claim After Tournament: Apply through SATG (L.B. Stadium, Hyderabad) or your District Youth & Sports Officer (DYSO) with attested Form-I/II merit certificates and federation verification.",
+          "Step 3 — SATG Scrutiny & YAT&C Approval: SATG verifies medal authenticity with the National Sports Federation / IOA and forwards the recommendation to the YAT&C Department for sanction.",
+          "Step 4 — Direct Bank Transfer / Felicitation: Sanctioned cash awards are transferred directly to the athlete's bank account (or presented at official state felicitation ceremonies); Olympic/elite medallists also receive notified Group-level government employment proposals."
+        ],
+        "te": [
+          "దశ 1 — స్పోర్ట్స్ రిపోజిటరీలో నమోదు: satg.telangana.gov.in (NSRS అనుసంధానం) లో క్రీడాకారుల ప్రొఫైల్ నమోదు చేసి పోటీల వివరాలు అప్‌డేట్ చేయండి.",
+          "దశ 2 — నగదు ప్రోత్సాహక దరఖాస్తు: పోటీ తర్వాత ధృవీకరించబడిన ఫామ్-I/II సర్టిఫికెట్లు & ఫెడరేషన్ లేఖతో SATG (L.B. స్టేడియం) లేదా జిల్లా DYSO ద్వారా దరఖాస్తు చేయండి.",
+          "దశ 3 — SATG పరిశీలన & YAT&C ఆమోదం: SATG పతకాల ప్రామాణికతను నేషనల్ ఫెడరేషన్/IOA తో ధృవీకరించి YAT&C శాఖ ఆమోదానికి పంపుతుంది.",
+          "దశ 4 — బ్యాంకు జమ / సన్మానం: మంజూరైన నగదు పురస్కారం నేరుగా క్రీడాకారుడి బ్యాంకు ఖాతాలో జమ చేయబడుతుంది; అర్హులైన అంతర్జాతీయ పతక విజేతలకు ప్రభుత్వ ఉద్యోగ ప్రతిపాదనలు కూడా ఇస్తారు."
+        ]
+      },
+      "fees": {
+        "en": "₹0 — Completely free government athlete incentive and repository registration service.",
+        "te": "₹0 — క్రీడాకారుల నగదు ప్రోత్సాహక దరఖాస్తు మరియు రిపోజిటరీ నమోదు పూర్తిగా ఉచితం."
+      },
+      "howToPay": {
+        "en": "No payment required — cash awards and training/participation grants are disbursed directly by SATG/YAT&C via bank transfer (DBT).",
+        "te": "ఎలాంటి రుసుము చెల్లించాల్సిన అవసరం లేదు — నగదు పురస్కారాలు మరియు శిక్షణ గ్రాంట్లు నేరుగా బ్యాంకు ఖాతాలో (DBT) జమ అవుతాయి."
+      },
+      "whereToAvail": {
+        "en": "Online at satg.telangana.gov.in and kheloindia.gov.in (NSRS); physically at the Sports Authority of Telangana (SATG) Head Office, L.B. Stadium, Basheerbagh, Hyderabad, or any District Youth & Sports Office (DYSO).",
+        "te": "ఆన్‌లైన్‌లో satg.telangana.gov.in మరియు kheloindia.gov.in (NSRS) లో; భౌతికంగా L.B. స్టేడియం, బషీర్‌బాగ్, హైదరాబాద్ లోని SATG ప్రధాన కార్యాలయం లేదా జిల్లా DYSO కార్యాలయంలో."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Competition Level", "Gold / Silver / Bronze Cash Award", "Participation / Extra Support"],
+          "te": ["పోటీ స్థాయి", "స్వర్ణం / రజతం / కాంస్యం నగదు బహుమతి", "ప్రాతినిధ్య / అదనపు సహాయం"]
+        },
+        "rows": {
+          "en": [
+            ["Olympics / Paralympics", "Gold: ₹6 Cr · Silver: ₹4 Cr · Bronze: ₹2.5 Cr", "₹15 Lakh participation training grant + Govt Job policy"],
+            ["Asian Games / Para Asian Games", "Gold: ₹3 Cr · Silver: ₹1.5 Cr · Bronze: ₹75 Lakh", "₹7.5 Lakh participation support"],
+            ["Commonwealth Games / Para CWG", "Gold: ₹1.5 Cr · Silver: ₹75 Lakh · Bronze: ₹50 Lakh", "₹15 Lakh participation support"],
+            ["Youth Olympics / Youth Asian / Deaflympics", "Dedicated state cash award slabs per Sports Policy 2025", "YIPESU Sports Science & High-Performance coaching"]
+          ],
+          "te": [
+            ["ఒలింపిక్స్ / పారాలింపిక్స్", "స్వర్ణం: ₹6 కోట్లు · రజతం: ₹4 కోట్లు · కాంస్యం: ₹2.5 కోట్లు", "₹15 లక్షల శిక్షణ సహాయం + ప్రభుత్వ ఉద్యోగ అవకాశం"],
+            ["ఆసియన్ గేమ్స్ / పారా ఆసియన్", "స్వర్ణం: ₹3 కోట్లు · రజతం: ₹1.5 కోట్లు · కాంస్యం: ₹75 లక్షలు", "₹7.5 లక్షల ప్రాతినిధ్య సహాయం"],
+            ["కామన్వెల్త్ గేమ్స్ / పారా CWG", "స్వర్ణం: ₹1.5 కోట్లు · రజతం: ₹75 లక్షలు · కాంస్యం: ₹50 లక్షలు", "₹15 లక్షల ప్రాతినిధ్య సహాయం"],
+            ["యూత్ ఒలింపిక్స్ / డెఫ్లింపిక్స్", "స్పోర్ట్స్ పాలసీ 2025 ప్రకారం ప్రత్యేక నగదు స్లాబ్‌లు", "YIPESU స్పోర్ట్స్ సైన్స్ & హై-పెర్ఫార్మెన్స్ శిక్షణ"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Always register your athlete profile on the SATG State Sports Repository and preserve original boarding passes, event accreditation cards, and federation-signed merit certificates immediately after every championship.",
+        "te": "ప్రతి ఛాంపియన్‌షిప్ తర్వాత వెంటనే SATG రాష్ట్ర స్పోర్ట్స్ రిపోజిటరీలో వివరాలు నమోదు చేసి, అసలు అక్రిడిటేషన్ కార్డులు & ఫెడరేషన్ సంతకం చేసిన సర్టిఫికెట్లను భద్రపరుచుకోండి."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": { "en": "Sports Authority of Telangana (SATG) — Incentives & Sports Policy", "te": "స్పోర్ట్స్ అథారిటీ ఆఫ్ తెలంగాణ (SATG) — ప్రోత్సాహకాలు & పాలసీ" },
+          "url": "https://satg.telangana.gov.in",
+          "goRef": "Telangana Sports Policy 2025 & Young India Physical Education and Sports University Act, 2025 (Act No. 5 of 2025)",
+          "verify": { "en": "Check official cash award schedules, State Sports Repository registration, and SATG notifications.", "te": "అధికారిక నగదు బహుమతి స్లాబ్‌లు, స్పోర్ట్స్ రిపోజిటరీ నమోదు & SATG నోటిఫికేషన్లు చూడండి." }
+        },
+        {
+          "type": "national",
+          "title": { "en": "Khelo India / NSRS — National Sports Repository System", "te": "ఖేలో ఇండియా / NSRS — జాతీయ క్రీడా రిపోజిటరీ పోర్టల్" },
+          "url": "https://kheloindia.gov.in",
+          "goRef": "Ministry of Youth Affairs & Sports NSRS Integration",
+          "verify": { "en": "Verify athlete registration linked with Telangana State Sports Repository.", "te": "తెలంగాణ రాష్ట్ర రిపోజిటరీతో అనుసంధానించబడిన క్రీడాకారుల నమోదును తనిఖీ చేయండి." }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "satg-sports-schools-stadium-coaching",
+      "deptId": "yatc",
+      "kind": "service",
+      "opportunitySector": null,
+      "category": "education-schools",
+      "subcategoryId": "sports-schools-coaching",
+      "officeType": "school-deo",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "Telangana Residential Sports Schools (Hakimpet) & SATG Stadium Coaching",
+        "te": "తెలంగాణ రెసిడెన్షియల్ స్పోర్ట్స్ స్కూల్స్ (హకీంపేట్) & SATG స్టేడియం కోచింగ్"
+      },
+      "summary": {
+        "en": "Apply for free residential academic-plus-athletic education from Class IV at Telangana Government Sports Schools (Hakimpet, Karimnagar, Adilabad) through Mandal–District–State selection trials, or join regular, summer, and Pay & Play coaching across SATG stadiums like L.B. Stadium, Gachibowli, KVBR, and District Stadiums.",
+        "te": "మండల–జిల్లా–రాష్ట్ర స్థాయి ఎంపిక పోటీల ద్వారా హకీంపేట్, కరీంనగర్ & ఆదిలాబాద్ తెలంగాణ ప్రభుత్వ స్పోర్ట్స్ స్కూళ్లలో 4వ తరగతి నుండి ఉచిత వసతి, భోజనం & క్రీడా విద్య పొందండి; లేదా L.B. స్టేడియం, గచ్చిబౌలి, KVBR & జిల్లా స్టేడియాల్లో SATG కోచింగ్‌లో చేరండి."
+      },
+      "facts": {
+        "en": [
+          { "label": "Sports Schools Fee", "value": "₹0 (Free Tuition, Hostel, Diet & Sports Kit)" },
+          { "label": "Entry Class & Age", "value": "Class IV (8–9 yrs typically) via 3-Tier Trials" },
+          { "label": "Stadium Coaching", "value": "L.B. Stadium, Gachibowli, KVBR, Saroornagar & Districts" },
+          { "label": "Official Portal", "value": "satg.telangana.gov.in" }
+        ],
+        "te": [
+          { "label": "స్పోర్ట్స్ స్కూల్ ఫీజు", "value": "₹0 (ఉచిత విద్య, హాస్టల్, పౌష్టికాహారం & స్పోర్ట్స్ కిట్)" },
+          { "label": "ప్రవేశ తరగతి & ఎంపిక", "value": "4వ తరగతి (మండల, జిల్లా & రాష్ట్ర స్థాయి పరీక్షలు)" },
+          { "label": "స్టేడియం కోచింగ్", "value": "L.B. స్టేడియం, గచ్చిబౌలి, KVBR, సరూర్‌నగర్ & జిల్లాలు" },
+          { "label": "అధికారిక పోర్టల్", "value": "satg.telangana.gov.in" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Telangana Sports Schools (TGSS Hakimpet, Karimnagar, Adilabad): Children entering Class IV (within the notified 8–9 year birth-date window) who clear Mandal, District, and State-level motor-quality, physical fitness, and medical tests.",
+          "CM's Cup Grassroots Scouting: Rural and urban youth can participate in Gram Panchayat / Mandal / District CM's Cup tournaments across notified disciplines.",
+          "SATG Stadium Regular & Pay-and-Play Coaching: Open to students and citizens meeting age/medical fitness criteria for Swimming, Athletics, Badminton, Tennis, Boxing, Wrestling, Football, Hockey, Basketball, Skating, and Yoga.",
+          "Required Documents: Birth Certificate, Previous Class Bonafide/Study Certificate, Aadhaar, Medical Fitness Certificate, and 2 passport photos (plus parents' consent for minors)."
+        ],
+        "te": [
+          "తెలంగాణ స్పోర్ట్స్ స్కూల్స్ (హకీంపేట్, కరీంనగర్, ఆదిలాబాద్): 4వ తరగతిలో చేరే బాలబాలికలు (నోటిఫైడ్ వయోపరిమితి 8–9 ఏళ్లు) మండల, జిల్లా & రాష్ట్ర స్థాయి శారీరక సామర్థ్య & వైద్య పరీక్షల్లో ఉత్తీర్ణులు కావాలి.",
+          "CM కప్ క్రీడా పోటీలు: గ్రామ పంచాయతీ / మండల / జిల్లా స్థాయిలో జరిగే CM కప్ పోటీల్లో గ్రామీణ & పట్టణ క్రీడాకారులు పాల్గొనవచ్చు.",
+          "SATG స్టేడియం కోచింగ్: స్విమ్మింగ్, అథ్లెటిక్స్, బ్యాడ్మింటన్, టెన్నిస్, బాక్సింగ్, రెజ్లింగ్, ఫుట్‌బాల్, హాకీ, బాస్కెట్‌బాల్, స్కేటింగ్ & యోగా శిక్షణకు వయస్సు & ఫిట్‌నెస్ ఆధారంగా ప్రవేశం ఉంటుంది.",
+          "అవసరమైన పత్రాలు: జనన ధృవీకరణ పత్రం, స్టడీ/బోనాఫైడ్ సర్టిఫికెట్, ఆధార్, మెడికల్ ఫిట్‌నెస్ సర్టిఫికెట్ & 2 పాస్‌పోర్ట్ ఫోటోలు."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Step 1 — Watch Annual TGSS Admission / Camp Notification: Check satg.telangana.gov.in (typically March–May for Sports Schools and summer/academic sessions for stadium coaching).",
+          "Step 2 — Register Online or at Mandal/Stadium Desk: Submit trainee registration on satg.telangana.gov.in or report at the notified Mandal/District selection centre on trial dates with Birth & Study Certificates.",
+          "Step 3 — Complete Motor-Ability & Medical Screening: For Sports Schools, qualify through Mandal → District → State-level trials at TGSS Hakimpet covering height, sprint, jump, agility, and medical checks.",
+          "Step 4 — Admission & Trainee Card Issue: Selected Sports School students receive free residential admission; regular stadium trainees pay the nominal monthly/seasonal coaching fee and collect their SATG Stadium ID card."
+        ],
+        "te": [
+          "దశ 1 — వార్షిక ప్రవేశ ప్రకటన పరిశీలన: స్పోర్ట్స్ స్కూల్ ప్రవేశాలకు (సాధారణంగా మార్చి–మే) & స్టేడియం కోచింగ్ బ్యాచ్‌లకు satg.telangana.gov.in లో నోటిఫికేషన్ చూడండి.",
+          "దశ 2 — ఆన్‌లైన్ / మండల స్థాయి నమోదు: satg.telangana.gov.in లో నమోదు చేసుకోండి లేదా జనన, స్టడీ సర్టిఫికెట్లతో నిర్దేశిత మండల/జిల్లా ఎంపిక కేంద్రానికి హాజరుకండి.",
+          "దశ 3 — శారీరక & వైద్య పరీక్షలు: స్పోర్ట్స్ స్కూల్ ప్రవేశానికి మండల → జిల్లా → హకీంపేట్ రాష్ట్ర స్థాయి పరుగు, జంప్, ఎత్తు & వైద్య పరీక్షల్లో అర్హత సాధించాలి.",
+          "దశ 4 — ప్రవేశం & ట్రైనీ ID కార్డు: ఎంపికైన విద్యార్థులకు ఉచిత హాస్టల్ ప్రవేశం లభిస్తుంది; స్టేడియం కోచింగ్ అభ్యర్థులు నామమాత్రపు ఫీజు చెల్లించి SATG ID కార్డు పొందాలి."
+        ]
+      },
+      "fees": {
+        "en": "₹0 (100% Free tuition, hostel, nutritious diet, and sports kit) for selected Telangana Sports School (Hakimpet/Karimnagar/Adilabad) students and CM's Cup participants; nominal monthly/seasonal SATG fees apply for regular stadium coaching and Pay & Play facilities (e.g., swimming/tennis/badminton courts).",
+        "te": "తెలంగాణ స్పోర్ట్స్ స్కూల్ (హకీంపేట్/కరీంనగర్/ఆదిలాబాద్) విద్యార్థులకు విద్య, హాస్టల్, ఆహారం & కిట్ 100% ఉచితం (₹0); స్టేడియం రెగ్యులర్ కోచింగ్ & పే-అండ్-ప్లే (స్విమ్మింగ్/టెన్నిస్/బ్యాడ్మింటన్) కు నామమాత్రపు నెలవారీ రుసుము వర్తిస్తుంది."
+      },
+      "howToPay": {
+        "en": "No payment required for Sports School selection trials or CM's Cup; for SATG stadium coaching / Pay & Play slots, pay online on satg.telangana.gov.in via UPI/Netbanking/Card or at the authorized Stadium Administrator counter.",
+        "te": "స్పోర్ట్స్ స్కూల్ ఎంపిక పోటీలు లేదా CM కప్‌కు ఎలాంటి ఫీజు లేదు; SATG స్టేడియం కోచింగ్ & పే-అండ్-ప్లే రుసుమును satg.telangana.gov.in లో UPI/నెట్‌బ్యాంకింగ్/కార్డ్ ద్వారా లేదా స్టేడియం కార్యాలయ కౌంటర్లో చెల్లించాలి."
+      },
+      "whereToAvail": {
+        "en": "Online at satg.telangana.gov.in; physically at Telangana Government Sports Schools (Hakimpet in Medchal-Malkajgiri, Karimnagar, Adilabad), L.B. Stadium (Basheerbagh), Gachibowli Sports Complex, KVBR Indoor Stadium (Yousufguda), Saroornagar Indoor Stadium, and all District Sports Complexes (DYSO).",
+        "te": "ఆన్‌లైన్‌లో satg.telangana.gov.in లో; భౌతికంగా హకీంపేట్, కరీంనగర్ & ఆదిలాబాద్ తెలంగాణ స్పోర్ట్స్ స్కూళ్లు, L.B. స్టేడియం, గచ్చిబౌలి స్పోర్ట్స్ కాంప్లెక్స్, KVBR ఇండోర్ స్టేడియం, సరూర్‌నగర్ స్టేడియం & అన్ని జిల్లా క్రీడా ప్రాంగణాల్లో (DYSO)."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["SATG Institution / Programme", "Key Sports & Facilities", "Fee / Support Structure"],
+          "te": ["SATG సంస్థ / కార్యక్రమం", "ప్రధాన క్రీడలు & వసతులు", "ఫీజు / సహాయ విధానం"]
+        },
+        "rows": {
+          "en": [
+            ["TGSS Hakimpet, Karimnagar & Adilabad", "Athletics, Archery, Boxing, Fencing, Football, Judo + Schooling", "100% Free residential schooling, diet & kit (Class IV entry)"],
+            ["L.B. Stadium & KVBR Indoor Stadium", "Swimming, Tennis, Boxing, Gymnastics, Basketball, Badminton", "Nominal SATG trainee / Pay & Play monthly fee"],
+            ["Gachibowli & Saroornagar Complexes", "Athletics, Hockey, Football, Wrestling, Shooting (UoH), Velodrome", "Subsidised state coaching & summer camps"],
+            ["Chief Minister's Cup (CM's Cup)", "Gram Panchayat to State-level multi-sport talent hunt", "₹0 entry fee · Free travel/kit at state finals"]
+          ],
+          "te": [
+            ["TGSS హకీంపేట్, కరీంనగర్ & ఆదిలాబాద్", "అథ్లెటిక్స్, ఆర్చరీ, బాక్సింగ్, ఫెన్సింగ్, ఫుట్‌బాల్, జూడో + విద్య", "100% ఉచిత వసతి, భోజనం, విద్య & కిట్ (4వ తరగతి ప్రవేశం)"],
+            ["L.B. స్టేడియం & KVBR ఇండోర్ స్టేడియం", "స్విమ్మింగ్, టెన్నిస్, బాక్సింగ్, జిమ్నాస్టిక్స్, బాస్కెట్‌బాల్, బ్యాడ్మింటన్", "నామమాత్రపు SATG ట్రైనీ / పే-అండ్-ప్లే నెలవారీ ఫీజు"],
+            ["గచ్చిబౌలి & సరూర్‌నగర్ స్టేడియాలు", "అథ్లెటిక్స్, హాకీ, ఫుట్‌బాల్, రెజ్లింగ్, షూటింగ్, వెలోడ్రోమ్", "రాయితీ రాష్ట్ర కోచింగ్ & సమ్మర్ క్యాంపులు"],
+            ["ముఖ్యమంత్రి కప్ (CM's Cup)", "గ్రామ పంచాయతీ నుండి రాష్ట్ర స్థాయి క్రీడా పోటీలు", "₹0 ప్రవేశ రుసుము · రాష్ట్ర పోటీదారులకు ఉచిత కిట్/ప్రయాణం"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "For TGSS Hakimpet Class IV admissions, your child does NOT need prior club medals—selectors test natural speed, agility, height/build, and medical fitness at Mandal trials first.",
+        "te": "హకీంపేట్ స్పోర్ట్స్ స్కూల్ 4వ తరగతి ప్రవేశానికి ముందే క్లబ్ పతకాలు ఉండాల్సిన అవసరం లేదు—మండల స్థాయి ఎంపికల్లో పిల్లల సహజ వేగం, చురుకుదనం, ఎత్తు & ఫిట్‌నెస్ మాత్రమే పరీక్షిస్తారు."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": { "en": "Sports Authority of Telangana (SATG) — Sports Schools, Stadiums & Coaching", "te": "స్పోర్ట్స్ అథారిటీ ఆఫ్ తెలంగాణ (SATG) — స్పోర్ట్స్ స్కూల్స్ & కోచింగ్" },
+          "url": "https://satg.telangana.gov.in",
+          "goRef": "SATG Residential Sports Schools (TGSS Hakimpet) & Stadium Coaching Rules",
+          "verify": { "en": "Check Class IV TGSS selection dates, stadium coaching slots, and DYSO district contacts.", "te": "4వ తరగతి TGSS ఎంపిక తేదీలు, స్టేడియం కోచింగ్ & జిల్లా DYSO వివరాలు చూడండి." }
+        },
+        {
+          "type": "portal",
+          "title": { "en": "Government of Telangana — Official Sports & Youth Services Directory", "te": "తెలంగాణ ప్రభుత్వ అధికారిక పోర్టల్ — క్రీడా & యువజన సేవలు" },
+          "url": "https://www.telangana.gov.in",
+          "goRef": "YAT&C (Sports) CM's Cup & Telangana Sports Policy 2025",
+          "verify": { "en": "Verify official state sports notifications and CM's Cup schedules.", "te": "రాష్ట్ర క్రీడా ప్రకటనలు & CM కప్ షెడ్యూల్‌లను సరిచూసుకోండి." }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "tgfdc-film-shooting-single-window-incentives",
+      "deptId": "yatc",
+      "kind": "opportunity",
+      "opportunitySector": "tourism-culture",
+      "category": "business-commerce",
+      "subcategoryId": "film-media-clearances",
+      "officeType": "labour-business",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "TGFDC Single-Window Film Shooting Permissions & Regional Cinema Incentives",
+        "te": "TGFDC ఏకగవాక్ష సినిమా షూటింగ్ అనుమతులు & ప్రాంతీయ చలనచిత్ర ప్రోత్సాహకాలు"
+      },
+      "summary": {
+        "en": "Apply online on the Telangana State Film Development Corporation (TGFDC) single-window portal (filmin.telangana.gov.in / filmshooting.telangana.gov.in) for time-bound film, web-series, and ad shooting clearances across Police, GHMC, HMDA, Forest, Heritage, and TGTDC locations—plus eligibility for Gaddar State Film Awards and regional cinema support.",
+        "te": "తెలంగాణ స్టేట్ ఫిల్మ్ డెవలప్‌మెంట్ కార్పొరేషన్ (TGFDC) ఏకగవాక్ష పోర్టల్ (filmin.telangana.gov.in / filmshooting.telangana.gov.in) ద్వారా పోలీస్, GHMC, HMDA, అటవీ, హెరిటేజ్ & TGTDC ప్రదేశాల్లో సినిమా, వెబ్-సిరీస్ & యాడ్ షూటింగ్ అనుమతులు మరియు గద్దర్ రాష్ట్ర చలనచిత్ర అవార్డులు/ప్రాంతీయ సబ్సిడీల వివరాలు పొందండి."
+      },
+      "facts": {
+        "en": [
+          { "label": "Single-Window Portal", "value": "filmin.telangana.gov.in · filmshooting.telangana.gov.in" },
+          { "label": "GHMC Shift / Deposit", "value": "~₹30,000/8-hr shift + ~₹40,000 refundable deposit" },
+          { "label": "Parks / Heritage Slots", "value": "₹10,000–₹20,000 per shift (location-based)" },
+          { "label": "State Honours", "value": "Gaddar Telangana Film Awards & Regional Incentives" }
+        ],
+        "te": [
+          { "label": "ఏకగవాక్ష పోర్టల్", "value": "filmin.telangana.gov.in · filmshooting.telangana.gov.in" },
+          { "label": "GHMC షిఫ్ట్ / డిపాజిట్", "value": "~₹30,000/8-గంటల షిఫ్ట్ + ~₹40,000 వాపసు డిపాజిట్" },
+          { "label": "పార్కులు / హెరిటేజ్ స్లాట్లు", "value": "ప్రదేశాన్ని బట్టి ₹10,000–₹20,000/షిఫ్ట్" },
+          { "label": "రాష్ట్ర ప్రోత్సాహకాలు", "value": "గద్దర్ తెలంగాణ ఫిల్మ్ అవార్డులు & ప్రాంతీయ సబ్సిడీ" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Eligible Applicants: Registered film production houses, OTT/web-series makers, TV serial producers, documentary filmmakers, and advertising agencies (domestic or international via India Cine Hub).",
+          "Zone Classification Compliance: Locations are categorized into Green, Yellow, and Red zones; productions involving drones, stunts, pyrotechnics, or traffic diversion require Police/Aviation/Fire endorsements inside the single-window workflow.",
+          "Regional Film Awards & Welfare Compliance: Telugu films produced/shot in Telangana meeting TGFDC censor and state-production norms qualify for Gaddar Telangana Film Awards; high-budget ticket-hike relaxations under G.O.Ms.No. 77 (14.08.2026) carry mandated film worker welfare contributions via TGFDC.",
+          "Required Documents: Production company registration / Chamber letter, script/synopsis & shooting schedule, crew/vehicle list, location map, indemnity bond, and GST/PAN details."
+        ],
+        "te": [
+          "అర్హులు: నమోదైన చలనచిత్ర నిర్మాణ సంస్థలు, OTT/వెబ్-సిరీస్, TV సీరియల్, డాక్యుమెంటరీ & ప్రకటనల నిర్మాతలు (దేశీయ లేదా ఇండియా సినీ హబ్ ద్వారా విదేశీ నిర్మాతలు).",
+          "జోన్ వర్గీకరణ నిబంధనలు: ప్రదేశాలు గ్రీన్, ఎల్లో, రెడ్ జోన్లుగా ఉంటాయి; డ్రోన్లు, స్టంట్స్ లేదా ట్రాఫిక్ మళ్లింపు ఉన్న షూటింగ్‌లకు పోలీస్/ఫైర్ అనుమతులు ఏకగవాక్ష పోర్టల్‌లోనే జతచేయాలి.",
+          "రాష్ట్ర అవార్డులు & కార్మిక సంక్షేమం: తెలంగాణలో చిత్రీకరించిన తెలుగు సినిమాలు గద్దర్ ఫిల్మ్ అవార్డులకు అర్హం; G.O.Ms.No. 77 (14.08.2026) ప్రకారం అధిక బడ్జెట్ టికెట్ ధరల సడలింపులో సినీ కార్మికుల సంక్షేమ నిధి వాటా TGFDC ద్వారా అమలవుతుంది.",
+          "అవసరమైన పత్రాలు: నిర్మాణ సంస్థ/ఛాంబర్ నమోదు, కథ సారాంశం & షూటింగ్ షెడ్యూల్, వాహనాలు/సిబ్బంది జాబితా, ఇండెమ్నిటీ బాండ్ & PAN/GST."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Step 1 — Register Production Profile: Sign up on filmin.telangana.gov.in or filmshooting.telangana.gov.in (international shoots may route via indiacinehub.gov.in) with producer PAN/GST and production banner details.",
+          "Step 2 — Select Locations & Dates: Pick exact public streets (GHMC), parks, HMDA/HMWSSB waterfronts, Forest guest houses, TGTDC resorts, or Heritage monuments and upload script/scene synopsis and vehicle count.",
+          "Step 3 — Multi-Department Single-Window Routing & Payment: The portal routes your file simultaneously to Police, GHMC, Forest, Heritage, and TGTDC; pay the system-calculated location fee and refundable caution deposit online.",
+          "Step 4 — Download Digital Shooting Permit & Refund Claim: Download the QR-coded single-window shooting NOC; after shooting without property damage, submit site clearance confirmation to receive the refundable caution deposit back."
+        ],
+        "te": [
+          "దశ 1 — నిర్మాణ సంస్థ నమోదు: filmin.telangana.gov.in లేదా filmshooting.telangana.gov.in లో (విదేశీ షూట్లకు indiacinehub.gov.in ద్వారా) నిర్మాణ సంస్థ PAN/GST వివరాలతో ఖాతా తెరవండి.",
+          "దశ 2 — ప్రదేశాలు & తేదీల ఎంపిక: GHMC రోడ్లు, పార్కులు, HMDA, అటవీ, TGTDC లేదా హెరిటేజ్ ప్రదేశాలను ఎంచుకుని కథ సారాంశం & షెడ్యూల్ అప్‌లోడ్ చేయండి.",
+          "దశ 3 — ఏకగవాక్ష అనుమతి & చెల్లింపు: పోర్టల్ ద్వారానే పోలీస్, GHMC, అటవీ, హెరిటేజ్ శాఖలకు ఫైల్ వెళ్తుంది; లెక్కించిన షిఫ్ట్ ఫీజు & వాపసు డిపాజిట్ ఆన్‌లైన్‌లో చెల్లించండి.",
+          "దశ 4 — డిజిటల్ అనుమతి & డిపాజిట్ వాపసు: QR-కోడ్ ఉన్న షూటింగ్ NOC డౌన్‌లోడ్ చేసుకోండి; షూటింగ్ తర్వాత ఆస్తి నష్టం లేదని ధృవీకరించిన అనంతరం కాషన్ డిపాజిట్ వాపసు పొందండి."
+        ]
+      },
+      "fees": {
+        "en": "Standardized by location G.O.s: GHMC public areas ~₹30,000 per 8-hour shift (~₹4,000/extra hour) + ~₹40,000 refundable caution deposit; urban parks/waterfronts ~₹10,000–₹20,000/shift; Heritage monuments & Forest ranges ~₹10,000–₹15,000/slot. Drone/police security charges apply separately if required.",
+        "te": "ప్రభుత్వ ఉత్తర్వుల ప్రకారం ప్రదేశాన్ని బట్టి రుసుము: GHMC బహిరంగ ప్రదేశాలు ~₹30,000/8-గంటల షిఫ్ట్ (~₹4,000 అదనపు గంట) + ~₹40,000 వాపసు డిపాజిట్; పార్కులు/వాటర్‌ఫ్రంట్ ~₹10,000–₹20,000; హెరిటేజ్ & అటవీ ప్రదేశాలు ~₹10,000–₹15,000/స్లాట్."
+      },
+      "howToPay": {
+        "en": "Online e-Payment through the TGFDC single-window portal (filmin.telangana.gov.in / filmshooting.telangana.gov.in) using Netbanking, UPI, Debit/Credit Card, or IFMIS Cyber Treasury Challan; caution deposits are refunded electronically post-shoot.",
+        "te": "TGFDC ఏకగవాక్ష పోర్టల్ (filmin.telangana.gov.in / filmshooting.telangana.gov.in) ద్వారా నెట్‌బ్యాంకింగ్, UPI, కార్డ్ లేదా IFMIS సైబర్ ట్రెజరీ చలాన్ ద్వారా ఆన్‌లైన్‌లో చెల్లించాలి; షూటింగ్ తర్వాత డిపాజిట్ బ్యాంకుకు వాపసు అవుతుంది."
+      },
+      "whereToAvail": {
+        "en": "Online at filmin.telangana.gov.in, filmshooting.telangana.gov.in, and indiacinehub.gov.in; physically at Telangana State Film Development Corporation (TGFDC) Head Office, Gruhakalpa Complex, M.J. Road, Nampally, Hyderabad.",
+        "te": "ఆన్‌లైన్‌లో filmin.telangana.gov.in, filmshooting.telangana.gov.in మరియు indiacinehub.gov.in లో; భౌతికంగా గృహకల్ప కాంప్లెక్స్, M.J. రోడ్, నాంపల్లి, హైదరాబాద్ లోని TGFDC ప్రధాన కార్యాలయంలో."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Location / Film Service", "Indicative Fee / Benefit", "Caution Deposit & Notes"],
+          "te": ["షూటింగ్ ప్రదేశం / సేవ", "అంచనా రుసుము / ప్రయోజనం", "డిపాజిట్ & ముఖ్య నిబంధనలు"]
+        },
+        "rows": {
+          "en": [
+            ["GHMC Public Streets / Areas", "~₹30,000 per 8-hour shift (+~₹4,000/hr extra)", "~₹40,000 refundable caution deposit"],
+            ["Major Parks & Waterfronts (KBR/Durgam Cheruvu)", "₹10,000–₹20,000 per fixed shift", "Traffic/Police endorsement if crowds/drones used"],
+            ["Heritage Monuments & Forest Guest Houses", "₹10,000–₹15,000 per slot", "Strict no-damage heritage/wildlife compliance"],
+            ["Gaddar Film Awards & Cinema Welfare", "State cash awards & regional recognition", "G.O.Ms.No. 77 (14.08.2026) film worker welfare share"]
+          ],
+          "te": [
+            ["GHMC బహిరంగ ప్రదేశాలు / రోడ్లు", "~₹30,000 / 8-గంటల షిఫ్ట్ (+~₹4,000/అదనపు గంట)", "~₹40,000 వాపసు కాషన్ డిపాజిట్"],
+            ["ప్రముఖ పార్కులు & సరస్సు తీరాలు", "షిఫ్ట్‌కు ₹10,000–₹20,000", "రద్దీ/డ్రోన్లకు పోలీస్ అనుమతి తప్పనిసరి"],
+            ["వారసత్వ కట్టడాలు & అటవీ అతిథి గృహాలు", "స్లాట్‌కు ₹10,000–₹15,000", "పురావస్తు/వన్యప్రాణి సంరక్షణ నిబంధనలు వర్తిస్తాయి"],
+            ["గద్దర్ ఫిల్మ్ అవార్డులు & సినీ సంక్షేమం", "రాష్ట్ర నగదు పురస్కారాలు & గుర్తింపు", "G.O.Ms.No. 77 (14.08.2026) ప్రకారం సినీ కార్మికుల నిధి"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Apply at least 7–10 working days before your shoot for Yellow/Red zone locations (like heritage monuments, forest parks, or busy GHMC roads) so Police, Heritage, and Forest clearances arrive without delaying your call sheet.",
+        "te": "హెరిటేజ్ కట్టడాలు, అటవీ ప్రాంతాలు లేదా రద్దీ GHMC రోడ్ల వంటి ఎల్లో/రెడ్ జోన్ ప్రదేశాలకు షూటింగ్‌కు కనీసం 7–10 పని దినాల ముందే దరఖాస్తు చేస్తే కాల్-షీట్ ఆలస్యం కాకుండా అన్ని అనుమతులు వస్తాయి."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": { "en": "Film in Telangana (TGFDC) — Single-Window Film Shooting Portal", "te": "ఫిల్మ్ ఇన్ తెలంగాణ (TGFDC) — ఏకగవాక్ష షూటింగ్ పోర్టల్" },
+          "url": "https://filmin.telangana.gov.in",
+          "goRef": "TGFDC Single-Window Location Fee Orders & G.O.Ms.No. 77 (14.08.2026)",
+          "verify": { "en": "Apply for multi-department film shooting NOCs and check zone-wise fee schedules.", "te": "బహుళ-శాఖల సినిమా షూటింగ్ NOCలకు దరఖాస్తు చేసి జోన్ల వారీగా ఫీజులు చూడండి." }
+        },
+        {
+          "type": "national",
+          "title": { "en": "India Cine Hub — Single-Window Filming Facilitation", "te": "ఇండియా సినీ హబ్ — జాతీయ సినిమా షూటింగ్ అనుమతి పోర్టల్" },
+          "url": "https://indiacinehub.gov.in",
+          "goRef": "Ministry of Information & Broadcasting / TGFDC State Integration",
+          "verify": { "en": "Verify Telangana filming facilitation integration for national and international crews.", "te": "జాతీయ & అంతర్జాతీయ చిత్ర బృందాల కోసం తెలంగాణ షూటింగ్ అనుమతి సమన్వయాన్ని చూడండి." }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "telangana-public-digital-libraries-membership",
+      "deptId": "yatc",
+      "kind": "service",
+      "opportunitySector": null,
+      "category": "education-schools",
+      "subcategoryId": "public-libraries-reading",
+      "officeType": "school-deo",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "Telangana Public Libraries & Digital Excellence Centres: Free Reading & Lending",
+        "te": "తెలంగాణ ప్రజా గ్రంథాలయాలు & డిజిటల్ ఎక్సలెన్స్ కేంద్రాలు: ఉచిత రీడింగ్ & సభ్యత్వం"
+      },
+      "summary": {
+        "en": "Under Section 18 of the Telangana Public Libraries Act, 1960, entry and reading-room access to the State Central Library (Afzalgunj), City Central Library, and all 33 District Zilla Grandhalaya Samstha libraries—including TSPSC/UPSC competitive exam wings and Digital Excellence Centres—is 100% free; home book-lending cards cost just a nominal ₹150 first-year fee (₹50 renewal) or refundable deposit.",
+        "te": "తెలంగాణ పబ్లిక్ లైబ్రరీస్ చట్టం, 1960 సెక్షన్ 18 ప్రకారం స్టేట్ సెంట్రల్ లైబ్రరీ (అఫ్జల్‌గంజ్), సిటీ సెంట్రల్ లైబ్రరీ మరియు 33 జిల్లా గ్రంథాలయాల్లో ప్రవేశం & రీడింగ్ రూమ్‌లు (TSPSC/UPSC పోటీ పరీక్షల విభాగాలు, డిజిటల్ ఎక్సలెన్స్ కేంద్రాలు) 100% ఉచితం; ఇంటికి పుస్తకాలు తీసుకెళ్లే మెంబర్‌షిప్ కార్డుకు మొదటి ఏడాది కేవలం ₹150 (పునరుద్ధరణ ₹50) లేదా వాపసు డిపాజిట్ మాత్రమే ఉంటుంది."
+      },
+      "facts": {
+        "en": [
+          { "label": "Reading Room Entry", "value": "₹0 (100% Free by Law — Sec 18, 1960 Act)" },
+          { "label": "Home-Lending Membership", "value": "₹150 (1st Yr) · ₹50/yr Renewal / Refundable Deposit" },
+          { "label": "Digital / Exam Support", "value": "TSPSC/UPSC Study Wings + TASK/WE Hub Digital Labs" },
+          { "label": "Official Portal", "value": "publiclibraries.telangana.gov.in · sclhyd.telangana.gov.in" }
+        ],
+        "te": [
+          { "label": "రీడింగ్ రూమ్ ప్రవేశం", "value": "₹0 (చట్టబద్ధంగా 100% ఉచితం — సెక్షన్ 18)" },
+          { "label": "బుక్-లెండింగ్ కార్డు", "value": "₹150 (మొదటి ఏడాది) · ₹50/పునరుద్ధరణ లేదా డిపాజిట్" },
+          { "label": "డిజిటల్ & పరీక్షల సహాయం", "value": "TSPSC/UPSC స్టడీ హాల్స్ + TASK/WE Hub డిజిటల్ ల్యాబ్స్" },
+          { "label": "అధికారిక పోర్టల్", "value": "publiclibraries.telangana.gov.in · sclhyd.telangana.gov.in" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Free Reading Room & Reference Access: Open to every citizen, student, researcher, and senior citizen without any fee or membership card under the Telangana Public Libraries Act, 1960.",
+          "Home Book-Lending Card: Residents within the library's jurisdiction (Hyderabad or respective District/Mandal) aged 14+ (or with parent/school guarantor for children) can obtain a borrower card.",
+          "Digital Excellence Centres: Youth, women, and competitive exam aspirants can access free digital literacy, STEM, and coding sessions run at select public libraries in partnership with TASK and WE Hub.",
+          "Required Documents (for Borrowing Card only): Aadhaar / Voter ID / Residence Proof, 2 passport-size photos, and filled membership form (plus guarantor signature if required by local Zilla Grandhalaya Samstha)."
+        ],
+        "te": [
+          "ఉచిత రీడింగ్ రూమ్ & రిఫరెన్స్: తెలంగాణ పబ్లిక్ లైబ్రరీస్ చట్టం, 1960 ప్రకారం ప్రతి పౌరుడు, విద్యార్థి & పరిశోధకుడు ఎలాంటి రుసుము లేదా కార్డు లేకుండానే గ్రంథాలయంలో చదువుకోవచ్చు.",
+          "ఇంటికి పుస్తకాలు (లెండింగ్ కార్డు): సంబంధిత జిల్లా/నగర నివాసితులు (14+ ఏళ్లు లేదా తల్లిదండ్రుల హామీతో పిల్లలు) బారోవర్ కార్డు పొందవచ్చు.",
+          "డిజిటల్ ఎక్సలెన్స్ కేంద్రాలు: ఎంపిక చేసిన జిల్లా గ్రంథాలయాల్లో TASK & WE Hub భాగస్వామ్యంతో యువత & మహిళలకు ఉచిత డిజిటల్ లిటరసీ, STEM & కోడింగ్ శిక్షణ అందుబాటులో ఉంది.",
+          "అవసరమైన పత్రాలు (లెండింగ్ కార్డుకు మాత్రమే): ఆధార్/ఓటర్ ID/నివాస ఆధారం, 2 పాస్‌పోర్ట్ ఫోటోలు & సభ్యత్వ ఫామ్."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Step 1 — Locate Your Nearest Public Library: Check publiclibraries.telangana.gov.in for the State Central Library (Afzalgunj), City Central Library (Chikkadpally), or your District/Branch Zilla Grandhalaya Samstha library.",
+          "Step 2 — Use Reading Rooms Immediately for Free: Walk in with your own notebooks or borrow reference books inside the hall at ₹0 fee.",
+          "Step 3 — Apply for Home-Lending Borrower Card: Collect the membership form at the circulation desk, attach Aadhaar/residence proof and 2 photos, and submit.",
+          "Step 4 — Pay Nominal Fee / Deposit & Borrow Books: Pay ₹150 (State Central Library first-year fee) or the local Zilla Grandhalaya Samstha's refundable caution deposit at the counter to receive your borrower card."
+        ],
+        "te": [
+          "దశ 1 — సమీప గ్రంథాలయాన్ని గుర్తించండి: publiclibraries.telangana.gov.in లో స్టేట్ సెంట్రల్ లైబ్రరీ (అఫ్జల్‌గంజ్), సిటీ సెంట్రల్ లైబ్రరీ లేదా మీ జిల్లా/మండల గ్రంథాలయ చిరునామా చూడండి.",
+          "దశ 2 — ఉచితంగా రీడింగ్ రూమ్ వాడకం: ఎలాంటి ఫీజు లేకుండా నేరుగా వెళ్లి రీడింగ్ హాల్స్ & పోటీ పరీక్షల రిఫరెన్స్ పుస్తకాలను వినియోగించుకోండి.",
+          "దశ 3 — బుక్-లెండింగ్ కార్డు దరఖాస్తు: సర్క్యులేషన్ కౌంటర్ వద్ద సభ్యత్వ ఫామ్ తీసుకుని ఆధార్/నివాస ఆధారం & 2 ఫోటోలు జతచేసి సమర్పించండి.",
+          "దశ 4 — నామమాత్రపు ఫీజు/డిపాజిట్ చెల్లింపు: కౌంటర్ వద్ద ₹150 (స్టేట్ సెంట్రల్ లైబ్రరీ మొదటి ఏడాది ఫీజు) లేదా జిల్లా గ్రంథాలయ సంస్థ వాపసు డిపాజిట్ చెల్లించి బారోవర్ కార్డు పొందండి."
+        ]
+      },
+      "fees": {
+        "en": "₹0 (Free) for entry, reading halls, newspapers, competitive exam rooms, and Digital Excellence Centre access. For home book-lending cards: State Central Library (Afzalgunj) charges ₹150 (first year) and ₹50/year renewal; District Zilla Grandhalaya Samstha libraries typically take a ~₹150 refundable caution deposit.",
+        "te": "ప్రవేశం, రీడింగ్ హాళ్లు, వార్తాపత్రికలు, పోటీ పరీక్షల విభాగం & డిజిటల్ ఎక్సలెన్స్ కేంద్రం 100% ఉచితం (₹0). ఇంటికి పుస్తకాలు తీసుకెళ్లే కార్డుకు స్టేట్ సెంట్రల్ లైబ్రరీలో మొదటి ఏడాది ₹150 (పునరుద్ధరణ ₹50/ఏడాది); జిల్లా గ్రంథాలయాల్లో సుమారు ₹150 వాపసు డిపాజిట్ ఉంటుంది."
+      },
+      "howToPay": {
+        "en": "No payment required for reading rooms; borrower membership fees or refundable caution deposits are paid directly at the Library Counter via Cash/UPI/Receipt.",
+        "te": "రీడింగ్ రూమ్‌లకు ఎలాంటి చెల్లింపు లేదు; బుక్-లెండింగ్ సభ్యత్వ రుసుము లేదా వాపసు డిపాజిట్‌ను గ్రంథాలయ కౌంటర్ వద్ద నగదు/UPI ద్వారా చెల్లించి అధికారిక రసీదు పొందాలి."
+      },
+      "whereToAvail": {
+        "en": "Online directory at publiclibraries.telangana.gov.in and sclhyd.telangana.gov.in; physically at State Central Library (Afzalgunj, Hyderabad), City Central Library (Chikkadpally), and all 33 District Central & Mandal Branch Libraries under Telangana Grandhalaya Parishad.",
+        "te": "ఆన్‌లైన్ డైరెక్టరీ publiclibraries.telangana.gov.in & sclhyd.telangana.gov.in లో; భౌతికంగా స్టేట్ సెంట్రల్ లైబ్రరీ (అఫ్జల్‌గంజ్), సిటీ సెంట్రల్ లైబ్రరీ (చిక్కడపల్లి) మరియు 33 జిల్లాల కేంద్ర & శాఖా గ్రంథాలయాల్లో."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Library Service / Wing", "Fee / Deposit", "Access & Privileges"],
+          "te": ["గ్రంథాలయ సేవ / విభాగం", "ఫీజు / డిపాజిట్", "సదుపాయాలు & ప్రయోజనాలు"]
+        },
+        "rows": {
+          "en": [
+            ["Reading Room, Newspapers & Reference Wing", "₹0 (Free under Sec 18 of 1960 Act)", "All-day study seats, reference encyclopedias & journals"],
+            ["State Central Library Home-Lending Card", "₹150 (1st Year) · ₹50/yr Renewal", "Book borrowing privileges + restricted rare-section access"],
+            ["District Zilla Grandhalaya Samstha Card", "~₹150 Refundable Caution Deposit", "Home borrowing across district central & branch libraries"],
+            ["Digital Excellence Centres & Exam Wings", "₹0 (Free for registered readers/youth)", "TSPSC/UPSC prep books + TASK/WE Hub digital/STEM access"]
+          ],
+          "te": [
+            ["రీడింగ్ రూమ్, పత్రికలు & రిఫరెన్స్ విభాగం", "₹0 (1960 చట్టం సెక్షన్ 18 ప్రకారం ఉచితం)", "రోజంతా స్టడీ సీట్లు, రిఫరెన్స్ గ్రంథాలు & జర్నల్స్"],
+            ["స్టేట్ సెంట్రల్ లైబ్రరీ లెండింగ్ కార్డు", "₹150 (మొదటి ఏడాది) · ₹50/ఏడాది పునరుద్ధరణ", "ఇంటికి పుస్తకాలు & అరుదైన విభాగాల యాక్సెస్"],
+            ["జిల్లా గ్రంథాలయ సంస్థ లెండింగ్ కార్డు", "~₹150 వాపసు కాషన్ డిపాజిట్", "జిల్లా కేంద్ర & శాఖా గ్రంథాలయాల్లో పుస్తకాల అరువు"],
+            ["డిజిటల్ ఎక్సలెన్స్ కేంద్రాలు & పరీక్షల వింగ్", "₹0 (విద్యార్థులు/యువతకు ఉచితం)", "TSPSC/UPSC పుస్తకాలు + TASK/WE Hub డిజిటల్ శిక్షణ"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Preparing for TSPSC Group exams or UPSC? Visit your District Central Library early to reserve a seat in the dedicated competitive-exam wing and ask the librarian for Digital Excellence Centre Wi-Fi/e-resource credentials.",
+        "te": "TSPSC గ్రూప్స్ లేదా UPSC పరీక్షలకు సిద్ధమవుతున్నారా? మీ జిల్లా కేంద్ర గ్రంథాలయానికి ఉదయమే వెళ్లి పోటీ పరీక్షల స్టడీ విభాగంలో సీటు పొందండి మరియు డిజిటల్ ఎక్సలెన్స్ కేంద్రం ఈ-వనరుల వివరాలు అడగండి."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": { "en": "Department of Public Libraries, Government of Telangana", "te": "తెలంగాణ ప్రజా గ్రంథాలయాల శాఖ అధికారిక పోర్టల్" },
+          "url": "https://publiclibraries.telangana.gov.in",
+          "goRef": "Telangana Public Libraries Act, 1960 (Section 18 Free Access) & Grandhalaya Parishad",
+          "verify": { "en": "Locate district/branch public libraries, digital library centres, and membership norms.", "te": "జిల్లా/శాఖా గ్రంథాలయాలు, డిజిటల్ కేంద్రాలు & సభ్యత్వ నిబంధనలు చూడండి." }
+        },
+        {
+          "type": "portal",
+          "title": { "en": "State Central Library, Afzalgunj, Hyderabad", "te": "స్టేట్ సెంట్రల్ లైబ్రరీ, అఫ్జల్‌గంజ్, హైదరాబాద్" },
+          "url": "https://sclhyd.telangana.gov.in",
+          "goRef": "Telangana Public Libraries Department — State Central Library Rules",
+          "verify": { "en": "Check State Central Library timings, digital catalog, and membership procedure.", "te": "స్టేట్ సెంట్రల్ లైబ్రరీ సమయాలు, డిజిటల్ కేటలాగ్ & సభ్యత్వ విధానం చూడండి." }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "ysd-youth-entrepreneurship-camps-awards",
+      "deptId": "yatc",
+      "kind": "opportunity",
+      "opportunitySector": "youth-skills",
+      "category": "opportunities-schemes",
+      "subcategoryId": "youth-development-awards",
+      "officeType": "praja-palana",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "Youth Services (YSD): Adventure & Leadership Camps, Youth Awards & Enterprise",
+        "te": "యువజన సేవల శాఖ (YSD): అడ్వెంచర్ & నాయకత్వ శిబిరాలు, యూత్ అవార్డులు & స్వయం ఉపాధి"
+      },
+      "summary": {
+        "en": "Apply through the Telangana Department of Youth Services (satg.telangana.gov.in/youth) for District & State Youth Festivals, VBYLD leadership & adventure camps, State & National Youth Awards (age 15–29), and link with Telangana's flagship Rajiv Yuva Vikasam self-employment subsidy (up to ₹3–4 Lakh units via TGOBMMS) for SC, ST, BC, Minority, and EBC/EWS youth.",
+        "te": "తెలంగాణ యువజన సేవల శాఖ (satg.telangana.gov.in/youth) ద్వారా జిల్లా/రాష్ట్ర యువజనోత్సవాలు, VBYLD నాయకత్వ & అడ్వెంచర్ క్యాంపులు, రాష్ట్ర/జాతీయ యూత్ అవార్డులకు (15–29 ఏళ్లు) దరఖాస్తు చేయండి; అలాగే SC, ST, BC, మైనారిటీ & EBC యువత రాజీవ్ యువ వికాసం (TGOBMMS) ద్వారా ₹3–4 లక్షల వరకు స్వయం ఉపాధి రుణ సబ్సిడీతో అనుసంధానం అవ్వండి."
+      },
+      "facts": {
+        "en": [
+          { "label": "Age Group (YSD / Awards)", "value": "15–29 Years (Youth Festivals, Camps & Awards)" },
+          { "label": "Enterprise Linkage", "value": "Rajiv Yuva Vikasam: Units up to ₹3–4 Lakh" },
+          { "label": "Participation Fee", "value": "₹0 (Free Govt Camps, Festivals & Nominations)" },
+          { "label": "Apply Portals", "value": "satg.telangana.gov.in/youth · tgobmms.cgg.gov.in" }
+        ],
+        "te": [
+          { "label": "వయోపరిమితి (YSD / అవార్డులు)", "value": "15–29 ఏళ్లు (యువజనోత్సవాలు, క్యాంపులు & అవార్డులు)" },
+          { "label": "స్వయం ఉపాధి అనుసంధానం", "value": "రాజీవ్ యువ వికాసం: ₹3–4 లక్షల వరకు యూనిట్లు" },
+          { "label": "నమోదు రుసుము", "value": "₹0 (ఉచిత ప్రభుత్వ క్యాంపులు & అవార్డు దరఖాస్తులు)" },
+          { "label": "దరఖాస్తు పోర్టళ్లు", "value": "satg.telangana.gov.in/youth · tgobmms.cgg.gov.in" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Youth Festivals, Leadership & Adventure Camps (YSD): Telangana residents aged 15–29 (college students, NYKS/NSS volunteers, and rural youth club members) medically fit for trekking, adventure, or cultural/innovation tracks.",
+          "State & National Youth Awards: Young individuals (15–29 years) or registered youth organizations with verifiable 3+ years of outstanding community service, anti-drug awareness, environmental action, or social innovation.",
+          "Rajiv Yuva Vikasam Self-Employment Linkage: Unemployed Telangana youth (typically 21–55 years across SC, ST, BC, Minorities, and EBC/EWS within notified income limits) setting up micro-enterprises, transport, or service toolkits.",
+          "Required Documents: Aadhaar, Telangana Residence/Nativity Proof, Age/Education Certificate, Caste/Income Certificate (for Rajiv Yuva Vikasam), and activity/achievement portfolio (for Youth Awards)."
+        ],
+        "te": [
+          "యువజనోత్సవాలు & అడ్వెంచర్ క్యాంపులు (YSD): 15–29 ఏళ్ల మధ్య గల తెలంగాణ యువత (విద్యార్థులు, NSS/NYKS వాలంటీర్లు & యూత్ క్లబ్ సభ్యులు) శారీరకంగా ఫిట్‌గా ఉండి దరఖాస్తు చేయవచ్చు.",
+          "రాష్ట్ర & జాతీయ యూత్ అవార్డులు: సామాజిక సేవ, డ్రగ్స్ వ్యతిరేక ప్రచారం, పర్యావరణ పరిరక్షణ లేదా ఆవిష్కరణల్లో కనీసం 3 ఏళ్ల సేవా రికార్డు ఉన్న 15–29 ఏళ్ల యువత/సంస్థలు.",
+          "రాజీవ్ యువ వికాసం స్వయం ఉపాధి: నిరుద్యోగ తెలంగాణ యువత (SC, ST, BC, మైనారిటీ & EBC/EWS) సూక్ష్మ వ్యాపారాలు, ట్రాన్స్‌పోర్ట్ లేదా సేవా యూనిట్ల స్థాపనకు అర్హులు.",
+          "అవసరమైన పత్రాలు: ఆధార్, నివాస ధృవీకరణ, వయస్సు/విద్యార్హత పత్రం, కుల/ఆదాయ సర్టిఫికెట్లు (రాజీవ్ యువ వికాసం కోసం) & సేవా ఆధారాలు (అవార్డులకు)."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Step 1 — Register on YSD Youth Portal: Visit satg.telangana.gov.in/youth (or myscheme.gov.in for National Youth Awards) whenever Youth Week, VBYLD, or Adventure Camp notifications open.",
+          "Step 2 — District Screening by DYSO: Submit supporting documents at your District Youth & Sports Office (DYSO); selected youth attend free state-sponsored adventure camps or State Youth Festivals.",
+          "Step 3 — Apply for Youth Awards (If Nominating): Submit a documented portfolio of social impact projects with Collectorate/DYSO endorsement for State Youth Awards or National Youth Award forwarding.",
+          "Step 4 — Apply for Self-Employment Funding (Rajiv Yuva Vikasam): For youth entrepreneurship loans/subsidies, submit an application online at tgobmms.cgg.gov.in under your respective Welfare Corporation with your unit project report and bank details."
+        ],
+        "te": [
+          "దశ 1 — YSD యూత్ పోర్టల్‌లో నమోదు: యువజన వారోత్సవాలు, VBYLD లేదా అడ్వెంచర్ క్యాంపుల నోటిఫికేషన్ వచ్చినప్పుడు satg.telangana.gov.in/youth (జాతీయ అవార్డులకు myscheme.gov.in) లో నమోదు చేయండి.",
+          "దశ 2 — జిల్లా DYSO ఎంపిక: మీ జిల్లా యువజన & క్రీడా కార్యాలయంలో (DYSO) పత్రాలు సమర్పించండి; ఎంపికైన వారికి ఉచిత క్యాంపులు & రాష్ట్ర యువజనోత్సవ అవకాశం లభిస్తుంది.",
+          "దశ 3 — యూత్ అవార్డుల నామినేషన్: సామాజిక సేవా ఆధారాల పోర్ట్‌ఫోలియోను జిల్లా కలెక్టర్/DYSO సిఫార్సుతో రాష్ట్ర లేదా జాతీయ యూత్ అవార్డుకు పంపాలి.",
+          "దశ 4 — స్వయం ఉపాధి రుణ దరఖాస్తు (రాజీవ్ యువ వికాసం): వ్యాపార సబ్సిడీ కోసం tgobmms.cgg.gov.in పోర్టల్‌లో మీ కార్పొరేషన్ కింద ప్రాజెక్ట్ రిపోర్ట్ & బ్యాంకు వివరాలతో దరఖాస్తు చేయండి."
+        ]
+      },
+      "fees": {
+        "en": "₹0 — Free registration for YSD Youth Festivals, Adventure/Leadership Camps, State/National Youth Awards, and Rajiv Yuva Vikasam online subsidy applications.",
+        "te": "₹0 — YSD యువజనోత్సవాలు, అడ్వెంచర్/నాయకత్వ క్యాంపులు, రాష్ట్ర/జాతీయ యూత్ అవార్డులు & రాజీవ్ యువ వికాసం దరఖాస్తులు పూర్తిగా ఉచితం."
+      },
+      "howToPay": {
+        "en": "No fee payable — travel/accommodation for selected state camp delegates is government-funded, awards are honoured directly, and Rajiv Yuva Vikasam subsidies are linked/credited directly to the beneficiary's bank loan account.",
+        "te": "ఎలాంటి ఫీజు చెల్లించాల్సిన అవసరం లేదు — ఎంపికైన క్యాంపు ప్రతినిధుల వసతి/ప్రయాణం ప్రభుత్వమే భరిస్తుంది; రాజీవ్ యువ వికాసం సబ్సిడీ నేరుగా బ్యాంకు రుణ ఖాతాకు జమ అవుతుంది."
+      },
+      "whereToAvail": {
+        "en": "Online at satg.telangana.gov.in/youth, myscheme.gov.in, and tgobmms.cgg.gov.in; physically at District Youth & Sports Offices (DYSO) in every District Stadium/Collectorate, Department of Youth Services HQ (Hyderabad), and Mandal Praja Parishad / Municipal offices (for Rajiv Yuva Vikasam).",
+        "te": "ఆన్‌లైన్‌లో satg.telangana.gov.in/youth, myscheme.gov.in మరియు tgobmms.cgg.gov.in లో; భౌతికంగా జిల్లా స్టేడియం/కలెక్టరేట్‌లోని DYSO కార్యాలయాలు, యువజన సేవల ప్రధాన కార్యాలయం (హైదరాబాద్) & మండల/మున్సిపల్ కార్యాలయాల్లో."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Youth Programme / Opportunity", "Target Group", "Benefit / Financial Support"],
+          "te": ["యువజన కార్యక్రమం / అవకాశం", "లక్ష్యిత వర్గం", "ప్రయోజనం / ఆర్థిక సహాయం"]
+        },
+        "rows": {
+          "en": [
+            ["YSD Adventure & Leadership Camps (VBYLD)", "Telangana youth aged 15–29", "Free training, camping, trekking & national festival exposure"],
+            ["State & National Youth Awards", "Youth (15–29) & Youth Clubs with social impact", "State/Central citation, medal & cash award recognition"],
+            ["District & State Youth Festivals", "Folk, classical, declamation, science & art youth", "Free state-level stage + National Youth Festival entry"],
+            ["Rajiv Yuva Vikasam (TGOBMMS)", "Unemployed SC/ST/BC/Minority/EBC youth", "Subsidized bank-linked micro-enterprise units up to ₹3–4 Lakh"]
+          ],
+          "te": [
+            ["YSD అడ్వెంచర్ & నాయకత్వ క్యాంపులు (VBYLD)", "15–29 ఏళ్ల తెలంగాణ యువత", "ఉచిత శిక్షణ, ట్రెక్కింగ్ & జాతీయ యువజనోత్సవ అవకాశం"],
+            ["రాష్ట్ర & జాతీయ యూత్ అవార్డులు", "సామాజిక సేవ చేసిన యువత (15–29) & క్లబ్బులు", "ప్రభుత్వ ప్రశంసా పత్రం, పతకం & నగదు పురస్కారం"],
+            ["జిల్లా & రాష్ట్ర యువజనోత్సవాలు", "జానపద, శాస్త్రీయ, వక్తృత్వ & కళాకారులు", "ఉచిత రాష్ట్ర వేదిక + జాతీయ యువజనోత్సవ ప్రాతినిధ్యం"],
+            ["రాజీవ్ యువ వికాసం (TGOBMMS)", "నిరుద్యోగ SC/ST/BC/మైనారిటీ/EBC యువత", "₹3–4 లక్షల వరకు రాయితీ బ్యాంకు లింక్డ్ స్వయం ఉపాధి యూనిట్లు"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Join an officially registered Youth Club, NSS, or NYKS unit and document your community drives with photos and Collectorate letters—verified multi-year service records carry the highest weightage for State and National Youth Awards.",
+        "te": "నమోదిత యూత్ క్లబ్, NSS లేదా NYKS లో చేరి మీ సామాజిక సేవా కార్యక్రమాలను ఫోటోలు & అధికారుల లేఖలతో నమోదు చేసుకోండి—రాష్ట్ర మరియు జాతీయ యూత్ అవార్డుల ఎంపికలో ఈ ఆధారాలకు అత్యధిక ప్రాధాన్యత ఉంటుంది."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": { "en": "Department of Youth Services (YSD / SATG), Telangana", "te": "తెలంగాణ యువజన సేవల శాఖ (YSD / SATG) పోర్టల్" },
+          "url": "https://satg.telangana.gov.in/youth",
+          "goRef": "YAT&C Department Youth Services, Youth Festivals & Adventure Camp Guidelines",
+          "verify": { "en": "Check open notifications for Youth Festivals, VBYLD camps, and State Youth Awards.", "te": "యువజనోత్సవాలు, VBYLD క్యాంపులు & రాష్ట్ర యూత్ అవార్డుల ప్రకటనలు చూడండి." }
+        },
+        {
+          "type": "portal",
+          "title": { "en": "TGOBMMS Telangana — Rajiv Yuva Vikasam Self-Employment Portal", "te": "TGOBMMS తెలంగాణ — రాజీవ్ యువ వికాసం స్వయం ఉపాధి పోర్టల్" },
+          "url": "https://tgobmms.cgg.gov.in",
+          "goRef": "Government of Telangana Rajiv Yuva Vikasam Scheme Guidelines",
+          "verify": { "en": "Submit and track online youth self-employment subsidy applications across corporations.", "te": "వివిధ కార్పొరేషన్ల కింద యువజన స్వయం ఉపాధి సబ్సిడీ దరఖాస్తులను పరిశీలించండి." }
+        },
+        {
+          "type": "national",
+          "title": { "en": "MyScheme — National Youth Award (Ministry of Youth Affairs & Sports)", "te": "మైస్కీమ్ — జాతీయ యూత్ అవార్డు పోర్టల్" },
+          "url": "https://myscheme.gov.in",
+          "goRef": "Ministry of Youth Affairs & Sports National Youth Award Scheme",
+          "verify": { "en": "Verify National Youth Award eligibility, age limits (15–29), and award guidelines.", "te": "జాతీయ యూత్ అవార్డు అర్హతలు (15–29 ఏళ్లు) & నిబంధనలు సరిచూసుకోండి." }
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "heritage-museums-cultural-troupe-empanelment",
+      "deptId": "yatc",
+      "kind": "opportunity",
+      "opportunitySector": "tourism-culture",
+      "category": "government-rural",
+      "subcategoryId": "heritage-museums-culture",
+      "officeType": "praja-palana",
+      "lastEdited": "23 December 2026",
+      "title": {
+        "en": "Telangana Heritage Museums, Monument Entry & Cultural Troupe Empanelment",
+        "te": "తెలంగాణ హెరిటేజ్ మ్యూజియంలు, కట్టడాల ప్రవేశం & సాంస్కృతిక బృందాల ఎంప్యానెల్‌మెంట్"
+      },
+      "summary": {
+        "en": "Visit 14 state, district, and site museums (State Museum Public Gardens, Khazana Building Golconda, Phanigiri, Alampur) managed by the Department of Heritage Telangana—with free entry on World Heritage Day (April 18)—or empanel your folk/classical cultural troupe for paid state festival and Telangana Samskrutika Sarathi engagements.",
+        "te": "తెలంగాణ హెరిటేజ్ శాఖ నిర్వహించే 14 రాష్ట్ర, జిల్లా & సైట్ మ్యూజియంలను (స్టేట్ మ్యూజియం పబ్లిక్ గార్డెన్స్, గోల్కొండ ఖజానా భవన్, ఫణిగిరి, అలంపూర్) సందర్శించండి (ప్రపంచ వారసత్వ దినోత్సవం ఏప్రిల్ 18న ఉచిత ప్రవేశం)—లేదా రాష్ట్ర ఉత్సవాలు & తెలంగాణ సాంస్కృతిక సారథి ద్వారా గౌరవ వేతన ప్రదర్శనలకు మీ కళా బృందాన్ని ఎంప్యానెల్ చేసుకోండి."
+      },
+      "facts": {
+        "en": [
+          { "label": "Museums Network", "value": "14 State, District & Site Museums (tgarch.telangana.gov.in)" },
+          { "label": "Free Entry Occasion", "value": "World Heritage Day (April 18) & Notified Days" },
+          { "label": "Troupe Empanelment", "value": "Paid bookings via Dept of Culture & Samskrutika Sarathi" },
+          { "label": "Official Portals", "value": "tgarch.telangana.gov.in · ts.meeseva.telangana.gov.in" }
+        ],
+        "te": [
+          { "label": "మ్యూజియంల నెట్‌వర్క్", "value": "14 రాష్ట్ర, జిల్లా & సైట్ మ్యూజియంలు (tgarch.telangana.gov.in)" },
+          { "label": "ఉచిత ప్రవేశ దినం", "value": "ప్రపంచ వారసత్వ దినోత్సవం (ఏప్రిల్ 18) & ప్రత్యేక రోజులు" },
+          { "label": "బృందాల ఎంప్యానెల్‌మెంట్", "value": "భాషా సాంస్కృతిక శాఖ & సాంస్కృతిక సారథి వేతన ప్రదర్శనలు" },
+          { "label": "అధికారిక పోర్టళ్లు", "value": "tgarch.telangana.gov.in · ts.meeseva.telangana.gov.in" }
+        ]
+      },
+      "eligibility": {
+        "en": [
+          "Museum & Monument Visitors: Open to all citizens, students, school groups, and foreign tourists; students/schools and researchers can request educational group access or archival study permissions.",
+          "Cultural Troupe Empanelment (Language & Culture / Samskrutika Sarathi): Practising Telangana cultural troupes performing Oggu Katha, Perini, Gussadi, Lambadi, Chindu Yakshaganam, Burra Katha, Bonalu/Bathukamma, or classical music/dance with a minimum team size and documented stage experience.",
+          "Monument Filming / Heritage Restoration NOC: Any commercial photography, film shoot, or repair work near a state-protected monument requires prior permission from the Department of Heritage Telangana.",
+          "Required Documents (Troupe Empanelment): Lead Artist ID/Aadhaar, troupe member list with Aadhaar & bank accounts, art-form videos/photos, past performance certificates, and society registration (if applying as an organization)."
+        ],
+        "te": [
+          "మ్యూజియం & కట్టడాల సందర్శకులు: పౌరులు, విద్యార్థులు, పాఠశాల బృందాలు & విదేశీ పర్యాటకులకు ప్రవేశం ఉంటుంది; పాఠశాల బృందాలు & పరిశోధకులు విద్యా/అధ్యయన అనుమతులు పొందవచ్చు.",
+          "సాంస్కృతిక బృందాల ఎంప్యానెల్‌మెంట్: ఒగ్గుకథ, పేరిణి, గుస్సాడీ, లంబాడీ, చిందు యక్షగానం, బుర్రకథ, బోనాలు/బతుకమ్మ లేదా శాస్త్రీయ కళా బృందాలు కనీస సభ్యుల సంఖ్య & ప్రదర్శన అనుభవంతో దరఖాస్తు చేయవచ్చు.",
+          "కట్టడాల వద్ద షూటింగ్/మరమ్మతు NOC: రాష్ట్ర రక్షిత స్మారక కట్టడాల వద్ద వాణిజ్య ఫోటోగ్రఫీ లేదా సినిమా షూటింగ్‌కు హెరిటేజ్ శాఖ ముందస్తు అనుమతి తప్పనిసరి.",
+          "అవసరమైన పత్రాలు (బృంద నమోదు): ప్రధాన కళాకారుడి ID/ఆధార్, బృంద సభ్యుల ఆధార్ & బ్యాంకు వివరాలు, ప్రదర్శన ఫోటోలు/వీడియోలు & అనుభవ పత్రాలు."
+        ]
+      },
+      "steps": {
+        "en": [
+          "Step 1 — Museum Visit / Group Permission: Visit any of the 14 state museums listed on tgarch.telangana.gov.in during working hours and buy entry tickets at the museum counter (free on April 18 World Heritage Day).",
+          "Step 2 — Watch Cultural Troupe Empanelment Notices: Monitor the Department of Language & Culture (tgdtculture.com) and District Collectorate notices for Bathukamma, Bonalu, State Formation Day, and Telangana Samskrutika Sarathi troupe auditions.",
+          "Step 3 — Submit Troupe Dossier & Attend Audition: Apply online/via MeeSeva or submit your troupe dossier at Ravindra Bharathi / District Cultural Wing and perform before the expert screening panel.",
+          "Step 4 — Receive Empanelment & Festival Honorarium: Selected troupes receive official grading/empanelment for paid district/state festival bookings, with honorariums credited directly to troupe members' bank accounts."
+        ],
+        "te": [
+          "దశ 1 — మ్యూజియం సందర్శన / విద్యా అనుమతి: tgarch.telangana.gov.in లోని 14 రాష్ట్ర మ్యూజియంలలో పనివేళల్లో కౌంటర్ టికెట్ తీసుకుని సందర్శించండి (ఏప్రిల్ 18న ఉచిత ప్రవేశం).",
+          "దశ 2 — బృంద ఎంప్యానెల్‌మెంట్ ప్రకటనలు: బతుకమ్మ, బోనాలు, రాష్ట్ర ఆవిర్భావ దినోత్సవం & సాంస్కృతిక సారథి ఎంపిక నోటిఫికేషన్లను tgdtculture.com & జిల్లా కలెక్టరేట్ ద్వారా గమనించండి.",
+          "దశ 3 — దరఖాస్తు & ఆడిషన్: ఆన్‌లైన్/మీసేవ ద్వారా లేదా రవీంద్రభారతి/జిల్లా సాంస్కృతిక విభాగంలో బృంద వివరాలు సమర్పించి నిపుణుల కమిటీ ముందు ప్రదర్శన ఇవ్వండి.",
+          "దశ 4 — ఎంప్యానెల్‌మెంట్ & గౌరవ వేతనం: ఎంపికైన బృందాలకు రాష్ట్ర/జిల్లా ఉత్సవాల్లో ప్రదర్శన అవకాశాలు & సభ్యుల బ్యాంకు ఖాతాలకు నేరుగా గౌరవ వేతనం అందుతుంది."
+        ]
+      },
+      "fees": {
+        "en": "Museum entry: ₹0 on World Heritage Day (April 18); nominal counter entry tickets (typically ₹10–₹50 for domestic visitors, higher for camera/foreign visitors) on regular days. Cultural Troupe Empanelment & Samskrutika Sarathi auditions: ₹0 (Free); MeeSeva submission charge (~₹35–₹45) only if routed via MeeSeva.",
+        "te": "మ్యూజియం ప్రవేశం: ప్రపంచ వారసత్వ దినోత్సవం (ఏప్రిల్ 18) రోజు ₹0 (ఉచితం); సాధారణ రోజుల్లో కౌంటర్ వద్ద నామమాత్రపు టికెట్ (భారతీయులకు సుమారు ₹10–₹50). కళా బృందాల ఎంప్యానెల్‌మెంట్ & ఆడిషన్లు ₹0 (ఉచితం); మీసేవలో దరఖాస్తు చేస్తే సేవా రుసుము (~₹35–₹45) మాత్రమే ఉంటుంది."
+      },
+      "howToPay": {
+        "en": "Pay museum entry/camera tickets at the museum ticket counter via Cash/UPI; for monument commercial filming pay online via TGFDC single-window gateway (filmin.telangana.gov.in). No payment is required for troupe empanelment (honorariums are paid to artists via DBT).",
+        "te": "మ్యూజియం టికెట్లను ప్రవేశ కౌంటర్ వద్ద నగదు/UPI ద్వారా చెల్లించండి; కట్టడాల వద్ద సినిమా షూటింగ్ రుసుమును TGFDC పోర్టల్ (filmin.telangana.gov.in) లో చెల్లించాలి. కళా బృందాల ఎంప్యానెల్‌మెంట్‌కు చెల్లింపు లేదు (గౌరవ వేతనం DBT ద్వారా అందుతుంది)."
+      },
+      "whereToAvail": {
+        "en": "Online at tgarch.telangana.gov.in (Heritage Telangana), tgdtculture.com (Language & Culture), and ts.meeseva.telangana.gov.in; physically at the Department of Heritage Telangana (Gunfoundry, Hyderabad), 14 State/Site Museums (Public Gardens, Golconda Khazana Building, Phanigiri, Alampur, etc.), Ravindra Bharathi, and MeeSeva Centres.",
+        "te": "ఆన్‌లైన్‌లో tgarch.telangana.gov.in, tgdtculture.com మరియు ts.meeseva.telangana.gov.in లో; భౌతికంగా హెరిటేజ్ శాఖ ప్రధాన కార్యాలయం (గన్‌ఫౌండ్రీ, హైదరాబాద్), 14 రాష్ట్ర/సైట్ మ్యూజియంలు, రవీంద్రభారతి & మీసేవ కేంద్రాల్లో."
+      },
+      "ratesTable": {
+        "headers": {
+          "en": ["Heritage / Cultural Service", "Access / Fee", "Managing Body & Key Locations"],
+          "te": ["హెరిటేజ్ / సాంస్కృతిక సేవ", "ప్రవేశం / రుసుము", "నిర్వహణ సంస్థ & ప్రదేశాలు"]
+        },
+        "rows": {
+          "en": [
+            ["State, District & Site Museums (14 Sites)", "Nominal entry ticket · ₹0 on April 18 (World Heritage Day)", "Dept of Heritage Telangana (State Museum, Golconda Khazana, Phanigiri, Alampur)"],
+            ["Cultural Troupe Empanelment", "₹0 application · Paid festival honorarium per show", "Dept of Language & Culture (Ravindra Bharathi & Districts)"],
+            ["Telangana Samskrutika Sarathi", "₹0 application · State welfare outreach engagement", "YAT&C Dept / Telangana Samskrutika Sarathi"],
+            ["Heritage Monument Filming NOC", "₹10,000–₹15,000/slot (via TGFDC single-window)", "Dept of Heritage Telangana + filmin.telangana.gov.in"]
+          ],
+          "te": [
+            ["రాష్ట్ర, జిల్లా & సైట్ మ్యూజియంలు (14)", "నామమాత్రపు టికెట్ · ఏప్రిల్ 18న ₹0 (ఉచితం)", "తెలంగాణ హెరిటేజ్ శాఖ (పబ్లిక్ గార్డెన్స్, గోల్కొండ ఖజానా, ఫణిగిరి, అలంపూర్)"],
+            ["సాంస్కృతిక బృందాల ఎంప్యానెల్‌మెంట్", "₹0 దరఖాస్తు · ప్రదర్శనకు గౌరవ వేతనం", "భాషా సాంస్కృతిక శాఖ (రవీంద్రభారతి & జిల్లా కేంద్రాలు)"],
+            ["తెలంగాణ సాంస్కృతిక సారథి", "₹0 దరఖాస్తు · ప్రభుత్వ అవగాహన కార్యక్రమాల ఉపాధి", "YAT&C శాఖ / తెలంగాణ సాంస్కృతిక సారథి"],
+            ["వారసత్వ కట్టడాల షూటింగ్ NOC", "స్లాట్‌కు ₹10,000–₹15,000 (TGFDC పోర్టల్ ద్వారా)", "తెలంగాణ హెరిటేజ్ శాఖ + filmin.telangana.gov.in"]
+          ]
+        }
+      },
+      "tips": {
+        "en": "Always get an individual Artist ID card first before applying for troupe empanelment—having valid Artist IDs for all troupe members speeds up panel verification and bank honorarium disbursement.",
+        "te": "సాంస్కృతిక బృందం ఎంప్యానెల్‌మెంట్‌కు దరఖాస్తు చేసే ముందే బృందంలోని ప్రతి కళాకారుడు వ్యక్తిగత కళాకారుల ID కార్డు పొందితే ప్యానెల్ తనిఖీ & వేతన చెల్లింపు త్వరగా పూర్తవుతుంది."
+      },
+      "sources": [
+        {
+          "type": "portal",
+          "title": { "en": "Department of Heritage Telangana (Archaeology & Museums)", "te": "తెలంగాణ హెరిటేజ్ శాఖ (పురావస్తు & మ్యూజియంలు)" },
+          "url": "https://tgarch.telangana.gov.in",
+          "goRef": "Telangana Ancient and Historical Monuments and Archaeological Sites and Remains Act",
+          "verify": { "en": "Browse all 14 state/site museums, protected monuments, and visitor/permission guidelines.", "te": "14 రాష్ట్ర/సైట్ మ్యూజియంలు, రక్షిత కట్టడాలు & సందర్శకుల నిబంధనలు చూడండి." }
+        },
+        {
+          "type": "meeseva",
+          "title": { "en": "Telangana MeeSeva & Culture Services Portal", "te": "తెలంగాణ మీసేవ & సాంస్కృతిక సేవల పోర్టల్" },
+          "url": "https://ts.meeseva.telangana.gov.in",
+          "goRef": "YAT&C (Language & Culture) Troupe Empanelment & Telangana Samskrutika Sarathi Orders",
+          "verify": { "en": "Locate nearby MeeSeva Centres for assisted Artist ID / cultural applications.", "te": "కళాకారుల ID & సాంస్కృతిక దరఖాస్తుల కోసం సమీప మీసేవ కేంద్రాలను చూడండి." }
+        }
+      ],
+      "related": []
+    }
+  ]
+}
