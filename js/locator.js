@@ -1,7 +1,7 @@
 // Location-Aware Nearest Office Engine for Telangana Citizens Information
 // Supports live browser Geolocation (Haversine distance) + manual District / GHMC Circle selector
 
-import { DISTRICTS, GHMC_CIRCLES, RTA_OFFICES, METRO_STATIONS } from '../data/locations.js?v=37';
+import { DISTRICTS, GHMC_CIRCLES, RTA_OFFICES, METRO_STATIONS } from '../data/locations.js?v=38';
 
 const STORAGE_KEY = 'tci_user_location';
 

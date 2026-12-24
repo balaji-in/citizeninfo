@@ -2080,35 +2080,14 @@ a:hover {
     );
 }
 
-.page-banner--charminar {
-  background-image: url('assets/hero-charminar.jpg?v=37');
-  background-position: center 46%;
-}
-
-.page-banner--charminar::before {
-  background:
-    linear-gradient(
-      102deg,
-      rgba(8, 20, 36, 0.62) 0%,
-      rgba(8, 20, 36, 0.36) 46%,
-      rgba(10, 22, 38, 0.14) 100%
-    ),
-    linear-gradient(
-      180deg,
-      rgba(8, 20, 36, 0.18) 0%,
-      rgba(8, 20, 36, 0.04) 50%,
-      rgba(8, 20, 36, 0.34) 100%
-    );
-}
-
 .page-banner--highcourt {
   background-image: url('assets/hero-high-court.jpg?v=34');
   background-position: center 36%;
 }
 
 .page-banner--ramappa {
-  background-image: url('assets/hero-ramappa-temple.jpg?v=34');
-  background-position: center 48%;
+  background-image: url('assets/hero-ramappa-temple.jpg?v=38');
+  background-position: center 36%;
 }
 
 .page-banner--landmark .breadcrumbs {

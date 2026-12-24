@@ -1,14 +1,14 @@
 // Telangana Citizens Information — Modern Information Architecture & UI Controller
-import { CATEGORIES, findCategoryAndSub } from '../data/categories.js?v=37';
-import { DEPARTMENTS, DEPT_CLUSTERS } from '../data/departments.js?v=37';
-import { GUIDES, GUIDE_ALIASES } from '../data/guides.js?v=37';
-import { SITUATIONS_IAM, SITUATIONS_IWANT, RECENTLY_UPDATED_GUIDE_IDS } from '../data/situations.js?v=37';
-import { SCHEMES } from '../data/schemes.js?v=37';
-import { CHECKLISTS } from '../data/checklists.js?v=37';
-import { DISTRICTS, GHMC_CIRCLES, REGION_LABELS, HELPLINES } from '../data/locations.js?v=37';
-import { GUIDE_SOURCES, SCHEME_SOURCES, CHECKLIST_SOURCES, SOURCE_TYPES, OFFICIAL_SOURCE_GROUPS } from '../data/sources.js?v=37';
-import { DEPT_OVERVIEWS, OPPORTUNITY_SECTORS } from '../data/dept-catalog-compiled.js?v=37';
-import { t, pick } from './i18n.js?v=37';
+import { CATEGORIES, findCategoryAndSub } from '../data/categories.js?v=38';
+import { DEPARTMENTS, DEPT_CLUSTERS } from '../data/departments.js?v=38';
+import { GUIDES, GUIDE_ALIASES } from '../data/guides.js?v=38';
+import { SITUATIONS_IAM, SITUATIONS_IWANT, RECENTLY_UPDATED_GUIDE_IDS } from '../data/situations.js?v=38';
+import { SCHEMES } from '../data/schemes.js?v=38';
+import { CHECKLISTS } from '../data/checklists.js?v=38';
+import { DISTRICTS, GHMC_CIRCLES, REGION_LABELS, HELPLINES } from '../data/locations.js?v=38';
+import { GUIDE_SOURCES, SCHEME_SOURCES, CHECKLIST_SOURCES, SOURCE_TYPES, OFFICIAL_SOURCE_GROUPS } from '../data/sources.js?v=38';
+import { DEPT_OVERVIEWS, OPPORTUNITY_SECTORS } from '../data/dept-catalog-compiled.js?v=38';
+import { t, pick } from './i18n.js?v=38';
 import { icon } from './icons.js';
 import {
   getSavedLocation,
@@ -20,7 +20,7 @@ import {
   inferOfficeType,
   searchPickableOffices,
   resolveNearestOffices
-} from './locator.js?v=37';
+} from './locator.js?v=38';
 import { answerCitizenQuestion, SAMPLE_QUESTIONS } from './qa.js';
 import { isFeatureEnabled } from './features.js';
 
@@ -2990,7 +2990,7 @@ function renderContacts(activeTab = null) {
   }
 
   mainEl.innerHTML = `
-    <div class="page-banner page-banner--landmark page-banner--charminar">
+    <div class="page-banner page-banner--landmark page-banner--ramappa">
       <div class="container">
         <nav class="breadcrumbs" aria-label="Breadcrumb">
           <a href="#/">${escapeHtml(t(state.lang, 'navHome'))}</a> › <span>${escapeHtml(t(state.lang, 'navContacts'))}</span>
@@ -3603,9 +3603,8 @@ function renderAbout() {
             <li><strong>Durgam Cheruvu Cable Bridge</strong> — Wikimedia Commons (<a href="https://commons.wikimedia.org/wiki/File:Durgam_Cheruvu_Bridge_at_night.png" target="_blank" rel="noopener noreferrer">CC BY 3.0 ↗</a>)</li>
             <li><strong>Nagarjuna Sagar Dam</strong> — Rajib Ghosh (<a href="https://commons.wikimedia.org/wiki/File:Nagarjun_Sagar_Crest_Gates_(4998082676).jpg" target="_blank" rel="noopener noreferrer">CC BY 2.0 ↗</a>)</li>
             <li><strong>Buddha Statue at Hussain Sagar</strong> — Wikimedia Commons Quality Image (<a href="https://commons.wikimedia.org/wiki/File:Buddha_Statue,_Hussain_Sagar,_Hyd.JPG" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0 ↗</a>)</li>
-            <li><strong>Charminar, Hyderabad</strong> — Kanishq Kancharla (<a href="https://unsplash.com/photos/pWH7AigRk18" target="_blank" rel="noopener noreferrer">Unsplash License ↗</a>)</li>
             <li><strong>High Court of Telangana</strong> — Kavali Chandrakanth KCK (<a href="https://commons.wikimedia.org/wiki/File:High_Court_Of_Telangana_State.jpg" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0 ↗</a>)</li>
-            <li><strong>Ramappa Temple (UNESCO World Heritage), Palampet</strong> — Ms Sarah Welch (<a href="https://commons.wikimedia.org/wiki/File:13th_century_Ramappa_temple_and_monuments,_Palampet_Telangana_-_02.jpg" target="_blank" rel="noopener noreferrer">CC0 ↗</a>)</li>
+            <li><strong>Ramappa Temple (UNESCO World Heritage), Palampet</strong> — Ms Sarah Welch (<a href="https://commons.wikimedia.org/wiki/File:13th_century_Ramappa_temple,_Rudresvara,_Palampet_Telangana_India_-_02.jpg" target="_blank" rel="noopener noreferrer">CC0 ↗</a>)</li>
           </ul>
 
           <div class="callout" style="margin-top:22px;">
